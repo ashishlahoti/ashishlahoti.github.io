@@ -834,182 +834,182 @@ div[autonumbering] p { font-size: 15px;}
 <div autonumbering>
 <h3 id="domain-1-configure-ansible-managed-nodes-and-run-playbooks-">Domain 1: Configure Ansible, managed nodes and run playbooks (—)</h3>
 <hr>
-<h6 id="ansible-finds-an-ansiblecfg-in-the-current-directory-one-in-your-home-directory-as-ansiblecfg-and-etcansibleansiblecfg-ansible_config-isnt-set-which-file-is-used">Ansible finds an ansible.cfg in the current directory, one in your home directory as ~/.ansible.cfg and /etc/ansible/ansible.cfg. ANSIBLE_CONFIG isn&rsquo;t set. Which file is used?</h6>
-<p>⬜ ~/.ansible.cfg<br>
-⬜ ./ansible.cfg in the current directory<br>
-⬜ /etc/ansible/ansible.cfg<br>
-⬜ All three are merged, with /etc/ansible/ansible.cfg settings taking priority</p>
-<h6 id="which-ansiblecfg-section-and-settings-make-every-play-run-tasks-as-root-through-sudo-by-default">Which ansible.cfg section and settings make every play run tasks as root through sudo by default?</h6>
-<p>⬜ [defaults] sudo = yes<br>
-⬜ [ssh_connection] become = root and become_user = root, applied to every SSH session opened<br>
-⬜ [inventory] root = True<br>
-⬜ [privilege_escalation] become = True, become_method = sudo, become_user = root</p>
+<h6 id="ansible-finds-an-ansiblecfg-in-the-current-directory-one-in-your-home-directory-as-ansiblecfg-and-etcansibleansiblecfg-ansible_config-isnt-set-which-file-is-used">Ansible finds an <code>ansible.cfg</code> in the current directory, one in your home directory as <code>~/.ansible.cfg</code> and <code>/etc/ansible/ansible.cfg</code>. <code>ANSIBLE_CONFIG</code> isn&rsquo;t set. Which file is used?</h6>
+<p>⬜ <code>~/.ansible.cfg</code><br>
+⬜ <code>./ansible.cfg</code> in the current directory<br>
+⬜ <code>/etc/ansible/ansible.cfg</code><br>
+⬜ All three are merged, with <code>/etc/ansible/ansible.cfg</code> settings taking priority</p>
+<h6 id="which-ansiblecfg-section-and-settings-make-every-play-run-tasks-as-root-through-sudo-by-default">Which <code>ansible.cfg</code> section and settings make every play run tasks as root through sudo by default?</h6>
+<p>⬜ <code>[defaults]</code> <code>sudo = yes</code><br>
+⬜ <code>[ssh_connection]</code> <code>become = root</code> and <code>become_user = root</code>, applied to every SSH session opened<br>
+⬜ <code>[inventory]</code> <code>root = True</code><br>
+⬜ <code>[privilege_escalation]</code> <code>become = True</code>, <code>become_method = sudo</code>, <code>become_user = root</code></p>
 <h6 id="which-ini-inventory-snippet-lines-separated-by----makes-the-groups-webservers-and-dbservers-members-of-a-parent-group-called-prod">Which INI inventory snippet (lines separated by &quot; / &ldquo;) makes the groups webservers and dbservers members of a parent group called prod?</h6>
 <p>⬜ [prod:children] / webservers / dbservers<br>
 ⬜ [prod] / webservers / dbservers<br>
 ⬜ [prod:vars] / webservers / dbservers<br>
 ⬜ [prod:hosts] / webservers,dbservers</p>
 <h6 id="which-inventory-entry-defines-the-hosts-web1examplecom-through-web5examplecom">Which inventory entry defines the hosts web1.example.com through web5.example.com?</h6>
-<p>⬜ web{1..5}.example.com<br>
-⬜ web*.example.com<br>
-⬜ web[1:5].example.com<br>
-⬜ web1-5.example.com</p>
+<p>⬜ <code>web{1..5}.example.com</code><br>
+⬜ <code>web*.example.com</code><br>
+⬜ <code>web[1:5].example.com</code><br>
+⬜ <code>web1-5.example.com</code></p>
 <h6 id="which-command-shows-the-inventorys-group-and-host-structure-as-a-tree">Which command shows the inventory&rsquo;s group and host structure as a tree?</h6>
-<p>⬜ ansible-doc -l<br>
-⬜ ansible-inventory &ndash;graph<br>
-⬜ ansible-config dump<br>
-⬜ ansible-galaxy list</p>
+<p>⬜ <code>ansible-doc -l</code><br>
+⬜ <code>ansible-inventory --graph</code><br>
+⬜ <code>ansible-config dump</code><br>
+⬜ <code>ansible-galaxy list</code></p>
 <h6 id="an-administrator-must-allow-passwordless-ssh-from-the-control-node-to-managed-hosts-which-steps-fit">An administrator must allow passwordless SSH from the control node to managed hosts. Which steps fit?</h6>
-<p>⬜ Copy the control node&rsquo;s private key into each managed host&rsquo;s ~/.ssh/authorized_keys file with scp<br>
+<p>⬜ Copy the control node&rsquo;s private key into each managed host&rsquo;s <code>~/.ssh/authorized_keys</code> file with <code>scp</code><br>
 ⬜ Disable SSH and use Telnet<br>
-⬜ Set become_ask_pass = true<br>
-⬜ Run ssh-keygen on the control node, then ssh-copy-id to each managed host</p>
+⬜ Set <code>become_ask_pass = true</code><br>
+⬜ Run <code>ssh-keygen</code> on the control node, then <code>ssh-copy-id</code> to each managed host</p>
 <h6 id="which-ansible-navigator-option-prints-playbook-output-to-the-terminal-like-ansible-playbook-instead-of-the-interactive-interface">Which ansible-navigator option prints playbook output to the terminal like ansible-playbook, instead of the interactive interface?</h6>
-<p>⬜ -m stdout<br>
-⬜ &ndash;ee false<br>
-⬜ &ndash;pp never<br>
-⬜ &ndash;check</p>
+<p>⬜ <code>-m stdout</code><br>
+⬜ <code>--ee false</code><br>
+⬜ <code>--pp never</code><br>
+⬜ <code>--check</code></p>
 <h6 id="what-does-ansible-navigator-use-by-default-to-run-playbooks">What does ansible-navigator use by default to run playbooks?</h6>
 <p>⬜ The control node&rsquo;s system Python only<br>
 ⬜ A remote Automation Controller<br>
 ⬜ A container-based execution environment<br>
 ⬜ Each managed host&rsquo;s own Ansible installation</p>
 <h6 id="where-are-default-ansible-navigator-settings-such-as-the-execution-environment-image-and-mode-stored-for-a-project">Where are default ansible-navigator settings such as the execution environment image and mode stored for a project?</h6>
-<p>⬜ requirements.yml<br>
-⬜ ansible-navigator.yml<br>
-⬜ inventory<br>
-⬜ site.yml</p>
+<p>⬜ <code>requirements.yml</code><br>
+⬜ <code>ansible-navigator.yml</code><br>
+⬜ <code>inventory</code><br>
+⬜ <code>site.yml</code></p>
 <h6 id="which-commands-copy-a-playbook-repository-locally-then-add-and-record-a-new-playbook-in-it">Which commands copy a playbook repository locally, then add and record a new playbook in it?</h6>
 <p>⬜ <code>git init</code>, <code>git push</code>, <code>git fetch</code><br>
 ⬜ <code>git pull</code>, <code>git stash</code>, <code>git reset --hard origin/main</code>, then <code>git push --force</code> to publish the new playbook<br>
 ⬜ <code>git branch</code>, <code>git tag</code>, <code>git log</code><br>
 ⬜ <code>git clone &lt;url&gt;</code>, <code>git add site.yml</code>, <code>git commit -m &quot;Add site&quot;</code></p>
 <h6 id="which-ad-hoc-command-tests-that-ansible-can-connect-to-and-run-python-on-all-inventory-hosts">Which ad hoc command tests that Ansible can connect to and run Python on all inventory hosts?</h6>
-<p>⬜ ansible all -m ansible.builtin.ping<br>
-⬜ ansible all -m shell -a ping<br>
-⬜ ansible-playbook ping.yml &ndash;syntax-check<br>
-⬜ ping all</p>
+<p>⬜ <code>ansible all -m ansible.builtin.ping</code><br>
+⬜ <code>ansible all -m shell -a ping</code><br>
+⬜ <code>ansible-playbook ping.yml --syntax-check</code><br>
+⬜ <code>ping all</code></p>
 <h6 id="which-two-commands-show-documentation-for-the-firewalld-module-select-two">Which TWO commands show documentation for the firewalld module? (Select two)</h6>
-<p>⬜ ansible-doc ansible.posix.firewalld<br>
-⬜ man firewalld.yml<br>
-⬜ ansible-navigator doc ansible.posix.firewalld<br>
-⬜ ansible-config view firewalld<br>
-⬜ ansible-galaxy info firewalld</p>
+<p>⬜ <code>ansible-doc ansible.posix.firewalld</code><br>
+⬜ <code>man firewalld.yml</code><br>
+⬜ <code>ansible-navigator doc ansible.posix.firewalld</code><br>
+⬜ <code>ansible-config view firewalld</code><br>
+⬜ <code>ansible-galaxy info firewalld</code></p>
 <h3 id="domain-2-plays-variables-facts-loops-conditionals-and-error-handling-">Domain 2: Plays, variables, facts, loops, conditionals and error handling (—)</h3>
 <hr>
 <h6 id="which-keyword-saves-a-tasks-output-in-a-variable-for-later-tasks">Which keyword saves a task&rsquo;s output in a variable for later tasks?</h6>
-<p>⬜ set_fact<br>
-⬜ vars<br>
-⬜ register<br>
-⬜ notify</p>
+<p>⬜ <code>set_fact</code><br>
+⬜ <code>vars</code><br>
+⬜ <code>register</code><br>
+⬜ <code>notify</code></p>
 <h6 id="which-condition-runs-a-task-only-on-red-hat-enterprise-linux-hosts">Which condition runs a task only on Red Hat Enterprise Linux hosts?</h6>
-<p>⬜ when: ansible_os == RHEL<br>
-⬜ when: ansible_facts[&lsquo;distribution&rsquo;] == &ldquo;RedHat&rdquo;<br>
-⬜ if: ansible_distribution is redhat, placed above the task name<br>
-⬜ only_if: os_family = rhel</p>
+<p>⬜ <code>when: ansible_os == RHEL</code><br>
+⬜ <code>when: ansible_facts['distribution'] == &quot;RedHat&quot;</code><br>
+⬜ <code>if: ansible_distribution is redhat</code>, placed above the task name<br>
+⬜ <code>only_if: os_family = rhel</code></p>
 <h6 id="which-loop-installs-three-packages-in-one-task-most-efficiently-with-the-dnf-module">Which loop installs three packages in one task most efficiently with the dnf module?</h6>
 <p>⬜ Loop over each package with loop and call dnf once per item, which installs them in one transaction<br>
-⬜ Use with_sequence: 1-3<br>
+⬜ Use <code>with_sequence: 1-3</code><br>
 ⬜ Use until: retries=3<br>
-⬜ Pass a list to name, for example name: [httpd, mod_ssl, firewalld]</p>
+⬜ Pass a list to name, for example name: [httpd, <code>mod_ssl</code>, firewalld]</p>
 <h6 id="how-do-you-loop-over-a-list-of-users-defined-in-a-variable">How do you loop over a list of users defined in a variable?</h6>
 <p>⬜ loop: &ldquo;{{ users }}&rdquo;<br>
-⬜ with_items: users<br>
+⬜ <code>with_items</code>: users<br>
 ⬜ for: &ldquo;{{ users }}&rdquo;<br>
 ⬜ loop: users</p>
 <h6 id="a-plays-tasks-must-try-an-action-run-recovery-tasks-if-it-fails-and-always-log-the-attempt-which-structure-fits">A play&rsquo;s tasks must try an action, run recovery tasks if it fails, and always log the attempt. Which structure fits?</h6>
-<p>⬜ ignore_errors on every task<br>
+<p>⬜ <code>ignore_errors</code> on every task<br>
 ⬜ handlers with notify<br>
 ⬜ block, rescue and always<br>
-⬜ serial: 1</p>
+⬜ <code>serial: 1</code></p>
 <h6 id="a-command-returns-rc-1-when-a-pattern-isnt-found-which-is-acceptable-how-should-the-task-avoid-failing">A command returns rc 1 when a pattern isn&rsquo;t found, which is acceptable. How should the task avoid failing?</h6>
-<p>⬜ Add notify: ignore<br>
-⬜ Set failed_when to a condition such as result.rc &gt; 1<br>
-⬜ Set changed_when: false, so a non-zero return code no longer counts as an error<br>
-⬜ Use become: false</p>
+<p>⬜ Add <code>notify: ignore</code><br>
+⬜ Set <code>failed_when</code> to a condition such as <code>result.rc &gt; 1</code><br>
+⬜ Set <code>changed_when: false</code>, so a non-zero return code no longer counts as an error<br>
+⬜ Use <code>become: false</code></p>
 <h6 id="when-do-handlers-notified-by-tasks-normally-run">When do handlers notified by tasks normally run?</h6>
 <p>⬜ Immediately after the notifying task<br>
 ⬜ Before any tasks in the play<br>
 ⬜ Only if the play fails, as part of the automatic rollback of changes made by earlier tasks<br>
 ⬜ After all tasks in the relevant section of the play complete, once per handler</p>
 <h6 id="which-variable-source-has-the-highest-precedence">Which variable source has the highest precedence?</h6>
-<p>⬜ Extra vars passed with -e<br>
+<p>⬜ Extra vars passed with <code>-e</code><br>
 ⬜ Role defaults<br>
-⬜ Inventory group_vars<br>
+⬜ Inventory <code>group_vars</code><br>
 ⬜ Play vars</p>
 <h6 id="which-magic-variable-gives-access-to-another-hosts-facts-such-as-its-ip-address">Which magic variable gives access to another host&rsquo;s facts, such as its IP address?</h6>
-<p>⬜ groups<br>
-⬜ inventory_hostname<br>
-⬜ hostvars<br>
-⬜ play_hosts</p>
+<p>⬜ <code>groups</code><br>
+⬜ <code>inventory_hostname</code><br>
+⬜ <code>hostvars</code><br>
+⬜ <code>play_hosts</code></p>
 <h6 id="a-play-doesnt-need-facts-and-should-start-faster-what-should-be-set">A play doesn&rsquo;t need facts and should start faster. What should be set?</h6>
-<p>⬜ facts: off<br>
-⬜ gather_facts: false<br>
-⬜ setup: false<br>
-⬜ become: false</p>
+<p>⬜ <code>facts: off</code><br>
+⬜ <code>gather_facts: false</code><br>
+⬜ <code>setup: false</code><br>
+⬜ <code>become: false</code></p>
 <h6 id="a-task-uses-the-command-module-to-read-a-value-and-never-changes-the-system-how-do-you-stop-it-reporting-changed">A task uses the command module to read a value and never changes the system. How do you stop it reporting &lsquo;changed&rsquo;?</h6>
-<p>⬜ failed_when: false<br>
-⬜ ignore_errors: true<br>
-⬜ register: output<br>
-⬜ changed_when: false</p>
+<p>⬜ <code>failed_when: false</code><br>
+⬜ <code>ignore_errors: true</code><br>
+⬜ <code>register: output</code><br>
+⬜ <code>changed_when: false</code></p>
 <h6 id="where-should-host-specific-variables-for-web1-be-stored-in-a-project-directory">Where should host-specific variables for web1 be stored in a project directory?</h6>
 <p>⬜ <code>host_vars/web1.yml</code><br>
 ⬜ <code>group_vars/web1.yml</code><br>
 ⬜ <code>roles/web1/defaults/main.yml</code><br>
 ⬜ <code>vars/hosts/web1</code></p>
 <h6 id="a-play-must-update-web-servers-two-at-a-time-to-keep-the-service-available-which-keyword-fits">A play must update web servers two at a time to keep the service available. Which keyword fits?</h6>
-<p>⬜ forks: 2<br>
-⬜ throttle: all<br>
-⬜ serial: 2<br>
-⬜ run_once: true</p>
+<p>⬜ <code>forks: 2</code><br>
+⬜ <code>throttle: all</code><br>
+⬜ <code>serial: 2</code><br>
+⬜ <code>run_once: true</code></p>
 <h6 id="which-two-keywords-control-when-a-task-is-reported-as-failed-or-changed-select-two">Which TWO keywords control when a task is reported as failed or changed? (Select two)</h6>
-<p>⬜ failed_when<br>
-⬜ delegate_to<br>
-⬜ changed_when<br>
-⬜ tags<br>
-⬜ notify</p>
+<p>⬜ <code>failed_when</code><br>
+⬜ <code>delegate_to</code><br>
+⬜ <code>changed_when</code><br>
+⬜ <code>tags</code><br>
+⬜ <code>notify</code></p>
 <h3 id="domain-3-roles-and-content-collections-">Domain 3: Roles and Content Collections (—)</h3>
 <hr>
 <h6 id="which-command-creates-the-standard-directory-skeleton-for-a-new-role-named-apache">Which command creates the standard directory skeleton for a new role named apache?</h6>
-<p>⬜ ansible-playbook &ndash;init apache<br>
-⬜ ansible-galaxy role init apache<br>
-⬜ ansible-doc -r apache<br>
-⬜ mkdir -p apache/{tasks}</p>
+<p>⬜ <code>ansible-playbook --init apache</code><br>
+⬜ <code>ansible-galaxy role init apache</code><br>
+⬜ <code>ansible-doc -r apache</code><br>
+⬜ <code>mkdir -p apache/{tasks}</code></p>
 <h6 id="where-should-a-roles-easily-overridden-default-values-go">Where should a role&rsquo;s easily overridden default values go?</h6>
-<p>⬜ vars/main.yml<br>
-⬜ tasks/main.yml<br>
-⬜ meta/main.yml<br>
-⬜ defaults/main.yml</p>
-<h6 id="how-do-you-install-the-collections-listed-in-collectionsrequirementsyml-into-the-projects-collections-directory">How do you install the collections listed in collections/requirements.yml into the project&rsquo;s collections directory?</h6>
-<p>⬜ ansible-galaxy collection install -r collections/requirements.yml -p collections<br>
-⬜ ansible-galaxy role install -r collections/requirements.yml<br>
-⬜ pip install -r collections/requirements.yml &ndash;target collections, using Python&rsquo;s package installer<br>
-⬜ dnf install collections</p>
+<p>⬜ <code>vars/main.yml</code><br>
+⬜ <code>tasks/main.yml</code><br>
+⬜ <code>meta/main.yml</code><br>
+⬜ <code>defaults/main.yml</code></p>
+<h6 id="how-do-you-install-the-collections-listed-in-collectionsrequirementsyml-into-the-projects-collections-directory">How do you install the collections listed in <code>collections/requirements.yml</code> into the project&rsquo;s collections directory?</h6>
+<p>⬜ <code>ansible-galaxy collection install -r collections/requirements.yml -p collections</code><br>
+⬜ <code>ansible-galaxy role install -r collections/requirements.yml</code><br>
+⬜ <code>pip install -r collections/requirements.yml --target collections</code>, using Python&rsquo;s package installer<br>
+⬜ <code>dnf install collections</code></p>
 <h6 id="which-package-provides-red-hat-supported-roles-such-as-timesync-selinux-and-storage-on-rhel-9">Which package provides Red Hat-supported roles such as timesync, selinux and storage on RHEL 9?</h6>
 <p>⬜ ansible-core-roles<br>
 ⬜ redhat-ansible-extras<br>
 ⬜ rhel-system-roles<br>
 ⬜ community-roles</p>
 <h6 id="which-rhel-system-role-configures-ntp-time-synchronization">Which RHEL system role configures NTP time synchronization?</h6>
-<p>⬜ rhel-system-roles.network<br>
-⬜ rhel-system-roles.timesync<br>
-⬜ rhel-system-roles.storage<br>
-⬜ rhel-system-roles.selinux</p>
+<p>⬜ <code>rhel-system-roles.network</code><br>
+⬜ <code>rhel-system-roles.timesync</code><br>
+⬜ <code>rhel-system-roles.storage</code><br>
+⬜ <code>rhel-system-roles.selinux</code></p>
 <h6 id="how-do-you-call-a-module-from-a-collection-unambiguously-in-a-task">How do you call a module from a collection unambiguously in a task?</h6>
 <p>⬜ By its short name only<br>
 ⬜ By its file path on disk<br>
 ⬜ By the Galaxy URL of the collection, so Ansible downloads the module at run time when the task starts<br>
-⬜ By its fully qualified collection name, such as ansible.posix.firewalld</p>
+⬜ By its fully qualified collection name, such as <code>ansible.posix.firewalld</code></p>
 <h6 id="which-file-in-a-role-lists-other-roles-it-depends-on">Which file in a role lists other roles it depends on?</h6>
-<p>⬜ meta/main.yml<br>
-⬜ handlers/main.yml<br>
-⬜ defaults/main.yml<br>
-⬜ files/main.yml</p>
-<h6 id="a-playbook-needs-roles-from-git-and-galaxy-listed-in-rolesrequirementsyml-how-are-they-installed">A playbook needs roles from Git and Galaxy listed in roles/requirements.yml. How are they installed?</h6>
-<p>⬜ git submodule add roles/requirements.yml, which clones each listed role into the roles directory<br>
-⬜ ansible-playbook roles/requirements.yml<br>
-⬜ ansible-galaxy role install -r roles/requirements.yml -p roles<br>
-⬜ ansible-galaxy collection build roles</p>
+<p>⬜ <code>meta/main.yml</code><br>
+⬜ <code>handlers/main.yml</code><br>
+⬜ <code>defaults/main.yml</code><br>
+⬜ <code>files/main.yml</code></p>
+<h6 id="a-playbook-needs-roles-from-git-and-galaxy-listed-in-rolesrequirementsyml-how-are-they-installed">A playbook needs roles from Git and Galaxy listed in <code>roles/requirements.yml</code>. How are they installed?</h6>
+<p>⬜ <code>git submodule add roles/requirements.yml</code>, which clones each listed role into the roles directory<br>
+⬜ <code>ansible-playbook roles/requirements.yml</code><br>
+⬜ <code>ansible-galaxy role install -r roles/requirements.yml -p roles</code><br>
+⬜ <code>ansible-galaxy collection build roles</code></p>
 <h3 id="domain-4-automate-rhcsa-tasks-with-modules-">Domain 4: Automate RHCSA tasks with modules (—)</h3>
 <hr>
 <h6 id="which-firewalld-task-opens-http-now-and-after-a-reboot">Which firewalld task opens HTTP now and after a reboot?</h6>
@@ -1028,103 +1028,103 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ unmounted<br>
 ⬜ absent</p>
 <h6 id="which-module-creates-a-1-gib-logical-volume-named-data-in-volume-group-vg01">Which module creates a 1 GiB logical volume named data in volume group vg01?</h6>
-<p>⬜ community.general.lvg<br>
-⬜ community.general.filesystem<br>
-⬜ community.general.lvol<br>
-⬜ ansible.posix.mount</p>
-<h6 id="which-module-creates-a-volume-group-from-devvdb1">Which module creates a volume group from /dev/vdb1?</h6>
-<p>⬜ community.general.lvol<br>
-⬜ community.general.lvg<br>
-⬜ community.general.parted<br>
-⬜ ansible.builtin.file</p>
-<h6 id="which-module-creates-an-xfs-file-system-on-devvg01data">Which module creates an XFS file system on /dev/vg01/data?</h6>
-<p>⬜ community.general.parted<br>
-⬜ ansible.posix.mount<br>
-⬜ community.general.lvg<br>
-⬜ community.general.filesystem</p>
+<p>⬜ <code>community.general.lvg</code><br>
+⬜ <code>community.general.filesystem</code><br>
+⬜ <code>community.general.lvol</code><br>
+⬜ <code>ansible.posix.mount</code></p>
+<h6 id="which-module-creates-a-volume-group-from-devvdb1">Which module creates a volume group from <code>/dev/vdb1</code>?</h6>
+<p>⬜ <code>community.general.lvol</code><br>
+⬜ <code>community.general.lvg</code><br>
+⬜ <code>community.general.parted</code><br>
+⬜ <code>ansible.builtin.file</code></p>
+<h6 id="which-module-creates-an-xfs-file-system-on-devvg01data">Which module creates an XFS file system on <code>/dev/vg01/data</code>?</h6>
+<p>⬜ <code>community.general.parted</code><br>
+⬜ <code>ansible.posix.mount</code><br>
+⬜ <code>community.general.lvg</code><br>
+⬜ <code>community.general.filesystem</code></p>
 <h6 id="a-play-creates-a-user-with-a-password-what-must-the-password-option-contain">A play creates a user with a password. What must the password option contain?</h6>
-<p>⬜ A hashed password, for example from the password_hash(&lsquo;sha512&rsquo;) filter<br>
+<p>⬜ A hashed password, for example from the <code>password_hash('sha512')</code> filter<br>
 ⬜ The plain-text password<br>
 ⬜ The plain password encrypted with Ansible Vault, which the module decrypts and hashes automatically for you<br>
 ⬜ The user&rsquo;s SSH public key</p>
-<h6 id="which-module-ensures-a-line-permitrootlogin-no-exists-in-etcsshsshd_config-replacing-any-existing-permitrootlogin-line">Which module ensures a line PermitRootLogin no exists in /etc/ssh/sshd_config, replacing any existing PermitRootLogin line?</h6>
-<p>⬜ ansible.builtin.copy<br>
-⬜ ansible.builtin.blockinfile with a marker around the line<br>
-⬜ ansible.builtin.lineinfile with regexp<br>
-⬜ ansible.builtin.template</p>
-<h6 id="which-module-defines-a-dnf-repository-file-in-etcyumreposd">Which module defines a dnf repository file in /etc/yum.repos.d?</h6>
-<p>⬜ ansible.builtin.dnf<br>
-⬜ ansible.builtin.yum_repository<br>
-⬜ ansible.builtin.get_url<br>
-⬜ ansible.builtin.package_facts</p>
+<h6 id="which-module-ensures-a-line-permitrootlogin-no-exists-in-etcsshsshd_config-replacing-any-existing-permitrootlogin-line">Which module ensures a line PermitRootLogin no exists in <code>/etc/ssh/sshd_config</code>, replacing any existing PermitRootLogin line?</h6>
+<p>⬜ <code>ansible.builtin.copy</code><br>
+⬜ <code>ansible.builtin.blockinfile</code> with a marker around the line<br>
+⬜ <code>ansible.builtin.lineinfile</code> with regexp<br>
+⬜ <code>ansible.builtin.template</code></p>
+<h6 id="which-module-defines-a-dnf-repository-file-in-etcyumreposd">Which module defines a dnf repository file in <code>/etc/yum.repos.d</code>?</h6>
+<p>⬜ <code>ansible.builtin.dnf</code><br>
+⬜ <code>ansible.builtin.yum_repository</code><br>
+⬜ <code>ansible.builtin.get_url</code><br>
+⬜ <code>ansible.builtin.package_facts</code></p>
 <h6 id="which-task-runs-a-backup-script-every-day-at-0230-as-root">Which task runs a backup script every day at 02:30 as root?</h6>
-<p>⬜ ansible.posix.at module with count: 1 and units: days, starting at 02:30<br>
-⬜ systemd module with timer: 02:30<br>
-⬜ service module with schedule: daily<br>
-⬜ cron module with minute: &ldquo;30&rdquo;, hour: &ldquo;2&rdquo;</p>
-<h6 id="which-module-creates-a-compressed-tar-archive-of-etc-on-managed-hosts">Which module creates a compressed tar archive of /etc on managed hosts?</h6>
-<p>⬜ community.general.archive<br>
-⬜ ansible.builtin.unarchive<br>
-⬜ ansible.builtin.fetch<br>
-⬜ ansible.builtin.copy</p>
+<p>⬜ <code>ansible.posix.at</code> module with <code>count: 1</code> and <code>units: days</code>, starting at 02:30<br>
+⬜ <code>systemd</code> module with <code>timer: 02:30</code><br>
+⬜ <code>service</code> module with <code>schedule: daily</code><br>
+⬜ <code>cron</code> module with <code>minute: &quot;30&quot;, hour: &quot;2&quot;</code></p>
+<h6 id="which-module-creates-a-compressed-tar-archive-of-etc-on-managed-hosts">Which module creates a compressed tar archive of <code>/etc</code> on managed hosts?</h6>
+<p>⬜ <code>community.general.archive</code><br>
+⬜ <code>ansible.builtin.unarchive</code><br>
+⬜ <code>ansible.builtin.fetch</code><br>
+⬜ <code>ansible.builtin.copy</code></p>
 <h6 id="selinux-must-be-enforcing-and-stay-enforcing-after-reboot-which-module-fits">SELinux must be enforcing and stay enforcing after reboot. Which module fits?</h6>
-<p>⬜ community.general.sefcontext<br>
-⬜ ansible.builtin.command: setenforce 1, run once at the end of the play on every managed host<br>
-⬜ ansible.posix.selinux with policy: targeted, state: enforcing<br>
-⬜ ansible.builtin.service: selinux</p>
-<h6 id="web-content-in-srvweb-must-have-the-httpd_sys_content_t-selinux-type-persistently-what-should-the-play-do">Web content in /srv/web must have the httpd_sys_content_t SELinux type persistently. What should the play do?</h6>
-<p>⬜ Run chcon -R -t httpd_sys_content_t /srv/web with the command module only<br>
-⬜ Add a rule with community.general.sefcontext, then run restorecon<br>
+<p>⬜ <code>community.general.sefcontext</code><br>
+⬜ <code>ansible.builtin.command</code>: setenforce 1, run once at the end of the play on every managed host<br>
+⬜ <code>ansible.posix.selinux</code> with policy: targeted, state: enforcing<br>
+⬜ <code>ansible.builtin.service: selinux</code></p>
+<h6 id="web-content-in-srvweb-must-have-the-httpd_sys_content_t-selinux-type-persistently-what-should-the-play-do">Web content in <code>/srv/web</code> must have the <code>httpd_sys_content_t</code> SELinux type persistently. What should the play do?</h6>
+<p>⬜ Run <code>chcon -R -t httpd_sys_content_t /srv/web</code> with the command module only<br>
+⬜ Add a rule with <code>community.general.sefcontext</code>, then run restorecon<br>
 ⬜ Disable SELinux<br>
 ⬜ Use the file module with mode: 0755</p>
-<h6 id="which-module-adds-a-public-ssh-key-to-a-users-authorized_keys">Which module adds a public SSH key to a user&rsquo;s authorized_keys?</h6>
-<p>⬜ ansible.builtin.user with ssh_key_file<br>
-⬜ ansible.builtin.copy to /root<br>
-⬜ ansible.builtin.known_hosts<br>
-⬜ ansible.posix.authorized_key</p>
+<h6 id="which-module-adds-a-public-ssh-key-to-a-users-authorized_keys">Which module adds a public SSH key to a user&rsquo;s <code>authorized_keys</code>?</h6>
+<p>⬜ <code>ansible.builtin.user</code> with <code>ssh_key_file</code><br>
+⬜ <code>ansible.builtin.copy</code> to <code>/root</code><br>
+⬜ <code>ansible.builtin.known_hosts</code><br>
+⬜ <code>ansible.posix.authorized_key</code></p>
 <h6 id="which-file-module-options-create-a-directory-owned-by-apache-with-mode-0755">Which file module options create a directory owned by apache with mode 0755?</h6>
 <p>⬜ state: directory, owner: apache, mode: &lsquo;0755&rsquo;<br>
 ⬜ state: touch, owner: apache, group: apache, mode: &lsquo;0755&rsquo;, recurse: true<br>
 ⬜ state: link, owner: apache<br>
 ⬜ state: absent, mode: &lsquo;0755&rsquo;</p>
-<h6 id="which-two-tasks-are-needed-to-make-a-new-lvm-based-file-system-available-at-data-after-reboot-select-two">Which TWO tasks are needed to make a new LVM-based file system available at /data after reboot? (Select two)</h6>
-<p>⬜ community.general.filesystem on the logical volume<br>
-⬜ ansible.builtin.reboot<br>
-⬜ ansible.posix.mount with state: mounted<br>
-⬜ ansible.builtin.setup<br>
-⬜ ansible.builtin.ping</p>
+<h6 id="which-two-tasks-are-needed-to-make-a-new-lvm-based-file-system-available-at-data-after-reboot-select-two">Which TWO tasks are needed to make a new LVM-based file system available at <code>/data</code> after reboot? (Select two)</h6>
+<p>⬜ <code>community.general.filesystem</code> on the logical volume<br>
+⬜ <code>ansible.builtin.reboot</code><br>
+⬜ <code>ansible.posix.mount</code> with state: mounted<br>
+⬜ <code>ansible.builtin.setup</code><br>
+⬜ <code>ansible.builtin.ping</code></p>
 <h3 id="domain-5-templates-and-ansible-vault-">Domain 5: Templates and Ansible Vault (—)</h3>
 <hr>
-<h6 id="which-module-deploys-a-jinja2-template-from-templatesindexhtmlj2-to-varwwwhtmlindexhtml">Which module deploys a Jinja2 template from templates/index.html.j2 to /var/www/html/index.html?</h6>
-<p>⬜ ansible.builtin.copy<br>
-⬜ ansible.builtin.lineinfile<br>
-⬜ ansible.builtin.template<br>
-⬜ ansible.builtin.fetch</p>
+<h6 id="which-module-deploys-a-jinja2-template-from-templatesindexhtmlj2-to-varwwwhtmlindexhtml">Which module deploys a Jinja2 template from <code>templates/index.html.j2</code> to <code>/var/www/html/index.html</code>?</h6>
+<p>⬜ <code>ansible.builtin.copy</code><br>
+⬜ <code>ansible.builtin.lineinfile</code><br>
+⬜ <code>ansible.builtin.template</code><br>
+⬜ <code>ansible.builtin.fetch</code></p>
 <h6 id="in-a-template-which-syntax-loops-over-a-list-of-host-names">In a template, which syntax loops over a list of host names?</h6>
 <p>⬜ <code>{{ for h in groups['web'] }}{{ h }}{{ endfor }}</code> using only expression delimiters<br>
 ⬜ <code>{% for h in groups['web'] %}{{ h }}{% endfor %}</code><br>
 ⬜ <code>&lt;loop h=groups.web&gt;</code><br>
 ⬜ <code>$(for h in web)</code></p>
 <h6 id="which-command-creates-a-new-encrypted-variables-file">Which command creates a new encrypted variables file?</h6>
-<p>⬜ ansible-vault view secret.yml<br>
-⬜ ansible-vault rekey secret.yml<br>
-⬜ ansible-vault decrypt secret.yml<br>
-⬜ ansible-vault create secret.yml</p>
+<p>⬜ <code>ansible-vault view secret.yml</code><br>
+⬜ <code>ansible-vault rekey secret.yml</code><br>
+⬜ <code>ansible-vault decrypt secret.yml</code><br>
+⬜ <code>ansible-vault create secret.yml</code></p>
 <h6 id="how-can-a-playbook-run-without-prompting-for-the-vault-password">How can a playbook run without prompting for the vault password?</h6>
-<p>⬜ &ndash;vault-password-file with a protected file, or vault_password_file in ansible.cfg<br>
-⬜ &ndash;ask-vault-pass on the command line, which reads the password from the vault file automatically without any prompt<br>
-⬜ -e vault=off<br>
-⬜ &ndash;check</p>
+<p>⬜ <code>--vault-password-file</code> with a protected file, or <code>vault_password_file</code> in <code>ansible.cfg</code><br>
+⬜ <code>--ask-vault-pass</code> on the command line, which reads the password from the vault file automatically without any prompt<br>
+⬜ <code>-e vault=off</code><br>
+⬜ <code>--check</code></p>
 <h6 id="which-command-changes-the-password-of-an-existing-vault-file">Which command changes the password of an existing vault file?</h6>
-<p>⬜ ansible-vault encrypt secret.yml<br>
-⬜ ansible-vault edit secret.yml<br>
-⬜ ansible-vault rekey secret.yml<br>
-⬜ ansible-vault create secret.yml</p>
-<h6 id="which-template-expression-uses-a-default-value-if-http_port-isnt-defined">Which template expression uses a default value if http_port isn&rsquo;t defined?</h6>
-<p>⬜ {{ http_port or 80 }}<br>
-⬜ {{ http_port | default(80) }}<br>
-⬜ {{ default http_port 80 }}<br>
-⬜ {{ http_port ?? 80 }}</p>
+<p>⬜ <code>ansible-vault encrypt secret.yml</code><br>
+⬜ <code>ansible-vault edit secret.yml</code><br>
+⬜ <code>ansible-vault rekey secret.yml</code><br>
+⬜ <code>ansible-vault create secret.yml</code></p>
+<h6 id="which-template-expression-uses-a-default-value-if-http_port-isnt-defined">Which template expression uses a default value if <code>http_port</code> isn&rsquo;t defined?</h6>
+<p>⬜ <code>{{ http_port or 80 }}</code><br>
+⬜ <code>{{ http_port | default(80) }}</code><br>
+⬜ <code>{{ default http_port 80 }}</code><br>
+⬜ <code>{{ http_port ?? 80 }}</code></p>
 <h3 id="domain-6-rhcsa-baseline-and-shell-scripts-">Domain 6: RHCSA baseline and shell scripts (—)</h3>
 <hr>
 <h6 id="in-a-bash-script-what-does--contain">In a Bash script, what does $? contain?</h6>
@@ -1132,21 +1132,21 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ The number of arguments passed to the script<br>
 ⬜ The last argument<br>
 ⬜ The exit status of the last command</p>
-<h6 id="which-bash-construct-runs-a-block-for-each-file-ending-in-log-in-the-current-directory">Which Bash construct runs a block for each file ending in .log in the current directory?</h6>
-<p>⬜ for f in *.log; do &hellip;; done<br>
-⬜ while *.log; do &hellip;; done<br>
-⬜ case *.log in &hellip; esac<br>
-⬜ if [ *.log ]; then &hellip;; fi</p>
+<h6 id="which-bash-construct-runs-a-block-for-each-file-ending-in-log-in-the-current-directory">Which Bash construct runs a block for each file ending in <code>.log</code> in the current directory?</h6>
+<p>⬜ <code>for f in *.log; do ...; done</code><br>
+⬜ <code>while *.log; do ...; done</code><br>
+⬜ <code>case *.log in ... esac</code><br>
+⬜ <code>if [ *.log ]; then ...; fi</code></p>
 <h6 id="which-command-makes-a-configuration-persist-across-reboots-in-rhel-for-a-service">Which command makes a configuration persist across reboots in RHEL for a service?</h6>
-<p>⬜ systemctl start httpd<br>
-⬜ systemctl status httpd<br>
-⬜ systemctl enable httpd<br>
-⬜ systemctl mask httpd</p>
-<h6 id="in-a-script-which-test-checks-that-etcmyappconf-exists-and-is-a-regular-file">In a script, which test checks that /etc/myapp.conf exists and is a regular file?</h6>
-<p>⬜ [ -d /etc/myapp.conf ]<br>
-⬜ [ -f /etc/myapp.conf ]<br>
-⬜ [ -x /etc/myapp.conf ]<br>
-⬜ [ -z /etc/myapp.conf ]</p>
+<p>⬜ <code>systemctl start httpd</code><br>
+⬜ <code>systemctl status httpd</code><br>
+⬜ <code>systemctl enable httpd</code><br>
+⬜ <code>systemctl mask httpd</code></p>
+<h6 id="in-a-script-which-test-checks-that-etcmyappconf-exists-and-is-a-regular-file">In a script, which test checks that <code>/etc/myapp.conf</code> exists and is a regular file?</h6>
+<p>⬜ <code>[ -d /etc/myapp.conf ]</code><br>
+⬜ <code>[ -f /etc/myapp.conf ]</code><br>
+⬜ <code>[ -x /etc/myapp.conf ]</code><br>
+⬜ <code>[ -z /etc/myapp.conf ]</code></p>
 </div>
 <hr>
 <br/>

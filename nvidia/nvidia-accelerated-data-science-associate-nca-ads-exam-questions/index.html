@@ -850,34 +850,34 @@ div[autonumbering] p { font-size: 15px;}
 <hr>
 <h6 id="a-data-scientist-wants-existing-pandas-code-in-a-jupyter-notebook-to-run-on-the-gpu-without-rewriting-it-what-should-they-do">A data scientist wants existing pandas code in a Jupyter notebook to run on the GPU without rewriting it. What should they do?</h6>
 <p>⬜ Replace every pandas import with cudf and rename methods that differ between the two libraries<br>
-⬜ Run %load_ext cudf.pandas before importing pandas<br>
+⬜ Run <code>%load_ext cudf.pandas</code> before importing pandas<br>
 ⬜ Convert the notebook to a Spark job and enable the RAPIDS Accelerator plugin<br>
-⬜ Set CUDA_VISIBLE_DEVICES=0 so pandas detects the GPU automatically at import time</p>
+⬜ Set <code>CUDA_VISIBLE_DEVICES=0</code> so pandas detects the GPU automatically at import time</p>
 <h6 id="with-cudfpandas-enabled-what-happens-when-code-calls-a-pandas-operation-that-cudf-doesnt-support-on-the-gpu">With cudf.pandas enabled, what happens when code calls a pandas operation that cuDF doesn&rsquo;t support on the GPU?</h6>
 <p>⬜ The notebook raises NotImplementedError and stops<br>
 ⬜ The operation is skipped and an empty DataFrame is returned so the rest of the notebook can continue<br>
 ⬜ The GPU emulates the operation in software at reduced precision<br>
 ⬜ It automatically falls back to pandas on the CPU and the code keeps working</p>
-<h6 id="which-cudf-call-joins-two-dataframes-on-a-shared-customer_id-column">Which cuDF call joins two DataFrames on a shared customer_id column?</h6>
-<p>⬜ orders.merge(customers, on=&ldquo;customer_id&rdquo;, how=&ldquo;left&rdquo;)<br>
-⬜ orders.concat(customers, axis=&ldquo;customer_id&rdquo;)<br>
-⬜ orders.groupby(&ldquo;customer_id&rdquo;).apply(customers)<br>
-⬜ orders.pivot(index=&ldquo;customer_id&rdquo;, columns=customers)</p>
+<h6 id="which-cudf-call-joins-two-dataframes-on-a-shared-customer_id-column">Which cuDF call joins two DataFrames on a shared <code>customer_id</code> column?</h6>
+<p>⬜ <code>orders.merge(customers, on=&quot;customer_id&quot;, how=&quot;left&quot;)</code><br>
+⬜ <code>orders.concat(customers, axis=&quot;customer_id&quot;)</code><br>
+⬜ <code>orders.groupby(&quot;customer_id&quot;).apply(customers)</code><br>
+⬜ <code>orders.pivot(index=&quot;customer_id&quot;, columns=customers)</code></p>
 <h6 id="a-column-of-sensor-readings-has-a-few-missing-values-which-approach-keeps-all-rows-and-fills-the-gaps-with-the-columns-typical-value">A column of sensor readings has a few missing values. Which approach keeps all rows and fills the gaps with the column&rsquo;s typical value?</h6>
-<p>⬜ df.dropna() on the whole DataFrame<br>
-⬜ df[&ldquo;temp&rdquo;].astype(&ldquo;int32&rdquo;)<br>
-⬜ df[&ldquo;temp&rdquo;].fillna(df[&ldquo;temp&rdquo;].median())<br>
-⬜ df.drop_duplicates(subset=[&ldquo;temp&rdquo;])</p>
+<p>⬜ <code>df.dropna()</code> on the whole DataFrame<br>
+⬜ <code>df[&quot;temp&quot;].astype(&quot;int32&quot;)</code><br>
+⬜ <code>df[&quot;temp&quot;].fillna(df[&quot;temp&quot;].median())</code><br>
+⬜ <code>df.drop_duplicates(subset=[&quot;temp&quot;])</code></p>
 <h6 id="which-tool-scales-cudf-dataframes-across-several-gpus-or-nodes-for-data-that-doesnt-fit-in-one-gpus-memory">Which tool scales cuDF DataFrames across several GPUs or nodes for data that doesn&rsquo;t fit in one GPU&rsquo;s memory?</h6>
 <p>⬜ CuPy<br>
 ⬜ Dask with dask-cudf<br>
 ⬜ Matplotlib<br>
-⬜ cuML&rsquo;s train_test_split</p>
+⬜ cuML&rsquo;s <code>train_test_split</code></p>
 <h6 id="how-is-the-rapids-accelerator-for-apache-spark-enabled-for-a-spark-job">How is the RAPIDS Accelerator for Apache Spark enabled for a Spark job?</h6>
 <p>⬜ By rewriting the job in cuDF and running it outside Spark<br>
 ⬜ By installing pandas on every executor node<br>
-⬜ By setting spark.executor.cores to the number of GPUs so each core is mapped to one GPU automatically<br>
-⬜ By adding the plugin jar and setting spark.plugins=com.nvidia.spark.SQLPlugin</p>
+⬜ By setting <code>spark.executor.cores</code> to the number of GPUs so each core is mapped to one GPU automatically<br>
+⬜ By adding the plugin jar and setting <code>spark.plugins=com.nvidia.spark.SQLPlugin</code></p>
 <h6 id="a-model-needs-a-categorical-column-color-with-values-red-green-and-blue-which-encoding-avoids-implying-an-order-between-the-colors">A model needs a categorical column &lsquo;color&rsquo; with values red, green and blue. Which encoding avoids implying an order between the colors?</h6>
 <p>⬜ One-hot encoding into three binary columns<br>
 ⬜ Label encoding to 0, 1 and 2<br>
@@ -916,10 +916,10 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ <code>booster=&quot;gblinear&quot;</code><br>
 ⬜ <code>objective=&quot;gpu:squarederror&quot;</code></p>
 <h6 id="how-can-existing-scikit-learn-code-run-on-the-gpu-with-cuml-without-changing-the-code">How can existing scikit-learn code run on the GPU with cuML without changing the code?</h6>
-<p>⬜ Install scikit-learn from the NVIDIA channel and set n_jobs=-1 on every estimator<br>
+<p>⬜ Install scikit-learn from the NVIDIA channel and set <code>n_jobs=-1</code> on every estimator<br>
 ⬜ Wrap each estimator in a Dask delayed call<br>
 ⬜ Import sklearn from cudf instead of sklearn<br>
-⬜ Run the script with python -m cuml.accel</p>
+⬜ Run the script with <code>python -m cuml.accel</code></p>
 <h6 id="a-model-must-predict-house-prices-in-dollars-which-type-of-problem-is-this">A model must predict house prices in dollars. Which type of problem is this?</h6>
 <p>⬜ Regression<br>
 ⬜ Binary classification<br>
@@ -1049,10 +1049,10 @@ div[autonumbering] p { font-size: 15px;}
 <h3 id="domain-6-introductory-mlops-practices-10">Domain 6: Introductory MLOps Practices (10%)</h3>
 <hr>
 <h6 id="which-mlflow-calls-record-a-runs-hyperparameters-and-evaluation-metrics">Which MLflow calls record a run&rsquo;s hyperparameters and evaluation metrics?</h6>
-<p>⬜ mlflow.log_param() and mlflow.log_metric()<br>
-⬜ mlflow.save() and mlflow.load()<br>
-⬜ mlflow.commit() and mlflow.push()<br>
-⬜ mlflow.fit() and mlflow.predict()</p>
+<p>⬜ <code>mlflow.log_param()</code> and <code>mlflow.log_metric()</code><br>
+⬜ <code>mlflow.save()</code> and <code>mlflow.load()</code><br>
+⬜ <code>mlflow.commit()</code> and <code>mlflow.push()</code><br>
+⬜ <code>mlflow.fit()</code> and <code>mlflow.predict()</code></p>
 <h6 id="a-models-accuracy-drops-in-production-because-customer-behavior-changed-what-is-this-called">A model&rsquo;s accuracy drops in production because customer behavior changed. What is this called?</h6>
 <p>⬜ Overfitting during training<br>
 ⬜ Data leakage<br>
@@ -1068,7 +1068,7 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ The GPU is idle during the first run<br>
 ⬜ The first run skips data loading<br>
 ⬜ The first run includes one-time setup such as CUDA initialization and compilation</p>
-<h6 id="which-tool-tracks-experiments-with-wandbinit-and-wandblog">Which tool tracks experiments with wandb.init() and wandb.log()?</h6>
+<h6 id="which-tool-tracks-experiments-with-wandbinit-and-wandblog">Which tool tracks experiments with <code>wandb.init()</code> and <code>wandb.log()</code>?</h6>
 <p>⬜ Weights &amp; Biases<br>
 ⬜ MLflow<br>
 ⬜ Dask<br>
@@ -1081,10 +1081,10 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ Train on earlier periods and test on later ones<br>
 ⬜ Test on the same rows used for training</p>
 <h6 id="a-cudf-time-series-has-missing-hourly-readings-which-method-estimates-the-gaps-from-neighboring-values">A cuDF time series has missing hourly readings. Which method estimates the gaps from neighboring values?</h6>
-<p>⬜ dropna()<br>
-⬜ interpolate()<br>
-⬜ drop_duplicates()<br>
-⬜ astype(&ldquo;str&rdquo;)</p>
+<p>⬜ <code>dropna()</code><br>
+⬜ <code>interpolate()</code><br>
+⬜ <code>drop_duplicates()</code><br>
+⬜ <code>astype(&quot;str&quot;)</code></p>
 <h6 id="which-rapids-library-provides-gpu-accelerated-graph-algorithms-such-as-pagerank">Which RAPIDS library provides GPU-accelerated graph algorithms such as PageRank?</h6>
 <p>⬜ cuML<br>
 ⬜ cuDF<br>
@@ -1098,20 +1098,20 @@ div[autonumbering] p { font-size: 15px;}
 <h3 id="domain-8-software-and-environment-management-6">Domain 8: Software and Environment Management (6%)</h3>
 <hr>
 <h6 id="which-file-lets-a-colleague-recreate-the-same-conda-environment">Which file lets a colleague recreate the same Conda environment?</h6>
-<p>⬜ .gitignore<br>
-⬜ README.md<br>
-⬜ environment.yml from conda env export<br>
-⬜ Dockerfile.lock</p>
+<p>⬜ <code>.gitignore</code><br>
+⬜ <code>README.md</code><br>
+⬜ <code>environment.yml</code> from <code>conda env export</code><br>
+⬜ <code>Dockerfile.lock</code></p>
 <h6 id="rapids-fails-to-import-with-a-cuda-error-which-command-first-checks-the-gpu-driver-version-and-supported-cuda-version">RAPIDS fails to import with a CUDA error. Which command first checks the GPU, driver version and supported CUDA version?</h6>
-<p>⬜ git status<br>
-⬜ nvidia-smi<br>
-⬜ pip list<br>
-⬜ conda clean</p>
+<p>⬜ <code>git status</code><br>
+⬜ <code>nvidia-smi</code><br>
+⬜ <code>pip list</code><br>
+⬜ <code>conda clean</code></p>
 <h6 id="which-git-command-records-staged-changes-in-the-local-repository">Which Git command records staged changes in the local repository?</h6>
-<p>⬜ git clone<br>
-⬜ git status<br>
-⬜ git diff<br>
-⬜ git commit</p>
+<p>⬜ <code>git clone</code><br>
+⬜ <code>git status</code><br>
+⬜ <code>git diff</code><br>
+⬜ <code>git commit</code></p>
 </div>
 <hr>
 <br/>

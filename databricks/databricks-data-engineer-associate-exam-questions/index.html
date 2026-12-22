@@ -859,10 +859,10 @@ div[autonumbering] p { font-size: 15px;}
 <h3 id="domain-2-data-ingestion-and-loading-21">Domain 2: Data Ingestion and Loading (21%)</h3>
 <hr>
 <h6 id="new-json-files-land-in-cloud-storage-throughout-the-day-the-team-wants-each-file-processed-exactly-once-as-it-arrives-without-tracking-which-files-were-loaded-what-should-it-use">New JSON files land in cloud storage throughout the day. The team wants each file processed exactly once as it arrives, without tracking which files were loaded. What should it use?</h6>
-<p>⬜ A daily spark.read of the whole directory<br>
+<p>⬜ A daily <code>spark.read</code> of the whole directory<br>
 ⬜ A manual list of processed file names in a notebook<br>
-⬜ Auto Loader (the cloudFiles source) with a checkpoint location<br>
-⬜ dbutils.fs.cp to copy files into a table</p>
+⬜ Auto Loader (the <code>cloudFiles</code> source) with a checkpoint location<br>
+⬜ <code>dbutils.fs.cp</code> to copy files into a table</p>
 <h6 id="an-auto-loader-stream-reads-a-directory-with-millions-of-files-and-listing-the-directory-is-slow-and-costly-what-does-databricks-recommend">An Auto Loader stream reads a directory with millions of files, and listing the directory is slow and costly. What does Databricks recommend?</h6>
 <p>⬜ Switch to COPY INTO with a full reload each run<br>
 ⬜ Use file notification mode with file events instead of directory listing<br>
@@ -874,14 +874,14 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ The table is dropped and recreated<br>
 ⬜ The stream stops with an UnknownFieldException after adding the column to the schema, and resumes with the new schema when restarted</p>
 <h6 id="a-team-wants-an-auto-loader-stream-that-never-fails-because-of-schema-changes-and-keeps-any-unexpected-fields-for-later-review-which-configuration-fits">A team wants an Auto Loader stream that never fails because of schema changes and keeps any unexpected fields for later review. Which configuration fits?</h6>
-<p>⬜ cloudFiles.schemaEvolutionMode = rescue, with unexpected data captured in the _rescued_data column<br>
-⬜ cloudFiles.schemaEvolutionMode = failOnNewColumns<br>
-⬜ cloudFiles.schemaEvolutionMode = none, which keeps all new data<br>
+<p>⬜ <code>cloudFiles.schemaEvolutionMode = rescue</code>, with unexpected data captured in the <code>_rescued_data</code> column<br>
+⬜ <code>cloudFiles.schemaEvolutionMode = failOnNewColumns</code><br>
+⬜ <code>cloudFiles.schemaEvolutionMode = none</code>, which keeps all new data<br>
 ⬜ Delete the schema location before each run</p>
 <h6 id="what-enables-auto-loader-to-infer-the-schema-and-track-its-changes-over-time">What enables Auto Loader to infer the schema and track its changes over time?</h6>
-<p>⬜ Setting spark.sql.shuffle.partitions<br>
+<p>⬜ Setting <code>spark.sql.shuffle.partitions</code><br>
 ⬜ Creating a Git folder<br>
-⬜ Setting cloudFiles.schemaLocation to a directory where Auto Loader stores the schema<br>
+⬜ Setting <code>cloudFiles.schemaLocation</code> to a directory where Auto Loader stores the schema<br>
 ⬜ Using a SQL warehouse</p>
 <h6 id="a-sql-analyst-runs-copy-into-every-hour-to-load-files-from-a-cloud-storage-path-what-happens-to-files-that-were-already-loaded-in-earlier-runs">A SQL analyst runs COPY INTO every hour to load files from a cloud storage path. What happens to files that were already loaded in earlier runs?</h6>
 <p>⬜ They&rsquo;re loaded again, creating duplicates<br>
@@ -912,25 +912,25 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ In the gold layer<br>
 ⬜ In the landing files themselves</p>
 <h6 id="two-daily-extracts-may-contain-the-same-rows-and-the-combined-result-must-keep-every-row-including-duplicates-which-operator-should-be-used">Two daily extracts may contain the same rows, and the combined result must keep every row, including duplicates. Which operator should be used?</h6>
-<p>⬜ UNION<br>
-⬜ INTERSECT<br>
-⬜ UNION ALL<br>
-⬜ EXCEPT</p>
+<p>⬜ <code>UNION</code><br>
+⬜ <code>INTERSECT</code><br>
+⬜ <code>UNION ALL</code><br>
+⬜ <code>EXCEPT</code></p>
 <h6 id="a-silver-table-has-an-items-column-containing-an-array-of-products-per-order-analysts-need-one-row-per-product-which-function-should-be-used">A silver table has an items column containing an array of products per order. Analysts need one row per product. Which function should be used?</h6>
-<p>⬜ approx_count_distinct<br>
-⬜ explode<br>
-⬜ array_contains<br>
-⬜ collect_list</p>
+<p>⬜ <code>approx_count_distinct</code><br>
+⬜ <code>explode</code><br>
+⬜ <code>array_contains</code><br>
+⬜ <code>collect_list</code></p>
 <h6 id="a-gold-dashboard-needs-the-number-of-distinct-visitors-per-day-over-billions-of-events-and-a-small-error-is-acceptable-for-speed-which-function-fits">A gold dashboard needs the number of distinct visitors per day over billions of events, and a small error is acceptable for speed. Which function fits?</h6>
-<p>⬜ count(DISTINCT visitor_id) on a single partition<br>
-⬜ explode<br>
-⬜ sum<br>
-⬜ approx_count_distinct</p>
+<p>⬜ <code>count(DISTINCT visitor_id)</code> on a single partition<br>
+⬜ <code>explode</code><br>
+⬜ <code>sum</code><br>
+⬜ <code>approx_count_distinct</code></p>
 <h6 id="a-large-fact-table-is-joined-to-a-5-mb-dimension-table-and-the-join-causes-a-big-shuffle-how-can-the-engineer-avoid-shuffling-the-large-table">A large fact table is joined to a 5 MB dimension table, and the join causes a big shuffle. How can the engineer avoid shuffling the large table?</h6>
-<p>⬜ Increase spark.sql.shuffle.partitions to 10,000<br>
-⬜ Set spark.sql.autoBroadcastJoinThreshold to -1<br>
+<p>⬜ Increase <code>spark.sql.shuffle.partitions</code> to 10,000<br>
+⬜ Set <code>spark.sql.autoBroadcastJoinThreshold</code> to -1<br>
 ⬜ Convert the dimension to CSV<br>
-⬜ Use a broadcast join, which Spark chooses automatically for tables below spark.sql.autoBroadcastJoinThreshold (10 MB by default) or when given a BROADCAST hint</p>
+⬜ Use a broadcast join, which Spark chooses automatically for tables below <code>spark.sql.autoBroadcastJoinThreshold</code> (10 MB by default) or when given a BROADCAST hint</p>
 <h6 id="what-does-sparksqlshufflepartitions-control">What does spark.sql.shuffle.partitions control?</h6>
 <p>⬜ The maximum size of a broadcast table<br>
 ⬜ The number of partitions used when shuffling data for joins or aggregations (200 by default)<br>
@@ -946,10 +946,10 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ A standard view<br>
 ⬜ A materialized view over a static snapshot<br>
 ⬜ A temporary view</p>
-<h6 id="a-pipeline-must-remove-rows-with-a-null-customer_id-before-writing-a-silver-table-while-letting-the-update-continue-which-expectation-fits">A pipeline must remove rows with a null customer_id before writing a silver table, while letting the update continue. Which expectation fits?</h6>
-<p>⬜ EXPECT (customer_id IS NOT NULL) ON VIOLATION DROP ROW<br>
-⬜ EXPECT (customer_id IS NOT NULL) ON VIOLATION FAIL UPDATE<br>
-⬜ EXPECT (customer_id IS NOT NULL) with no action<br>
+<h6 id="a-pipeline-must-remove-rows-with-a-null-customer_id-before-writing-a-silver-table-while-letting-the-update-continue-which-expectation-fits">A pipeline must remove rows with a null <code>customer_id</code> before writing a silver table, while letting the update continue. Which expectation fits?</h6>
+<p>⬜ <code>EXPECT (customer_id IS NOT NULL) ON VIOLATION DROP ROW</code><br>
+⬜ <code>EXPECT (customer_id IS NOT NULL) ON VIOLATION FAIL UPDATE</code><br>
+⬜ <code>EXPECT (customer_id IS NOT NULL)</code> with no action<br>
 ⬜ A CHECK constraint that stops the job</p>
 <h6 id="a-pipeline-expectation-is-defined-with-no-on-violation-clause-what-happens-to-records-that-fail-it">A pipeline expectation is defined with no ON VIOLATION clause. What happens to records that fail it?</h6>
 <p>⬜ They&rsquo;re dropped<br>
@@ -1003,7 +1003,7 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ Unity Catalog volumes<br>
 ⬜ Databricks Git folders</p>
 <h6 id="a-team-wants-to-define-its-jobs-and-pipelines-as-code-in-yaml-and-deploy-them-to-dev-and-prod-workspaces-with-the-databricks-cli-what-should-it-use">A team wants to define its jobs and pipelines as code in YAML and deploy them to dev and prod workspaces with the Databricks CLI. What should it use?</h6>
-<p>⬜ Declarative Automation Bundles (formerly Databricks Asset Bundles), with databricks bundle validate, deploy and run<br>
+<p>⬜ Declarative Automation Bundles (formerly Databricks Asset Bundles), with <code>databricks bundle validate</code>, deploy and run<br>
 ⬜ Manual job creation in each workspace<br>
 ⬜ Notebook widgets<br>
 ⬜ Cluster policies only</p>
@@ -1013,7 +1013,7 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ Hardcode the prod catalog everywhere<br>
 ⬜ Edit the deployed job by hand after each deploy</p>
 <h6 id="in-a-ci-pipeline-a-variable-value-must-be-passed-to-a-bundle-deployment-without-editing-any-files-which-options-work">In a CI pipeline, a variable value must be passed to a bundle deployment without editing any files. Which options work?</h6>
-<p>⬜ The &ndash;var option on the bundle command, or an environment variable starting with BUNDLE_VAR_<br>
+<p>⬜ The <code>--var</code> option on the bundle command, or an environment variable starting with BUNDLE_VAR_<br>
 ⬜ A notebook widget<br>
 ⬜ A cluster tag<br>
 ⬜ A Unity Catalog comment</p>
@@ -1032,7 +1032,7 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ The cluster is idle; stop it</p>
 <h6 id="a-stage-shows-large-spill-statistics-which-change-can-help">A stage shows large spill statistics. Which change can help?</h6>
 <p>⬜ Turn off the Spark UI<br>
-⬜ Set spark.sql.shuffle.partitions to auto or use executors with more memory<br>
+⬜ Set <code>spark.sql.shuffle.partitions</code> to auto or use executors with more memory<br>
 ⬜ Use a smaller driver<br>
 ⬜ Disable Auto Loader</p>
 <h6 id="a-partitioned-delta-table-has-small-files-and-slow-queries-on-a-high-cardinality-column-and-query-patterns-keep-changing-what-does-databricks-recommend">A partitioned Delta table has small files and slow queries on a high-cardinality column, and query patterns keep changing. What does Databricks recommend?</h6>
@@ -1069,13 +1069,13 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ <code>REVOKE SELECT ON TABLE sales.orders TO `analysts`</code><br>
 ⬜ <code>GRANT SELECT ON TABLE sales.orders TO `analysts`</code></p>
 <h6 id="regional-managers-should-see-only-rows-for-their-own-region-in-a-sales-table-which-unity-catalog-feature-fits-a-single-table">Regional managers should see only rows for their own region in a sales table. Which Unity Catalog feature fits a single table?</h6>
-<p>⬜ A row filter, a SQL UDF attached with ALTER TABLE &hellip; SET ROW FILTER<br>
+<p>⬜ A row filter, a SQL UDF attached with <code>ALTER TABLE ... SET ROW FILTER</code><br>
 ⬜ A column mask<br>
 ⬜ A file arrival trigger<br>
 ⬜ A materialized view refresh</p>
 <h6 id="only-the-hr-group-should-see-full-salary-values-everyone-else-should-see-a-masked-value-what-should-be-applied-to-the-salary-column">Only the HR group should see full salary values; everyone else should see a masked value. What should be applied to the salary column?</h6>
 <p>⬜ A row filter<br>
-⬜ A column mask with ALTER TABLE &hellip; ALTER COLUMN &hellip; SET MASK<br>
+⬜ A column mask with <code>ALTER TABLE ... ALTER COLUMN ... SET MASK</code><br>
 ⬜ A Git folder<br>
 ⬜ A table update trigger</p>
 <h6 id="a-company-tags-sensitive-columns-such-as-pii-across-hundreds-of-tables-and-wants-masking-applied-consistently-everywhere-without-table-owners-overriding-it-what-should-it-use">A company tags sensitive columns, such as PII, across hundreds of tables and wants masking applied consistently everywhere, without table owners overriding it. What should it use?</h6>

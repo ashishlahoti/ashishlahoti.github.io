@@ -15,7 +15,7 @@
 <meta property="og:url" content="https://codingnconcepts.com/oracle/oracle-cloud-infrastructure-data-science-professional-1z0-1110-exam-questions/" />
 <meta property="og:image" content="https://codingnconcepts.com/img/badge/oracle-cloud.png" />
 <meta property="article:published_time" content="2026-11-17T00:00:00+00:00" />
-<meta property="article:modified_time" content="2026-12-06T00:00:00+00:00" />
+<meta property="article:modified_time" content="2026-12-22T00:00:00+00:00" />
 <meta property="og:site_name" content="CodingNConcepts" />
 
 <meta property="article:author" content="https://www.facebook.com/codingnconcepts" />
@@ -87,7 +87,7 @@
     "copyrightYear": "2026",
     "dateCreated": "2026-11-17T00:00:00.00Z",
     "datePublished": "2026-11-17T00:00:00.00Z",
-    "dateModified": "2026-12-06T00:00:00.00Z",
+    "dateModified": "2026-12-22T00:00:00.00Z",
     "publisher":{
         "@type":"Organization",
         "name": "Coding N Concepts",
@@ -720,7 +720,7 @@
 </div>
 <div class="meta__item-datetime meta__item">
 	<svg class="meta__icon icon icon-time" width="16" height="14" viewBox="0 0 30 28"><path d="M15 0C7 0 1 6 1 14s6 14 14 14 14-6 14-14S23 0 15 0zm0 25C9 25 4 20 4 14S9 3 15 3s11 5 11 11-5 11-11 11zm1-18h-2v8.4l6.8 4.4L22 18l-6-3.8V7z"/></svg>
-	<time class="meta__text" datetime="2026-12-06T00:00:00Z">Last Modified: Dec 06, 2026</time>
+	<time class="meta__text" datetime="2026-12-22T00:00:00Z">Last Modified: Dec 22, 2026</time>
 </div>
 
 <div class="meta__item-categories meta__item">
@@ -857,7 +857,7 @@ div[autonumbering] p { font-size: 15px;}
 <hr>
 <h6 id="which-two-things-happen-when-you-deactivate-a-notebook-session-choose-two">Which TWO things happen when you deactivate a notebook session? (Choose two.)</h6>
 <p>⬜ The underlying Compute instance stops<br>
-⬜ Everything under /home/datascience is deleted<br>
+⬜ Everything under <code>/home/datascience</code> is deleted<br>
 ⬜ The block volume is detached and preserved<br>
 ⬜ The notebook session is permanently deleted</p>
 <h6 id="when-you-reactivate-a-notebook-session-what-can-you-change">When you reactivate a notebook session, what can you change?</h6>
@@ -868,11 +868,11 @@ div[autonumbering] p { font-size: 15px;}
 <h6 id="where-are-conda-environments-that-you-install-in-a-notebook-session-stored">Where are conda environments that you install in a notebook session stored?</h6>
 <p>⬜ On the boot volume<br>
 ⬜ In the service tenancy<br>
-⬜ In /tmp<br>
+⬜ In <code>/tmp</code><br>
 ⬜ On the block volume</p>
 <h6 id="a-data-scientist-built-a-custom-conda-environment-and-wants-teammates-to-install-it-in-their-notebook-sessions-what-should-they-do">A data scientist built a custom conda environment and wants teammates to install it in their notebook sessions. What should they do?</h6>
 <p>⬜ Publish it to a bucket with odsc conda<br>
-⬜ Email the /home/datascience folder as a zip<br>
+⬜ Email the <code>/home/datascience</code> folder as a zip<br>
 ⬜ Copy it to the boot volume<br>
 ⬜ Ask Oracle to add it to the service catalog</p>
 <h6 id="in-the-conda-environment-explorer-whats-the-difference-between-data-science-and-published-conda-environments">In the conda Environment Explorer, what&rsquo;s the difference between Data Science and Published conda environments?</h6>
@@ -882,7 +882,7 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ Data Science envs only run on GPUs</p>
 <h6 id="how-can-a-notebook-keep-autonomous-database-credentials-out-of-code-and-notebooks">How can a notebook keep Autonomous Database credentials out of code and notebooks?</h6>
 <p>⬜ Hard-code them in the first notebook cell and hide the cell<br>
-⬜ Store them in runtime.yaml<br>
+⬜ Store them in <code>runtime.yaml</code><br>
 ⬜ Save them in a public bucket<br>
 ⬜ Use ADBSecretKeeper and Vault</p>
 <h6 id="a-team-wants-a-git-repository-cloned-automatically-into-every-new-notebook-session-what-should-they-use">A team wants a Git repository cloned automatically into every new notebook session. What should they use?</h6>
@@ -904,13 +904,13 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ Access, explore, prepare, model, train, validate, deploy, test<br>
 ⬜ Train, access, deploy, explore</p>
 <h6 id="how-do-you-read-a-csv-file-from-object-storage-into-pandas-in-a-notebook-session">How do you read a CSV file from Object Storage into pandas in a notebook session?</h6>
-<p>⬜ pd.read_csv(&lsquo;oci://bucket@namespace/file.csv&rsquo;, storage_options=default_signer())<br>
-⬜ pd.read_csv(&lsquo;s3://bucket/file.csv&rsquo;) with no credentials<br>
+<p>⬜ <code>pd.read_csv('oci://bucket@namespace/file.csv', storage_options=default_signer())</code><br>
+⬜ <code>pd.read_csv('s3://bucket/file.csv')</code> with no credentials<br>
 ⬜ Mount the bucket as the boot volume<br>
 ⬜ Only by downloading the file in the Console first</p>
 <h6 id="a-database-table-is-too-large-to-load-at-once-how-can-ads-read-it-from-an-oracle-database">A database table is too large to load at once. How can ADS read it from an Oracle database?</h6>
-<p>⬜ pd.read_excel on the table<br>
-⬜ ADS read_sql with chunksize<br>
+<p>⬜ <code>pd.read_excel</code> on the table<br>
+⬜ ADS <code>read_sql</code> with chunksize<br>
 ⬜ Copy the table into the conda folder<br>
 ⬜ It can&rsquo;t; use only CSV files</p>
 <h6 id="what-do-ads-feature-types-help-a-data-scientist-do">What do ADS feature types help a data scientist do?</h6>
@@ -958,12 +958,12 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ A public marketplace for models<br>
 ⬜ A conda environment<br>
 ⬜ A centralized, managed repository of model artifacts</p>
-<h6 id="in-a-model-artifact-what-is-runtimeyaml-for">In a model artifact, what is runtime.yaml for?</h6>
+<h6 id="in-a-model-artifact-what-is-runtimeyaml-for">In a model artifact, what is <code>runtime.yaml</code> for?</h6>
 <p>⬜ It holds the training data<br>
-⬜ It names the conda env for deployment<br>
-⬜ It defines the predict() function used at inference<br>
+⬜ It names the <code>conda env</code> for deployment<br>
+⬜ It defines the <code>predict()</code> function used at inference<br>
 ⬜ It stores the deployment&rsquo;s URL</p>
-<h6 id="what-does-adss-prepare-step-do-for-a-trained-model">What does ADS&rsquo;s prepare() step do for a trained model?</h6>
+<h6 id="what-does-adss-prepare-step-do-for-a-trained-model">What does ADS&rsquo;s <code>prepare()</code> step do for a trained model?</h6>
 <p>⬜ Builds the artifact files<br>
 ⬜ It deploys the model to an HTTP endpoint behind a load balancer<br>
 ⬜ It trains the model<br>
@@ -971,13 +971,13 @@ div[autonumbering] p { font-size: 15px;}
 <h6 id="what-do-model-introspection-tests-check-before-you-save-a-model-to-the-catalog">What do model introspection tests check before you save a model to the catalog?</h6>
 <p>⬜ The model&rsquo;s accuracy and F1 score on held-out test data<br>
 ⬜ The size of the training dataset<br>
-⬜ That score.py and runtime.yaml are valid<br>
+⬜ That <code>score.py</code> and <code>runtime.yaml</code> are valid<br>
 ⬜ That the notebook has a GPU</p>
 <h6 id="when-a-client-invokes-a-model-deployments-predict-endpoint-which-code-processes-the-request">When a client invokes a model deployment&rsquo;s predict endpoint, which code processes the request?</h6>
-<p>⬜ runtime.yaml<br>
+<p>⬜ <code>runtime.yaml</code><br>
 ⬜ The notebook that trained the model<br>
 ⬜ A Data Flow application<br>
-⬜ predict() in score.py</p>
+⬜ <code>predict()</code> in <code>score.py</code></p>
 <h6 id="calls-to-a-model-deployments-predict-endpoint-start-returning-http-429-too-many-requests-what-should-you-do">Calls to a model deployment&rsquo;s /predict endpoint start returning HTTP 429 Too Many Requests. What should you do?</h6>
 <p>⬜ Increase the deployment&rsquo;s load balancer bandwidth<br>
 ⬜ Reduce the block volume size<br>
@@ -1006,7 +1006,7 @@ div[autonumbering] p { font-size: 15px;}
 <h6 id="how-do-you-run-the-ads-forecast-operator-on-historical-sales-data">How do you run the ADS forecast operator on historical sales data?</h6>
 <p>⬜ Write a full forecasting training script from scratch in Python<br>
 ⬜ Use Data Labeling<br>
-⬜ Run a forecast.yaml spec<br>
+⬜ Run a <code>forecast.yaml</code> spec<br>
 ⬜ Upload data to the model catalog</p>
 <hr>
 <h3 id="domain-4-apply-mlops-practices-20">Domain 4: Apply MLOps Practices (20%)</h3>
@@ -1076,7 +1076,7 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ Submit SQL through Data Labeling</p>
 <h6 id="a-spark-job-on-data-flow-needs-extra-python-libraries-such-as-spark-nlp-how-can-you-provide-them">A Spark job on Data Flow needs extra Python libraries such as Spark NLP. How can you provide them?</h6>
 <p>⬜ Install them on the Data Flow driver by SSH<br>
-⬜ Use a published conda env<br>
+⬜ Use a published <code>conda env</code><br>
 ⬜ Copy them into the model catalog<br>
 ⬜ It&rsquo;s not possible</p>
 <h6 id="what-is-oracle-open-data">What is Oracle Open Data?</h6>

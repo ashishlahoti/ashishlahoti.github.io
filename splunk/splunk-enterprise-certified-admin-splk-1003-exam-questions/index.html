@@ -960,7 +960,7 @@ div[autonumbering] p { font-size: 15px;}
 <hr>
 <h6 id="what-does-each-index-bucket-contain">What does each index bucket contain?</h6>
 <p>⬜ A compressed rawdata journal, tsidx and metadata files<br>
-⬜ A copy of the props.conf used at index time<br>
+⬜ A copy of the <code>props.conf</code> used at index time<br>
 ⬜ Uncompressed events in one text file per source<br>
 ⬜ Only tsidx files; raw data is kept in a separate database</p>
 <h6 id="which-bucket-states-are-searchable">Which bucket states are searchable?</h6>
@@ -968,11 +968,11 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ Hot, warm, cold and thawed<br>
 ⬜ Hot and warm only<br>
 ⬜ Warm and cold only; hot buckets are still being written</p>
-<h6 id="which-indexesconf-setting-makes-data-roll-to-frozen-after-90-days">Which indexes.conf setting makes data roll to frozen after 90 days?</h6>
-<p>⬜ coldToFrozenDir = 90d<br>
-⬜ frozenTimePeriodInSecs = 7776000<br>
-⬜ maxTotalDataSizeMB = 90<br>
-⬜ maxHotSpanSecs = 7776000</p>
+<h6 id="which-indexesconf-setting-makes-data-roll-to-frozen-after-90-days">Which <code>indexes.conf</code> setting makes data roll to frozen after 90 days?</h6>
+<p>⬜ <code>coldToFrozenDir = 90d</code><br>
+⬜ <code>frozenTimePeriodInSecs = 7776000</code><br>
+⬜ <code>maxTotalDataSizeMB = 90</code><br>
+⬜ <code>maxHotSpanSecs = 7776000</code></p>
 <h6 id="by-default-what-happens-to-a-bucket-when-it-rolls-to-frozen">By default, what happens to a bucket when it rolls to frozen?</h6>
 <p>⬜ It is compressed and kept in coldPath<br>
 ⬜ It is moved to the thawed directory<br>
@@ -983,11 +983,11 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ Set <code>crcSalt=&lt;SOURCE&gt;</code> on the input<br>
 ⬜ Run <code>splunk check-integrity -index &lt;name&gt;</code> before indexing the data<br>
 ⬜ Set <code>enableDataIntegrityControl=true</code> for the index</p>
-<h6 id="which-indexesconf-settings-set-where-hotwarm-cold-and-thawed-buckets-are-stored-choose-two">Which indexes.conf settings set where hot/warm, cold and thawed buckets are stored? (Choose two.)</h6>
-<p>⬜ homePath for hot and warm buckets<br>
-⬜ frozenPath for frozen buckets<br>
-⬜ warmPath for warm buckets only<br>
-⬜ coldPath for cold buckets</p>
+<h6 id="which-indexesconf-settings-set-where-hotwarm-cold-and-thawed-buckets-are-stored-choose-two">Which <code>indexes.conf</code> settings set where hot/warm, cold and thawed buckets are stored? (Choose two.)</h6>
+<p>⬜ <code>homePath</code> for hot and warm buckets<br>
+⬜ <code>frozenPath</code> for frozen buckets<br>
+⬜ <code>warmPath</code> for warm buckets only<br>
+⬜ <code>coldPath</code> for cold buckets</p>
 <hr>
 <h3 id="domain-5-splunk-user-management-5">Domain 5: Splunk User Management (5%)</h3>
 <hr>
@@ -1046,15 +1046,15 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ It runs each search alone on its own local indexes<br>
 ⬜ It sends searches to peers and merges results</p>
 <h6 id="what-does-the-search-head-send-to-its-search-peers-during-knowledge-bundle-replication">What does the search head send to its search peers during knowledge bundle replication?</h6>
-<p>⬜ Forwarder outputs.conf files<br>
+<p>⬜ Forwarder <code>outputs.conf</code> files<br>
 ⬜ Copies of the search peers&rsquo; hot and warm buckets for backup<br>
 ⬜ The license file<br>
 ⬜ Its knowledge objects (the knowledge bundle)</p>
 <h6 id="where-do-you-define-distributed-search-groups-of-search-peers">Where do you define distributed search groups of search peers?</h6>
-<p>⬜ In distsearch.conf<br>
-⬜ In outputs.conf<br>
-⬜ In serverclass.conf<br>
-⬜ In server.conf under [clustering]</p>
+<p>⬜ In <code>distsearch.conf</code><br>
+⬜ In <code>outputs.conf</code><br>
+⬜ In <code>serverclass.conf</code><br>
+⬜ In <code>server.conf</code> under [clustering]</p>
 <h6 id="which-command-adds-a-search-peer-to-a-search-head-from-the-cli">Which command adds a search peer to a search head from the CLI?</h6>
 <p>⬜ <code>splunk add search-server https://10.1.1.5:8089 ...</code><br>
 ⬜ <code>splunk add forward-server 10.1.1.5:9997 -auth admin:changeme</code><br>
@@ -1086,34 +1086,34 @@ div[autonumbering] p { font-size: 15px;}
 <hr>
 <h3 id="domain-10-configuring-forwarders-5">Domain 10: Configuring Forwarders (5%)</h3>
 <hr>
-<h6 id="which-outputsconf-setting-makes-a-forwarder-resend-data-the-indexer-does-not-confirm">Which outputs.conf setting makes a forwarder resend data the indexer does not confirm?</h6>
-<p>⬜ autoLBFrequency = 30<br>
-⬜ compressed = true<br>
-⬜ defaultGroup = indexers<br>
-⬜ useACK = true</p>
+<h6 id="which-outputsconf-setting-makes-a-forwarder-resend-data-the-indexer-does-not-confirm">Which <code>outputs.conf</code> setting makes a forwarder resend data the indexer does not confirm?</h6>
+<p>⬜ <code>autoLBFrequency = 30</code><br>
+⬜ <code>compressed = true</code><br>
+⬜ <code>defaultGroup = indexers</code><br>
+⬜ <code>useACK = true</code></p>
 <h6 id="what-does-autolbfrequency-control-on-a-forwarder">What does autoLBFrequency control on a forwarder?</h6>
 <p>⬜ How often it switches indexers<br>
 ⬜ How many indexers it sends to at once<br>
 ⬜ How long it waits for an acknowledgment<br>
 ⬜ How often it checks the deployment server</p>
-<h6 id="which-settings-belong-in-the-global-tcpout-stanza-of-outputsconf-choose-two">Which settings belong in the global [tcpout] stanza of outputs.conf? (Choose two.)</h6>
-<p>⬜ defaultGroup<br>
-⬜ server<br>
-⬜ compressed<br>
-⬜ connection_host</p>
+<h6 id="which-settings-belong-in-the-global-tcpout-stanza-of-outputsconf-choose-two">Which settings belong in the global [tcpout] stanza of <code>outputs.conf</code>? (Choose two.)</h6>
+<p>⬜ <code>defaultGroup</code><br>
+⬜ <code>server</code><br>
+⬜ <code>compressed</code><br>
+⬜ <code>connection_host</code></p>
 <hr>
 <h3 id="domain-11-forwarder-management-10">Domain 11: Forwarder Management (10%)</h3>
 <hr>
 <h6 id="where-are-deployment-apps-stored-on-the-deployment-server-by-default">Where are deployment apps stored on the deployment server by default?</h6>
-<p>⬜ $SPLUNK_HOME/etc/apps<br>
-⬜ $SPLUNK_HOME/etc/system/local<br>
-⬜ $SPLUNK_HOME/etc/deployment-apps<br>
-⬜ $SPLUNK_HOME/var/run/splunk/deploy</p>
+<p>⬜ <code>$SPLUNK_HOME/etc/apps</code><br>
+⬜ <code>$SPLUNK_HOME/etc/system/local</code><br>
+⬜ <code>$SPLUNK_HOME/etc/deployment-apps</code><br>
+⬜ <code>$SPLUNK_HOME/var/run/splunk/deploy</code></p>
 <h6 id="which-file-on-a-forwarder-tells-it-which-deployment-server-to-contact">Which file on a forwarder tells it which deployment server to contact?</h6>
-<p>⬜ server.conf, with deploymentServer<br>
-⬜ serverclass.conf, with whitelist<br>
-⬜ outputs.conf, with server<br>
-⬜ deploymentclient.conf, with targetUri</p>
+<p>⬜ <code>server.conf</code>, with <code>deploymentServer</code><br>
+⬜ <code>serverclass.conf</code>, with whitelist<br>
+⬜ <code>outputs.conf</code>, with server<br>
+⬜ <code>deploymentclient.conf</code>, with <code>targetUri</code></p>
 <h6 id="what-groups-deployment-clients-so-they-receive-the-same-deployment-apps">What groups deployment clients so they receive the same deployment apps?</h6>
 <p>⬜ A distributed search group<br>
 ⬜ A license pool<br>
@@ -1124,10 +1124,10 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ The deployment server itself<br>
 ⬜ A universal forwarder<br>
 ⬜ A standalone search head</p>
-<h6 id="in-serverclassconf-what-does-restartsplunkd--true-do">In serverclass.conf, what does restartSplunkd = true do?</h6>
+<h6 id="in-serverclassconf-what-does-restartsplunkd--true-do">In <code>serverclass.conf</code>, what does <code>restartSplunkd = true</code> do?</h6>
 <p>⬜ Deletes the app and downloads it again<br>
 ⬜ Forces clients to phone home every second<br>
-⬜ Restarts the deployment server after each serverclass.conf change<br>
+⬜ Restarts the deployment server after each <code>serverclass.conf</code> change<br>
 ⬜ Restarts splunkd on the client after an update</p>
 <h6 id="how-does-a-client-decide-whether-to-download-an-app-again">How does a client decide whether to download an app again?</h6>
 <p>⬜ The server pushes apps without being polled<br>
@@ -1155,7 +1155,7 @@ div[autonumbering] p { font-size: 15px;}
 <hr>
 <h3 id="domain-13-network-and-scripted-inputs-5">Domain 13: Network and Scripted Inputs (5%)</h3>
 <hr>
-<h6 id="a-udp-input-receives-syslog-from-many-routers-which-connection_host-value-sets-host-to-each-routers-dns-name">A UDP input receives syslog from many routers. Which connection_host value sets host to each router&rsquo;s DNS name?</h6>
+<h6 id="a-udp-input-receives-syslog-from-many-routers-which-connection_host-value-sets-host-to-each-routers-dns-name">A UDP input receives syslog from many routers. Which <code>connection_host</code> value sets host to each router&rsquo;s DNS name?</h6>
 <p>⬜ none<br>
 ⬜ ip<br>
 ⬜ fqdn<br>
@@ -1193,22 +1193,22 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ Source-wide keys such as host and sourcetype</p>
 <h6 id="a-host-sends-greek-text-in-iso-8859-7-how-do-you-make-splunk-decode-it-correctly">A host sends Greek text in ISO-8859-7. How do you make Splunk decode it correctly?</h6>
 <p>⬜ Nothing; Splunk detects every encoding<br>
-⬜ Set CHARSET=ISO-8859-7 for that host in props.conf<br>
-⬜ Set charset in inputs.conf on the indexer<br>
+⬜ Set CHARSET=ISO-8859-7 for that host in <code>props.conf</code><br>
+⬜ Set charset in <code>inputs.conf</code> on the indexer<br>
 ⬜ Use SEDCMD to rewrite the characters</p>
 <h6 id="which-settings-control-timestamp-extraction-for-a-source-type-choose-two">Which settings control timestamp extraction for a source type? (Choose two.)</h6>
-<p>⬜ SEDCMD<br>
-⬜ LINE_BREAKER<br>
-⬜ TIME_PREFIX<br>
-⬜ TIME_FORMAT</p>
+<p>⬜ <code>SEDCMD</code><br>
+⬜ <code>LINE_BREAKER</code><br>
+⬜ <code>TIME_PREFIX</code><br>
+⬜ <code>TIME_FORMAT</code></p>
 <hr>
 <h3 id="domain-16-parsing-phase-and-data-5">Domain 16: Parsing Phase and Data (5%)</h3>
 <hr>
 <h6 id="for-best-performance-how-should-you-break-single-line-events">For best performance, how should you break single-line events?</h6>
-<p>⬜ A transform that routes lines to nullQueue<br>
-⬜ SHOULD_LINEMERGE = false and a LINE_BREAKER<br>
-⬜ SHOULD_LINEMERGE = true with BREAK_ONLY_BEFORE<br>
-⬜ TRUNCATE = 0 on every source type</p>
+<p>⬜ A transform that routes lines to <code>nullQueue</code><br>
+⬜ <code>SHOULD_LINEMERGE = false</code> and a <code>LINE_BREAKER</code><br>
+⬜ <code>SHOULD_LINEMERGE = true</code> with <code>BREAK_ONLY_BEFORE</code><br>
+⬜ <code>TRUNCATE = 0</code> on every source type</p>
 <h6 id="a-forwarder-and-indexer-both-run-splunk-9x-and-propsconf-has-no-tz-which-time-zone-is-applied">A forwarder and indexer both run Splunk 9.x, and props.conf has no TZ. Which time zone is applied?</h6>
 <p>⬜ Always UTC<br>
 ⬜ The time zone the forwarder provides<br>
@@ -1222,11 +1222,11 @@ div[autonumbering] p { font-size: 15px;}
 <hr>
 <h3 id="domain-17-manipulating-raw-data-5">Domain 17: Manipulating Raw Data (5%)</h3>
 <hr>
-<h6 id="which-transformsconf-settings-discard-events-matching-a-regex">Which transforms.conf settings discard events matching a regex?</h6>
-<p>⬜ DEST_KEY = MetaData:Sourcetype and FORMAT = nullQueue<br>
-⬜ DEST_KEY = _MetaData:Index and FORMAT = null<br>
-⬜ DEST_KEY = queue and FORMAT = nullQueue<br>
-⬜ SEDCMD-drop = s/.*//g in transforms.conf</p>
+<h6 id="which-transformsconf-settings-discard-events-matching-a-regex">Which <code>transforms.conf</code> settings discard events matching a regex?</h6>
+<p>⬜ <code>DEST_KEY = MetaData:Sourcetype</code> and <code>FORMAT = nullQueue</code><br>
+⬜ <code>DEST_KEY = _MetaData:Index</code> and <code>FORMAT = null</code><br>
+⬜ <code>DEST_KEY = queue</code> and <code>FORMAT = nullQueue</code><br>
+⬜ <code>SEDCMD-drop = s/.*//g</code> in <code>transforms.conf</code></p>
 <h6 id="events-matching-a-pattern-must-go-to-index-applogindex-what-goes-in-the-transform">Events matching a pattern must go to index applogindex. What goes in the transform?</h6>
 <p>⬜ <code>FORMAT = index::applogindex</code><br>
 ⬜ <code>index = applogindex</code> in the <code>transforms.conf</code> stanza for that regex<br>

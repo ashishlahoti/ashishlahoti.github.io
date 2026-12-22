@@ -15,7 +15,7 @@
 <meta property="og:url" content="https://codingnconcepts.com/azure/azure-databricks-data-engineer-associate-dp-750-exam-questions/" />
 <meta property="og:image" content="https://codingnconcepts.com/img/logo/azure-dp-750.png" />
 <meta property="article:published_time" content="2026-11-11T00:00:00+00:00" />
-<meta property="article:modified_time" content="2026-11-11T00:00:00+00:00" />
+<meta property="article:modified_time" content="2026-12-22T00:00:00+00:00" />
 <meta property="og:site_name" content="CodingNConcepts" />
 
 <meta property="article:author" content="https://www.facebook.com/codingnconcepts" />
@@ -85,7 +85,7 @@
     "copyrightYear": "2026",
     "dateCreated": "2026-11-11T00:00:00.00Z",
     "datePublished": "2026-11-11T00:00:00.00Z",
-    "dateModified": "2026-11-11T00:00:00.00Z",
+    "dateModified": "2026-12-22T00:00:00.00Z",
     "publisher":{
         "@type":"Organization",
         "name": "Coding N Concepts",
@@ -718,7 +718,7 @@
 </div>
 <div class="meta__item-datetime meta__item">
 	<svg class="meta__icon icon icon-time" width="16" height="14" viewBox="0 0 30 28"><path d="M15 0C7 0 1 6 1 14s6 14 14 14 14-6 14-14S23 0 15 0zm0 25C9 25 4 20 4 14S9 3 15 3s11 5 11 11-5 11-11 11zm1-18h-2v8.4l6.8 4.4L22 18l-6-3.8V7z"/></svg>
-	<time class="meta__text" datetime="2026-11-11T00:00:00Z">Last Modified: Nov 11, 2026</time>
+	<time class="meta__text" datetime="2026-12-22T00:00:00Z">Last Modified: Dec 22, 2026</time>
 </div>
 
 <div class="meta__item-categories meta__item">
@@ -840,9 +840,9 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ Installing more libraries at startup</p>
 <h6 id="dev-test-and-prod-data-must-be-isolated-in-unity-catalog-with-clear-naming-which-design-fits">Dev, test and prod data must be isolated in Unity Catalog, with clear naming. Which design fits?</h6>
 <p>⬜ One schema shared by all environments<br>
-⬜ Separate catalogs per environment, such as dev_sales and prod_sales<br>
+⬜ Separate catalogs per environment, such as <code>dev_sales</code> and <code>prod_sales</code><br>
 ⬜ Separate metastores per notebook<br>
-⬜ Prefixing every column name with the environment, such as dev_amount</p>
+⬜ Prefixing every column name with the environment, such as <code>dev_amount</code></p>
 <h6 id="data-files-such-as-pdfs-and-images-must-be-governed-in-unity-catalog-alongside-tables-what-should-be-created">Data files such as PDFs and images must be governed in Unity Catalog alongside tables. What should be created?</h6>
 <p>⬜ An external table over the PDFs<br>
 ⬜ A materialized view<br>
@@ -889,7 +889,7 @@ div[autonumbering] p { font-size: 15px;}
 <p>⬜ Hardcode it in a notebook widget default value that only admins can see<br>
 ⬜ Store it in a Delta table<br>
 ⬜ Print it in a markdown cell<br>
-⬜ A Key Vault-backed secret scope with dbutils.secrets.get</p>
+⬜ A Key Vault-backed secret scope with <code>dbutils.secrets.get</code></p>
 <h6 id="auditors-need-to-see-which-jobs-and-tables-produced-a-downstream-table-where-should-engineers-look">Auditors need to see which jobs and tables produced a downstream table. Where should engineers look?</h6>
 <p>⬜ Lineage in Catalog Explorer<br>
 ⬜ The cluster event log<br>
@@ -914,14 +914,14 @@ div[autonumbering] p { font-size: 15px;}
 <h3 id="domain-3-prepare-and-process-data-3035">Domain 3: Prepare and process data (30–35%)</h3>
 <hr>
 <h6 id="new-json-files-arrive-continuously-in-cloud-storage-ingestion-must-process-only-new-files-and-handle-schema-changes-what-fits">New JSON files arrive continuously in cloud storage. Ingestion must process only new files and handle schema changes. What fits?</h6>
-<p>⬜ spark.read.json on the whole folder every hour<br>
+<p>⬜ <code>spark.read.json</code> on the whole folder every hour<br>
 ⬜ A manual COPY of each file<br>
 ⬜ Azure Data Factory copying all files daily<br>
-⬜ Auto Loader (cloudFiles) with schema evolution</p>
+⬜ Auto Loader (<code>cloudFiles</code>) with schema evolution</p>
 <h6 id="files-land-in-a-folder-once-a-day-a-simple-idempotent-sql-load-that-skips-already-loaded-files-is-needed-what-fits">Files land in a folder once a day. A simple, idempotent SQL load that skips already-loaded files is needed. What fits?</h6>
-<p>⬜ COPY INTO<br>
-⬜ INSERT INTO &hellip; SELECT from the folder<br>
-⬜ CREATE OR REPLACE TABLE each day<br>
+<p>⬜ <code>COPY INTO</code><br>
+⬜ <code>INSERT INTO ... SELECT</code> from the folder<br>
+⬜ <code>CREATE OR REPLACE TABLE</code> each day<br>
 ⬜ A Python loop over files</p>
 <h6 id="data-must-be-ingested-from-salesforce-into-unity-catalog-with-a-managed-connector-what-should-be-used">Data must be ingested from Salesforce into Unity Catalog with a managed connector. What should be used?</h6>
 <p>⬜ A custom REST scraper in a notebook<br>
@@ -949,10 +949,10 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ Deletion vectors<br>
 ⬜ Turning off Photon</p>
 <h6 id="incoming-updates-must-be-applied-to-a-target-table-update-matches-insert-new-rows-which-operation-fits">Incoming updates must be applied to a target table: update matches, insert new rows. Which operation fits?</h6>
-<p>⬜ INSERT OVERWRITE<br>
-⬜ MERGE INTO<br>
-⬜ UNION ALL<br>
-⬜ CREATE TABLE AS SELECT</p>
+<p>⬜ <code>INSERT OVERWRITE</code><br>
+⬜ <code>MERGE INTO</code><br>
+⬜ <code>UNION ALL</code><br>
+⬜ <code>CREATE TABLE AS SELECT</code></p>
 <h6 id="a-downstream-job-must-process-only-rows-changed-in-a-delta-table-since-its-last-run-what-should-be-enabled">A downstream job must process only rows changed in a Delta table since its last run. What should be enabled?</h6>
 <p>⬜ Table history only<br>
 ⬜ VACUUM with 0 hours<br>
@@ -977,7 +977,7 @@ div[autonumbering] p { font-size: 15px;}
 <p>⬜ Reading the Spark UI<br>
 ⬜ Running VACUUM<br>
 ⬜ Checking the cluster driver logs and event log for each run of the table<br>
-⬜ Data profiling, such as the notebook data profile or summarize()</p>
+⬜ Data profiling, such as the notebook data profile or <code>summarize()</code></p>
 <h6 id="duplicate-customer-records-must-be-removed-keeping-the-latest-per-customer-which-approach-fits">Duplicate customer records must be removed, keeping the latest per customer. Which approach fits?</h6>
 <p>⬜ A window function ranking by update time, keeping rank 1<br>
 ⬜ SELECT DISTINCT on all columns<br>
@@ -986,7 +986,7 @@ div[autonumbering] p { font-size: 15px;}
 <h6 id="which-two-are-ingestion-options-listed-for-unity-catalog-in-dp-750-select-two">Which TWO are ingestion options listed for Unity Catalog in DP-750? (Select two)</h6>
 <p>⬜ Auto Loader in Lakeflow Declarative Pipelines<br>
 ⬜ Copying files over SMTP<br>
-⬜ COPY INTO<br>
+⬜ <code>COPY INTO</code><br>
 ⬜ Printing data in notebooks<br>
 ⬜ Exporting to PowerPoint</p>
 <h6 id="when-should-an-external-unmanaged-table-be-chosen-over-a-managed-table">When should an external (unmanaged) table be chosen over a managed table?</h6>
@@ -997,7 +997,7 @@ div[autonumbering] p { font-size: 15px;}
 <h3 id="domain-4-deploy-and-maintain-data-pipelines-and-workloads-3035">Domain 4: Deploy and maintain data pipelines and workloads (30–35%)</h3>
 <hr>
 <h6 id="a-pipeline-has-bronze-silver-and-gold-tables-with-data-quality-rules-and-automatic-dependency-handling-which-option-needs-the-least-orchestration-code">A pipeline has bronze, silver and gold tables with data quality rules and automatic dependency handling. Which option needs the least orchestration code?</h6>
-<p>⬜ Separate notebooks chained with dbutils.notebook.run<br>
+<p>⬜ Separate notebooks chained with <code>dbutils.notebook.run</code><br>
 ⬜ Lakeflow Spark Declarative Pipelines<br>
 ⬜ Cron jobs on a VM<br>
 ⬜ Manual runs in order</p>
@@ -1027,10 +1027,10 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ Cluster init scripts<br>
 ⬜ Databricks Asset Bundles</p>
 <h6 id="which-cli-command-deploys-a-bundle-to-the-prod-target">Which CLI command deploys a bundle to the prod target?</h6>
-<p>⬜ databricks bundle deploy -t prod<br>
-⬜ databricks jobs create &ndash;prod<br>
-⬜ databricks fs cp bundle prod<br>
-⬜ az databricks deploy bundle</p>
+<p>⬜ <code>databricks bundle deploy -t prod</code><br>
+⬜ <code>databricks jobs create --prod</code><br>
+⬜ <code>databricks fs cp bundle prod</code><br>
+⬜ <code>az databricks deploy bundle</code></p>
 <h6 id="two-engineers-edit-the-same-notebook-in-different-git-branches-what-is-the-recommended-workflow">Two engineers edit the same notebook in different Git branches. What is the recommended workflow?</h6>
 <p>⬜ Edit directly in the production workspace folder<br>
 ⬜ Email notebook files to each other<br>
@@ -1052,15 +1052,15 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ Disable adaptive query execution<br>
 ⬜ Convert tables to CSV</p>
 <h6 id="a-delta-table-has-many-small-files-and-slow-queries-which-command-compacts-files">A Delta table has many small files and slow queries. Which command compacts files?</h6>
-<p>⬜ VACUUM<br>
-⬜ DESCRIBE HISTORY<br>
-⬜ OPTIMIZE<br>
-⬜ REFRESH TABLE</p>
+<p>⬜ <code>VACUUM</code><br>
+⬜ <code>DESCRIBE HISTORY</code><br>
+⬜ <code>OPTIMIZE</code><br>
+⬜ <code>REFRESH TABLE</code></p>
 <h6 id="storage-costs-grow-from-old-delta-file-versions-no-longer-needed-which-command-helps">Storage costs grow from old Delta file versions no longer needed. Which command helps?</h6>
-<p>⬜ OPTIMIZE ZORDER BY<br>
-⬜ VACUUM with an appropriate retention period<br>
-⬜ CLONE<br>
-⬜ ANALYZE TABLE</p>
+<p>⬜ <code>OPTIMIZE ZORDER BY</code><br>
+⬜ <code>VACUUM</code> with an appropriate retention period<br>
+⬜ <code>CLONE</code><br>
+⬜ <code>ANALYZE TABLE</code></p>
 <h6 id="platform-engineers-want-databricks-logs-in-azure-monitor-for-central-alerting-what-should-be-configured">Platform engineers want Databricks logs in Azure Monitor for central alerting. What should be configured?</h6>
 <p>⬜ Printing logs to notebooks<br>
 ⬜ Delta Sharing of logs<br>

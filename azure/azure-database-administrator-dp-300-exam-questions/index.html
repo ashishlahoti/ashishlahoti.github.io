@@ -15,7 +15,7 @@
 <meta property="og:url" content="https://codingnconcepts.com/azure/azure-database-administrator-dp-300-exam-questions/" />
 <meta property="og:image" content="https://codingnconcepts.com/img/logo/azure.png" />
 <meta property="article:published_time" content="2026-11-24T00:00:00+00:00" />
-<meta property="article:modified_time" content="2026-11-24T00:00:00+00:00" />
+<meta property="article:modified_time" content="2026-12-22T00:00:00+00:00" />
 <meta property="og:site_name" content="CodingNConcepts" />
 
 <meta property="article:author" content="https://www.facebook.com/codingnconcepts" />
@@ -85,7 +85,7 @@
     "copyrightYear": "2026",
     "dateCreated": "2026-11-24T00:00:00.00Z",
     "datePublished": "2026-11-24T00:00:00.00Z",
-    "dateModified": "2026-11-24T00:00:00.00Z",
+    "dateModified": "2026-12-22T00:00:00.00Z",
     "publisher":{
         "@type":"Organization",
         "name": "Coding N Concepts",
@@ -718,7 +718,7 @@
 </div>
 <div class="meta__item-datetime meta__item">
 	<svg class="meta__icon icon icon-time" width="16" height="14" viewBox="0 0 30 28"><path d="M15 0C7 0 1 6 1 14s6 14 14 14 14-6 14-14S23 0 15 0zm0 25C9 25 4 20 4 14S9 3 15 3s11 5 11 11-5 11-11 11zm1-18h-2v8.4l6.8 4.4L22 18l-6-3.8V7z"/></svg>
-	<time class="meta__text" datetime="2026-11-24T00:00:00Z">Last Modified: Nov 24, 2026</time>
+	<time class="meta__text" datetime="2026-12-22T00:00:00Z">Last Modified: Dec 22, 2026</time>
 </div>
 
 <div class="meta__item-categories meta__item">
@@ -859,7 +859,7 @@ div[autonumbering] p { font-size: 15px;}
 <h6 id="a-large-table-has-a-clustered-columnstore-index-older-partitions-hold-historical-data-that-is-rarely-queried-and-you-want-the-highest-compression-for-them-which-option-should-you-use-for-those-partitions">A large table has a clustered columnstore index. Older partitions hold historical data that is rarely queried, and you want the highest compression for them. Which option should you use for those partitions?</h6>
 <p>⬜ ROW compression<br>
 ⬜ PAGE compression<br>
-⬜ COLUMNSTORE_ARCHIVE compression<br>
+⬜ <code>COLUMNSTORE_ARCHIVE</code> compression<br>
 ⬜ Backup compression</p>
 <h6 id="you-are-partitioning-a-sales-table-by-month-in-sql-server-which-object-maps-the-partitions-defined-by-the-partition-function-to-filegroups">You are partitioning a sales table by month in SQL Server. Which object maps the partitions defined by the partition function to filegroups?</h6>
 <p>⬜ Partition scheme<br>
@@ -880,10 +880,10 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ A server-level IP firewall rule<br>
 ⬜ Microsoft Defender for SQL</p>
 <h6 id="you-need-to-give-the-microsoft-entra-group-sql-readers-access-to-an-azure-sql-database-without-creating-a-server-login-which-t-sql-statement-run-in-the-user-database-creates-the-user">You need to give the Microsoft Entra group <strong>SQL-Readers</strong> access to an Azure SQL database without creating a server login. Which T-SQL statement, run in the user database, creates the user?</h6>
-<p>⬜ CREATE LOGIN [SQL-Readers] WITH PASSWORD = &lsquo;&hellip;&rsquo;;<br>
-⬜ CREATE USER [SQL-Readers] FROM EXTERNAL PROVIDER;<br>
-⬜ CREATE USER [SQL-Readers] WITHOUT LOGIN;<br>
-⬜ EXEC sp_addrolemember &lsquo;db_datareader&rsquo;, &lsquo;SQL-Readers&rsquo;;</p>
+<p>⬜ <code>CREATE LOGIN [SQL-Readers] WITH PASSWORD = '...';</code><br>
+⬜ <code>CREATE USER [SQL-Readers] FROM EXTERNAL PROVIDER;</code><br>
+⬜ <code>CREATE USER [SQL-Readers] WITHOUT LOGIN;</code><br>
+⬜ <code>EXEC sp_addrolemember 'db_datareader', 'SQL-Readers';</code></p>
 <h6 id="compliance-requires-that-the-key-protecting-transparent-data-encryption-tde-for-an-azure-sql-database-is-controlled-by-the-customer-and-can-be-rotated-or-revoked-where-must-the-tde-protector-be-stored">Compliance requires that the key protecting transparent data encryption (TDE) for an Azure SQL database is controlled by the customer and can be rotated or revoked. Where must the TDE protector be stored?</h6>
 <p>⬜ In the master database of the logical server<br>
 ⬜ In Azure Key Vault or Managed HSM<br>
@@ -901,8 +901,8 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ A dynamic data masking rule on the column</p>
 <h6 id="you-want-an-ip-firewall-rule-that-applies-only-to-the-sales-database-on-an-azure-sql-logical-server-and-is-stored-in-that-database-rather-than-in-master-how-do-you-create-it">You want an IP firewall rule that applies only to the Sales database on an Azure SQL logical server and is stored in that database rather than in master. How do you create it?</h6>
 <p>⬜ In the Azure portal on the server&rsquo;s Networking page<br>
-⬜ Run sp_set_database_firewall_rule in Sales<br>
-⬜ With az sql server firewall-rule create<br>
+⬜ Run <code>sp_set_database_firewall_rule</code> in Sales<br>
+⬜ With <code>az sql server firewall-rule create</code><br>
 ⬜ By adding a network security group to the server</p>
 <h6 id="on-premises-servers-connect-to-azure-over-expressroute-private-peering-they-must-reach-azure-sql-database-on-a-private-ip-address-with-public-network-access-disabled-what-should-you-configure">On-premises servers connect to Azure over ExpressRoute private peering. They must reach Azure SQL Database on a private IP address with public network access disabled. What should you configure?</h6>
 <p>⬜ A virtual network service endpoint<br>
@@ -936,50 +936,50 @@ div[autonumbering] p { font-size: 15px;}
 <p>⬜ Query Store<br>
 ⬜ SQL Server Profiler<br>
 ⬜ Database Engine Tuning Advisor<br>
-⬜ sp_who2</p>
+⬜ <code>sp_who2</code></p>
 <h6 id="you-want-azure-sql-database-to-detect-plan-choice-regressions-and-switch-back-to-the-last-known-good-plan-automatically-which-option-do-you-enable">You want Azure SQL Database to detect plan-choice regressions and switch back to the last known good plan automatically. Which option do you enable?</h6>
-<p>⬜ AUTO_UPDATE_STATISTICS_ASYNC<br>
-⬜ FORCE_LAST_GOOD_PLAN<br>
-⬜ DROP_INDEX<br>
-⬜ READ_COMMITTED_SNAPSHOT</p>
-<h6 id="users-report-that-an-azure-sql-database-freezes-at-times-you-suspect-blocking-which-dynamic-management-view-shows-the-blocking_session_id-for-each-running-request">Users report that an Azure SQL database freezes at times. You suspect blocking. Which dynamic management view shows the blocking_session_id for each running request?</h6>
-<p>⬜ sys.dm_exec_requests<br>
-⬜ sys.dm_db_index_usage_stats<br>
-⬜ sys.dm_db_resource_stats<br>
-⬜ sys.dm_db_missing_index_details</p>
+<p>⬜ <code>AUTO_UPDATE_STATISTICS_ASYNC</code><br>
+⬜ <code>FORCE_LAST_GOOD_PLAN</code><br>
+⬜ <code>DROP_INDEX</code><br>
+⬜ <code>READ_COMMITTED_SNAPSHOT</code></p>
+<h6 id="users-report-that-an-azure-sql-database-freezes-at-times-you-suspect-blocking-which-dynamic-management-view-shows-the-blocking_session_id-for-each-running-request">Users report that an Azure SQL database freezes at times. You suspect blocking. Which dynamic management view shows the <code>blocking_session_id</code> for each running request?</h6>
+<p>⬜ <code>sys.dm_exec_requests</code><br>
+⬜ <code>sys.dm_db_index_usage_stats</code><br>
+⬜ <code>sys.dm_db_resource_stats</code><br>
+⬜ <code>sys.dm_db_missing_index_details</code></p>
 <h6 id="you-want-to-find-indexes-the-query-optimizer-would-have-used-if-they-existed-including-the-equality-and-inequality-columns-which-dmv-should-you-query">You want to find indexes the query optimizer would have used if they existed, including the equality and inequality columns. Which DMV should you query?</h6>
-<p>⬜ sys.dm_db_missing_index_details<br>
-⬜ sys.dm_exec_sessions<br>
-⬜ sys.dm_os_wait_stats<br>
-⬜ sys.dm_db_partition_stats</p>
+<p>⬜ <code>sys.dm_db_missing_index_details</code><br>
+⬜ <code>sys.dm_exec_sessions</code><br>
+⬜ <code>sys.dm_os_wait_stats</code><br>
+⬜ <code>sys.dm_db_partition_stats</code></p>
 <h6 id="a-large-index-on-a-busy-azure-sql-database-must-be-rebuilt-during-business-hours-the-rebuild-should-allow-concurrent-access-and-be-able-to-pause-and-continue-later-which-alter-index-option-should-you-use">A large index on a busy Azure SQL database must be rebuilt during business hours. The rebuild should allow concurrent access and be able to pause and continue later. Which ALTER INDEX option should you use?</h6>
-<p>⬜ ALTER INDEX &hellip; REORGANIZE<br>
-⬜ REBUILD WITH (ONLINE = ON, RESUMABLE = ON)<br>
-⬜ DBCC SHRINKDATABASE<br>
-⬜ DROP INDEX, then CREATE INDEX with the same definition</p>
+<p>⬜ <code>ALTER INDEX ... REORGANIZE</code><br>
+⬜ <code>REBUILD WITH</code> (ONLINE = ON, RESUMABLE = ON)<br>
+⬜ <code>DBCC SHRINKDATABASE</code><br>
+⬜ <code>DROP INDEX</code>, then <code>CREATE INDEX</code> with the same definition</p>
 <h6 id="after-a-large-nightly-data-load-several-queries-get-poor-plans-because-the-optimizer-underestimates-row-counts-automatic-statistics-updates-are-on-what-should-you-add-to-the-load-job">After a large nightly data load, several queries get poor plans because the optimizer underestimates row counts. Automatic statistics updates are on. What should you add to the load job?</h6>
 <p>⬜ Run DBCC CHECKDB after the load<br>
 ⬜ Update statistics on the loaded tables<br>
 ⬜ Switch the database to the simple recovery model<br>
 ⬜ Clear the Query Store after the load</p>
 <h6 id="which-command-checks-the-logical-and-physical-integrity-of-all-objects-in-a-database-as-part-of-regular-maintenance-on-sql-server-on-azure-vms">Which command checks the logical and physical integrity of all objects in a database, as part of regular maintenance on SQL Server on Azure VMs?</h6>
-<p>⬜ DBCC CHECKDB<br>
-⬜ DBCC FREEPROCCACHE<br>
-⬜ UPDATE STATISTICS<br>
-⬜ sp_recompile</p>
+<p>⬜ <code>DBCC CHECKDB</code><br>
+⬜ <code>DBCC FREEPROCCACHE</code><br>
+⬜ <code>UPDATE STATISTICS</code><br>
+⬜ <code>sp_recompile</code></p>
 <h6 id="you-need-a-managed-monitoring-solution-that-collects-detailed-performance-and-configuration-data-from-many-azure-sql-databases-and-managed-instances-into-a-central-store-with-dashboards-without-installing-agents-what-should-you-use">You need a managed monitoring solution that collects detailed performance and configuration data from many Azure SQL databases and managed instances into a central store with dashboards, without installing agents. What should you use?</h6>
 <p>⬜ Database watcher<br>
 ⬜ SQL Server Agent alerts<br>
 ⬜ Azure Advisor<br>
 ⬜ The Database Experimentation Assistant</p>
 <h6 id="you-want-to-capture-deadlock-graphs-and-long-running-queries-in-azure-sql-database-with-low-overhead-and-keep-the-output-in-a-file-what-should-you-create">You want to capture deadlock graphs and long-running queries in Azure SQL Database with low overhead and keep the output in a file. What should you create?</h6>
-<p>⬜ An Extended Events session with an event_file target<br>
+<p>⬜ An Extended Events session with an <code>event_file</code> target<br>
 ⬜ A server-side SQL Trace written to the server&rsquo;s local disk<br>
 ⬜ A SQL Server Profiler trace on your workstation<br>
 ⬜ A Windows performance counter log on the server</p>
 <h6 id="one-database-on-a-sql-managed-instance-needs-a-different-max-degree-of-parallelism-maxdop-from-the-other-databases-how-should-you-set-it">One database on a SQL managed instance needs a different max degree of parallelism (MAXDOP) from the other databases. How should you set it?</h6>
-<p>⬜ sp_configure &lsquo;max degree of parallelism&rsquo; at the instance<br>
-⬜ ALTER DATABASE SCOPED CONFIGURATION SET MAXDOP in that database<br>
+<p>⬜ <code>sp_configure</code> &lsquo;max degree of parallelism&rsquo; at the instance<br>
+⬜ <code>ALTER DATABASE SCOPED CONFIGURATION SET MAXDOP</code> in that database<br>
 ⬜ A query hint added to every query in the app<br>
 ⬜ Set the database compatibility level to 100</p>
 <h6 id="which-two-are-intelligent-query-processing-iqp-features-that-can-improve-performance-without-code-changes-choose-two">Which TWO are intelligent query processing (IQP) features that can improve performance without code changes? (Choose two.)</h6>
@@ -1004,26 +1004,26 @@ div[autonumbering] p { font-size: 15px;}
 <p>⬜ The job history in SQL Server Agent<br>
 ⬜ The Query Store reports<br>
 ⬜ The Azure Activity log<br>
-⬜ sys.dm_db_resource_stats</p>
+⬜ <code>sys.dm_db_resource_stats</code></p>
 <h6 id="you-have-a-bicep-file-that-defines-an-azure-sql-server-and-database-which-azure-cli-command-deploys-it-to-an-existing-resource-group">You have a Bicep file that defines an Azure SQL server and database. Which Azure CLI command deploys it to an existing resource group?</h6>
-<p>⬜ az deployment group create -g rg-data -f main.bicep<br>
-⬜ az bicep build &ndash;file main.bicep<br>
-⬜ az sql db create &ndash;file main.bicep<br>
-⬜ az group create &ndash;name rg-data &ndash;template-file main.bicep</p>
+<p>⬜ <code>az deployment group create -g rg-data -f main.bicep</code><br>
+⬜ <code>az bicep build --file main.bicep</code><br>
+⬜ <code>az sql db create --file main.bicep</code><br>
+⬜ <code>az group create --name rg-data --template-file main.bicep</code></p>
 <h6 id="which-azure-powershell-cmdlet-creates-a-new-database-on-an-existing-azure-sql-logical-server">Which Azure PowerShell cmdlet creates a new database on an existing Azure SQL logical server?</h6>
 <p>⬜ New-AzSqlDatabase<br>
 ⬜ New-AzSqlServer<br>
 ⬜ New-AzSqlInstance<br>
 ⬜ Set-AzSqlDatabase</p>
 <h6 id="a-script-must-scale-an-azure-sql-database-to-the-general-purpose-tier-with-4-vcores-which-azure-cli-command-group-do-you-use">A script must scale an Azure SQL database to the General Purpose tier with 4 vCores. Which Azure CLI command group do you use?</h6>
-<p>⬜ az sql db<br>
-⬜ az sql mi<br>
-⬜ az sql vm<br>
-⬜ az sql elastic-pool</p>
+<p>⬜ <code>az sql db</code><br>
+⬜ <code>az sql mi</code><br>
+⬜ <code>az sql vm</code><br>
+⬜ <code>az sql elastic-pool</code></p>
 <h6 id="before-deploying-an-updated-bicep-file-to-production-you-want-to-see-which-resources-will-be-created-changed-or-deleted-without-making-any-change-what-should-you-run">Before deploying an updated Bicep file to production, you want to see which resources will be created, changed or deleted without making any change. What should you run?</h6>
 <p>⬜ A what-if operation<br>
 ⬜ A complete-mode deployment<br>
-⬜ az bicep decompile<br>
+⬜ az <code>bicep decompile</code><br>
 ⬜ A resource lock on the group</p>
 <h6 id="the-dba-team-wants-an-email-and-a-teams-message-when-cpu-on-an-azure-sql-database-stays-above-80-for-15-minutes-what-should-you-configure">The DBA team wants an email and a Teams message when CPU on an Azure SQL database stays above 80% for 15 minutes. What should you configure?</h6>
 <p>⬜ A SQL Server Agent alert on the database<br>
@@ -1059,7 +1059,7 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ The BACPAC export wizard<br>
 ⬜ A database snapshot</p>
 <h6 id="you-need-an-ad-hoc-full-backup-of-a-production-database-before-a-risky-change-without-affecting-the-differential-backup-chain-which-option-do-you-use">You need an ad hoc full backup of a production database before a risky change, without affecting the differential backup chain. Which option do you use?</h6>
-<p>⬜ WITH COPY_ONLY<br>
+<p>⬜ WITH <code>COPY_ONLY</code><br>
 ⬜ WITH DIFFERENTIAL<br>
 ⬜ WITH NORECOVERY<br>
 ⬜ WITH CHECKSUM only</p>
@@ -1079,10 +1079,10 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ An Azure Blob storage container<br>
 ⬜ The temporary D: drive of each VM</p>
 <h6 id="you-use-log-shipping-between-two-sql-server-vms-and-want-the-secondary-database-readable-for-reports-between-restores-how-should-the-restore-job-restore-the-logs">You use log shipping between two SQL Server VMs and want the secondary database readable for reports between restores. How should the restore job restore the logs?</h6>
-<p>⬜ WITH NORECOVERY<br>
-⬜ WITH STANDBY<br>
-⬜ WITH REPLACE<br>
-⬜ WITH MOVE</p>
+<p>⬜ <code>WITH NORECOVERY</code><br>
+⬜ <code>WITH STANDBY</code><br>
+⬜ <code>WITH REPLACE</code><br>
+⬜ <code>WITH MOVE</code></p>
 <h6 id="you-want-to-run-a-disaster-recovery-drill-on-an-azure-sql-failover-group-and-make-sure-no-data-is-lost-which-action-should-you-take">You want to run a disaster recovery drill on an Azure SQL failover group and make sure no data is lost. Which action should you take?</h6>
 <p>⬜ A planned failover<br>
 ⬜ A forced failover<br>

@@ -15,7 +15,7 @@
 <meta property="og:url" content="https://codingnconcepts.com/cloud/cilium-certified-associate-cca-exam-questions/" />
 <meta property="og:image" content="https://codingnconcepts.com/img/logo/cilium-cca.png" />
 <meta property="article:published_time" content="2026-11-10T00:00:00+00:00" />
-<meta property="article:modified_time" content="2026-11-12T00:00:00+00:00" />
+<meta property="article:modified_time" content="2026-12-22T00:00:00+00:00" />
 <meta property="og:site_name" content="CodingNConcepts" />
 
 <meta property="article:author" content="https://www.facebook.com/codingnconcepts" />
@@ -86,7 +86,7 @@
     "copyrightYear": "2026",
     "dateCreated": "2026-11-10T00:00:00.00Z",
     "datePublished": "2026-11-10T00:00:00.00Z",
-    "dateModified": "2026-11-12T00:00:00.00Z",
+    "dateModified": "2026-12-22T00:00:00.00Z",
     "publisher":{
         "@type":"Organization",
         "name": "Coding N Concepts",
@@ -719,7 +719,7 @@
 </div>
 <div class="meta__item-datetime meta__item">
 	<svg class="meta__icon icon icon-time" width="16" height="14" viewBox="0 0 30 28"><path d="M15 0C7 0 1 6 1 14s6 14 14 14 14-6 14-14S23 0 15 0zm0 25C9 25 4 20 4 14S9 3 15 3s11 5 11 11-5 11-11 11zm1-18h-2v8.4l6.8 4.4L22 18l-6-3.8V7z"/></svg>
-	<time class="meta__text" datetime="2026-11-12T00:00:00Z">Last Modified: Nov 12, 2026</time>
+	<time class="meta__text" datetime="2026-12-22T00:00:00Z">Last Modified: Dec 22, 2026</time>
 </div>
 
 <div class="meta__item-categories meta__item">
@@ -938,10 +938,10 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ An L7 HTTP rule matching method and path<br>
 ⬜ A Kubernetes NetworkPolicy</p>
 <h6 id="a-pod-may-only-call-apiexamplecom-whose-ips-change-often-which-cilium-policy-feature-fits">A pod may only call api.example.com, whose IPs change often. Which Cilium policy feature fits?</h6>
-<p>⬜ toCIDR with the current IPs<br>
-⬜ toFQDNs, with DNS visibility for the pod<br>
-⬜ toEntities: world<br>
-⬜ An ingressDeny rule</p>
+<p>⬜ <code>toCIDR</code> with the current IPs<br>
+⬜ <code>toFQDNs</code>, with DNS visibility for the pod<br>
+⬜ <code>toEntities: world</code><br>
+⬜ An <code>ingressDeny</code> rule</p>
 <h6 id="which-entity-allows-a-pod-to-reach-any-destination-outside-the-cluster">Which entity allows a pod to reach any destination outside the cluster?</h6>
 <p>⬜ cluster<br>
 ⬜ host<br>
@@ -953,15 +953,15 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ The newest rule wins<br>
 ⬜ Traffic is allowed and logged</p>
 <h6 id="which-kind-of-policy-protects-the-kubernetes-nodes-themselves-not-just-pods">Which kind of policy protects the Kubernetes nodes themselves, not just pods?</h6>
-<p>⬜ A namespaced CiliumNetworkPolicy with a podSelector that matches the kube-system pods<br>
+<p>⬜ A namespaced CiliumNetworkPolicy with a <code>podSelector</code> that matches the kube-system pods<br>
 ⬜ A Kubernetes PodDisruptionBudget<br>
-⬜ A host policy in a CiliumClusterwideNetworkPolicy using nodeSelector<br>
+⬜ A host policy in a CiliumClusterwideNetworkPolicy using <code>nodeSelector</code><br>
 ⬜ A Hubble flow filter</p>
 <h6 id="which-selector-in-a-cilium-policy-chooses-the-pods-the-policy-applies-to">Which selector in a Cilium policy chooses the pods the policy applies to?</h6>
-<p>⬜ toFQDNs<br>
-⬜ endpointSelector<br>
-⬜ fromEntities<br>
-⬜ toPorts</p>
+<p>⬜ <code>toFQDNs</code><br>
+⬜ <code>endpointSelector</code><br>
+⬜ <code>fromEntities</code><br>
+⬜ <code>toPorts</code></p>
 <h6 id="which-two-can-cilium-network-policies-match-at-l7-select-two">Which TWO can Cilium network policies match at L7? (Select two)</h6>
 <p>⬜ HTTP method and path<br>
 ⬜ The container&rsquo;s CPU limit<br>
@@ -1025,14 +1025,14 @@ div[autonumbering] p { font-size: 15px;}
 <hr>
 <h6 id="which-tool-shows-network-flows-between-pods-including-dropped-packets-and-the-policy-verdict">Which tool shows network flows between pods, including dropped packets and the policy verdict?</h6>
 <p>⬜ Hubble<br>
-⬜ kubectl top<br>
-⬜ etcdctl<br>
-⬜ crictl</p>
+⬜ <code>kubectl top</code><br>
+⬜ <code>etcdctl</code><br>
+⬜ <code>crictl</code></p>
 <h6 id="which-command-watches-live-flows-for-a-namespace-with-the-hubble-cli">Which command watches live flows for a namespace with the Hubble CLI?</h6>
-<p>⬜ cilium status &ndash;namespace prod<br>
-⬜ kubectl logs -n prod<br>
-⬜ hubble observe &ndash;namespace prod<br>
-⬜ hubble install &ndash;namespace prod</p>
+<p>⬜ <code>cilium status --namespace prod</code><br>
+⬜ <code>kubectl logs -n prod</code><br>
+⬜ <code>hubble observe --namespace prod</code><br>
+⬜ <code>hubble install --namespace prod</code></p>
 <h6 id="how-do-you-see-http-paths-and-status-codes-in-hubble-flows">How do you see HTTP paths and status codes in Hubble flows?</h6>
 <p>⬜ They&rsquo;re always visible for every pod by default<br>
 ⬜ Enable L7 visibility, for example with an L7 policy rule<br>
@@ -1049,37 +1049,37 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ By querying etcd directly<br>
 ⬜ It can&rsquo;t be used outside the Hubble UI</p>
 <h6 id="traffic-between-two-pods-fails-which-hubble-filter-quickly-shows-the-problem-flows">Traffic between two pods fails. Which Hubble filter quickly shows the problem flows?</h6>
-<p>⬜ &ndash;verdict FORWARDED<br>
-⬜ &ndash;type trace:to-stack only<br>
-⬜ &ndash;verdict DROPPED<br>
-⬜ &ndash;last 0</p>
+<p>⬜ <code>--verdict</code> FORWARDED<br>
+⬜ <code>--type</code> trace:to-stack only<br>
+⬜ <code>--verdict</code> DROPPED<br>
+⬜ <code>--last</code> 0</p>
 <h3 id="domain-5-installation-and-configuration-10">Domain 5: Installation and Configuration (10%)</h3>
 <hr>
 <h6 id="which-command-installs-cilium-into-the-current-kubernetes-cluster-with-the-cilium-cli">Which command installs Cilium into the current Kubernetes cluster with the Cilium CLI?</h6>
-<p>⬜ cilium deploy &ndash;all<br>
-⬜ cilium install<br>
-⬜ kubectl cilium init<br>
-⬜ hubble install</p>
+<p>⬜ <code>cilium deploy --all</code><br>
+⬜ <code>cilium install</code><br>
+⬜ <code>kubectl cilium init</code><br>
+⬜ <code>hubble install</code></p>
 <h6 id="which-command-checks-that-cilium-components-are-healthy-and-ready">Which command checks that Cilium components are healthy and ready?</h6>
-<p>⬜ cilium connectivity cleanup<br>
-⬜ kubectl get crd<br>
-⬜ hubble observe &ndash;last 1<br>
-⬜ cilium status &ndash;wait</p>
+<p>⬜ <code>cilium connectivity cleanup</code><br>
+⬜ <code>kubectl get crd</code><br>
+⬜ <code>hubble observe --last 1</code><br>
+⬜ <code>cilium status --wait</code></p>
 <h6 id="which-command-runs-end-to-end-tests-of-pod-service-and-policy-connectivity-after-installation">Which command runs end-to-end tests of pod, Service and policy connectivity after installation?</h6>
-<p>⬜ cilium connectivity test<br>
-⬜ cilium status<br>
-⬜ cilium hubble enable<br>
-⬜ kubectl describe nodes</p>
+<p>⬜ <code>cilium connectivity test</code><br>
+⬜ <code>cilium status</code><br>
+⬜ <code>cilium hubble enable</code><br>
+⬜ <code>kubectl describe nodes</code></p>
 <h6 id="which-command-enables-hubble-on-an-existing-cilium-installation">Which command enables Hubble on an existing Cilium installation?</h6>
-<p>⬜ cilium install &ndash;hubble-only<br>
-⬜ hubble relay start<br>
-⬜ cilium hubble enable<br>
-⬜ kubectl apply -f hubble.crd</p>
+<p>⬜ <code>cilium install --hubble-only</code><br>
+⬜ <code>hubble relay start</code><br>
+⬜ <code>cilium hubble enable</code><br>
+⬜ <code>kubectl apply -f hubble.crd</code></p>
 <h6 id="besides-the-cilium-cli-which-tool-is-commonly-used-to-install-and-configure-cilium-with-versioned-values">Besides the Cilium CLI, which tool is commonly used to install and configure Cilium with versioned values?</h6>
-<p>⬜ kubeadm<br>
+<p>⬜ <code>kubeadm</code><br>
 ⬜ Helm<br>
-⬜ etcdctl<br>
-⬜ crictl</p>
+⬜ <code>etcdctl</code><br>
+⬜ <code>crictl</code></p>
 <h6 id="a-cluster-is-being-built-without-kube-proxy-what-must-be-configured-in-cilium">A cluster is being built without kube-proxy. What must be configured in Cilium?</h6>
 <p>⬜ Native routing mode with BGP enabled on every node<br>
 ⬜ Cluster Mesh<br>
@@ -1093,10 +1093,10 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ Automatic backup of etcd<br>
 ⬜ Node autoscaling across clouds</p>
 <h6 id="which-annotation-makes-a-service-load-balance-across-matching-services-in-all-connected-clusters">Which annotation makes a Service load balance across matching Services in all connected clusters?</h6>
-<p>⬜ service.cilium.io/local: &ldquo;true&rdquo;<br>
-⬜ cilium.io/mesh: &ldquo;enabled&rdquo;<br>
-⬜ service.cilium.io/global: &ldquo;true&rdquo;<br>
-⬜ kubernetes.io/ingress.class: cilium</p>
+<p>⬜ <code>service.cilium.io/local: &quot;true&quot;</code><br>
+⬜ <code>cilium.io/mesh: &quot;enabled&quot;</code><br>
+⬜ <code>service.cilium.io/global: &quot;true&quot;</code><br>
+⬜ <code>kubernetes.io/ingress.class: cilium</code></p>
 <h6 id="which-requirement-applies-to-clusters-joined-in-a-cluster-mesh">Which requirement applies to clusters joined in a Cluster Mesh?</h6>
 <p>⬜ They must all run in the same cloud region and be managed by the same cloud provider<br>
 ⬜ Each needs a unique cluster name and ID, with non-overlapping PodCIDRs<br>
@@ -1113,10 +1113,10 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ Increasing the TTL of DNS<br>
 ⬜ Disabling Hubble</p>
 <h6 id="which-commands-connect-two-clusters-with-the-cilium-cli">Which commands connect two clusters with the Cilium CLI?</h6>
-<p>⬜ cilium install on both clusters, using exactly the same Helm values file<br>
-⬜ hubble observe &ndash;cluster<br>
-⬜ cilium clustermesh enable, then cilium clustermesh connect<br>
-⬜ kubectl join cluster</p>
+<p>⬜ <code>cilium install</code> on both clusters, using exactly the same Helm values file<br>
+⬜ <code>hubble observe --cluster</code><br>
+⬜ <code>cilium clustermesh enable</code>, then <code>cilium clustermesh connect</code><br>
+⬜ <code>kubectl join cluster</code></p>
 <h3 id="domain-7-ebpf-10">Domain 7: eBPF (10%)</h3>
 <hr>
 <h6 id="what-is-ebpf">What is eBPF?</h6>
@@ -1134,11 +1134,11 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ In environment variables passed to the program when the agent loads it<br>
 ⬜ In Kubernetes Secrets<br>
 ⬜ In iptables chains</p>
-<h6 id="why-does-ebpf-based-service-load-balancing-scale-better-than-iptables">Why does eBPF-based service load balancing scale better than iptables?</h6>
-<p>⬜ iptables doesn&rsquo;t support TCP, so every connection must be re-routed through user space<br>
+<h6 id="why-does-ebpf-based-service-load-balancing-scale-better-than-iptables">Why does eBPF-based service load balancing scale better than <code>iptables</code>?</h6>
+<p>⬜ <code>iptables</code> doesn&rsquo;t support TCP, so every connection must be re-routed through user space<br>
 ⬜ eBPF runs in user space<br>
-⬜ eBPF uses hash-table lookups, while iptables walks long rule lists<br>
-⬜ iptables needs a sidecar</p>
+⬜ eBPF uses hash-table lookups, while <code>iptables</code> walks long rule lists<br>
+⬜ <code>iptables</code> needs a sidecar</p>
 <h6 id="which-ebpf-hook-runs-at-the-earliest-point-after-a-packet-reaches-the-network-driver">Which eBPF hook runs at the earliest point after a packet reaches the network driver?</h6>
 <p>⬜ A socket filter in the application<br>
 ⬜ XDP (eXpress Data Path)<br>

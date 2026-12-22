@@ -15,7 +15,7 @@
 <meta property="og:url" content="https://codingnconcepts.com/gcp/gcp-professional-cloud-architect-exam-questions/" />
 <meta property="og:image" content="https://codingnconcepts.com/img/badge/gcp-pca.png" />
 <meta property="article:published_time" content="2026-10-27T00:00:00+00:00" />
-<meta property="article:modified_time" content="2026-12-10T00:00:00+00:00" />
+<meta property="article:modified_time" content="2026-12-22T00:00:00+00:00" />
 <meta property="og:site_name" content="CodingNConcepts" />
 
 <meta property="article:author" content="https://www.facebook.com/codingnconcepts" />
@@ -85,7 +85,7 @@
     "copyrightYear": "2026",
     "dateCreated": "2026-10-27T00:00:00.00Z",
     "datePublished": "2026-10-27T00:00:00.00Z",
-    "dateModified": "2026-12-10T00:00:00.00Z",
+    "dateModified": "2026-12-22T00:00:00.00Z",
     "publisher":{
         "@type":"Organization",
         "name": "Coding N Concepts",
@@ -718,7 +718,7 @@
 </div>
 <div class="meta__item-datetime meta__item">
 	<svg class="meta__icon icon icon-time" width="16" height="14" viewBox="0 0 30 28"><path d="M15 0C7 0 1 6 1 14s6 14 14 14 14-6 14-14S23 0 15 0zm0 25C9 25 4 20 4 14S9 3 15 3s11 5 11 11-5 11-11 11zm1-18h-2v8.4l6.8 4.4L22 18l-6-3.8V7z"/></svg>
-	<time class="meta__text" datetime="2026-12-10T00:00:00Z">Last Modified: Dec 10, 2026</time>
+	<time class="meta__text" datetime="2026-12-22T00:00:00Z">Last Modified: Dec 22, 2026</time>
 </div>
 
 <div class="meta__item-categories meta__item">
@@ -875,8 +875,8 @@ div[autonumbering] p { font-size: 15px;}
 <p><strong>Case study:</strong> Refer to Google&rsquo;s <a href="https://services.google.com/fh/files/misc/v6.1_pca_ehr_healthcare_case_study_english.pdf">EHR Healthcare case study</a> (exam guide v6.1).</p>
 <p>⬜ Copy the files to Transfer Appliance in the facility, and ship the appliance back to Google.<br>
 ⬜ Install Storage Transfer Service agents in the facility, and run a transfer job to Cloud Storage.<br>
-⬜ Set up HA VPN from the facility to a VPC network, and copy the files with gcloud storage rsync.<br>
-⬜ Upload the files with gcloud storage cp, and turn on parallel composite uploads for large files.</p>
+⬜ Set up HA VPN from the facility to a VPC network, and copy the files with <code>gcloud storage rsync</code>.<br>
+⬜ Upload the files with <code>gcloud storage cp</code>, and turn on parallel composite uploads for large files.</p>
 <h6 id="a-web-app-serves-users-in-north-america-europe-and-asia-from-backends-in-three-regions-it-needs-one-ip-address-https-and-routing-to-the-nearest-healthy-region-which-load-balancer-fits">A web app serves users in North America, Europe and Asia from backends in three regions. It needs one IP address, HTTPS and routing to the nearest healthy region. Which load balancer fits?</h6>
 <p>⬜ Regional external Application Load Balancer<br>
 ⬜ Global external Application Load Balancer<br>
@@ -892,7 +892,7 @@ div[autonumbering] p { font-size: 15px;}
 <p>⬜ Replicate the changes into BigQuery with Datastream, and move the application to BigQuery after the first full copy is complete.<br>
 ⬜ Create a continuous migration job in Database Migration Service, and promote the destination as soon as the full dump ends, while the source database still takes new orders from its customers all day.<br>
 ⬜ Create a continuous migration job in Database Migration Service. In the change data capture phase, stop writes to the source, wait until the replication delay is zero, then promote the destination.<br>
-⬜ Export the database with pg_dump on a Saturday, import the file into AlloyDB with pg_restore, and then move the application to AlloyDB.</p>
+⬜ Export the database with <code>pg_dump</code> on a Saturday, import the file into AlloyDB with <code>pg_restore</code>, and then move the application to AlloyDB.</p>
 <h6 id="a-company-operates-ground-stations-that-receive-satellite-radio-signals-and-each-recording-produces-files-from-50-gb-to-2-tb-a-cluster-of-20-vms-processes-the-files-and-reads-and-writes-intermediate-results-in-one-shared-workspace-the-team-needs-shared-low-latency-file-access-from-all-vms-at-once-and-the-workspace-data-must-persist-between-processing-jobs-which-storage-solution-should-you-use">A company operates ground stations that receive satellite radio signals, and each recording produces files from 50 GB to 2 TB. A cluster of 20 VMs processes the files and reads and writes intermediate results in one shared workspace. The team needs shared, low-latency file access from all VMs at once, and the workspace data must persist between processing jobs. Which storage solution should you use?</h6>
 <p>⬜ Create a Filestore instance and mount the same NFS file share on all 20 processing VMs.<br>
 ⬜ Store all intermediate results in Cloud Storage buckets and have each VM use the Cloud Storage FUSE adapter to mount the bucket as a local filesystem for concurrent access.<br>
@@ -1026,7 +1026,7 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ Create a 3-year compute flexible commitment for the lowest hourly usage of eligible resources.</p>
 <h6 id="a-gke-based-learning-platform-uses-cloud-build-to-build-images-and-deploy-them-straight-to-production-with-a-script-a-broken-image-recently-skipped-staging-entirely-and-caused-a-90-minute-outage-the-engineering-manager-wants-the-pipeline-to-enforce-environment-promotion-and-keep-unverified-images-out-of-production-which-solution-should-you-design">A GKE-based learning platform uses Cloud Build to build images and deploy them straight to production with a script. A broken image recently skipped staging entirely and caused a 90-minute outage. The engineering manager wants the pipeline to enforce environment promotion and keep unverified images out of production. Which solution should you design?</h6>
 <p>⬜ Use Cloud Build with Artifact Registry and Cloud Deploy, defining ordered staging and production targets with a manual promotion gate.<br>
-⬜ Add sequential GKE manifest deployment steps in cloudbuild.yaml with a sleep command between staging and production deployments for verification.<br>
+⬜ Add sequential GKE manifest deployment steps in <code>cloudbuild.yaml</code> with a sleep command between staging and production deployments for verification.<br>
 ⬜ Use Cloud Scheduler to trigger the production deployment automatically 30 minutes after staging completes, giving the team review time.<br>
 ⬜ Store manifests in Cloud Storage and trigger a Cloud Run function via Pub/Sub to apply them sequentially to each cluster.</p>
 <h6 id="you-lead-operations-for-an-online-booking-service-last-month-a-configuration-change-took-the-service-down-for-2-hours-in-the-review-meeting-the-manager-asked-who-made-the-change-the-engineers-said-little-about-what-they-did-and-the-team-agreed-on-a-fix-yesterday-the-same-kind-of-change-caused-the-same-outage-because-the-fix-still-wasnt-in-place-you-want-every-future-incident-to-make-the-service-more-reliable-what-should-you-do">You lead operations for an online booking service. Last month a configuration change took the service down for 2 hours; in the review meeting the manager asked who made the change, the engineers said little about what they did, and the team agreed on a fix. Yesterday the same kind of change caused the same outage because the fix still wasn&rsquo;t in place. You want every future incident to make the service more reliable. What should you do?</h6>
@@ -1050,7 +1050,7 @@ div[autonumbering] p { font-size: 15px;}
 <hr>
 <h6 id="your-team-stores-device-readings-in-bigtable-and-the-integration-tests-run-in-cloud-build-on-every-commit-against-a-shared-bigtable-test-instance-the-instance-costs-money-all-the-time-and-tests-fail-when-two-builds-write-the-same-rows-you-want-the-tests-to-run-with-no-bigtable-charges-while-making-the-same-client-library-calls-as-production-so-a-hand-written-mock-isnt-enough-what-should-you-do">Your team stores device readings in Bigtable, and the integration tests run in Cloud Build on every commit against a shared Bigtable test instance. The instance costs money all the time, and tests fail when two builds write the same rows. You want the tests to run with no Bigtable charges while making the same client library calls as production, so a hand-written mock isn&rsquo;t enough. What should you do?</h6>
 <p>⬜ Replace the Bigtable calls in the tests with an in-memory map that returns the same rows as the test instance.<br>
-⬜ Start the Bigtable emulator with the gcloud CLI in each build, and set BIGTABLE_EMULATOR_HOST so the client library connects to it.<br>
+⬜ Start the Bigtable emulator with the gcloud CLI in each build, and set <code>BIGTABLE_EMULATOR_HOST</code> so the client library connects to it.<br>
 ⬜ Run one Bigtable emulator on a shared Compute Engine VM, and point the tests of every build at that emulator.<br>
 ⬜ Create a new Bigtable instance with 1 node at the start of each build, and delete that instance as soon as all of the tests finish.</p>
 <h6 id="a-company-wants-identical-dev-test-and-production-environments-that-are-reviewed-in-pull-requests-and-recreated-reliably-what-should-the-architect-use">A company wants identical dev, test and production environments that are reviewed in pull requests and recreated reliably. What should the architect use?</h6>
@@ -1066,11 +1066,11 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ Deploy a separate copy of the APIs on Cloud Run for each new provider, with its own URL and a maximum number of instances.</p>
 <h6 id="your-team-runs-bigquery-queries-from-shell-scripts-with-the-bq-command-line-tool-and-the-project-uses-on-demand-pricing-last-month-a-new-query-read-all-of-a-40-tb-table-that-isnt-clustered-your-team-lead-now-wants-to-see-how-many-bytes-each-new-query-will-process-before-it-runs-at-no-cost-what-should-you-do">Your team runs BigQuery queries from shell scripts with the bq command-line tool, and the project uses on-demand pricing. Last month a new query read all of a 40 TB table that isn&rsquo;t clustered. Your team lead now wants to see how many bytes each new query will process before it runs, at no cost. What should you do?</h6>
 <p>⬜ Add a LIMIT clause to each new query, so that the query reads and bills fewer bytes.<br>
-⬜ Run each new query once with bq query and the &ndash;dry_run flag, and read the bytes that it reports.<br>
-⬜ Run each new query with bq query and the &ndash;maximum_bytes_billed flag set to 1 TB, so that large queries fail.<br>
-⬜ Run each new query, and then read the bytes that it processed with the bq show command.</p>
+⬜ Run each new query once with <code>bq query</code> and the <code>--dry_run</code> flag, and read the bytes that it reports.<br>
+⬜ Run each new query with <code>bq query</code> and the <code>--maximum_bytes_billed</code> flag set to 1 TB, so that large queries fail.<br>
+⬜ Run each new query, and then read the bytes that it processed with the <code>bq show</code> command.</p>
 <h6 id="your-team-writes-a-python-reporting-tool-that-reads-data-from-bigquery-developers-run-it-on-their-laptops-and-in-production-it-runs-on-compute-engine-vms-today-the-code-loads-a-service-account-key-file-from-a-path-in-the-repository-and-last-week-a-security-scan-found-that-key-in-a-public-repository-the-same-code-must-run-in-both-places-and-the-security-team-doesnt-allow-service-account-keys-how-should-you-set-up-authentication-for-the-tool-with-the-least-setup">Your team writes a Python reporting tool that reads data from BigQuery. Developers run it on their laptops, and in production it runs on Compute Engine VMs. Today the code loads a service account key file from a path in the repository, and last week a security scan found that key in a public repository. The same code must run in both places, and the security team doesn&rsquo;t allow service account keys. How should you set up authentication for the tool with the least setup?</h6>
-<p>⬜ Use the BigQuery client library with Application Default Credentials, run gcloud auth application-default login on the laptops, and attach a service account to the VMs.<br>
+<p>⬜ Use the BigQuery client library with Application Default Credentials, run <code>gcloud auth application-default login</code> on the laptops, and attach a service account to the VMs.<br>
 ⬜ Set up Workload Identity Federation for the developer laptops and the Compute Engine VMs, and change the code so that it exchanges their identities for short-lived access tokens.<br>
 ⬜ Move the key file to Secret Manager, and change the code so that it reads the key from Secret Manager each time the tool starts on a laptop or a VM.<br>
 ⬜ Encrypt the key file with Cloud Key Management Service (Cloud KMS) before the team commits the file to the repository.</p>

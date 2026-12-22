@@ -15,7 +15,7 @@
 <meta property="og:url" content="https://codingnconcepts.com/gcp/gcp-associate-cloud-engineer-exam-questions/" />
 <meta property="og:image" content="https://codingnconcepts.com/img/badge/gcp-ace.png" />
 <meta property="article:published_time" content="2026-09-15T00:00:00+00:00" />
-<meta property="article:modified_time" content="2026-12-09T00:00:00+00:00" />
+<meta property="article:modified_time" content="2026-12-22T00:00:00+00:00" />
 <meta property="og:site_name" content="CodingNConcepts" />
 
 <meta property="article:author" content="https://www.facebook.com/codingnconcepts" />
@@ -84,7 +84,7 @@
     "copyrightYear": "2026",
     "dateCreated": "2026-09-15T00:00:00.00Z",
     "datePublished": "2026-09-15T00:00:00.00Z",
-    "dateModified": "2026-12-09T00:00:00.00Z",
+    "dateModified": "2026-12-22T00:00:00.00Z",
     "publisher":{
         "@type":"Organization",
         "name": "Coding N Concepts",
@@ -717,7 +717,7 @@
 </div>
 <div class="meta__item-datetime meta__item">
 	<svg class="meta__icon icon icon-time" width="16" height="14" viewBox="0 0 30 28"><path d="M15 0C7 0 1 6 1 14s6 14 14 14 14-6 14-14S23 0 15 0zm0 25C9 25 4 20 4 14S9 3 15 3s11 5 11 11-5 11-11 11zm1-18h-2v8.4l6.8 4.4L22 18l-6-3.8V7z"/></svg>
-	<time class="meta__text" datetime="2026-12-09T00:00:00Z">Last Modified: Dec 09, 2026</time>
+	<time class="meta__text" datetime="2026-12-22T00:00:00Z">Last Modified: Dec 22, 2026</time>
 </div>
 
 <div class="meta__item-categories meta__item">
@@ -851,8 +851,8 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ Ask a colleague who has the Quota Viewer role to submit the increase request for you.<br>
 ⬜ Increase the project&rsquo;s billing budget amount so the project can consume more regional GPUs.</p>
 <h6 id="during-a-compliance-review-an-auditor-asks-for-a-report-of-the-exact-settings-of-every-vpc-firewall-rule-in-your-project-as-they-were-10-days-ago-several-of-those-rules-have-changed-since-then-and-some-have-been-deleted-or-re-created-which-approach-should-you-use-to-produce-this-report">During a compliance review, an auditor asks for a report of the exact settings of every VPC firewall rule in your project as they were 10 days ago. Several of those rules have changed since then, and some have been deleted or re-created. Which approach should you use to produce this report?</h6>
-<p>⬜ Use Cloud Logging to filter the Admin Activity audit logs for every compute.firewalls.patch and compute.firewalls.update event that happened in the last 10 days.<br>
-⬜ Use Cloud Asset Inventory to export the resource metadata to Cloud Storage, with the &ndash;snapshot-time flag set to 10 days ago.<br>
+<p>⬜ Use Cloud Logging to filter the Admin Activity audit logs for every <code>compute.firewalls.patch</code> and <code>compute.firewalls.update</code> event that happened in the last 10 days.<br>
+⬜ Use Cloud Asset Inventory to export the resource metadata to Cloud Storage, with the <code>--snapshot-time</code> flag set to 10 days ago.<br>
 ⬜ Open the VPC Firewall page in the console and view the &ldquo;History&rdquo; tab for each rule.<br>
 ⬜ Use Cloud Monitoring to view the &ldquo;Firewall Rules Count&rdquo; metric from 10 days ago.</p>
 <h6 id="employees-at-a-firm-that-manages-identities-in-okta-must-sign-in-to-the-google-cloud-console-and-run-gcloud-cli-commands-with-their-existing-okta-logins-administrators-dont-want-to-create-and-maintain-a-separate-cloud-identity-account-for-each-person-and-security-policy-prohibits-long-lived-credentials-which-google-cloud-feature-should-you-configure">Employees at a firm that manages identities in Okta must sign in to the Google Cloud console and run gcloud CLI commands with their existing Okta logins. Administrators don&rsquo;t want to create and maintain a separate Cloud Identity account for each person, and security policy prohibits long-lived credentials. Which Google Cloud feature should you configure?</h6>
@@ -888,10 +888,10 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ A Hyperdisk Extreme volume in us-central1-a with the highest provisioned IOPS<br>
 ⬜ Several Local SSD disks combined with RAID 1 inside the VM</p>
 <h6 id="a-ticket-resale-platform-serves-its-checkout-api-from-compute-engine-in-us-east1-load-surges-sharply-when-popular-events-open-sales-and-the-service-must-survive-the-loss-of-one-zone-the-instance-template-reserve-tmpl-v3-already-exists-and-the-group-must-keep-at-least-3-vms-scale-up-to-15-and-target-65-average-cpu-utilization-which-commands-should-you-use">A ticket-resale platform serves its checkout API from Compute Engine in us-east1. Load surges sharply when popular events open sales, and the service must survive the loss of one zone. The instance template reserve-tmpl-v3 already exists, and the group must keep at least 3 VMs, scale up to 15 and target 65% average CPU utilization. Which commands should you use?</h6>
-<p>⬜ gcloud compute instance-groups unmanaged create reserve-ig &ndash;zone=us-east1-b, then gcloud compute instance-groups managed set-autoscaling reserve-ig &ndash;zone=us-east1-b &ndash;min-num-replicas=3 &ndash;max-num-replicas=15 &ndash;target-cpu-utilization=0.65<br>
-⬜ gcloud compute instance-groups managed create reserve-mig &ndash;region=us-east1 &ndash;template=reserve-tmpl-v3 &ndash;size=3, then gcloud compute instance-groups managed set-autoscaling reserve-mig &ndash;region=us-east1 &ndash;min-num-replicas=3 &ndash;max-num-replicas=15 &ndash;target-cpu-utilization=0.65<br>
-⬜ gcloud compute instance-groups managed create reserve-mig &ndash;zone=us-east1-b &ndash;template=reserve-tmpl-v3 &ndash;size=3, then gcloud compute instance-groups managed set-autoscaling reserve-mig &ndash;zone=us-east1-b &ndash;min-num-replicas=3 &ndash;max-num-replicas=15 &ndash;target-cpu-utilization=0.65<br>
-⬜ gcloud compute instance-groups managed create reserve-mig &ndash;region=us-east1 &ndash;template=reserve-tmpl-v3 &ndash;size=3, then gcloud compute instance-groups managed set-autoscaling reserve-mig &ndash;region=us-east1 &ndash;min-num-replicas=3 &ndash;max-num-replicas=15 &ndash;target-cpu-utilization=65</p>
+<p>⬜ <code>gcloud compute instance-groups unmanaged create reserve-ig --zone=us-east1-b</code>, then <code>gcloud compute instance-groups managed set-autoscaling reserve-ig --zone=us-east1-b --min-num-replicas=3 --max-num-replicas=15 --target-cpu-utilization=0.65</code><br>
+⬜ <code>gcloud compute instance-groups managed create reserve-mig --region=us-east1 --template=reserve-tmpl-v3 --size=3</code>, then <code>gcloud compute instance-groups managed set-autoscaling reserve-mig --region=us-east1 --min-num-replicas=3 --max-num-replicas=15 --target-cpu-utilization=0.65</code><br>
+⬜ <code>gcloud compute instance-groups managed create reserve-mig --zone=us-east1-b --template=reserve-tmpl-v3 --size=3</code>, then <code>gcloud compute instance-groups managed set-autoscaling reserve-mig --zone=us-east1-b --min-num-replicas=3 --max-num-replicas=15 --target-cpu-utilization=0.65</code><br>
+⬜ <code>gcloud compute instance-groups managed create reserve-mig --region=us-east1 --template=reserve-tmpl-v3 --size=3</code>, then <code>gcloud compute instance-groups managed set-autoscaling reserve-mig --region=us-east1 --min-num-replicas=3 --max-num-replicas=15 --target-cpu-utilization=65</code></p>
 <h6 id="cymbal-health-is-deploying-a-gke-standard-cluster-in-us-east1-for-a-claims-processing-workload-policy-requires-nodes-without-external-ip-addresses-and-a-control-plane-that-stays-available-during-a-single-zone-outage-and-developers-must-run-kubectl-from-the-office-network-which-egresses-from-19851100024-without-a-vpn-which-configuration-should-you-use">Cymbal Health is deploying a GKE Standard cluster in us-east1 for a claims-processing workload. Policy requires nodes without external IP addresses and a control plane that stays available during a single-zone outage, and developers must run kubectl from the office network, which egresses from 198.51.100.0/24, without a VPN. Which configuration should you use?</h6>
 <p>⬜ Create a zonal cluster in us-east1-b with private nodes, the private endpoint enabled, and 198.51.100.0/24 as an authorized network.<br>
 ⬜ Create a regional cluster in us-east1 with private nodes, the private endpoint enabled, and 198.51.100.0/24 as an authorized network.<br>
@@ -954,11 +954,11 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ Create an uptime check for the store URL in Cloud Monitoring, with an alerting policy that emails the on-call team.<br>
 ⬜ Create an alerting policy on the CPU utilization of the VMs that emails the on-call team when usage is above 90 percent.<br>
 ⬜ Deploy a Cloud Run function that sends a request to the store every minute and emails the team when a request fails.</p>
-<h6 id="a-checkout-service-on-cloud-run-writes-a-log-entry-containing-the-text-bank_timeout-whenever-a-partner-bank-doesnt-respond-in-time-operations-needs-a-chart-of-how-many-of-these-entries-occur-each-minute-and-a-notification-when-that-number-gets-high-and-the-service-code-cant-be-changed-what-should-you-create">A checkout service on Cloud Run writes a log entry containing the text BANK_TIMEOUT whenever a partner bank doesn&rsquo;t respond in time. Operations needs a chart of how many of these entries occur each minute and a notification when that number gets high, and the service code can&rsquo;t be changed. What should you create?</h6>
-<p>⬜ A log-based alerting policy filtered on BANK_TIMEOUT, with an email notification channel for the team.<br>
+<h6 id="a-checkout-service-on-cloud-run-writes-a-log-entry-containing-the-text-bank_timeout-whenever-a-partner-bank-doesnt-respond-in-time-operations-needs-a-chart-of-how-many-of-these-entries-occur-each-minute-and-a-notification-when-that-number-gets-high-and-the-service-code-cant-be-changed-what-should-you-create">A checkout service on Cloud Run writes a log entry containing the text <code>BANK_TIMEOUT</code> whenever a partner bank doesn&rsquo;t respond in time. Operations needs a chart of how many of these entries occur each minute and a notification when that number gets high, and the service code can&rsquo;t be changed. What should you create?</h6>
+<p>⬜ A log-based alerting policy filtered on <code>BANK_TIMEOUT</code>, with an email notification channel for the team.<br>
 ⬜ A custom metric that the service writes each minute with the Cloud Monitoring client library.<br>
-⬜ A distribution log-based metric that extracts the BANK_TIMEOUT text from each matching log entry.<br>
-⬜ A counter log-based metric filtered on BANK_TIMEOUT, with a chart and alerting policy based on it.</p>
+⬜ A distribution log-based metric that extracts the <code>BANK_TIMEOUT</code> text from each matching log entry.<br>
+⬜ A counter log-based metric filtered on <code>BANK_TIMEOUT</code>, with a chart and alerting policy based on it.</p>
 <h6 id="you-manage-a-fleet-of-compute-engine-vms-behind-an-external-application-load-balancer-organized-in-a-managed-instance-group-mig-traffic-to-the-application-varies-significantly-throughout-the-day-you-want-the-number-of-vms-to-automatically-increase-during-peak-hours-and-decrease-during-off-peak-hours-based-on-average-cpu-usage-without-manual-intervention-what-should-you-configure">You manage a fleet of Compute Engine VMs behind an external Application Load Balancer, organized in a managed instance group (MIG). Traffic to the application varies significantly throughout the day. You want the number of VMs to automatically increase during peak hours and decrease during off-peak hours based on average CPU usage, without manual intervention. What should you configure?</h6>
 <p>⬜ A single Compute Engine VM with a larger machine type.<br>
 ⬜ An autoscaling policy on the managed instance group based on average CPU utilization.<br>
@@ -983,12 +983,12 @@ div[autonumbering] p { font-size: 15px;}
 <p>⬜ Use a monthly scheduled Cloud Run function to move files older than 30 days to a cheaper bucket.<br>
 ⬜ Create a lifecycle rule that moves objects to the Archive storage class after 30 days of age.<br>
 ⬜ Create lifecycle rules that move objects to Nearline at 30 days of age and to Archive at 365 days.<br>
-⬜ Run a daily Cloud Scheduler job with a gcloud storage script that finds old objects and changes their storage class.</p>
+⬜ Run a daily Cloud Scheduler job with a <code>gcloud storage script</code> that finds old objects and changes their storage class.</p>
 <h6 id="in-database-center-the-head-of-database-operations-at-cymbal-logistics-reviews-the-availability-configuration-category-which-flags-the-production-cloud-sql-for-postgresql-instance-trips-db-as-not-configured-for-high-availability-the-instance-must-fail-over-automatically-to-another-zone-in-its-region-if-its-current-zone-fails-which-command-should-you-run">In Database Center, the head of database operations at Cymbal Logistics reviews the availability configuration category, which flags the production Cloud SQL for PostgreSQL instance trips-db as not configured for high availability. The instance must fail over automatically to another zone in its region if its current zone fails. Which command should you run?</h6>
-<p>⬜ gcloud sql instances patch trips-db &ndash;availability-type=REGIONAL<br>
-⬜ gcloud sql backups create &ndash;instance=trips-db<br>
-⬜ gcloud sql instances create trips-db-replica &ndash;master-instance-name=trips-db &ndash;zone=us-east1-c<br>
-⬜ gcloud sql instances patch trips-db &ndash;availability-type=ZONAL</p>
+<p>⬜ <code>gcloud sql instances patch trips-db --availability-type=REGIONAL</code><br>
+⬜ <code>gcloud sql backups create --instance=trips-db</code><br>
+⬜ <code>gcloud sql instances create trips-db-replica --master-instance-name=trips-db --zone=us-east1-c</code><br>
+⬜ <code>gcloud sql instances patch trips-db --availability-type=ZONAL</code></p>
 <h6 id="your-read-heavy-reporting-application-is-putting-sustained-load-on-your-cloud-sql-for-mysql-primary-instance-causing-degraded-write-performance-you-want-to-offload-reporting-queries-without-impacting-the-primarys-write-throughput-and-without-requiring-automatic-failover-behavior-what-should-you-do">Your read-heavy reporting application is putting sustained load on your Cloud SQL for MySQL primary instance, causing degraded write performance. You want to offload reporting queries without impacting the primary&rsquo;s write throughput and without requiring automatic failover behavior. What should you do?</h6>
 <p>⬜ Enable the high availability configuration on the primary instance.<br>
 ⬜ Create one or more read replicas and point the reporting application at the replica endpoint(s).<br>
@@ -1032,12 +1032,12 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ Create a custom IAM role containing only the specific permissions needed (e.g., <code>compute.instances.start</code>, <code>compute.instances.stop</code>, <code>compute.instances.reset</code>, <code>compute.instances.get</code>, <code>compute.instances.list</code>) and grant that role to the team.<br>
 ⬜ Grant the Viewer primitive role and ask the team to request temporary Owner access whenever maintenance is needed.</p>
 <h6 id="cymbal-health-hires-an-outside-compliance-reviewer-who-must-read-objects-in-the-cloud-storage-buckets-of-my-project-until-the-end-of-december-31-2026-utc-access-must-lapse-automatically-with-no-manual-cleanup-and-you-must-not-overwrite-iam-policy-changes-that-other-administrators-make-at-the-same-time-which-command-should-you-run">Cymbal Health hires an outside compliance reviewer who must read objects in the Cloud Storage buckets of my-project until the end of December 31, 2026 (UTC). Access must lapse automatically with no manual cleanup, and you must not overwrite IAM policy changes that other administrators make at the same time. Which command should you run?</h6>
-<p>⬜ gcloud projects add-iam-policy-binding my-project &ndash;member=&lsquo;user:auditor@example.com&rsquo; &ndash;role=&lsquo;roles/storage.objectViewer&rsquo;, plus a calendar reminder to remove it on December 31<br>
-⬜ gcloud projects set-iam-policy my-project auditor-policy.json, where the file contains only the auditor&rsquo;s binding with an expiration condition<br>
-⬜ gcloud projects add-iam-policy-binding my-project &ndash;member=&lsquo;user:auditor@example.com&rsquo; &ndash;role=&lsquo;roles/storage.objectViewer&rsquo; &ndash;condition=&lsquo;expression=request.time &lt; timestamp(&ldquo;2027-01-01T00:00:00Z&rdquo;),title=audit-expires-2026&rsquo;<br>
-⬜ gcloud projects add-iam-policy-binding my-project &ndash;member=&lsquo;user:auditor@example.com&rsquo; &ndash;role=&lsquo;roles/viewer&rsquo; &ndash;condition=&lsquo;expression=request.time &lt; timestamp(&ldquo;2027-01-01T00:00:00Z&rdquo;),title=audit-expires-2026&rsquo;</p>
+<p>⬜ <code>gcloud projects add-iam-policy-binding my-project --member='user:auditor@example.com' --role='roles/storage.objectViewer'</code>, plus a calendar reminder to remove it on December 31<br>
+⬜ <code>gcloud projects set-iam-policy my-project auditor-policy.json</code>, where the file contains only the auditor&rsquo;s binding with an expiration condition<br>
+⬜ <code>gcloud projects add-iam-policy-binding my-project --member='user:auditor@example.com' --role='roles/storage.objectViewer' --condition='expression=request.time &lt; timestamp(&quot;2027-01-01T00:00:00Z&quot;),title=audit-expires-2026'</code><br>
+⬜ <code>gcloud projects add-iam-policy-binding my-project --member='user:auditor@example.com' --role='roles/viewer' --condition='expression=request.time &lt; timestamp(&quot;2027-01-01T00:00:00Z&quot;),title=audit-expires-2026'</code></p>
 <h6 id="at-altostrat-media-the-group--has-storage-admin-on-the-folder-live-games-which-holds-12-projects-the-project-lg-anticheat-contains-sensitive-data-and-security-requires-that-live-ops-members-can-never-read-objects-in-lg-anticheat-while-keeping-storage-admin-in-the-other-projects-a-project-owner-gave-the-group-a-narrower-custom-role-on-lg-anticheat-but-members-can-still-download-the-data-what-should-you-do">At Altostrat Media, the group <a href="mailto:live-ops@example.com">live-ops@example.com</a> has Storage Admin on the folder Live-Games, which holds 12 projects. The project lg-anticheat contains sensitive data, and security requires that live-ops members can never read objects in lg-anticheat while keeping Storage Admin in the other projects. A project owner gave the group a narrower custom role on lg-anticheat, but members can still download the data. What should you do?</h6>
-<p>⬜ Edit the custom role on lg-anticheat so that it omits storage.objects.get.<br>
+<p>⬜ Edit the custom role on lg-anticheat so that it omits <code>storage.objects.get</code>.<br>
 ⬜ Attach an IAM deny policy to lg-anticheat that denies object reads to the live-ops group.<br>
 ⬜ Remove the Storage Admin binding for live-ops from the allow policy of the lg-anticheat project.<br>
 ⬜ Apply an organization policy to lg-anticheat that removes the Storage Admin role from the live-ops group.</p>

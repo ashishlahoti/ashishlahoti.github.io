@@ -15,7 +15,7 @@
 <meta property="og:url" content="https://codingnconcepts.com/salesforce/salesforce-platform-app-builder-exam-questions/" />
 <meta property="og:image" content="https://codingnconcepts.com/img/badge/salesforce-platform-app-builder.png" />
 <meta property="article:published_time" content="2026-11-04T00:00:00+00:00" />
-<meta property="article:modified_time" content="2026-11-22T00:00:00+00:00" />
+<meta property="article:modified_time" content="2026-12-22T00:00:00+00:00" />
 <meta property="og:site_name" content="CodingNConcepts" />
 
 <meta property="article:author" content="https://www.facebook.com/codingnconcepts" />
@@ -84,7 +84,7 @@
     "copyrightYear": "2026",
     "dateCreated": "2026-11-04T00:00:00.00Z",
     "datePublished": "2026-11-04T00:00:00.00Z",
-    "dateModified": "2026-11-22T00:00:00.00Z",
+    "dateModified": "2026-12-22T00:00:00.00Z",
     "publisher":{
         "@type":"Organization",
         "name": "Coding N Concepts",
@@ -717,7 +717,7 @@
 </div>
 <div class="meta__item-datetime meta__item">
 	<svg class="meta__icon icon icon-time" width="16" height="14" viewBox="0 0 30 28"><path d="M15 0C7 0 1 6 1 14s6 14 14 14 14-6 14-14S23 0 15 0zm0 25C9 25 4 20 4 14S9 3 15 3s11 5 11 11-5 11-11 11zm1-18h-2v8.4l6.8 4.4L22 18l-6-3.8V7z"/></svg>
-	<time class="meta__text" datetime="2026-11-22T00:00:00Z">Last Modified: Nov 22, 2026</time>
+	<time class="meta__text" datetime="2026-12-22T00:00:00Z">Last Modified: Dec 22, 2026</time>
 </div>
 
 <div class="meta__item-categories meta__item">
@@ -950,7 +950,7 @@ div[autonumbering] p { font-size: 15px;}
 <h6 id="opportunities-need-a-field-showing-the-number-of-days-until-the-close-date-updated-automatically-what-is-the-simplest-solution">Opportunities need a field showing the number of days until the Close Date, updated automatically. What is the simplest solution?</h6>
 <p>⬜ A record-triggered flow that runs every night<br>
 ⬜ A roll-up summary field on the Opportunity<br>
-⬜ A formula field: CloseDate - TODAY()<br>
+⬜ A formula field: CloseDate - <code>TODAY()</code><br>
 ⬜ A validation rule that calculates the days</p>
 <h6 id="a-case-formula-field-needs-to-show-the-accounts-industry-what-kind-of-formula-is-this">A Case formula field needs to show the Account&rsquo;s Industry. What kind of formula is this?</h6>
 <p>⬜ A roll-up summary formula from Account to Case<br>
@@ -958,10 +958,10 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ A lookup filter on the Case&rsquo;s Account field<br>
 ⬜ A cross-object formula referencing Account.Industry</p>
 <h6 id="which-formula-returns-true-when-a-picklist-field-status__c-equals-closed">Which formula returns TRUE when a picklist field Status__c equals &lsquo;Closed&rsquo;?</h6>
-<p>⬜ ISPICKVAL(Status__c, &ldquo;Closed&rdquo;)<br>
-⬜ Status__c = &ldquo;Closed&rdquo;<br>
-⬜ CONTAINS(Status__c, &ldquo;Closed&rdquo;)<br>
-⬜ TEXT(Status__c) = Closed</p>
+<p>⬜ <code>ISPICKVAL(Status__c, &quot;Closed&quot;)</code><br>
+⬜ <code>Status__c = &quot;Closed&quot;</code><br>
+⬜ <code>CONTAINS(Status__c, &quot;Closed&quot;)</code><br>
+⬜ <code>TEXT(Status__c) = Closed</code></p>
 <h6 id="an-account-needs-a-field-showing-the-total-amount-of-its-closed-won-opportunities-what-should-the-app-builder-use">An Account needs a field showing the total Amount of its Closed Won opportunities. What should the app builder use?</h6>
 <p>⬜ A roll-up summary on Account with a Closed Won filter<br>
 ⬜ A formula field on Account that references Opportunity.Amount<br>
@@ -971,17 +971,17 @@ div[autonumbering] p { font-size: 15px;}
 <p>⬜ They can&rsquo;t be used on any custom object in the org<br>
 ⬜ They recalculate only once a week in a batch<br>
 ⬜ They can only be displayed on reports, not page layouts<br>
-⬜ They can&rsquo;t sum cross-object or NOW() formulas</p>
+⬜ They can&rsquo;t sum cross-object or <code>NOW()</code> formulas</p>
 <h6 id="users-must-enter-a-discount-reason-whenever-the-discount-is-greater-than-10-what-should-be-used">Users must enter a Discount Reason whenever the Discount is greater than 10%. What should be used?</h6>
 <p>⬜ A formula field that shows a warning icon<br>
 ⬜ A required field on the page layout<br>
-⬜ A validation rule: AND(Discount__c &gt; 0.1, ISBLANK(Discount_Reason__c))<br>
+⬜ A validation rule: <code>AND(Discount__c &gt; 0.1, ISBLANK(Discount_Reason__c))</code><br>
 ⬜ A roll-up summary on the parent Account</p>
 <h6 id="a-validation-rule-should-prevent-users-from-changing-an-opportunitys-close-date-to-a-date-in-the-past-which-formula-works">A validation rule should prevent users from changing an opportunity&rsquo;s Close Date to a date in the past. Which formula works?</h6>
-<p>⬜ AND(ISNEW(), CloseDate &gt; TODAY())<br>
-⬜ AND(ISCHANGED(CloseDate), CloseDate &lt; TODAY())<br>
-⬜ CloseDate = TODAY()<br>
-⬜ ISBLANK(CloseDate)</p>
+<p>⬜ <code>AND(ISNEW(), CloseDate &gt; TODAY())</code><br>
+⬜ <code>AND(ISCHANGED(CloseDate), CloseDate &lt; TODAY())</code><br>
+⬜ <code>CloseDate = TODAY()</code><br>
+⬜ <code>ISBLANK(CloseDate)</code></p>
 <h6 id="when-a-case-is-created-with-priority-set-to-high-a-task-must-be-created-for-the-account-owner-immediately-which-automation-should-be-used">When a case is created with Priority set to High, a task must be created for the account owner immediately. Which automation should be used?</h6>
 <p>⬜ A screen flow launched from a button<br>
 ⬜ A schedule-triggered flow that runs weekly<br>

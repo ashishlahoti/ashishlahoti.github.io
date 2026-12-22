@@ -856,7 +856,7 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ It replaces the base table, which becomes read-only</p>
 <h6 id="a-team-designs-a-facilities-request-application-whose-records-need-assignment-state-priority-and-work-notes-and-should-benefit-from-task-specific-features-which-design-is-recommended">A team designs a Facilities Request application whose records need assignment, state, priority and work notes, and should benefit from task-specific features. Which design is recommended?</h6>
 <p>⬜ Extend the Task [task] table<br>
-⬜ Extend the Choice [sys_choice] table<br>
+⬜ Extend the Choice <code>[sys_choice]</code> table<br>
 ⬜ Create a standalone table and add every field by hand<br>
 ⬜ Store requests as rows in a database view</p>
 <h6 id="on-the-new-table-form-which-option-adds-an-auto-numbered-field-such-as-req0001001-to-the-table">On the new table form, which option adds an auto-numbered field such as REQ0001001 to the table?</h6>
@@ -899,44 +899,44 @@ div[autonumbering] p { font-size: 15px;}
 <h3 id="domain-2-application-user-interface-20">Domain 2: Application User Interface (20%)</h3>
 <hr>
 <h6 id="which-client-script-type-is-the-only-one-that-runs-on-lists-rather-than-forms">Which client script type is the only one that runs on lists rather than forms?</h6>
-<p>⬜ onCellEdit()<br>
-⬜ onLoad()<br>
-⬜ onChange()<br>
-⬜ onSubmit()</p>
+<p>⬜ <code>onCellEdit()</code><br>
+⬜ <code>onLoad()</code><br>
+⬜ <code>onChange()</code><br>
+⬜ <code>onSubmit()</code></p>
 <h6 id="a-developer-must-stop-a-form-from-being-saved-when-the-end-date-is-before-the-start-date-which-client-script-type-and-technique-should-be-used">A developer must stop a form from being saved when the end date is before the start date. Which client script type and technique should be used?</h6>
-<p>⬜ An onSubmit() script that returns false if dates are invalid<br>
-⬜ An onLoad() script that sets both date fields to read-only<br>
-⬜ An onChange() script on Number that clears the end date field<br>
-⬜ An onCellEdit() script that runs when the form is saved</p>
+<p>⬜ An <code>onSubmit()</code> script that returns false if dates are invalid<br>
+⬜ An <code>onLoad()</code> script that sets both date fields to read-only<br>
+⬜ An <code>onChange()</code> script on Number that clears the end date field<br>
+⬜ An <code>onCellEdit()</code> script that runs when the form is saved</p>
 <h6 id="which-glideform-method-makes-a-field-required-on-the-form-from-a-client-script">Which GlideForm method makes a field required on the form from a client script?</h6>
-<p>⬜ g_form.setRequired()<br>
-⬜ g_form.setMandatory()<br>
-⬜ g_form.addMandatory()<br>
-⬜ g_form.flash()</p>
+<p>⬜ <code>g_form.setRequired()</code><br>
+⬜ <code>g_form.setMandatory()</code><br>
+⬜ <code>g_form.addMandatory()</code><br>
+⬜ <code>g_form.flash()</code></p>
 <h6 id="a-client-script-needs-data-from-the-server-without-holding-up-the-form-according-to-the-glideajax-api-which-call-should-it-use">A client script needs data from the server without holding up the form. According to the GlideAjax API, which call should it use?</h6>
-<p>⬜ getXMLWait(), because it returns the answer immediately<br>
-⬜ GlideRecord.query() run directly from the browser<br>
-⬜ getXML() with a callback, since it is asynchronous<br>
-⬜ g_form.getReference() without any callback function</p>
+<p>⬜ <code>getXMLWait()</code>, because it returns the answer immediately<br>
+⬜ <code>GlideRecord.query()</code> run directly from the browser<br>
+⬜ <code>getXML()</code> with a callback, since it is asynchronous<br>
+⬜ <code>g_form.getReference()</code> without any callback function</p>
 <h6 id="when-a-client-script-calls-a-script-include-through-glideajax-which-parameter-names-the-script-include-method-to-run">When a client script calls a script include through GlideAjax, which parameter names the script include METHOD to run?</h6>
 <p>⬜ <code>sysparm_method</code><br>
 ⬜ <code>sysparm_function</code><br>
 ⬜ <code>sysparm_name</code><br>
 ⬜ <code>sysparm_action</code></p>
 <h6 id="a-client-script-on-the-incident-form-needs-the-callers-vip-status-which-isnt-on-the-form-which-approach-avoids-an-extra-server-call-when-the-form-loads">A client script on the incident form needs the caller&rsquo;s VIP status, which isn&rsquo;t on the form. Which approach avoids an extra server call when the form loads?</h6>
-<p>⬜ A display business rule that fills g_scratchpad<br>
-⬜ An after business rule that writes to g_form<br>
-⬜ An onSubmit client script that queries the database<br>
+<p>⬜ A display business rule that fills <code>g_scratchpad</code><br>
+⬜ An after business rule that writes to <code>g_form</code><br>
+⬜ An <code>onSubmit</code> client script that queries the database<br>
 ⬜ A UI policy that reads the caller record</p>
 <h6 id="when-does-a-before-business-rule-run">When does a BEFORE business rule run?</h6>
 <p>⬜ After submission, before the database write<br>
 ⬜ Before the form is shown to the user<br>
 ⬜ After the record is saved, in a scheduled job<br>
 ⬜ Only when the user clicks a UI action</p>
-<h6 id="a-developer-uses-changes-and-changesfrom-in-a-business-rule-but-they-never-return-true-the-rules-when-value-is-async-why">A developer uses changes() and changesFrom() in a business rule, but they never return true. The rule&rsquo;s When value is async. Why?</h6>
-<p>⬜ changes() only works in display business rules<br>
+<h6 id="a-developer-uses-changes-and-changesfrom-in-a-business-rule-but-they-never-return-true-the-rules-when-value-is-async-why">A developer uses <code>changes()</code> and <code>changesFrom()</code> in a business rule, but they never return true. The rule&rsquo;s When value is async. Why?</h6>
+<p>⬜ <code>changes()</code> only works in display business rules<br>
 ⬜ Async rules can&rsquo;t read any of the current record&rsquo;s fields<br>
-⬜ changesFrom() runs only in a client script<br>
+⬜ <code>changesFrom()</code> runs only in a client script<br>
 ⬜ Async rules have no access to the previous record</p>
 <h6 id="which-two-statements-about-ui-policies-are-correct-select-two">Which TWO statements about UI policies are correct? (Select two)</h6>
 <p>⬜ Reverse if false undoes their actions<br>
@@ -976,10 +976,10 @@ div[autonumbering] p { font-size: 15px;}
 <p>⬜ It denies access without checking any other ACLs<br>
 ⬜ It checks the next matching ACL in processing order<br>
 ⬜ It grants access because the table is in a scoped app<br>
-⬜ It asks the user to elevate to the security_admin role</p>
+⬜ It asks the user to elevate to the <code>security_admin</code> role</p>
 <h6 id="an-administrator-opens-an-acl-to-change-its-condition-but-cant-save-it-what-must-they-do-first">An administrator opens an ACL to change its condition but can&rsquo;t save it. What must they do first?</h6>
-<p>⬜ Add the acl_admin role to their user record<br>
-⬜ Elevate their session to the security_admin role<br>
+<p>⬜ Add the <code>acl_admin</code> role to their user record<br>
+⬜ Elevate their session to the <code>security_admin</code> role<br>
 ⬜ Switch to the Global application scope<br>
 ⬜ Turn on session debugging for security rules</p>
 <h6 id="which-two-statements-about-acls-are-correct-according-to-servicenow-select-two">Which TWO statements about ACLs are correct according to ServiceNow? (Select two)</h6>
@@ -993,16 +993,16 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ The response headers in the REST API Explorer<br>
 ⬜ The flow execution details for the form<br>
 ⬜ Field-level ACL debugging (bug icons on fields)</p>
-<h6 id="a-server-side-script-must-check-whether-the-current-user-has-the-x_acme_appmanager-role-which-method-should-it-use">A server-side script must check whether the current user has the x_acme_app.manager role. Which method should it use?</h6>
-<p>⬜ gs.hasRole(&lsquo;x_acme_app.manager&rsquo;)<br>
-⬜ gs.getRole(&lsquo;x_acme_app.manager&rsquo;)<br>
-⬜ g_form.hasRole(&lsquo;x_acme_app.manager&rsquo;)<br>
-⬜ gs.isMemberOf(&lsquo;x_acme_app.manager&rsquo;)</p>
+<h6 id="a-server-side-script-must-check-whether-the-current-user-has-the-x_acme_appmanager-role-which-method-should-it-use">A server-side script must check whether the current user has the <code>x_acme_app.manager</code> role. Which method should it use?</h6>
+<p>⬜ <code>gs.hasRole('x_acme_app.manager')</code><br>
+⬜ <code>gs.getRole('x_acme_app.manager')</code><br>
+⬜ <code>g_form.hasRole('x_acme_app.manager')</code><br>
+⬜ <code>gs.isMemberOf('x_acme_app.manager')</code></p>
 <h6 id="a-scoped-server-script-needs-to-know-whether-the-current-user-belongs-to-the-facilities-group-which-approach-works">A scoped server script needs to know whether the current user belongs to the Facilities group. Which approach works?</h6>
-<p>⬜ gs.hasRole(&lsquo;Facilities&rsquo;)<br>
-⬜ gs.getUser().isMemberOf(&lsquo;Facilities&rsquo;)<br>
-⬜ gs.getUserID() == &lsquo;Facilities&rsquo;<br>
-⬜ gs.isLoggedIn(&lsquo;Facilities&rsquo;)</p>
+<p>⬜ <code>gs.hasRole('Facilities')</code><br>
+⬜ <code>gs.getUser().isMemberOf('Facilities')</code><br>
+⬜ <code>gs.getUserID() == 'Facilities'</code><br>
+⬜ <code>gs.isLoggedIn('Facilities')</code></p>
 <h6 id="a-table-in-your-scoped-app-keeps-the-default-runtime-access-settings-what-can-scripts-in-other-application-scopes-do-with-its-records">A table in your scoped app keeps the default runtime access settings. What can scripts in OTHER application scopes do with its records?</h6>
 <p>⬜ Nothing until a cross-scope privilege is approved<br>
 ⬜ Read them, but not create, update or delete them<br>
@@ -1015,7 +1015,7 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ It stays blocked until an admin sets it to Allowed</p>
 <h6 id="how-do-application-access-settings-differ-from-acls">How do application access settings differ from ACLs?</h6>
 <p>⬜ They replace ACLs entirely in a scoped application<br>
-⬜ They only apply to admins and security_admin users<br>
+⬜ They only apply to admins and <code>security_admin</code> users<br>
 ⬜ They control which roles appear in the navigator<br>
 ⬜ They limit other apps&rsquo; access, not users&rsquo; access</p>
 <h6 id="a-glide-ajax-enabled-client-callable-script-include-returns-sensitive-data-what-controls-which-users-can-call-it">A Glide AJAX enabled (client-callable) script include returns sensitive data. What controls which users can call it?</h6>
@@ -1045,33 +1045,33 @@ div[autonumbering] p { font-size: 15px;}
 <p>⬜ Browser network timing<br>
 ⬜ The ACL results for each field<br>
 ⬜ Runtime values of each step<br>
-⬜ The client-side g_form calls<br>
+⬜ The client-side <code>g_form</code> calls<br>
 ⬜ The flow&rsquo;s state and logs</p>
-<h6 id="how-should-an-application-read-the-value-of-its-own-system-property-x_acme_appmax_items-in-a-server-script">How should an application read the value of its own system property x_acme_app.max_items in a server script?</h6>
-<p>⬜ g_form.getValue(&lsquo;x_acme_app.max_items&rsquo;)<br>
-⬜ gs.getProperty(&lsquo;x_acme_app.max_items&rsquo;)<br>
-⬜ gs.getPreference(&lsquo;x_acme_app.max_items&rsquo;)<br>
-⬜ current.getProperty(&lsquo;x_acme_app.max_items&rsquo;)</p>
+<h6 id="how-should-an-application-read-the-value-of-its-own-system-property-x_acme_appmax_items-in-a-server-script">How should an application read the value of its own system property <code>x_acme_app.max_items</code> in a server script?</h6>
+<p>⬜ <code>g_form.getValue('x_acme_app.max_items')</code><br>
+⬜ <code>gs.getProperty('x_acme_app.max_items')</code><br>
+⬜ <code>gs.getPreference('x_acme_app.max_items')</code><br>
+⬜ <code>current.getProperty('x_acme_app.max_items')</code></p>
 <h6 id="where-do-administrators-add-a-new-system-property-such-as-a-configurable-limit-for-an-application">Where do administrators add a new system property, such as a configurable limit for an application?</h6>
-<p>⬜ In the System Properties table (sys_properties)<br>
+<p>⬜ In the System Properties table (<code>sys_properties</code>)<br>
 ⬜ In the Dictionary as a new table column<br>
 ⬜ In the Event Registry as a new event<br>
 ⬜ In the user&rsquo;s preferences list</p>
 <h6 id="a-business-rule-must-trigger-a-notification-and-a-script-action-whenever-a-request-is-escalated-which-server-method-adds-an-event-to-the-event-queue">A business rule must trigger a notification and a script action whenever a request is escalated. Which server method adds an event to the event queue?</h6>
-<p>⬜ gs.addEvent()<br>
-⬜ gs.fireEvent()<br>
-⬜ gs.eventQueue()<br>
-⬜ gs.logEvent()</p>
-<h6 id="before-a-custom-event-such-as-x_acme_apprequestescalated-can-be-used-by-notifications-and-script-actions-where-must-it-be-defined">Before a custom event such as x_acme_app.request.escalated can be used by notifications and script actions, where must it be defined?</h6>
+<p>⬜ <code>gs.addEvent()</code><br>
+⬜ <code>gs.fireEvent()</code><br>
+⬜ <code>gs.eventQueue()</code><br>
+⬜ <code>gs.logEvent()</code></p>
+<h6 id="before-a-custom-event-such-as-x_acme_apprequestescalated-can-be-used-by-notifications-and-script-actions-where-must-it-be-defined">Before a custom event such as <code>x_acme_app.request.escalated</code> can be used by notifications and script actions, where must it be defined?</h6>
 <p>⬜ In the System Dictionary<br>
 ⬜ In the Event Registry<br>
 ⬜ In the Transform Map list<br>
 ⬜ In the Application Menu</p>
 <h6 id="in-a-script-action-how-does-the-script-read-the-first-parameter-passed-with-the-event">In a script action, how does the script read the first parameter passed with the event?</h6>
-<p>⬜ current.parm1<br>
-⬜ gs.getParameter(&lsquo;parm1&rsquo;)<br>
-⬜ event.parm1<br>
-⬜ answer.parm1</p>
+<p>⬜ <code>current.parm1</code><br>
+⬜ <code>gs.getParameter('parm1')</code><br>
+⬜ <code>event.parm1</code><br>
+⬜ <code>answer.parm1</code></p>
 <h6 id="which-statement-about-email-notifications-is-correct">Which statement about email notifications is correct?</h6>
 <p>⬜ They send only when a flow runs a Send Email action<br>
 ⬜ They can&rsquo;t use a custom event as their trigger<br>
@@ -1107,10 +1107,10 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ Enforce mandatory fields deletes rows missing data<br>
 ⬜ Transform maps can only target custom tables</p>
 <h6 id="a-scoped-server-script-must-call-an-outbound-rest-message-record-named-weather-with-its-get-method-which-code-is-correct">A scoped server script must call an outbound REST message record named Weather with its get method. Which code is correct?</h6>
-<p>⬜ new GlideHTTPRequest(&lsquo;Weather&rsquo;).get()<br>
-⬜ new sn_ws.SOAPMessageV2(&lsquo;Weather&rsquo;, &lsquo;get&rsquo;).execute()<br>
-⬜ new GlideAjax(&lsquo;Weather&rsquo;).getXML()<br>
-⬜ new sn_ws.RESTMessageV2(&lsquo;Weather&rsquo;, &lsquo;get&rsquo;).execute()</p>
+<p>⬜ <code>new GlideHTTPRequest('Weather').get()</code><br>
+⬜ <code>new sn_ws.SOAPMessageV2('Weather', 'get').execute()</code><br>
+⬜ <code>new GlideAjax('Weather').getXML()</code><br>
+⬜ <code>new sn_ws.RESTMessageV2('Weather', 'get').execute()</code></p>
 <h6 id="an-outbound-rest-integration-returns-unexpected-responses-how-can-the-developer-capture-the-full-http-request-and-response-for-that-rest-method">An outbound REST integration returns unexpected responses. How can the developer capture the full HTTP request and response for that REST method?</h6>
 <p>⬜ Use Set log level on the REST method to log more detail<br>
 ⬜ Enable the Script Debugger and set a breakpoint in the API<br>
@@ -1126,7 +1126,7 @@ div[autonumbering] p { font-size: 15px;}
 <hr>
 <h6 id="an-admin-wants-a-developer-to-edit-an-applications-scripts-and-flows-without-giving-them-the-admin-role-what-feature-is-used">An admin wants a developer to edit an application&rsquo;s scripts and flows without giving them the admin role. What feature is used?</h6>
 <p>⬜ Impersonating the admin user<br>
-⬜ Elevating to security_admin<br>
+⬜ Elevating to <code>security_admin</code><br>
 ⬜ Delegated development<br>
 ⬜ A separate copy of the instance</p>
 <h6 id="which-two-are-delegated-development-permissions-that-an-admin-can-grant-for-an-application-select-two">Which TWO are delegated development permissions that an admin can grant for an application? (Select two)</h6>

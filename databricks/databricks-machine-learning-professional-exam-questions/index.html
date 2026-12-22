@@ -821,8 +821,8 @@ div[autonumbering] p { font-size: 15px;}
 <p>⬜ Estimators transform DataFrames, while Transformers train the models<br>
 ⬜ They are the same class with different names<br>
 ⬜ Transformers only work on streaming data<br>
-⬜ An Estimator&rsquo;s fit() produces a Transformer, which has transform()</p>
-<h6 id="what-does-calling-fit-on-a-pipeline-of-stages-return">What does calling fit() on a Pipeline of stages return?</h6>
+⬜ An Estimator&rsquo;s <code>fit()</code> produces a Transformer, which has <code>transform()</code></p>
+<h6 id="what-does-calling-fit-on-a-pipeline-of-stages-return">What does calling <code>fit()</code> on a Pipeline of stages return?</h6>
 <p>⬜ A PipelineModel<br>
 ⬜ A list of predictions<br>
 ⬜ A new Estimator<br>
@@ -843,7 +843,7 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ RMSE<br>
 ⬜ Area under the ROC curve</p>
 <h6 id="a-fitted-sparkml-pipelinemodel-must-score-events-arriving-from-kafka-what-is-the-simplest-approach">A fitted SparkML PipelineModel must score events arriving from Kafka. What is the simplest approach?</h6>
-<p>⬜ Call transform() on the streaming DataFrame<br>
+<p>⬜ Call <code>transform()</code> on the streaming DataFrame<br>
 ⬜ Retrain the model on every micro-batch of new events<br>
 ⬜ Export the model to CSV first<br>
 ⬜ Collect each event to the driver</p>
@@ -854,7 +854,7 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ Manual scoring in a notebook</p>
 <h6 id="a-retailer-must-train-one-small-forecasting-model-per-store-for-5000-stores-which-approach-scales-best">A retailer must train one small forecasting model per store, for 5,000 stores. Which approach scales best?</h6>
 <p>⬜ Train one SparkML model on all 5,000 stores at once as a single job<br>
-⬜ Train per store in parallel with groupBy().applyInPandas()<br>
+⬜ Train per store in parallel with <code>groupBy().applyInPandas()</code><br>
 ⬜ Loop over stores on the driver<br>
 ⬜ Train every model on a single GPU</p>
 <h6 id="how-does-optuna-choose-the-next-hyperparameters-to-try-by-default">How does Optuna choose the next hyperparameters to try by default?</h6>
@@ -868,9 +868,9 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ Print results in the notebook only<br>
 ⬜ Store results in a widget</p>
 <h6 id="how-do-you-start-a-ray-cluster-on-top-of-a-databricks-spark-cluster">How do you start a Ray cluster on top of a Databricks Spark cluster?</h6>
-<p>⬜ Install Ray on the driver only and call ray.init()<br>
+<p>⬜ Install Ray on the driver only and call <code>ray.init()</code><br>
 ⬜ Ray can&rsquo;t run on Databricks<br>
-⬜ Call setup_ray_cluster() from ray.util.spark<br>
+⬜ Call <code>setup_ray_cluster()</code> from <code>ray.util.spark</code><br>
 ⬜ Create a separate Kubernetes cluster</p>
 <h6 id="when-is-ray-a-better-fit-than-spark-for-a-training-workload">When is Ray a better fit than Spark for a training workload?</h6>
 <p>⬜ For large SQL joins on Delta tables<br>
@@ -888,16 +888,16 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ Both mean adding GPUs<br>
 ⬜ Horizontal scaling only applies to storage</p>
 <h6 id="how-do-you-create-a-nested-run-in-mlflow">How do you create a nested run in MLflow?</h6>
-<p>⬜ mlflow.create_child()<br>
-⬜ mlflow.log_param(&rsquo;nested&rsquo;, True)<br>
-⬜ mlflow.start_run(nested=True) inside an active run<br>
-⬜ mlflow.set_experiment(name, nested=True) before the run</p>
+<p>⬜ <code>mlflow.create_child()</code><br>
+⬜ <code>mlflow.log_param('nested', True)</code><br>
+⬜ <code>mlflow.start_run(nested=True)</code> inside an active run<br>
+⬜ <code>mlflow.set_experiment(name, nested=True)</code> before the run</p>
 <h6 id="a-team-wants-to-log-a-confusion-matrix-image-and-a-json-config-file-with-a-run-which-two-mlflow-functions-fit-select-two">A team wants to log a confusion matrix image and a JSON config file with a run. Which TWO MLflow functions fit? (Select two)</h6>
-<p>⬜ mlflow.log_figure()<br>
-⬜ mlflow.log_metric()<br>
-⬜ mlflow.log_dict()<br>
-⬜ mlflow.set_tag()<br>
-⬜ mlflow.end_run()</p>
+<p>⬜ <code>mlflow.log_figure()</code><br>
+⬜ <code>mlflow.log_metric()</code><br>
+⬜ <code>mlflow.log_dict()</code><br>
+⬜ <code>mlflow.set_tag()</code><br>
+⬜ <code>mlflow.end_run()</code></p>
 <h6 id="a-model-needs-to-compute-a-feature-such-as-the-hour-from-a-timestamp-at-inference-time-before-predicting-what-is-the-recommended-approach">A model needs to compute a feature (such as the hour from a timestamp) at inference time before predicting. What is the recommended approach?</h6>
 <p>⬜ Ask every caller to compute the feature themselves first<br>
 ⬜ Wrap the logic in a custom PyFunc model&rsquo;s predict method<br>
@@ -909,11 +909,11 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ To serve features online<br>
 ⬜ To use only feature values known at each label&rsquo;s time</p>
 <h6 id="which-client-is-used-to-create-feature-tables-in-unity-catalog-and-build-training-sets">Which client is used to create feature tables in Unity Catalog and build training sets?</h6>
-<p>⬜ FeatureEngineeringClient<br>
-⬜ MlflowClient<br>
-⬜ WorkspaceClient only<br>
-⬜ SparkSession.catalog</p>
-<h6 id="a-model-logged-with-felog_model-is-scored-with-fescore_batch-what-is-the-benefit">A model logged with fe.log_model() is scored with fe.score_batch(). What is the benefit?</h6>
+<p>⬜ <code>FeatureEngineeringClient</code><br>
+⬜ <code>MlflowClient</code><br>
+⬜ <code>WorkspaceClient</code> only<br>
+⬜ <code>SparkSession.catalog</code></p>
+<h6 id="a-model-logged-with-felog_model-is-scored-with-fescore_batch-what-is-the-benefit">A model logged with <code>fe.log_model()</code> is scored with <code>fe.score_batch()</code>. What is the benefit?</h6>
 <p>⬜ It disables feature lookups<br>
 ⬜ It exports the model to ONNX<br>
 ⬜ Features are looked up automatically from the feature tables<br>
@@ -978,7 +978,7 @@ div[autonumbering] p { font-size: 15px;}
 <h6 id="how-do-databricks-asset-bundles-handle-differences-between-dev-staging-and-prod">How do Databricks Asset Bundles handle differences between dev, staging and prod?</h6>
 <p>⬜ One bundle file per environment, each with its own copy of the code<br>
 ⬜ They can&rsquo;t; bundles support one workspace<br>
-⬜ Targets in databricks.yml that override settings per environment<br>
+⬜ Targets in <code>databricks.yml</code> that override settings per environment<br>
 ⬜ Through notebook widgets</p>
 <h6 id="why-should-dev-staging-and-prod-ml-environments-be-separated-for-example-with-separate-workspaces-or-catalogs">Why should dev, staging and prod ML environments be separated, for example with separate workspaces or catalogs?</h6>
 <p>⬜ To triple compute costs<br>
@@ -1095,15 +1095,15 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ Blue-green switches all traffic at once between two environments<br>
 ⬜ Blue-green needs no second environment</p>
 <h6 id="which-class-should-a-custom-model-subclass-to-be-logged-as-an-mlflow-pyfunc-model">Which class should a custom model subclass to be logged as an MLflow PyFunc model?</h6>
-<p>⬜ mlflow.models.Model<br>
-⬜ mlflow.pyfunc.PythonModel<br>
-⬜ pyspark.ml.Estimator<br>
-⬜ sklearn.base.BaseEstimator</p>
+<p>⬜ <code>mlflow.models.Model</code><br>
+⬜ <code>mlflow.pyfunc.PythonModel</code><br>
+⬜ <code>pyspark.ml.Estimator</code><br>
+⬜ <code>sklearn.base.BaseEstimator</code></p>
 <h6 id="a-custom-pyfunc-model-needs-a-tokenizer-file-at-prediction-time-how-should-it-be-packaged">A custom PyFunc model needs a tokenizer file at prediction time. How should it be packaged?</h6>
 <p>⬜ Read it from a developer&rsquo;s home folder<br>
 ⬜ Download it from the internet on every request it receives<br>
 ⬜ Hard-code its contents in the endpoint name<br>
-⬜ Pass it in the artifacts argument and load it in load_context()</p>
+⬜ Pass it in the artifacts argument and load it in <code>load_context()</code></p>
 <h6 id="which-two-ways-can-a-client-query-a-custom-model-on-a-databricks-serving-endpoint-select-two">Which TWO ways can a client query a custom model on a Databricks serving endpoint? (Select two)</h6>
 <p>⬜ A REST POST to the endpoint&rsquo;s invocations URL<br>
 ⬜ Reading the model&rsquo;s Delta table directly<br>

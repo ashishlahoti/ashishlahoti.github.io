@@ -15,7 +15,7 @@
 <meta property="og:url" content="https://codingnconcepts.com/azure/azure-machine-learning-operations-engineer-ai-300-exam-questions/" />
 <meta property="og:image" content="https://codingnconcepts.com/img/logo/azure.png" />
 <meta property="article:published_time" content="2026-10-25T00:00:00+00:00" />
-<meta property="article:modified_time" content="2026-11-12T00:00:00+00:00" />
+<meta property="article:modified_time" content="2026-12-22T00:00:00+00:00" />
 <meta property="og:site_name" content="CodingNConcepts" />
 
 <meta property="article:author" content="https://www.facebook.com/codingnconcepts" />
@@ -86,7 +86,7 @@
     "copyrightYear": "2026",
     "dateCreated": "2026-10-25T00:00:00.00Z",
     "datePublished": "2026-10-25T00:00:00.00Z",
-    "dateModified": "2026-11-12T00:00:00.00Z",
+    "dateModified": "2026-12-22T00:00:00.00Z",
     "publisher":{
         "@type":"Organization",
         "name": "Coding N Concepts",
@@ -719,7 +719,7 @@
 </div>
 <div class="meta__item-datetime meta__item">
 	<svg class="meta__icon icon icon-time" width="16" height="14" viewBox="0 0 30 28"><path d="M15 0C7 0 1 6 1 14s6 14 14 14 14-6 14-14S23 0 15 0zm0 25C9 25 4 20 4 14S9 3 15 3s11 5 11 11-5 11-11 11zm1-18h-2v8.4l6.8 4.4L22 18l-6-3.8V7z"/></svg>
-	<time class="meta__text" datetime="2026-11-12T00:00:00Z">Last Modified: Nov 12, 2026</time>
+	<time class="meta__text" datetime="2026-12-22T00:00:00Z">Last Modified: Dec 22, 2026</time>
 </div>
 
 <div class="meta__item-categories meta__item">
@@ -843,7 +843,7 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ Also assign the AzureML Compute Operator role<br>
 ⬜ Assign the Reader role</p>
 <h6 id="for-most-training-jobs-which-data-type-does-microsoft-recommend-starting-with-in-azure-machine-learning">For most training jobs, which data type does Microsoft recommend starting with in Azure Machine Learning?</h6>
-<p>⬜ URIs (uri_file or uri_folder) pointing to a storage location that&rsquo;s mounted or downloaded to the compute<br>
+<p>⬜ URIs (<code>uri_file</code> or <code>uri_folder</code>) pointing to a storage location that&rsquo;s mounted or downloaded to the compute<br>
 ⬜ mltable for every job<br>
 ⬜ Primitive strings that contain the full dataset<br>
 ⬜ Embedding the data inside the Docker image</p>
@@ -878,7 +878,7 @@ div[autonumbering] p { font-size: 15px;}
 <h6 id="how-should-training-scripts-log-metrics-in-azure-machine-learning-with-sdk-v2">How should training scripts log metrics in Azure Machine Learning with SDK v2?</h6>
 <p>⬜ Write metrics to a local text file only<br>
 ⬜ Use MLflow logging. The workspace works as an MLflow tracking server, and SDK v2 doesn&rsquo;t include its own logging functions.<br>
-⬜ Use the SDK v1 Run.log methods<br>
+⬜ Use the SDK v1 <code>Run.log</code> methods<br>
 ⬜ Send metrics by email to the team</p>
 <h6 id="a-team-uses-automated-ml-for-a-classification-model-what-happens-to-the-featurization-steps-automl-applied-during-training-when-the-model-is-used-for-predictions">A team uses automated ML for a classification model. What happens to the featurization steps AutoML applied during training when the model is used for predictions?</h6>
 <p>⬜ They must be rewritten manually in the scoring script<br>
@@ -900,10 +900,10 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ Bandit policy<br>
 ⬜ Median stopping policy<br>
 ⬜ No policy</p>
-<h6 id="a-sweep-job-reports-that-it-cant-find-its-primary-metric-the-training-script-logs-val_accuracy-but-the-sweep-is-set-to-accuracy-whats-the-fix">A sweep job reports that it can&rsquo;t find its primary metric. The training script logs &ldquo;val_accuracy&rdquo;, but the sweep is set to &ldquo;accuracy&rdquo;. What&rsquo;s the fix?</h6>
+<h6 id="a-sweep-job-reports-that-it-cant-find-its-primary-metric-the-training-script-logs-val_accuracy-but-the-sweep-is-set-to-accuracy-whats-the-fix">A sweep job reports that it can&rsquo;t find its primary metric. The training script logs &ldquo;<code>val_accuracy</code>&rdquo;, but the sweep is set to &ldquo;accuracy&rdquo;. What&rsquo;s the fix?</h6>
 <p>⬜ Change the sampling algorithm to grid<br>
-⬜ Increase max_concurrent_trials<br>
-⬜ Make primary_metric exactly match the metric name logged by the training script<br>
+⬜ Increase <code>max_concurrent_trials</code><br>
+⬜ Make <code>primary_metric</code> exactly match the metric name logged by the training script<br>
 ⬜ Switch the goal from maximize to minimize</p>
 <h6 id="a-deep-learning-model-is-too-large-to-fit-in-the-memory-of-a-single-gpu-node-which-distributed-training-approach-fits">A deep learning model is too large to fit in the memory of a single GPU node. Which distributed training approach fits?</h6>
 <p>⬜ Data parallelism, which copies the whole model to every node<br>
@@ -917,7 +917,7 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ MLflow models can be deployed to real-time and batch endpoints without specifying an environment or a scoring script</p>
 <h6 id="how-should-a-model-be-registered-from-a-training-run-so-the-lineage-between-the-registered-model-and-its-run-is-kept">How should a model be registered from a training run so the lineage between the registered model and its run is kept?</h6>
 <p>⬜ Rename the model file with the run date<br>
-⬜ Register it as type mlflow_model using the runs:/ URI from the MLflow run<br>
+⬜ Register it as type <code>mlflow_model</code> using the runs:/ URI from the MLflow run<br>
 ⬜ Upload the model file from a laptop with no reference to the run<br>
 ⬜ Copy the model into a datastore only</p>
 <h6 id="an-old-model-version-is-no-longer-used-for-new-work-but-some-workflows-still-reference-it-what-does-archiving-the-model-do">An old model version is no longer used for new work, but some workflows still reference it. What does archiving the model do?</h6>

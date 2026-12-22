@@ -1093,10 +1093,10 @@ Gi1/0/1   10,20,40
 ⬜ Precision Time Protocol (IEEE 1588)<br>
 ⬜ Syslog timestamps</p>
 <h6 id="many-inside-hosts-must-share-one-public-ip-address-on-interface-gi00-which-command-does-this">Many inside hosts must share one public IP address on interface Gi0/0. Which command does this?</h6>
-<p>⬜ ip nat inside source list 1 interface GigabitEthernet0/0 overload<br>
-⬜ ip nat inside source static 10.1.1.10 203.0.113.10<br>
-⬜ ip nat outside source list 1 interface GigabitEthernet0/0<br>
-⬜ ip nat pool PUBLIC 203.0.113.10 203.0.113.10 netmask 255.255.255.0</p>
+<p>⬜ <code>ip nat inside source list 1 interface GigabitEthernet0/0 overload</code><br>
+⬜ <code>ip nat inside source static 10.1.1.10 203.0.113.10</code><br>
+⬜ <code>ip nat outside source list 1 interface GigabitEthernet0/0</code><br>
+⬜ <code>ip nat pool PUBLIC 203.0.113.10 203.0.113.10 netmask 255.255.255.0</code></p>
 <h6 id="in-show-ip-nat-translations-a-web-server-at-101110-appears-to-internet-users-as-203011310-which-nat-term-is-203011310">In show ip nat translations, a web server at 10.1.1.10 appears to internet users as 203.0.113.10. Which NAT term is 203.0.113.10?</h6>
 <p>⬜ Inside local<br>
 ⬜ Inside global<br>
@@ -1142,9 +1142,9 @@ Gi1/0/1   10,20,40
 ⬜ All severities from 0 to 7</p>
 <h6 id="a-security-team-requires-snmp-polling-with-both-authentication-and-encryption-of-the-payload-which-setting-is-needed">A security team requires SNMP polling with both authentication and encryption of the payload. Which setting is needed?</h6>
 <p>⬜ SNMPv2c with a long community string<br>
-⬜ SNMPv3 with noAuthNoPriv<br>
-⬜ SNMPv3 with the authPriv security level<br>
-⬜ SNMPv3 with authNoPriv</p>
+⬜ SNMPv3 with <code>noAuthNoPriv</code><br>
+⬜ SNMPv3 with the <code>authPriv</code> security level<br>
+⬜ SNMPv3 with <code>authNoPriv</code></p>
 <h6 id="in-a-flexible-netflow-flow-record-whats-the-difference-between-match-and-collect-statements">In a Flexible NetFlow flow record, what&rsquo;s the difference between match and collect statements?</h6>
 <p>⬜ match fields are exported, and collect fields are discarded<br>
 ⬜ collect fields define the flow, and match fields are counters<br>
@@ -1171,10 +1171,10 @@ Gi1/0/1   10,20,40
 ⬜ They learn a dynamic baseline for each network and flag deviations from it as issues, with suggested root causes<br>
 ⬜ They disable syslog and SNMP collection</p>
 <h6 id="an-engineer-wants-to-manage-a-catalyst-9300-with-netconf-which-configuration-and-transport-are-used">An engineer wants to manage a Catalyst 9300 with NETCONF. Which configuration and transport are used?</h6>
-<p>⬜ Configure netconf-yang; NETCONF runs over SSH on TCP port 830<br>
-⬜ Configure restconf; NETCONF runs over HTTPS on TCP 443<br>
-⬜ Configure snmp-server; NETCONF runs over UDP 161<br>
-⬜ Configure ip http server; NETCONF runs over HTTP on TCP 80</p>
+<p>⬜ Configure <code>netconf-yang</code>; NETCONF runs over SSH on TCP port 830<br>
+⬜ Configure <code>restconf</code>; NETCONF runs over HTTPS on TCP 443<br>
+⬜ Configure <code>snmp-server</code>; NETCONF runs over UDP 161<br>
+⬜ Configure <code>ip http server</code>; NETCONF runs over HTTP on TCP 80</p>
 <h6 id="which-statement-correctly-compares-netconf-with-cli-scripting-over-ssh">Which statement correctly compares NETCONF with CLI scripting over SSH?</h6>
 <p>⬜ CLI scripting returns structured data and transaction support<br>
 ⬜ NETCONF only reads data and can&rsquo;t change configuration<br>
@@ -1198,10 +1198,10 @@ line vty 0 4
 ⬜ <code>enable password</code> with service password-encryption<br>
 ⬜ <code>enable secret 5 &lt;hash&gt;</code></p>
 <h6 id="an-engineer-wants-to-allow-ssh-to-a-routers-vty-lines-only-from-the-management-subnet-10990024-which-command-applies-the-acl-correctly">An engineer wants to allow SSH to a router&rsquo;s VTY lines only from the management subnet 10.99.0.0/24. Which command applies the ACL correctly?</h6>
-<p>⬜ ip access-group MGMT in on every interface<br>
-⬜ access-group MGMT under the SSH configuration<br>
-⬜ access-class MGMT in under line vty 0 4<br>
-⬜ ip access-group MGMT out under line vty 0 4</p>
+<p>⬜ <code>ip access-group MGMT in</code> on every interface<br>
+⬜ <code>access-group MGMT</code> under the SSH configuration<br>
+⬜ <code>access-class MGMT in</code> under <code>line vty 0 4</code><br>
+⬜ <code>ip access-group MGMT out</code> under <code>line vty 0 4</code></p>
 <h6 id="review-this-configuration-if-the-tacacs-server-rejects-a-users-password-what-happens">Review this configuration. If the TACACS+ server rejects a user&rsquo;s password, what happens?</h6>
 <pre tabindex="0"><code>aaa new-model
 aaa authentication login default group tacacs+ local
@@ -1215,20 +1215,20 @@ aaa authentication login default group tacacs+ local
 ⬜ TACACS+ encrypts the whole payload and separates authentication, authorization and accounting, allowing per-command authorization<br>
 ⬜ TACACS+ is the only protocol that supports accounting</p>
 <h6 id="every-command-an-administrator-enters-at-privilege-level-15-must-be-checked-by-the-tacacs-server-first-which-command-does-this">Every command an administrator enters at privilege level 15 must be checked by the TACACS+ server first. Which command does this?</h6>
-<p>⬜ aaa authentication login default group tacacs+<br>
-⬜ aaa authorization commands 15 default group tacacs+<br>
-⬜ aaa accounting exec default start-stop group tacacs+<br>
-⬜ aaa authorization exec default local</p>
+<p>⬜ <code>aaa authentication login default group tacacs+</code><br>
+⬜ <code>aaa authorization commands 15 default group tacacs+</code><br>
+⬜ <code>aaa accounting exec default start-stop group tacacs+</code><br>
+⬜ <code>aaa authorization exec default local</code></p>
 <h6 id="which-radius-ports-does-cisco-ise-use-by-default-for-authentication-and-accounting">Which RADIUS ports does Cisco ISE use by default for authentication and accounting?</h6>
 <p>⬜ UDP 1812 and UDP 1813<br>
 ⬜ TCP 49<br>
 ⬜ UDP 161 and 162<br>
 ⬜ TCP 1812 and 1813</p>
 <h6 id="an-extended-acl-should-block-telnet-from-1011024-to-server-102210-and-allow-everything-else-which-ace-comes-first-and-where-should-the-acl-be-applied">An extended ACL should block Telnet from 10.1.1.0/24 to server 10.2.2.10 and allow everything else. Which ACE comes first, and where should the ACL be applied?</h6>
-<p>⬜ permit ip any any first, followed by the deny, applied outbound near the server<br>
-⬜ deny ip 10.1.1.0 0.0.0.255 any, applied near the server<br>
-⬜ deny tcp any any eq 23, applied on every interface<br>
-⬜ deny tcp 10.1.1.0 0.0.0.255 host 10.2.2.10 eq 23, followed by permit ip any any, applied inbound close to the source</p>
+<p>⬜ <code>permit ip any any</code> first, followed by the deny, applied outbound near the server<br>
+⬜ <code>deny ip 10.1.1.0 0.0.0.255 any</code>, applied near the server<br>
+⬜ <code>deny tcp any any eq 23</code>, applied on every interface<br>
+⬜ <code>deny tcp 10.1.1.0 0.0.0.255 host 10.2.2.10 eq 23</code>, followed by <code>permit ip any any</code>, applied inbound close to the source</p>
 <h6 id="a-named-extended-acl-has-entries-10-20-and-30-a-new-deny-must-be-checked-after-entry-10-but-before-entry-20-how-can-the-engineer-add-it-without-rewriting-the-acl">A named extended ACL has entries 10, 20 and 30. A new deny must be checked after entry 10 but before entry 20. How can the engineer add it without rewriting the ACL?</h6>
 <p>⬜ Enter the ACL configuration and add the entry with sequence number 15<br>
 ⬜ Remove the ACL and type it again in the new order<br>
@@ -1310,10 +1310,10 @@ control-plane
 ⬜ The whole dictionary for each device<br>
 ⬜ A KeyError</p>
 <h6 id="a-script-receives-a-json-string-from-an-api-which-python-call-turns-it-into-a-dictionary">A script receives a JSON string from an API. Which Python call turns it into a dictionary?</h6>
-<p>⬜ json.dumps(text)<br>
-⬜ json.load(text)<br>
-⬜ str(text)<br>
-⬜ json.loads(text)</p>
+<p>⬜ <code>json.dumps(text)</code><br>
+⬜ <code>json.load(text)</code><br>
+⬜ <code>str(text)</code><br>
+⬜ <code>json.loads(text)</code></p>
 <h6 id="what-does-this-code-print-if-the-api-call-succeeds">What does this code print if the API call succeeds?</h6>
 <div class="highlight"><pre tabindex="0" class="chroma"><code class="language-python" data-lang="python"><span class="line"><span class="cl"><span class="kn">import</span> <span class="nn">requests</span>
 </span></span><span class="line"><span class="cl"><span class="n">r</span> <span class="o">=</span> <span class="n">requests</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="n">url</span><span class="p">,</span> <span class="n">headers</span><span class="o">=</span><span class="n">headers</span><span class="p">,</span> <span class="n">verify</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
@@ -1324,20 +1324,20 @@ control-plane
 ⬜ The number of items in the response list<br>
 ⬜ Nothing, because 200 means failure</p>
 <h6 id="which-json-document-is-valid">Which JSON document is valid?</h6>
-<p>⬜ {&lsquo;hostname&rsquo;: &lsquo;R1&rsquo;, &rsquo;enabled&rsquo;: true}<br>
-⬜ {&ldquo;hostname&rdquo;: &ldquo;R1&rdquo;, &ldquo;enabled&rdquo;: true, &ldquo;vlans&rdquo;: [10, 20]}<br>
-⬜ {&ldquo;hostname&rdquo;: &ldquo;R1&rdquo;, &ldquo;enabled&rdquo;: True}<br>
-⬜ {&ldquo;hostname&rdquo;: &ldquo;R1&rdquo;, &ldquo;vlans&rdquo;: [10, 20],}</p>
+<p>⬜ <code>{'hostname': 'R1', 'enabled': true}</code><br>
+⬜ <code>{&quot;hostname&quot;: &quot;R1&quot;, &quot;enabled&quot;: true, &quot;vlans&quot;: [10, 20]}</code><br>
+⬜ <code>{&quot;hostname&quot;: &quot;R1&quot;, &quot;enabled&quot;: True}</code><br>
+⬜ <code>{&quot;hostname&quot;: &quot;R1&quot;, &quot;vlans&quot;: [10, 20],}</code></p>
 <h6 id="which-json-structure-correctly-represents-two-interfaces-each-with-a-name-and-an-enabled-flag">Which JSON structure correctly represents two interfaces, each with a name and an enabled flag?</h6>
-<p>⬜ {&ldquo;interfaces&rdquo;: [{&ldquo;name&rdquo;: &ldquo;Gi1&rdquo;, &ldquo;enabled&rdquo;: true}, {&ldquo;name&rdquo;: &ldquo;Gi2&rdquo;, &ldquo;enabled&rdquo;: false}]}<br>
-⬜ {&ldquo;interfaces&rdquo;: {&ldquo;name&rdquo;: &ldquo;Gi1&rdquo;, &ldquo;enabled&rdquo;: true}, {&ldquo;name&rdquo;: &ldquo;Gi2&rdquo;, &ldquo;enabled&rdquo;: false}}<br>
-⬜ [&ldquo;interfaces&rdquo;: {&ldquo;name&rdquo;: &ldquo;Gi1&rdquo;}, {&ldquo;name&rdquo;: &ldquo;Gi2&rdquo;}]<br>
-⬜ {interfaces: [{name: Gi1, enabled: true}]}</p>
+<p>⬜ <code>{&quot;interfaces&quot;: [{&quot;name&quot;: &quot;Gi1&quot;, &quot;enabled&quot;: true}, {&quot;name&quot;: &quot;Gi2&quot;, &quot;enabled&quot;: false}]}</code><br>
+⬜ <code>{&quot;interfaces&quot;: {&quot;name&quot;: &quot;Gi1&quot;, &quot;enabled&quot;: true}, {&quot;name&quot;: &quot;Gi2&quot;, &quot;enabled&quot;: false}}</code><br>
+⬜ <code>[&quot;interfaces&quot;: {&quot;name&quot;: &quot;Gi1&quot;}, {&quot;name&quot;: &quot;Gi2&quot;}]</code><br>
+⬜ <code>{interfaces: [{name: Gi1, enabled: true}]}</code></p>
 <h6 id="which-yang-statement-defines-a-single-value-with-a-data-type-such-as-an-interfaces-mtu">Which YANG statement defines a single value with a data type, such as an interface&rsquo;s MTU?</h6>
-<p>⬜ container<br>
-⬜ list<br>
-⬜ leaf<br>
-⬜ grouping</p>
+<p>⬜ <code>container</code><br>
+⬜ <code>list</code><br>
+⬜ <code>leaf</code><br>
+⬜ <code>grouping</code></p>
 <h6 id="what-is-a-main-benefit-of-using-yang-data-models-for-network-automation">What is a main benefit of using YANG data models for network automation?</h6>
 <p>⬜ They remove the need for any transport protocol<br>
 ⬜ Devices expose configuration and state in a structured, typed, vendor-neutral way that tools can validate<br>
@@ -1353,8 +1353,8 @@ control-plane
 ⬜ SNMP read-only community<br>
 ⬜ The device CLI<br>
 ⬜ Events and notifications sent to a webhook</p>
-<h6 id="how-does-a-script-authenticate-to-the-cisco-catalyst-sd-wan-manager-rest-api-before-calling-dataservice-resources">How does a script authenticate to the Cisco Catalyst SD-WAN Manager REST API before calling /dataservice resources?</h6>
-<p>⬜ It posts credentials to j_security_check to get a session cookie, then gets an XSRF token for requests that change data<br>
+<h6 id="how-does-a-script-authenticate-to-the-cisco-catalyst-sd-wan-manager-rest-api-before-calling-dataservice-resources">How does a script authenticate to the Cisco Catalyst SD-WAN Manager REST API before calling <code>/dataservice</code> resources?</h6>
+<p>⬜ It posts credentials to <code>j_security_check</code> to get a session cookie, then gets an XSRF token for requests that change data<br>
 ⬜ It sends an SNMPv3 user<br>
 ⬜ It uses an X-Auth-Token from Catalyst Center<br>
 ⬜ It connects with NETCONF on port 830</p>
@@ -1379,10 +1379,10 @@ control-plane
 ⬜ Only when an administrator runs it manually<br>
 ⬜ When the CPU reaches a threshold</p>
 <h6 id="an-eem-applets-first-action-runs-show-commands-but-the-commands-that-need-privileged-exec-fail-what-should-be-added-first">An EEM applet&rsquo;s first action runs show commands, but the commands that need privileged EXEC fail. What should be added first?</h6>
-<p>⬜ event none<br>
-⬜ action 1.0 syslog msg &ldquo;start&rdquo;<br>
-⬜ event manager environment<br>
-⬜ action 1.0 cli command &ldquo;enable&rdquo;</p>
+<p>⬜ <code>event none</code><br>
+⬜ <code>action 1.0 syslog msg &quot;start&quot;</code><br>
+⬜ <code>event manager environment</code><br>
+⬜ <code>action 1.0 cli command &quot;enable&quot;</code></p>
 <h6 id="which-statement-correctly-compares-ansible-with-puppet-and-chef">Which statement correctly compares Ansible with Puppet and Chef?</h6>
 <p>⬜ All three need an agent on every network device<br>
 ⬜ Ansible needs an agent, and Puppet and Chef are agentless<br>

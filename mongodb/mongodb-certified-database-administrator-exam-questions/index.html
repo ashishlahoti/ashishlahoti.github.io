@@ -864,15 +864,15 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ Documents within a single collection are not required to have the same set of fields, and a field&rsquo;s data type can differ between documents<br>
 ⬜ The document model eliminates the need to consider application data access patterns when designing a schema</p>
 <h6 id="a-query-against-a-products-collection-needs-to-return-only-the-name-and-price-fields-for-each-matching-document-excluding-every-other-field-to-reduce-the-amount-of-data-sent-to-the-application-which-mongodb-capability-should-the-application-use">A query against a products collection needs to return only the name and price fields for each matching document, excluding every other field, to reduce the amount of data sent to the application. Which MongoDB capability should the application use?</h6>
-<p>⬜ A projection document passed to find() specifying only the required fields<br>
+<p>⬜ A projection document passed to <code>find()</code> specifying only the required fields<br>
 ⬜ A separate collection containing only the name and price fields<br>
 ⬜ The $merge aggregation stage<br>
 ⬜ Increasing the WiredTiger cache size</p>
 <h6 id="an-application-needs-to-update-only-the-status-field-of-a-single-matching-document-in-an-orders-collection-without-modifying-or-overwriting-any-of-that-documents-other-fields-which-update-operation-accomplishes-this">An application needs to update only the status field of a single matching document in an orders collection, without modifying or overwriting any of that document&rsquo;s other fields. Which update operation accomplishes this?</h6>
-<p>⬜ db.orders.replaceOne(filter, { status: &ldquo;shipped&rdquo; })<br>
-⬜ db.orders.updateOne(filter, { status: &ldquo;shipped&rdquo; })<br>
-⬜ db.orders.deleteOne(filter) followed by inserting a new document with only the status field<br>
-⬜ db.orders.updateOne(filter, { $set: { status: &ldquo;shipped&rdquo; } })</p>
+<p>⬜ <code>db.orders.replaceOne(filter, { status: &quot;shipped&quot; })</code><br>
+⬜ <code>db.orders.updateOne(filter, { status: &quot;shipped&quot; })</code><br>
+⬜ <code>db.orders.deleteOne(filter)</code> followed by inserting a new document with only the status field<br>
+⬜ <code>db.orders.updateOne(filter, { $set: { status: &quot;shipped&quot; } })</code></p>
 <h6 id="a-database-administrator-is-considering-moving-from-a-self-managed-database-system-to-a-fully-managed-database-as-a-service-dbaas-such-as-mongodb-atlas-the-administrator-wants-to-focus-more-on-application-development-rather-than-database-maintenance-what-are-two-benefits-of-using-a-fully-managed-dbaas-in-this-scenario-choose-two">A database administrator is considering moving from a self-managed database system to a fully-managed database as a service (DBaaS), such as MongoDB Atlas. The administrator wants to focus more on application development rather than database maintenance. What are two benefits of using a fully-managed DBaaS in this scenario? (Choose two.)</h6>
 <p>⬜ Full control over hardware and software configurations<br>
 ⬜ Automatic handling of operational tasks, such as upgrades and backups<br>
@@ -900,7 +900,7 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ Sort, Range, Equality<br>
 ⬜ Equality, Sort, Range<br>
 ⬜ Field order never affects a compound index&rsquo;s performance</p>
-<h6 id="a-dba-runs-explain-on-a-slow-query-and-sees-that-the-winning-plans-stage-is-collscan-with-a-totaldocsexamined-value-equal-to-the-entire-size-of-the-collection-even-though-an-index-exists-on-the-queried-field-what-does-this-indicate">A DBA runs .explain() on a slow query and sees that the winning plan&rsquo;s stage is COLLSCAN with a totalDocsExamined value equal to the entire size of the collection, even though an index exists on the queried field. What does this indicate?</h6>
+<h6 id="a-dba-runs-explain-on-a-slow-query-and-sees-that-the-winning-plans-stage-is-collscan-with-a-totaldocsexamined-value-equal-to-the-entire-size-of-the-collection-even-though-an-index-exists-on-the-queried-field-what-does-this-indicate">A DBA runs <code>.explain()</code> on a slow query and sees that the winning plan&rsquo;s stage is COLLSCAN with a <code>totalDocsExamined</code> value equal to the entire size of the collection, even though an index exists on the queried field. What does this indicate?</h6>
 <p>⬜ The query is not using the available index and is instead scanning every document in the collection<br>
 ⬜ The query is using a covered index and is fully optimized<br>
 ⬜ COLLSCAN indicates the fastest possible query plan<br>
@@ -918,18 +918,18 @@ div[autonumbering] p { font-size: 15px;}
 <h6 id="a-collection-has-accumulated-many-indexes-over-time-and-write-performance-has-degraded-the-dba-wants-to-identify-which-indexes-are-rarely-or-never-used-before-removing-any-of-them-which-tool-should-the-dba-use">A collection has accumulated many indexes over time, and write performance has degraded. The DBA wants to identify which indexes are rarely or never used before removing any of them. Which tool should the DBA use?</h6>
 <p>⬜ The $lookup aggregation stage<br>
 ⬜ Increasing the oplog size<br>
-⬜ The $indexStats aggregation stage<br>
+⬜ The <code>$indexStats</code> aggregation stage<br>
 ⬜ Enabling sharding on the collection</p>
 <h6 id="a-database-administrator-notices-degraded-write-performance-on-a-mongodb-collection-and-observes-an-unusually-high-number-of-indexes-on-that-collection-what-is-one-way-to-improve-write-performance">A database administrator notices degraded write performance on a MongoDB collection and observes an unusually high number of indexes on that collection. What is one way to improve write performance?</h6>
 <p>⬜ Upgrade the network infrastructure<br>
 ⬜ Increase the storage capacity<br>
 ⬜ Add more indexes so queries have more options to choose from<br>
 ⬜ Consolidate overlapping and unnecessary indexes</p>
-<h6 id="session-documents-should-be-deleted-automatically-one-hour-after-their-createdat-time-which-index-achieves-this">Session documents should be deleted automatically one hour after their createdAt time. Which index achieves this?</h6>
-<p>⬜ A unique index on createdAt<br>
-⬜ A TTL index on createdAt with expireAfterSeconds: 3600<br>
-⬜ A hashed index on createdAt for even distribution<br>
-⬜ A partial index that filters on createdAt older than one hour</p>
+<h6 id="session-documents-should-be-deleted-automatically-one-hour-after-their-createdat-time-which-index-achieves-this">Session documents should be deleted automatically one hour after their <code>createdAt</code> time. Which index achieves this?</h6>
+<p>⬜ A unique index on <code>createdAt</code><br>
+⬜ A TTL index on <code>createdAt</code> with <code>expireAfterSeconds: 3600</code><br>
+⬜ A hashed index on <code>createdAt</code> for even distribution<br>
+⬜ A partial index that filters on <code>createdAt</code> older than one hour</p>
 <h6 id="two-user-documents-were-inserted-with-the-same-email-address-which-must-never-happen-which-index-prevents-this">Two user documents were inserted with the same email address, which must never happen. Which index prevents this?</h6>
 <p>⬜ A text index on email<br>
 ⬜ A sparse index on email<br>
@@ -971,7 +971,7 @@ div[autonumbering] p { font-size: 15px;}
 <p>⬜ 10 seconds, written to the oplog<br>
 ⬜ 1 millisecond, written to a text file only<br>
 ⬜ There is no default threshold; every operation is always considered slow<br>
-⬜ 100 milliseconds, written to the system.profile capped collection</p>
+⬜ 100 milliseconds, written to the <code>system.profile</code> capped collection</p>
 <h6 id="a-dba-on-an-atlas-m10-cluster-wants-to-compare-query-latency-including-p50-p95-and-p99-latency-across-up-to-five-specific-collections-that-theyve-chosen-to-monitor-closely-which-atlas-feature-provides-this-collection-level-view">A DBA on an Atlas M10+ cluster wants to compare query latency (including P50, P95, and P99 latency) across up to five specific collections that they&rsquo;ve chosen to monitor closely. Which Atlas feature provides this collection-level view?</h6>
 <p>⬜ AWS WAF<br>
 ⬜ Namespace Insights<br>
@@ -1003,10 +1003,10 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ The query is highly efficient — every index key and document examined was actually part of the returned results<br>
 ⬜ The numbers indicate the collection has only three documents in total</p>
 <h6 id="a-dba-wants-a-quick-command-line-view-refreshed-every-second-of-inserts-queries-updates-and-connections-on-a-running-mongod-which-tool-fits">A DBA wants a quick command-line view, refreshed every second, of inserts, queries, updates and connections on a running mongod. Which tool fits?</h6>
-<p>⬜ mongodump<br>
-⬜ mongoimport<br>
-⬜ mongostat<br>
-⬜ mongofiles</p>
+<p>⬜ <code>mongodump</code><br>
+⬜ <code>mongoimport</code><br>
+⬜ <code>mongostat</code><br>
+⬜ <code>mongofiles</code></p>
 <h6 id="a-dba-needs-to-see-which-collections-a-mongod-spends-the-most-time-reading-from-and-writing-to-which-tool-fits">A DBA needs to see which collections a mongod spends the most time reading from and writing to. Which tool fits?</h6>
 <p>⬜ mongostat<br>
 ⬜ mongotop<br>
@@ -1017,11 +1017,11 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ 256 MB<br>
 ⬜ About 15.5 GB, which is 50% of (RAM minus 1 GB)<br>
 ⬜ 4 GB, a fixed default that applies whatever the server&rsquo;s RAM</p>
-<h6 id="a-runaway-aggregation-started-by-a-developer-is-consuming-resources-and-the-dba-has-found-its-opid-with-dbcurrentop-how-should-the-dba-stop-it">A runaway aggregation started by a developer is consuming resources, and the DBA has found its opid with db.currentOp(). How should the DBA stop it?</h6>
+<h6 id="a-runaway-aggregation-started-by-a-developer-is-consuming-resources-and-the-dba-has-found-its-opid-with-dbcurrentop-how-should-the-dba-stop-it">A runaway aggregation started by a developer is consuming resources, and the DBA has found its opid with <code>db.currentOp()</code>. How should the DBA stop it?</h6>
 <p>⬜ Restart the whole replica set<br>
 ⬜ Drop the collection being queried<br>
 ⬜ Lower the profiler level to 0<br>
-⬜ Run db.killOp(opid)</p>
+⬜ Run <code>db.killOp(opid)</code></p>
 <h6 id="an-atlas-clusters-cpu-and-memory-needs-rise-every-holiday-season-and-the-team-doesnt-want-to-resize-the-tier-by-hand-what-should-it-enable">An Atlas cluster&rsquo;s CPU and memory needs rise every holiday season, and the team doesn&rsquo;t want to resize the tier by hand. What should it enable?</h6>
 <p>⬜ Cluster tier auto-scaling<br>
 ⬜ A delayed replica set member<br>
@@ -1042,7 +1042,7 @@ div[autonumbering] p { font-size: 15px;}
 <h6 id="which-of-the-following-events-can-trigger-a-replica-set-election-for-a-new-primary">Which of the following events can trigger a replica set election for a new primary?</h6>
 <p>⬜ A client application opening a new read-only connection<br>
 ⬜ The secondary members losing connectivity to the primary for longer than the configured timeout<br>
-⬜ A DBA running db.collection.find() on a secondary<br>
+⬜ A DBA running <code>db.collection.find()</code> on a secondary<br>
 ⬜ Creating a new index on the primary</p>
 <h6 id="a-replica-set-member-is-configured-with-membersnpriority-set-to-0-what-effect-does-this-have-during-a-replica-set-election">A replica set member is configured with members[n].priority set to 0. What effect does this have during a replica set election?</h6>
 <p>⬜ The member automatically becomes primary in every election<br>
@@ -1106,8 +1106,8 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ &ldquo;unacknowledged&rdquo;</p>
 <h6 id="a-dba-must-patch-the-operating-system-of-the-current-primary-with-minimal-disruption-what-should-the-dba-do-first">A DBA must patch the operating system of the current primary with minimal disruption. What should the DBA do first?</h6>
 <p>⬜ Shut down the primary immediately<br>
-⬜ Run rs.stepDown() so an eligible secondary becomes primary<br>
-⬜ Remove the primary from the replica set configuration with rs.remove()<br>
+⬜ Run <code>rs.stepDown()</code> so an eligible secondary becomes primary<br>
+⬜ Remove the primary from the replica set configuration with <code>rs.remove()</code><br>
 ⬜ Convert the primary to an arbiter</p>
 <h6 id="writes-must-be-confirmed-only-after-they-are-recorded-in-the-on-disk-journal-so-they-survive-a-crash-which-write-concern-option-ensures-this">Writes must be confirmed only after they are recorded in the on-disk journal, so they survive a crash. Which write concern option ensures this?</h6>
 <p>⬜ w: 0<br>
@@ -1115,10 +1115,10 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ readConcern: local<br>
 ⬜ j: true</p>
 <h6 id="a-dba-uses-mongodump-on-a-busy-replica-set-and-needs-the-dump-to-reflect-a-single-point-in-time-despite-ongoing-writes-which-option-helps">A DBA uses mongodump on a busy replica set and needs the dump to reflect a single point in time despite ongoing writes. Which option helps?</h6>
-<p>⬜ &ndash;gzip<br>
-⬜ &ndash;archive<br>
-⬜ &ndash;oplog<br>
-⬜ &ndash;quiet</p>
+<p>⬜ <code>--gzip</code><br>
+⬜ <code>--archive</code><br>
+⬜ <code>--oplog</code><br>
+⬜ <code>--quiet</code></p>
 <h3 id="domain-5-sharding-strategies-and-scalable-deployments-8">Domain 5: Sharding Strategies and Scalable Deployments (8%)</h3>
 <hr>
 <h6 id="a-dba-is-choosing-a-shard-key-for-a-collection-and-is-considering-a-field-named-continent-which-has-only-7-possible-distinct-values-across-the-entire-dataset-what-is-the-primary-concern-with-using-this-field-as-a-shard-key">A DBA is choosing a shard key for a collection and is considering a field named continent, which has only 7 possible distinct values across the entire dataset. What is the primary concern with using this field as a shard key?</h6>

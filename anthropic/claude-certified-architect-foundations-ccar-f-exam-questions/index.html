@@ -1578,7 +1578,7 @@ div[autonumbering] p { font-size: 15px;}
 <p>⬜ Use Read on the <code>data/transcripts/</code> directory to get a listing.<br>
 ⬜ Switch to Grep and search contents for <code>case_id</code>, collecting the matching paths.<br>
 ⬜ Keep the <code>**/*.json</code> pattern and set Glob&rsquo;s path parameter to <code>data/transcripts/</code>.<br>
-⬜ Run find data/transcripts -name &lsquo;<code>*.json</code>&rsquo; through Bash and parse the output.</p>
+⬜ Run <code>find data/transcripts -name '*.json'</code> through Bash and parse the output.</p>
 <h6 id="a-team-is-renaming-lookup_order-across-an-agents-codebase-before-editing-it-needs-a-count-of-references-per-source-file-without-adding-hundreds-of-matching-lines-to-context-which-approach-is-correct">A team is renaming <code>lookup_order</code> across an agent&rsquo;s codebase. Before editing, it needs a count of references per source file, without adding hundreds of matching lines to context. Which approach is correct?</h6>
 <p>⬜ Grep with the default output mode and count the file paths returned.<br>
 ⬜ Grep for <code>lookup_order</code> with <code>output_mode</code> set to count.<br>
@@ -2126,7 +2126,7 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ Run exploratory commands such as <code>npm ls</code>, inspect callers, then write a plan without modifying any file.<br>
 ⬜ Run the tests with coverage and save the coverage report in the repository.<br>
 ⬜ Use only the Read tool, since plan mode blocks shell commands such as <code>npm ls</code>.</p>
-<h6 id="a-platform-teams-claudemd-says-do-not-run-rm-on-shared-build-directories-but-in-an-unattended-run-the-assistant-still-ran-rm--rf-on-one-the-team-needs-a-rule-enforced-in-every-session-what-should-they-change">A platform team&rsquo;s <code>CLAUDE.md</code> says &ldquo;Do not run rm on shared build directories,&rdquo; but in an unattended run the assistant still ran rm -rf on one. The team needs a rule enforced in every session. What should they change?</h6>
+<h6 id="a-platform-teams-claudemd-says-do-not-run-rm-on-shared-build-directories-but-in-an-unattended-run-the-assistant-still-ran-rm--rf-on-one-the-team-needs-a-rule-enforced-in-every-session-what-should-they-change">A platform team&rsquo;s <code>CLAUDE.md</code> says &ldquo;Do not run rm on shared build directories,&rdquo; but in an unattended run the assistant still ran <code>rm -rf</code> on one. The team needs a rule enforced in every session. What should they change?</h6>
 <p>⬜ Move the line into the managed policy <code>CLAUDE.md</code>, which engineers can&rsquo;t exclude.<br>
 ⬜ Put the line in a rules file without paths and repeat it in every skill that runs Bash.<br>
 ⬜ Add a deny rule such as <code>Bash(rm *)</code> to <code>.claude/settings.local.json</code> and keep the <code>CLAUDE.md</code> line.<br>

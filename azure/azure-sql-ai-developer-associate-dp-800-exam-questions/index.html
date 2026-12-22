@@ -15,7 +15,7 @@
 <meta property="og:url" content="https://codingnconcepts.com/azure/azure-sql-ai-developer-associate-dp-800-exam-questions/" />
 <meta property="og:image" content="https://codingnconcepts.com/img/logo/azure-dp-800.png" />
 <meta property="article:published_time" content="2026-11-11T00:00:00+00:00" />
-<meta property="article:modified_time" content="2026-11-24T00:00:00+00:00" />
+<meta property="article:modified_time" content="2026-12-22T00:00:00+00:00" />
 <meta property="og:site_name" content="CodingNConcepts" />
 
 <meta property="article:author" content="https://www.facebook.com/codingnconcepts" />
@@ -85,7 +85,7 @@
     "copyrightYear": "2026",
     "dateCreated": "2026-11-11T00:00:00.00Z",
     "datePublished": "2026-11-11T00:00:00.00Z",
-    "dateModified": "2026-11-24T00:00:00.00Z",
+    "dateModified": "2026-12-22T00:00:00.00Z",
     "publisher":{
         "@type":"Organization",
         "name": "Coding N Concepts",
@@ -718,7 +718,7 @@
 </div>
 <div class="meta__item-datetime meta__item">
 	<svg class="meta__icon icon icon-time" width="16" height="14" viewBox="0 0 30 28"><path d="M15 0C7 0 1 6 1 14s6 14 14 14 14-6 14-14S23 0 15 0zm0 25C9 25 4 20 4 14S9 3 15 3s11 5 11 11-5 11-11 11zm1-18h-2v8.4l6.8 4.4L22 18l-6-3.8V7z"/></svg>
-	<time class="meta__text" datetime="2026-11-24T00:00:00Z">Last Modified: Nov 24, 2026</time>
+	<time class="meta__text" datetime="2026-12-22T00:00:00Z">Last Modified: Dec 22, 2026</time>
 </div>
 
 <div class="meta__item-categories meta__item">
@@ -819,7 +819,7 @@ div[autonumbering] p { font-size: 15px;}
 <h6 id="auditors-need-to-query-what-a-price-row-looked-like-on-any-past-date-with-history-kept-automatically-what-should-be-used">Auditors need to query what a Price row looked like on any past date, with history kept automatically. What should be used?</h6>
 <p>⬜ A trigger writing to a log table by hand<br>
 ⬜ A ledger table only<br>
-⬜ A view with GETDATE()<br>
+⬜ A view with <code>GETDATE()</code><br>
 ⬜ A system-versioned temporal table</p>
 <h6 id="a-financial-table-must-provide-cryptographic-proof-that-rows-werent-tampered-with-what-fits">A financial table must provide cryptographic proof that rows weren&rsquo;t tampered with. What fits?</h6>
 <p>⬜ A ledger table<br>
@@ -834,12 +834,12 @@ div[autonumbering] p { font-size: 15px;}
 <h6 id="order-numbers-must-be-unique-across-several-tables-and-generated-before-insert-what-should-be-used">Order numbers must be unique across several tables and generated before insert. What should be used?</h6>
 <p>⬜ An IDENTITY column on each table separately<br>
 ⬜ A SEQUENCE object with NEXT VALUE FOR<br>
-⬜ NEWID() converted to int<br>
-⬜ MAX(id)+1 in the app</p>
+⬜ <code>NEWID()</code> converted to int<br>
+⬜ <code>MAX(id)+1</code> in the app</p>
 <h6 id="product-attributes-vary-by-category-and-are-stored-as-json-how-should-they-be-stored-in-azure-sql">Product attributes vary by category and are stored as JSON. How should they be stored in Azure SQL?</h6>
-<p>⬜ NVARCHAR(10) columns<br>
+<p>⬜ <code>NVARCHAR(10)</code> columns<br>
 ⬜ A separate table per attribute<br>
-⬜ XML only<br>
+⬜ <code>XML</code> only<br>
 ⬜ The native json data type</p>
 <h6 id="which-constraint-ensures-quantity-is-always-greater-than-zero">Which constraint ensures Quantity is always greater than zero?</h6>
 <p>⬜ CHECK (Quantity &gt; 0)<br>
@@ -857,35 +857,35 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ Trigger<br>
 ⬜ SEQUENCE</p>
 <h6 id="a-query-must-rank-each-customers-orders-by-date-which-construct-fits">A query must rank each customer&rsquo;s orders by date. Which construct fits?</h6>
-<p>⬜ GROUP BY with MAX<br>
-⬜ A correlated subquery with TOP 1 for each order row in the table<br>
-⬜ UNION ALL<br>
-⬜ ROW_NUMBER() OVER (PARTITION BY CustomerId ORDER BY OrderDate)</p>
+<p>⬜ <code>GROUP BY</code> with <code>MAX</code><br>
+⬜ A correlated subquery with <code>TOP 1</code> for each order row in the table<br>
+⬜ <code>UNION ALL</code><br>
+⬜ <code>ROW_NUMBER() OVER (PARTITION BY CustomerId ORDER BY OrderDate)</code></p>
 <h6 id="which-function-validates-that-an-email-column-matches-a-pattern">Which function validates that an email column matches a pattern?</h6>
-<p>⬜ REGEXP_LIKE<br>
-⬜ JSON_VALUE<br>
-⬜ EDIT_DISTANCE<br>
-⬜ OPENJSON</p>
+<p>⬜ <code>REGEXP_LIKE</code><br>
+⬜ <code>JSON_VALUE</code><br>
+⬜ <code>EDIT_DISTANCE</code><br>
+⬜ <code>OPENJSON</code></p>
 <h6 id="customer-names-are-misspelled-in-imports-which-function-helps-find-close-matches-like-jonh-and-john">Customer names are misspelled in imports. Which function helps find close matches, like &lsquo;Jonh&rsquo; and &lsquo;John&rsquo;?</h6>
-<p>⬜ REGEXP_COUNT<br>
-⬜ JSON_ARRAYAGG<br>
-⬜ EDIT_DISTANCE or JARO_WINKLER_DISTANCE<br>
-⬜ STRING_AGG</p>
+<p>⬜ <code>REGEXP_COUNT</code><br>
+⬜ <code>JSON_ARRAYAGG</code><br>
+⬜ <code>EDIT_DISTANCE</code> or <code>JARO_WINKLER_DISTANCE</code><br>
+⬜ <code>STRING_AGG</code></p>
 <h6 id="which-function-builds-a-json-array-from-values-across-rows-in-a-group">Which function builds a JSON array from values across rows in a group?</h6>
-<p>⬜ JSON_VALUE<br>
-⬜ JSON_ARRAYAGG<br>
-⬜ OPENJSON<br>
-⬜ JSON_CONTAINS</p>
+<p>⬜ <code>JSON_VALUE</code><br>
+⬜ <code>JSON_ARRAYAGG</code><br>
+⬜ <code>OPENJSON</code><br>
+⬜ <code>JSON_CONTAINS</code></p>
 <h6 id="a-procedure-must-roll-back-and-report-a-clear-error-if-any-statement-fails-what-should-be-used">A procedure must roll back and report a clear error if any statement fails. What should be used?</h6>
-<p>⬜ SET NOCOUNT ON and XACT_ABORT OFF at the start<br>
-⬜ A GOTO after each statement<br>
-⬜ PRINT statements<br>
-⬜ TRY&hellip;CATCH with ROLLBACK and THROW</p>
+<p>⬜ <code>SET NOCOUNT ON</code> and <code>XACT_ABORT OFF</code> at the start<br>
+⬜ A <code>GOTO</code> after each statement<br>
+⬜ <code>PRINT</code> statements<br>
+⬜ <code>TRY...CATCH</code> with <code>ROLLBACK</code> and <code>THROW</code></p>
 <h6 id="developers-want-github-copilot-to-follow-team-sql-conventions-in-every-chat-what-should-be-created">Developers want GitHub Copilot to follow team SQL conventions in every chat. What should be created?</h6>
 <p>⬜ A repository instructions file for Copilot<br>
 ⬜ A README badge<br>
 ⬜ A SQL Agent job<br>
-⬜ A database role named copilot_reader</p>
+⬜ A database role named <code>copilot_reader</code></p>
 <h6 id="what-is-a-key-security-concern-when-using-ai-assisted-tools-with-database-code">What is a key security concern when using AI-assisted tools with database code?</h6>
 <p>⬜ They make generated queries run noticeably slower<br>
 ⬜ They can&rsquo;t read T-SQL<br>
@@ -942,18 +942,18 @@ div[autonumbering] p { font-size: 15px;}
 <h6 id="a-querys-performance-regressed-after-a-plan-change-which-tool-shows-plan-history-and-can-force-the-earlier-plan">A query&rsquo;s performance regressed after a plan change. Which tool shows plan history and can force the earlier plan?</h6>
 <p>⬜ SQL Server Profiler only<br>
 ⬜ Query Store<br>
-⬜ sp_who<br>
-⬜ DBCC CHECKDB</p>
+⬜ <code>sp_who</code><br>
+⬜ <code>DBCC CHECKDB</code></p>
 <h6 id="two-transactions-repeatedly-fail-with-error-1205-what-is-happening">Two transactions repeatedly fail with error 1205. What is happening?</h6>
 <p>⬜ A disk failure<br>
 ⬜ A login timeout<br>
 ⬜ A full transaction log on the database<br>
 ⬜ A deadlock with one victim chosen</p>
 <h6 id="which-dmv-helps-find-currently-blocked-requests-and-their-blocking-session">Which DMV helps find currently blocked requests and their blocking session?</h6>
-<p>⬜ sys.dm_exec_requests<br>
-⬜ sys.tables<br>
-⬜ sys.columns<br>
-⬜ sys.databases</p>
+<p>⬜ <code>sys.dm_exec_requests</code><br>
+⬜ <code>sys.tables</code><br>
+⬜ <code>sys.columns</code><br>
+⬜ <code>sys.databases</code></p>
 <h6 id="the-team-wants-the-database-schema-in-source-control-and-built-like-code-what-should-be-used">The team wants the database schema in source control and built like code. What should be used?</h6>
 <p>⬜ Change scripts saved on a shared file server<br>
 ⬜ Backups committed to Git<br>
@@ -981,7 +981,7 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ SQL Agent jobs</p>
 <h6 id="where-are-data-api-builder-entities-permissions-and-endpoints-defined">Where are Data API builder entities, permissions and endpoints defined?</h6>
 <p>⬜ In a stored procedure<br>
-⬜ In the dab-config.json configuration file<br>
+⬜ In the <code>dab-config.json</code> configuration file<br>
 ⬜ In the SQL error log<br>
 ⬜ In the database&rsquo;s extended properties for each table</p>
 <h6 id="an-azure-function-must-run-whenever-rows-change-in-a-table-what-should-be-used">An Azure Function must run whenever rows change in a table. What should be used?</h6>
@@ -1003,32 +1003,32 @@ div[autonumbering] p { font-size: 15px;}
 <h3 id="domain-3-implement-ai-capabilities-in-database-solutions-2530">Domain 3: Implement AI capabilities in database solutions (25–30%)</h3>
 <hr>
 <h6 id="which-data-type-stores-embeddings-in-azure-sql-and-sql-server-2025">Which data type stores embeddings in Azure SQL and SQL Server 2025?</h6>
-<p>⬜ VARBINARY(MAX) only<br>
-⬜ GEOGRAPHY<br>
-⬜ VECTOR(n)<br>
-⬜ XML</p>
+<p>⬜ <code>VARBINARY(MAX)</code> only<br>
+⬜ <code>GEOGRAPHY</code><br>
+⬜ <code>VECTOR(n)</code><br>
+⬜ <code>XML</code></p>
 <h6 id="which-t-sql-object-registers-an-embedding-model-endpoint-so-it-can-be-called-by-name">Which T-SQL object registers an embedding model endpoint so it can be called by name?</h6>
-<p>⬜ CREATE SEQUENCE<br>
-⬜ CREATE EXTERNAL MODEL<br>
-⬜ CREATE SYNONYM<br>
-⬜ CREATE ASSEMBLY</p>
+<p>⬜ <code>CREATE SEQUENCE</code><br>
+⬜ <code>CREATE EXTERNAL MODEL</code><br>
+⬜ <code>CREATE SYNONYM</code><br>
+⬜ <code>CREATE ASSEMBLY</code></p>
 <h6 id="which-function-generates-embeddings-from-text-using-a-registered-model">Which function generates embeddings from text using a registered model?</h6>
-<p>⬜ VECTOR_NORMALIZE<br>
-⬜ VECTORPROPERTY<br>
-⬜ JSON_OBJECT<br>
-⬜ AI_GENERATE_EMBEDDINGS</p>
+<p>⬜ <code>VECTOR_NORMALIZE</code><br>
+⬜ <code>VECTORPROPERTY</code><br>
+⬜ <code>JSON_OBJECT</code><br>
+⬜ <code>AI_GENERATE_EMBEDDINGS</code></p>
 <h6 id="long-documents-must-be-split-into-pieces-before-embedding-which-function-helps">Long documents must be split into pieces before embedding. Which function helps?</h6>
-<p>⬜ AI_GENERATE_CHUNKS<br>
-⬜ STRING_SPLIT on spaces<br>
-⬜ SUBSTRING once<br>
-⬜ REVERSE</p>
+<p>⬜ <code>AI_GENERATE_CHUNKS</code><br>
+⬜ <code>STRING_SPLIT</code> on spaces<br>
+⬜ <code>SUBSTRING</code> once<br>
+⬜ <code>REVERSE</code></p>
 <h6 id="which-function-returns-the-exact-distance-between-two-vectors-for-example-by-cosine">Which function returns the exact distance between two vectors, for example by cosine?</h6>
-<p>⬜ VECTOR_SEARCH<br>
-⬜ EDIT_DISTANCE<br>
-⬜ VECTOR_DISTANCE<br>
-⬜ JSON_CONTAINS</p>
+<p>⬜ <code>VECTOR_SEARCH</code><br>
+⬜ <code>EDIT_DISTANCE</code><br>
+⬜ <code>VECTOR_DISTANCE</code><br>
+⬜ <code>JSON_CONTAINS</code></p>
 <h6 id="a-table-has-50-million-embeddings-and-searches-must-be-fast-accepting-tiny-accuracy-loss-what-fits">A table has 50 million embeddings and searches must be fast, accepting tiny accuracy loss. What fits?</h6>
-<p>⬜ Exact search with VECTOR_DISTANCE over all rows<br>
+<p>⬜ Exact search with <code>VECTOR_DISTANCE</code> over all rows<br>
 ⬜ ANN search with a vector index<br>
 ⬜ Full-text search only, with stemming enabled<br>
 ⬜ LIKE &lsquo;%term%&rsquo;</p>
@@ -1048,10 +1048,10 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ Reciprocal rank fusion (RRF)<br>
 ⬜ Sort by row ID</p>
 <h6 id="a-stored-procedure-must-call-an-azure-openai-chat-endpoint-with-retrieved-rows-as-context-which-procedure-is-used">A stored procedure must call an Azure OpenAI chat endpoint with retrieved rows as context. Which procedure is used?</h6>
-<p>⬜ sp_executesql<br>
-⬜ sp_invoke_external_rest_endpoint<br>
-⬜ sp_send_dbmail<br>
-⬜ sp_configure</p>
+<p>⬜ <code>sp_executesql</code><br>
+⬜ <code>sp_invoke_external_rest_endpoint</code><br>
+⬜ <code>sp_send_dbmail</code><br>
+⬜ <code>sp_configure</code></p>
 <h6 id="retrieved-product-rows-must-be-passed-to-a-language-model-in-a-structured-form-what-is-a-good-approach">Retrieved product rows must be passed to a language model in a structured form. What is a good approach?</h6>
 <p>⬜ Send raw binary pages<br>
 ⬜ Send only row counts<br>

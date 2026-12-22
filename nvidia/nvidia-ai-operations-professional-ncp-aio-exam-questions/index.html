@@ -15,7 +15,7 @@
 <meta property="og:url" content="https://codingnconcepts.com/nvidia/nvidia-ai-operations-professional-ncp-aio-exam-questions/" />
 <meta property="og:image" content="https://codingnconcepts.com/img/badge/nvidia-ncp-aio.png" />
 <meta property="article:published_time" content="2026-11-12T00:00:00+00:00" />
-<meta property="article:modified_time" content="2026-11-24T00:00:00+00:00" />
+<meta property="article:modified_time" content="2026-12-22T00:00:00+00:00" />
 <meta property="og:site_name" content="CodingNConcepts" />
 
 <meta property="article:author" content="https://www.facebook.com/codingnconcepts" />
@@ -86,7 +86,7 @@
     "copyrightYear": "2026",
     "dateCreated": "2026-11-12T00:00:00.00Z",
     "datePublished": "2026-11-12T00:00:00.00Z",
-    "dateModified": "2026-11-24T00:00:00.00Z",
+    "dateModified": "2026-12-22T00:00:00.00Z",
     "publisher":{
         "@type":"Organization",
         "name": "Coding N Concepts",
@@ -719,7 +719,7 @@
 </div>
 <div class="meta__item-datetime meta__item">
 	<svg class="meta__icon icon icon-time" width="16" height="14" viewBox="0 0 30 28"><path d="M15 0C7 0 1 6 1 14s6 14 14 14 14-6 14-14S23 0 15 0zm0 25C9 25 4 20 4 14S9 3 15 3s11 5 11 11-5 11-11 11zm1-18h-2v8.4l6.8 4.4L22 18l-6-3.8V7z"/></svg>
-	<time class="meta__text" datetime="2026-11-24T00:00:00Z">Last Modified: Nov 24, 2026</time>
+	<time class="meta__text" datetime="2026-12-22T00:00:00Z">Last Modified: Dec 22, 2026</time>
 </div>
 
 <div class="meta__item-categories meta__item">
@@ -821,10 +821,10 @@ div[autonumbering] p { font-size: 15px;}
 <h3 id="domain-1-install-and-deploy-31">Domain 1: Install and Deploy (31%)</h3>
 <hr>
 <h6 id="an-administrator-has-installed-the-base-command-manager-bcm-head-node-and-wants-to-add-kubernetes-to-the-clusters-gpu-nodes-which-bcm-tool-is-used-to-set-up-kubernetes">An administrator has installed the Base Command Manager (BCM) head node and wants to add Kubernetes to the cluster&rsquo;s GPU nodes. Which BCM tool is used to set up Kubernetes?</h6>
-<p>⬜ kubeadm run manually on every node<br>
-⬜ cm-kubernetes-setup<br>
-⬜ nvidia-smi with the -k flag<br>
-⬜ The Slurm sbatch command</p>
+<p>⬜ <code>kubeadm run</code> manually on every node<br>
+⬜ <code>cm-kubernetes-setup</code><br>
+⬜ <code>nvidia-smi</code> with the <code>-k</code> flag<br>
+⬜ The Slurm <code>sbatch</code> command</p>
 <h6 id="while-running-cm-kubernetes-setup-an-administrator-wants-gpus-to-be-usable-by-kubernetes-pods-which-operator-should-be-selected">While running cm-kubernetes-setup, an administrator wants GPUs to be usable by Kubernetes pods. Which operator should be selected?</h6>
 <p>⬜ The Prometheus operator only<br>
 ⬜ The NFS client provisioner<br>
@@ -835,7 +835,7 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ Their NVIDIA account email and password<br>
 ⬜ A Docker Hub username and token<br>
 ⬜ No credentials at all, because every image hosted on NGC is public and anonymous</p>
-<h6 id="a-new-gpu-server-has-the-nvidia-driver-and-docker-installed-but-containers-started-with-gpus-all-fail-what-must-be-installed-and-configured">A new GPU server has the NVIDIA driver and Docker installed, but containers started with &ndash;gpus all fail. What must be installed and configured?</h6>
+<h6 id="a-new-gpu-server-has-the-nvidia-driver-and-docker-installed-but-containers-started-with---gpus-all-fail-what-must-be-installed-and-configured">A new GPU server has the NVIDIA driver and Docker installed, but containers started with <code>--gpus</code> all fail. What must be installed and configured?</h6>
 <p>⬜ The CUDA Toolkit compilers on the host<br>
 ⬜ A second copy of the NVIDIA driver inside every container<br>
 ⬜ The NVIDIA Container Toolkit, with nvidia-ctk configuring the Docker runtime<br>
@@ -846,10 +846,10 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ A fully managed Kubernetes service that includes GPU node autoscaling and a hosted control plane<br>
 ⬜ A licence to run Base Command Manager in the cloud</p>
 <h6 id="how-is-a-doca-service-container-deployed-on-the-arm-cores-of-a-bluefield-dpu">How is a DOCA service container deployed on the Arm cores of a BlueField DPU?</h6>
-<p>⬜ With docker run on the x86 host, which then copies and starts the container on the DPU&rsquo;s Arm cores automatically<br>
+<p>⬜ With <code>docker run</code> on the x86 host, which then copies and starts the container on the DPU&rsquo;s Arm cores automatically<br>
 ⬜ Through a Slurm job submitted from the head node<br>
 ⬜ By flashing the container image into the DPU firmware<br>
-⬜ By placing the service&rsquo;s YAML file from NGC in /etc/kubelet.d, where the standalone kubelet starts it</p>
+⬜ By placing the service&rsquo;s YAML file from NGC in <code>/etc/kubelet.d</code>, where the standalone kubelet starts it</p>
 <h6 id="an-ai-training-clusters-gpus-sit-idle-while-waiting-for-data-which-storage-approach-best-fits-large-scale-training">An AI training cluster&rsquo;s GPUs sit idle while waiting for data. Which storage approach best fits large-scale training?</h6>
 <p>⬜ High-throughput parallel or shared storage, ideally with GPUDirect Storage<br>
 ⬜ Local hard disks on the head node, shared with every compute node over a single NFS export<br>
@@ -873,13 +873,13 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ Slurm Workload Manager<br>
 ⬜ NVIDIA Fleet Command</p>
 <h6 id="a-slurm-user-wants-their-batch-job-to-run-with-four-gpus-on-one-node-which-option-requests-them">A Slurm user wants their batch job to run with four GPUs on one node. Which option requests them?</h6>
-<p>⬜ &ndash;gres=gpu:4<br>
-⬜ &ndash;mem=4G<br>
-⬜ &ndash;ntasks=4<br>
-⬜ &ndash;partition=gpu4</p>
+<p>⬜ <code>--gres=gpu:4</code><br>
+⬜ <code>--mem=4G</code><br>
+⬜ <code>--ntasks=4</code><br>
+⬜ <code>--partition=gpu4</code></p>
 <h6 id="an-administrator-needs-to-take-a-slurm-node-out-of-service-for-maintenance-letting-running-jobs-finish-but-scheduling-no-new-ones-what-should-they-do">An administrator needs to take a Slurm node out of service for maintenance, letting running jobs finish but scheduling no new ones. What should they do?</h6>
 <p>⬜ Power the node off immediately<br>
-⬜ Delete the node from slurm.conf<br>
+⬜ Delete the node from <code>slurm.conf</code><br>
 ⬜ Set the node state to DRAIN with scontrol, giving a reason<br>
 ⬜ Cancel every running and pending job in the cluster&rsquo;s queue with scancel</p>
 <h6 id="in-nvidia-runai-a-project-is-using-more-gpus-than-its-quota-while-the-cluster-is-idle-another-project-then-submits-work-within-its-own-quota-what-happens">In NVIDIA Run:ai, a project is using more GPUs than its quota while the cluster is idle. Another project then submits work within its own quota. What happens?</h6>
@@ -888,10 +888,10 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ The cluster rejects the new work as over capacity<br>
 ⬜ Both projects&rsquo; quotas are permanently reduced</p>
 <h6 id="which-command-enables-multi-instance-gpu-mig-mode-on-gpu-0">Which command enables Multi-Instance GPU (MIG) mode on GPU 0?</h6>
-<p>⬜ sudo nvidia-smi -i 0 &ndash;persistence-mode=1<br>
-⬜ sudo nvidia-smi -i 0 -r<br>
-⬜ sudo dcgmi diag -r 1<br>
-⬜ sudo nvidia-smi -i 0 -mig 1</p>
+<p>⬜ <code>sudo nvidia-smi -i 0 --persistence-mode=1</code><br>
+⬜ <code>sudo nvidia-smi -i 0 -r</code><br>
+⬜ <code>sudo dcgmi diag -r 1</code><br>
+⬜ <code>sudo nvidia-smi -i 0 -mig 1</code></p>
 <h6 id="what-is-the-maximum-number-of-gpu-instances-an-nvidia-a100-or-h100-gpu-can-be-partitioned-into-with-mig">What is the maximum number of GPU instances an NVIDIA A100 or H100 GPU can be partitioned into with MIG?</h6>
 <p>⬜ 7<br>
 ⬜ 2<br>
@@ -906,19 +906,19 @@ div[autonumbering] p { font-size: 15px;}
 <hr>
 <h6 id="how-does-a-kubernetes-pod-request-one-nvidia-gpu-once-the-device-plugin-is-running">How does a Kubernetes pod request one NVIDIA GPU once the device plugin is running?</h6>
 <p>⬜ By setting the environment variable GPU=1<br>
-⬜ By setting resources.limits for nvidia.com/gpu to 1<br>
+⬜ By setting <code>resources.limits</code> for nvidia.com/gpu to 1<br>
 ⬜ By adding the label gpu=true to the namespace<br>
-⬜ By mounting the /dev/nvidia0 device file into the pod as a hostPath volume</p>
+⬜ By mounting the <code>/dev/nvidia0</code> device file into the pod as a <code>hostPath</code> volume</p>
 <h6 id="before-putting-a-node-back-into-production-an-administrator-wants-an-extended-gpu-health-check-that-includes-stress-power-and-nccl-tests-which-command-fits">Before putting a node back into production, an administrator wants an extended GPU health check that includes stress, power and NCCL tests. Which command fits?</h6>
-<p>⬜ nvidia-smi -L<br>
-⬜ dcgmi diag -r 1<br>
-⬜ docker info<br>
-⬜ dcgmi diag -r 3</p>
+<p>⬜ <code>nvidia-smi -L</code><br>
+⬜ <code>dcgmi diag -r 1</code><br>
+⬜ <code>docker info</code><br>
+⬜ <code>dcgmi diag -r 3</code></p>
 <h6 id="which-command-shows-ecc-error-counts-for-the-gpus-in-a-server">Which command shows ECC error counts for the GPUs in a server?</h6>
-<p>⬜ nvidia-smi -q -d ECC<br>
-⬜ nvidia-smi topo -m<br>
-⬜ squeue -u $USER<br>
-⬜ kubectl get nodes -o wide</p>
+<p>⬜ <code>nvidia-smi -q -d ECC</code><br>
+⬜ <code>nvidia-smi topo -m</code><br>
+⬜ <code>squeue -u $USER</code><br>
+⬜ <code>kubectl get nodes -o wide</code></p>
 <h6 id="on-an-nvidia-dgx-system-which-tool-gives-a-system-wide-health-view-covering-gpus-storage-network-power-and-fans">On an NVIDIA DGX system, which tool gives a system-wide health view covering GPUs, storage, network, power and fans?</h6>
 <p>⬜ nvidia-smi<br>
 ⬜ Fabric Manager<br>
@@ -930,10 +930,10 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ A Slurm prolog script that writes nvidia-smi output to a shared log file on every node<br>
 ⬜ NVSM on every pod</p>
 <h6 id="which-command-line-interface-do-administrators-use-to-manage-nodes-categories-and-software-images-in-base-command-manager">Which command-line interface do administrators use to manage nodes, categories and software images in Base Command Manager?</h6>
-<p>⬜ nvsm<br>
-⬜ sinfo<br>
-⬜ nvidia-ctk<br>
-⬜ cmsh</p>
+<p>⬜ <code>nvsm</code><br>
+⬜ <code>sinfo</code><br>
+⬜ <code>nvidia-ctk</code><br>
+⬜ <code>cmsh</code></p>
 <h6 id="an-administrator-changes-a-bcm-software-image-and-wants-running-nodes-to-pick-up-the-change-without-a-full-reinstall-what-should-they-do">An administrator changes a BCM software image and wants running nodes to pick up the change without a full reinstall. What should they do?</h6>
 <p>⬜ Run an image update from cmsh to synchronize the nodes with the image<br>
 ⬜ Delete the node and add it again<br>
@@ -941,7 +941,7 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ Restart Docker on the head node</p>
 <h3 id="domain-4-troubleshooting-and-optimization-23">Domain 4: Troubleshooting and Optimization (23%)</h3>
 <hr>
-<h6 id="docker-run-gpus-all-fails-with-could-not-select-device-driver--with-capabilities-gpu-what-is-the-most-likely-cause">docker run &ndash;gpus all fails with &lsquo;could not select device driver &quot;&quot; with capabilities: [[gpu]]&rsquo;. What is the most likely cause?</h6>
+<h6 id="docker-run---gpus-all-fails-with-could-not-select-device-driver--with-capabilities-gpu-what-is-the-most-likely-cause"><code>docker run --gpus all</code> fails with &lsquo;could not select device driver &quot;&quot; with capabilities: [[gpu]]&rsquo;. What is the most likely cause?</h6>
 <p>⬜ The container image is too large<br>
 ⬜ The GPU is in MIG mode<br>
 ⬜ The NVIDIA Container Toolkit isn&rsquo;t installed or Docker isn&rsquo;t configured to use it<br>
@@ -962,20 +962,20 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ The NCCL test output<br>
 ⬜ The Fleet Command web console</p>
 <h6 id="multi-node-training-is-slow-and-the-team-suspects-the-network-between-nodes-which-tool-measures-collective-communication-bandwidth-across-gpus-and-nodes">Multi-node training is slow, and the team suspects the network between nodes. Which tool measures collective communication bandwidth across GPUs and nodes?</h6>
-<p>⬜ nvidia-smi -q -d ECC<br>
+<p>⬜ <code>nvidia-smi -q -d ECC</code><br>
 ⬜ sinfo<br>
-⬜ The NCCL tests, for example all_reduce_perf<br>
-⬜ docker stats</p>
+⬜ The NCCL tests, for example <code>all_reduce_perf</code><br>
+⬜ <code>docker stats</code></p>
 <h6 id="how-can-an-administrator-check-that-gpudirect-storage-is-installed-correctly-and-which-file-systems-support-it">How can an administrator check that GPUDirect Storage is installed correctly and which file systems support it?</h6>
-<p>⬜ Run nvidia-smi topo -m<br>
-⬜ Run gdscheck -p<br>
-⬜ Run dcgmi diag -r 1<br>
-⬜ Run kubectl describe node</p>
+<p>⬜ Run <code>nvidia-smi topo -m</code><br>
+⬜ Run gdscheck <code>-p</code><br>
+⬜ Run <code>dcgmi diag -r 1</code><br>
+⬜ Run <code>kubectl describe node</code></p>
 <h6 id="which-tool-benchmarks-read-and-write-throughput-between-storage-and-gpu-memory-using-gpudirect-storage">Which tool benchmarks read and write throughput between storage and GPU memory using GPUDirect Storage?</h6>
-<p>⬜ all_reduce_perf<br>
-⬜ nvsm show health<br>
-⬜ sbatch<br>
-⬜ gdsio</p>
+<p>⬜ <code>all_reduce_perf</code><br>
+⬜ <code>nvsm show health</code><br>
+⬜ <code>sbatch</code><br>
+⬜ <code>gdsio</code></p>
 </div>
 <hr>
 <br/>

@@ -15,7 +15,7 @@
 <meta property="og:url" content="https://codingnconcepts.com/nvidia/nvidia-accelerated-data-science-professional-ncp-ads-exam-questions/" />
 <meta property="og:image" content="https://codingnconcepts.com/img/logo/nvidia-ncp-ads.png" />
 <meta property="article:published_time" content="2026-11-12T00:00:00+00:00" />
-<meta property="article:modified_time" content="2026-11-12T00:00:00+00:00" />
+<meta property="article:modified_time" content="2026-12-22T00:00:00+00:00" />
 <meta property="og:site_name" content="CodingNConcepts" />
 
 <meta property="article:author" content="https://www.facebook.com/codingnconcepts" />
@@ -86,7 +86,7 @@
     "copyrightYear": "2026",
     "dateCreated": "2026-11-12T00:00:00.00Z",
     "datePublished": "2026-11-12T00:00:00.00Z",
-    "dateModified": "2026-11-12T00:00:00.00Z",
+    "dateModified": "2026-12-22T00:00:00.00Z",
     "publisher":{
         "@type":"Organization",
         "name": "Coding N Concepts",
@@ -719,7 +719,7 @@
 </div>
 <div class="meta__item-datetime meta__item">
 	<svg class="meta__icon icon icon-time" width="16" height="14" viewBox="0 0 30 28"><path d="M15 0C7 0 1 6 1 14s6 14 14 14 14-6 14-14S23 0 15 0zm0 25C9 25 4 20 4 14S9 3 15 3s11 5 11 11-5 11-11 11zm1-18h-2v8.4l6.8 4.4L22 18l-6-3.8V7z"/></svg>
-	<time class="meta__text" datetime="2026-11-12T00:00:00Z">Last Modified: Nov 12, 2026</time>
+	<time class="meta__text" datetime="2026-12-22T00:00:00Z">Last Modified: Dec 22, 2026</time>
 </div>
 
 <div class="meta__item-categories meta__item">
@@ -840,14 +840,14 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ Shuffle the readings and apply k-means with two clusters, labelling the smaller cluster as anomalies<br>
 ⬜ Remove the timestamp column and run a histogram</p>
 <h6 id="which-cudf-operation-computes-a-24-hour-moving-average-over-an-hourly-time-series-indexed-by-timestamp">Which cuDF operation computes a 24-hour moving average over an hourly time series indexed by timestamp?</h6>
-<p>⬜ df.groupby(&ldquo;hour&rdquo;).mean()<br>
-⬜ df.resample(&ldquo;D&rdquo;).sum()<br>
-⬜ df.sort_values(&ldquo;value&rdquo;).head(24)<br>
-⬜ df[&ldquo;value&rdquo;].rolling(&ldquo;24h&rdquo;).mean()</p>
+<p>⬜ <code>df.groupby(&quot;hour&quot;).mean()</code><br>
+⬜ <code>df.resample(&quot;D&quot;).sum()</code><br>
+⬜ <code>df.sort_values(&quot;value&quot;).head(24)</code><br>
+⬜ <code>df[&quot;value&quot;].rolling(&quot;24h&quot;).mean()</code></p>
 <h6 id="a-team-has-existing-networkx-code-for-centrality-analysis-on-a-large-graph-how-can-they-run-it-on-the-gpu-without-changing-the-code">A team has existing NetworkX code for centrality analysis on a large graph. How can they run it on the GPU without changing the code?</h6>
-<p>⬜ Install nx-cugraph and run with NX_CUGRAPH_AUTOCONFIG=True<br>
-⬜ Convert the graph to a cuDF DataFrame and call DataFrame.pagerank()<br>
-⬜ Set CUDA_VISIBLE_DEVICES before importing NetworkX<br>
+<p>⬜ Install nx-cugraph and run with <code>NX_CUGRAPH_AUTOCONFIG=True</code><br>
+⬜ Convert the graph to a cuDF DataFrame and call <code>DataFrame.pagerank()</code><br>
+⬜ Set <code>CUDA_VISIBLE_DEVICES</code> before importing NetworkX<br>
 ⬜ Use Dask to split the NetworkX graph into partitions</p>
 <h6 id="which-cugraph-algorithm-finds-communities-of-densely-connected-nodes-in-a-social-network">Which cuGraph algorithm finds communities of densely connected nodes in a social network?</h6>
 <p>⬜ PageRank<br>
@@ -856,7 +856,7 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ Betweenness centrality</p>
 <h6 id="a-2-gb-csv-fits-easily-in-cpu-memory-and-the-analysis-runs-once-which-choice-is-most-reasonable">A 2 GB CSV fits easily in CPU memory and the analysis runs once. Which choice is most reasonable?</h6>
 <p>⬜ Set up a multi-node Spark cluster with the RAPIDS Accelerator<br>
-⬜ pandas, or cudf.pandas on a single GPU if one is available<br>
+⬜ pandas, or <code>cudf.pandas</code> on a single GPU if one is available<br>
 ⬜ Use multi-GPU Dask with UCX across several nodes<br>
 ⬜ Convert the file to a graph and use cuGraph</p>
 <h6 id="which-plot-best-shows-daily-sales-over-two-years-including-trend-and-seasonality">Which plot best shows daily sales over two years, including trend and seasonality?</h6>
@@ -865,7 +865,7 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ Box plot of all sales<br>
 ⬜ Line chart with a rolling-average overlay</p>
 <h6 id="during-eda-on-a-300-million-row-dataset-in-cudf-which-first-step-gives-a-quick-summary-of-each-numeric-column">During EDA on a 300-million-row dataset in cuDF, which first step gives a quick summary of each numeric column?</h6>
-<p>⬜ df.describe() and null counts per column<br>
+<p>⬜ <code>df.describe()</code> and null counts per column<br>
 ⬜ Print every row to inspect the values<br>
 ⬜ Train a model and examine feature importances<br>
 ⬜ Export to Excel and use built-in charts</p>
@@ -878,7 +878,7 @@ div[autonumbering] p { font-size: 15px;}
 <hr>
 <h6 id="a-spark-job-reads-the-same-filtered-dataframe-in-several-later-joins-and-each-join-recomputes-it-what-reduces-the-repeated-work-and-shuffles">A Spark job reads the same filtered DataFrame in several later joins, and each join recomputes it. What reduces the repeated work and shuffles?</h6>
 <p>⬜ Repartition the DataFrame to one partition before each join<br>
-⬜ cache() or persist() the filtered DataFrame after the first action<br>
+⬜ <code>cache()</code> or <code>persist()</code> the filtered DataFrame after the first action<br>
 ⬜ Convert the DataFrame to pandas on the driver so every later join reads it from local driver memory<br>
 ⬜ Increase the number of shuffle partitions to 10,000</p>
 <h6 id="a-large-fact-table-is-joined-with-a-5-mb-lookup-table-in-spark-how-can-the-shuffle-of-the-large-table-be-avoided">A large fact table is joined with a 5 MB lookup table in Spark. How can the shuffle of the large table be avoided?</h6>
@@ -887,10 +887,10 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ Write both tables to CSV first<br>
 ⬜ Broadcast the small table to every executor</p>
 <h6 id="in-dask-with-dask-cudf-an-intermediate-dataframe-is-used-by-several-downstream-computations-what-keeps-it-in-gpu-memory-across-the-cluster">In Dask with dask-cudf, an intermediate DataFrame is used by several downstream computations. What keeps it in GPU memory across the cluster?</h6>
-<p>⬜ df = df.persist()<br>
-⬜ df = df.compute()<br>
-⬜ df.visualize()<br>
-⬜ df.repartition(npartitions=1)</p>
+<p>⬜ <code>df = df.persist()</code><br>
+⬜ <code>df = df.compute()</code><br>
+⬜ <code>df.visualize()</code><br>
+⬜ <code>df.repartition(npartitions=1)</code></p>
 <h6 id="how-does-dask-cudas-localcudacluster-use-a-server-with-8-gpus-by-default">How does Dask-CUDA&rsquo;s LocalCUDACluster use a server with 8 GPUs by default?</h6>
 <p>⬜ It starts one worker that uses only GPU 0<br>
 ⬜ It starts eight workers that all share GPU 0<br>
@@ -900,42 +900,42 @@ div[autonumbering] p { font-size: 15px;}
 <p>⬜ protocol=&ldquo;tcp&rdquo; with compression disabled<br>
 ⬜ protocol=&ldquo;ucx&rdquo; with NVLink enabled<br>
 ⬜ Running fewer workers than GPUs<br>
-⬜ Setting threads_per_worker to 64</p>
+⬜ Setting <code>threads_per_worker</code> to 64</p>
 <h6 id="which-profiler-wraps-nsight-systems-to-report-tensor-core-usage-and-suggest-fixes-for-deep-learning-models">Which profiler wraps Nsight Systems to report Tensor Core usage and suggest fixes for deep learning models?</h6>
-<p>⬜ cProfile<br>
-⬜ memory_profiler<br>
+<p>⬜ <code>cProfile</code><br>
+⬜ <code>memory_profiler</code><br>
 ⬜ Dask dashboard<br>
-⬜ DLProf</p>
-<h6 id="which-cudfpandas-option-shows-which-operations-ran-on-the-gpu-and-which-fell-back-to-the-cpu">Which cudf.pandas option shows which operations ran on the GPU and which fell back to the CPU?</h6>
-<p>⬜ The %%cudf.pandas.profile cell magic<br>
-⬜ %load_ext cudf.pandas &ndash;verbose<br>
-⬜ pd.set_option(&ldquo;gpu.report&rdquo;, True)<br>
-⬜ CUDF_DEBUG=1</p>
+⬜ <code>DLProf</code></p>
+<h6 id="which-cudfpandas-option-shows-which-operations-ran-on-the-gpu-and-which-fell-back-to-the-cpu">Which <code>cudf.pandas</code> option shows which operations ran on the GPU and which fell back to the CPU?</h6>
+<p>⬜ The <code>%%cudf.pandas.profile</code> cell magic<br>
+⬜ <code>%load_ext cudf.pandas --verbose</code><br>
+⬜ <code>pd.set_option(&quot;gpu.report&quot;, True)</code><br>
+⬜ <code>CUDF_DEBUG=1</code></p>
 <h6 id="a-dataset-is-3-tb-and-must-be-joined-and-aggregated-nightly-on-a-gpu-cluster-which-choice-fits-best">A dataset is 3 TB and must be joined and aggregated nightly on a GPU cluster. Which choice fits best?</h6>
 <p>⬜ pandas on one large CPU server with as much RAM as possible and a nightly batch window<br>
 ⬜ cuDF on a single GPU<br>
 ⬜ Dask-cuDF or Spark with the RAPIDS Accelerator across GPUs<br>
-⬜ cudf.pandas in one notebook</p>
+⬜ <code>cudf.pandas</code> in one notebook</p>
 <h6 id="what-is-the-benefit-of-enabling-an-rmm-pool-allocator-for-cudf-workloads">What is the benefit of enabling an RMM pool allocator for cuDF workloads?</h6>
 <p>⬜ It doubles the physical memory on the GPU<br>
 ⬜ It pre-allocates GPU memory and reuses it, avoiding slow per-allocation cudaMalloc calls<br>
 ⬜ It moves all DataFrames to host memory automatically and copies them back to the GPU only when kernels run<br>
 ⬜ It compresses every column to save space</p>
 <h6 id="a-dask-cuda-workflow-occasionally-runs-out-of-gpu-memory-during-large-joins-which-setting-lets-workers-move-data-to-host-memory-instead-of-failing">A Dask-CUDA workflow occasionally runs out of GPU memory during large joins. Which setting lets workers move data to host memory instead of failing?</h6>
-<p>⬜ rmm_pool_size=&ldquo;0GB&rdquo;<br>
-⬜ protocol=&ldquo;tcp&rdquo;<br>
-⬜ n_workers=1<br>
-⬜ device_memory_limit, which spills to host memory</p>
+<p>⬜ <code>rmm_pool_size=&quot;0GB&quot;</code><br>
+⬜ <code>protocol=&quot;tcp&quot;</code><br>
+⬜ <code>n_workers=1</code><br>
+⬜ <code>device_memory_limit</code>, which spills to host memory</p>
 <h6 id="how-should-inference-be-scaled-over-2-billion-rows-with-a-trained-cuml-random-forest">How should inference be scaled over 2 billion rows with a trained cuML random forest?</h6>
 <p>⬜ Predict in batches, distributing partitions across GPUs with Dask<br>
 ⬜ Loop over rows in Python and call predict one row at a time<br>
 ⬜ Convert the model to pandas and predict on the CPU so GPU memory stays free for other ETL jobs<br>
 ⬜ Load all rows into one GPU at once</p>
 <h6 id="which-cudf-approach-standardizes-a-numeric-column-to-zero-mean-and-unit-variance-on-the-gpu">Which cuDF approach standardizes a numeric column to zero mean and unit variance on the GPU?</h6>
-<p>⬜ df[&ldquo;x&rdquo;].astype(&ldquo;float16&rdquo;)<br>
-⬜ df[&ldquo;x&rdquo;].rank()<br>
-⬜ (df[&ldquo;x&rdquo;] - df[&ldquo;x&rdquo;].mean()) / df[&ldquo;x&rdquo;].std()<br>
-⬜ df[&ldquo;x&rdquo;].clip(0, 1)</p>
+<p>⬜ <code>df[&quot;x&quot;].astype(&quot;float16&quot;)</code><br>
+⬜ <code>df[&quot;x&quot;].rank()</code><br>
+⬜ <code>(df[&quot;x&quot;] - df[&quot;x&quot;].mean()) / df[&quot;x&quot;].std()</code><br>
+⬜ <code>df[&quot;x&quot;].clip(0, 1)</code></p>
 <h3 id="domain-3-data-preparation-17">Domain 3: Data Preparation (17%)</h3>
 <hr>
 <h6 id="a-cudf-column-of-strings-contains-values-like--ny-ny-and-new-york-what-is-the-best-cleansing-approach">A cuDF column of strings contains values like &rsquo; NY&rsquo;, &rsquo;ny&rsquo; and &lsquo;New York&rsquo;. What is the best cleansing approach?</h6>
@@ -969,13 +969,13 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ Excel workbooks split by month<br>
 ⬜ Parquet partitioned by a common filter column</p>
 <h6 id="which-step-best-handles-duplicate-transactions-with-the-same-id-loaded-twice-from-overlapping-files">Which step best handles duplicate transactions with the same ID loaded twice from overlapping files?</h6>
-<p>⬜ drop_duplicates(subset=[&ldquo;transaction_id&rdquo;])<br>
+<p>⬜ <code>drop_duplicates(subset=[&quot;transaction_id&quot;])</code><br>
 ⬜ Fill missing values with zeros<br>
 ⬜ Scale the amount column<br>
 ⬜ Sort the table by date</p>
 <h6 id="when-acquiring-an-external-dataset-for-a-project-what-should-be-checked-first">When acquiring an external dataset for a project, what should be checked first?</h6>
 <p>⬜ Whether the file is under 1 GB<br>
-⬜ Whether it uses snake_case column names and ISO dates, so no cleansing will ever be needed<br>
+⬜ Whether it uses <code>snake_case</code> column names and ISO dates, so no cleansing will ever be needed<br>
 ⬜ License terms, provenance and whether it represents the target problem<br>
 ⬜ Whether it was published this year</p>
 <h6 id="a-cudf-column-has-outliers-from-sensor-glitches-far-outside-physical-limits-what-is-an-appropriate-treatment">A cuDF column has outliers from sensor glitches far outside physical limits. What is an appropriate treatment?</h6>
@@ -1036,10 +1036,10 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ Add more CPU threads to pandas<br>
 ⬜ Run the step twice</p>
 <h6 id="which-tool-profiles-a-full-gpu-application-timeline-including-cuda-kernels-memory-copies-and-cpu-threads">Which tool profiles a full GPU application timeline, including CUDA kernels, memory copies and CPU threads?</h6>
-<p>⬜ nvidia-smi<br>
-⬜ pip<br>
+<p>⬜ <code>nvidia-smi</code><br>
+⬜ <code>pip</code><br>
 ⬜ Nsight Systems<br>
-⬜ conda list</p>
+⬜ <code>conda list</code></p>
 <h3 id="domain-5-machine-learning-15">Domain 5: Machine Learning (15%)</h3>
 <hr>
 <h6 id="a-churn-dataset-has-3-positive-cases-which-split-preserves-the-class-ratio-in-training-and-test-sets">A churn dataset has 3% positive cases. Which split preserves the class ratio in training and test sets?</h6>
@@ -1053,10 +1053,10 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ Use the same rows in train and test<br>
 ⬜ Group-based split so each customer is in only one set</p>
 <h6 id="how-is-an-xgboost-model-trained-across-multiple-gpus-on-a-dask-cluster">How is an XGBoost model trained across multiple GPUs on a Dask cluster?</h6>
-<p>⬜ Use xgboost.dask with a Dask-CUDA cluster and device=&ldquo;cuda&rdquo;<br>
-⬜ Set n_jobs to the number of GPUs<br>
+<p>⬜ Use <code>xgboost.dask</code> with a Dask-CUDA cluster and device=&ldquo;cuda&rdquo;<br>
+⬜ Set <code>n_jobs</code> to the number of GPUs<br>
 ⬜ Train separate models on each GPU and average them manually<br>
-⬜ Set tree_method=&ldquo;exact&rdquo;</p>
+⬜ Set <code>tree_method=&quot;exact&quot;</code></p>
 <h6 id="which-technique-reduces-gpu-memory-and-speeds-up-deep-learning-training-using-lower-precision-math-where-safe">Which technique reduces GPU memory and speeds up deep learning training using lower-precision math where safe?</h6>
 <p>⬜ Increasing the batch size until memory is full<br>
 ⬜ Converting the model to float64<br>
@@ -1083,17 +1083,17 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ When data or model no longer fit one GPU, or training time exceeds needs<br>
 ⬜ When the dataset is under 1 GB</p>
 <h6 id="which-cuml-estimator-family-trains-on-data-distributed-across-multiple-gpus-with-dask">Which cuML estimator family trains on data distributed across multiple GPUs with Dask?</h6>
-<p>⬜ cuml.preprocessing<br>
-⬜ cuml.dask, such as cuml.dask.ensemble.RandomForestClassifier<br>
-⬜ cuml.metrics<br>
-⬜ cuml.datasets</p>
+<p>⬜ <code>cuml.preprocessing</code><br>
+⬜ <code>cuml.dask</code>, such as <code>cuml.dask.ensemble.RandomForestClassifier</code><br>
+⬜ <code>cuml.metrics</code><br>
+⬜ <code>cuml.datasets</code></p>
 <h3 id="domain-6-mlops-19">Domain 6: MLOps (19%)</h3>
 <hr>
 <h6 id="which-pandas-call-reports-a-dataframes-true-memory-footprint-including-string-contents">Which pandas call reports a DataFrame&rsquo;s true memory footprint, including string contents?</h6>
-<p>⬜ df.shape<br>
-⬜ df.info() without arguments<br>
-⬜ len(df)<br>
-⬜ df.memory_usage(deep=True)</p>
+<p>⬜ <code>df.shape</code><br>
+⬜ <code>df.info()</code> without arguments<br>
+⬜ <code>len(df)</code><br>
+⬜ <code>df.memory_usage(deep=True)</code></p>
 <h6 id="a-dataset-is-500-million-rows-by-20-float64-columns-roughly-how-much-gpu-memory-does-it-need">A dataset is 500 million rows by 20 float64 columns. Roughly how much GPU memory does it need?</h6>
 <p>⬜ About 80 GB<br>
 ⬜ About 8 GB<br>

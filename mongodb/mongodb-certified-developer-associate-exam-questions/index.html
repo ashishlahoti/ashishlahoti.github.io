@@ -860,14 +860,14 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ The value of the _id field is immutable once the document has been inserted</p>
 <h3 id="domain-2-crud-51">Domain 2: CRUD (51%)</h3>
 <hr>
-<h6 id="a-developer-runs-the-following-command-against-an-inventory-collection-dbinventoryinsertoneitem1-item2-what-is-wrong-with-this-command">A developer runs the following command against an inventory collection: db.inventory.insertOne([&ldquo;item1&rdquo;, &ldquo;item2&rdquo;]). What is wrong with this command?</h6>
-<p>⬜ Nothing — insertOne() accepts an array of documents just like insertMany() does<br>
+<h6 id="a-developer-runs-the-following-command-against-an-inventory-collection-dbinventoryinsertoneitem1-item2-what-is-wrong-with-this-command">A developer runs the following command against an inventory collection: <code>db.inventory.insertOne([&quot;item1&quot;, &quot;item2&quot;])</code>. What is wrong with this command?</h6>
+<p>⬜ Nothing — <code>insertOne()</code> accepts an array of documents just like <code>insertMany()</code> does<br>
 ⬜ The command is invalid because a collection cannot be named &ldquo;inventory&rdquo;<br>
 ⬜ The command fails because no _id field was explicitly supplied<br>
-⬜ insertOne() expects a single document object as its argument, not an array; inserting multiple documents requires insertMany() with an array of documents</p>
-<h6 id="an-orders-document-currently-has-fields-_id-status-customer-and-total-a-developer-runs-dbordersreplaceone-_id-501---status-shipped--what-happens-to-the-customer-and-total-fields">An orders document currently has fields _id, status, customer, and total. A developer runs db.orders.replaceOne({ _id: 501 }, { status: &ldquo;shipped&rdquo; }). What happens to the customer and total fields?</h6>
-<p>⬜ They are removed — replaceOne() replaces the entire matched document with the replacement document, keeping only _id and the fields explicitly given<br>
-⬜ They are preserved unchanged, since replaceOne() only touches fields explicitly listed in the replacement document<br>
+⬜ <code>insertOne()</code> expects a single document object as its argument, not an array; inserting multiple documents requires <code>insertMany()</code> with an array of documents</p>
+<h6 id="an-orders-document-currently-has-fields-_id-status-customer-and-total-a-developer-runs-dbordersreplaceone-_id-501---status-shipped--what-happens-to-the-customer-and-total-fields">An orders document currently has fields _id, status, customer, and total. A developer runs <code>db.orders.replaceOne({ _id: 501 }, { status: &quot;shipped&quot; })</code>. What happens to the customer and total fields?</h6>
+<p>⬜ They are removed — <code>replaceOne()</code> replaces the entire matched document with the replacement document, keeping only _id and the fields explicitly given<br>
+⬜ They are preserved unchanged, since <code>replaceOne()</code> only touches fields explicitly listed in the replacement document<br>
 ⬜ They are set to null, but the field names remain in the document<br>
 ⬜ The operation fails outright because customer and total are missing from the replacement document</p>
 <h6 id="a-products-document-is-currently--_id-10-name-widget---it-has-no-price-field-a-developer-runs-dbproductsupdateone-_id-10---set--price-25---what-is-the-result">A products document is currently { _id: 10, name: &ldquo;Widget&rdquo; } — it has no price field. A developer runs db.products.updateOne({ _id: 10 }, { $set: { price: 25 } }). What is the result?</h6>
@@ -876,30 +876,30 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ The entire document is replaced with only { _id: 10, price: 25 }<br>
 ⬜ $set can only modify a field that already exists — it never creates new fields</p>
 <h6 id="a-developer-wants-to-update-a-restaurant-document-identified-by-name-setting-its-violations-and-borough-fields--but-if-no-document-with-that-name-exists-yet-a-new-document-should-be-created-from-the-filter-and-update-instead-which-option-accomplishes-this">A developer wants to update a restaurant document identified by name, setting its violations and borough fields — but if no document with that name exists yet, a new document should be created from the filter and update instead. Which option accomplishes this?</h6>
-<p>⬜ Run updateOne() twice — once to check existence, once to update<br>
-⬜ Use deleteOne() followed by insertOne() unconditionally<br>
-⬜ Pass { upsert: true } as an option to updateOne()<br>
-⬜ Upsert behavior happens automatically on every updateOne() call with no option needed</p>
-<h6 id="a-developer-needs-to-increment-the-metricsorders-field-by-1-on-every-document-in-a-collection-where-region-equals-west-in-a-single-call-which-update-accomplishes-this-correctly">A developer needs to increment the metrics.orders field by 1 on every document in a collection where region equals &ldquo;west&rdquo;, in a single call. Which update accomplishes this correctly?</h6>
-<p>⬜ db.sales.updateOne({ region: &ldquo;west&rdquo; }, { $inc: { &ldquo;metrics.orders&rdquo;: 1 } })<br>
-⬜ db.sales.updateMany({ region: &ldquo;west&rdquo; }, { &ldquo;metrics.orders&rdquo;: 1 })<br>
-⬜ db.sales.updateMany({ region: &ldquo;west&rdquo; }, { $set: { &ldquo;metrics.orders&rdquo;: 1 } })<br>
-⬜ db.sales.updateMany({ region: &ldquo;west&rdquo; }, { $inc: { &ldquo;metrics.orders&rdquo;: 1 } })</p>
-<h6 id="while-a-developers-application-is-running-dbaccountsfindandmodify-query--_id-42--update--inc--balance--100----another-process-is-concurrently-trying-to-modify-the-same-document-what-guarantee-does-findandmodify-provide-in-this-situation">While a developer&rsquo;s application is running db.accounts.findAndModify({ query: { _id: 42 }, update: { $inc: { balance: -100 } } }), another process is concurrently trying to modify the same document. What guarantee does findAndModify() provide in this situation?</h6>
+<p>⬜ Run <code>updateOne()</code> twice — once to check existence, once to update<br>
+⬜ Use <code>deleteOne()</code> followed by <code>insertOne()</code> unconditionally<br>
+⬜ Pass { upsert: true } as an option to <code>updateOne()</code><br>
+⬜ Upsert behavior happens automatically on every <code>updateOne()</code> call with no option needed</p>
+<h6 id="a-developer-needs-to-increment-the-metricsorders-field-by-1-on-every-document-in-a-collection-where-region-equals-west-in-a-single-call-which-update-accomplishes-this-correctly">A developer needs to increment the <code>metrics.orders</code> field by 1 on every document in a collection where region equals &ldquo;west&rdquo;, in a single call. Which update accomplishes this correctly?</h6>
+<p>⬜ <code>db.sales.updateOne({ region: &quot;west&quot; }, { $inc: { &quot;metrics.orders&quot;: 1 } })</code><br>
+⬜ <code>db.sales.updateMany({ region: &quot;west&quot; }, { &quot;metrics.orders&quot;: 1 })</code><br>
+⬜ <code>db.sales.updateMany({ region: &quot;west&quot; }, { $set: { &quot;metrics.orders&quot;: 1 } })</code><br>
+⬜ <code>db.sales.updateMany({ region: &quot;west&quot; }, { $inc: { &quot;metrics.orders&quot;: 1 } })</code></p>
+<h6 id="while-a-developers-application-is-running-dbaccountsfindandmodify-query--_id-42--update--inc--balance--100----another-process-is-concurrently-trying-to-modify-the-same-document-what-guarantee-does-findandmodify-provide-in-this-situation">While a developer&rsquo;s application is running <code>db.accounts.findAndModify({ query: { _id: 42 }, update: { $inc: { balance: -100 } } })</code>, another process is concurrently trying to modify the same document. What guarantee does <code>findAndModify()</code> provide in this situation?</h6>
 <p>⬜ It atomically finds and updates the single matching document — the find and the modify cannot be interleaved with another operation on that document<br>
 ⬜ It provides no atomicity guarantee; the developer must implement manual locking around the call<br>
 ⬜ It queues the concurrent operation and executes both changes in an undefined, non-deterministic order without isolation<br>
 ⬜ It blocks all reads and writes on the entire collection until the operation finishes</p>
 <h6 id="a-developer-needs-to-permanently-remove-every-document-from-a-logs-collection-where-level-equals-debug-regardless-of-how-many-documents-match-which-command-is-correct">A developer needs to permanently remove every document from a logs collection where level equals &ldquo;debug&rdquo;, regardless of how many documents match. Which command is correct?</h6>
-<p>⬜ db.logs.deleteOne({ level: &ldquo;debug&rdquo; })<br>
-⬜ db.logs.deleteMany({ level: &ldquo;debug&rdquo; })<br>
-⬜ db.logs.remove({ level: &ldquo;debug&rdquo; }, { justOne: true })<br>
-⬜ db.logs.drop({ level: &ldquo;debug&rdquo; })</p>
+<p>⬜ <code>db.logs.deleteOne({ level: &quot;debug&quot; })</code><br>
+⬜ <code>db.logs.deleteMany({ level: &quot;debug&quot; })</code><br>
+⬜ <code>db.logs.remove({ level: &quot;debug&quot; }, { justOne: true })</code><br>
+⬜ <code>db.logs.drop({ level: &quot;debug&quot; })</code></p>
 <h6 id="a-developer-wants-to-look-up-a-single-document-in-a-users-collection-where-the-age-field-is-exactly-30-which-filter-expression-correctly-performs-this-simple-equality-lookup">A developer wants to look up a single document in a users collection where the age field is exactly 30. Which filter expression correctly performs this simple equality lookup?</h6>
-<p>⬜ db.users.findOne({ age: { $exists: 30 } })<br>
-⬜ db.users.findOne({ $eq: { age: 30 } })<br>
-⬜ db.users.findOne({ age: 30 })<br>
-⬜ db.users.findOne({ age: &ldquo;= 30&rdquo; })</p>
+<p>⬜ <code>db.users.findOne({ age: { $exists: 30 } })</code><br>
+⬜ <code>db.users.findOne({ $eq: { age: 30 } })</code><br>
+⬜ <code>db.users.findOne({ age: 30 })</code><br>
+⬜ <code>db.users.findOne({ age: &quot;= 30&quot; })</code></p>
 <h6 id="a-document-has-a-field-tags-red-blank-green-which-query-correctly-matches-this-document-using-an-equality-constraint-that-checks-whether-red-is-one-of-the-elements-in-the-array">A document has a field tags: [&ldquo;red&rdquo;, &ldquo;blank&rdquo;, &ldquo;green&rdquo;]. Which query correctly matches this document using an equality constraint that checks whether &ldquo;red&rdquo; is one of the elements in the array?</h6>
 <p>⬜ <code>db.inventory.find({ tags: [&quot;red&quot;] })</code><br>
 ⬜ <code>db.inventory.find({ tags: { $size: &quot;red&quot; } })</code><br>
@@ -909,42 +909,42 @@ div[autonumbering] p { font-size: 15px;}
 <p>⬜ $gt and $lte<br>
 ⬜ $in and $nin<br>
 ⬜ $exists and $type<br>
-⬜ $elemMatch and $all</p>
+⬜ <code>$elemMatch</code> and $all</p>
 <h6 id="a-developer-wants-to-find-all-movies-whose-rated-field-is-either-g-or-tv-g-which-query-correctly-expresses-this">A developer wants to find all movies whose rated field is either &ldquo;G&rdquo; or &ldquo;TV-G&rdquo;. Which query correctly expresses this?</h6>
-<p>⬜ db.movies.find({ rated: [&ldquo;G&rdquo;, &ldquo;TV-G&rdquo;] })<br>
-⬜ db.movies.find({ rated: { $in: [&ldquo;G&rdquo;, &ldquo;TV-G&rdquo;] } })<br>
-⬜ db.movies.find({ rated: { $all: [&ldquo;G&rdquo;, &ldquo;TV-G&rdquo;] } })<br>
-⬜ db.movies.find({ rated: { $and: [&ldquo;G&rdquo;, &ldquo;TV-G&rdquo;] } })</p>
+<p>⬜ <code>db.movies.find({ rated: [&quot;G&quot;, &quot;TV-G&quot;] })</code><br>
+⬜ <code>db.movies.find({ rated: { $in: [&quot;G&quot;, &quot;TV-G&quot;] } })</code><br>
+⬜ <code>db.movies.find({ rated: { $all: [&quot;G&quot;, &quot;TV-G&quot;] } })</code><br>
+⬜ <code>db.movies.find({ rated: { $and: [&quot;G&quot;, &quot;TV-G&quot;] } })</code></p>
 <h6 id="a-scores-document-has-results-82-85-88-a-developer-needs-a-query-that-matches-only-when-at-least-one-element-of-results-is-both-greater-than-or-equal-to-80-and-less-than-85--the-same-array-element-must-satisfy-both-conditions-which-operator-should-be-used">A scores document has results: [82, 85, 88]. A developer needs a query that matches only when at least one element of results is both greater than or equal to 80 AND less than 85 — the same array element must satisfy both conditions. Which operator should be used?</h6>
 <p>⬜ $or<br>
-⬜ $exists<br>
-⬜ $elemMatch<br>
-⬜ $type</p>
+⬜ <code>$exists</code><br>
+⬜ <code>$elemMatch</code><br>
+⬜ <code>$type</code></p>
 <h6 id="which-of-the-following-are-logical-query-operators-in-mongodb-that-join-multiple-separate-query-clauses-together-select-three">Which of the following are logical query operators in MongoDB that join multiple separate query clauses together? (Select three.)</h6>
 <p>⬜ $and<br>
 ⬜ $or<br>
 ⬜ $not<br>
 ⬜ $nor</p>
-<h6 id="a-developer-wants-the-10-most-recently-created-documents-in-an-events-collection-ordered-consistently-even-when-multiple-documents-share-the-same-createdat-timestamp-which-query-pattern-does-mongodb-recommend">A developer wants the 10 most recently created documents in an events collection, ordered consistently even when multiple documents share the same createdAt timestamp. Which query pattern does MongoDB recommend?</h6>
-<p>⬜ db.events.find().limit(10).sort({ createdAt: -1 })<br>
-⬜ db.events.find().sort({ createdAt: -1 }).limit(10) with no unique tiebreaker field<br>
-⬜ db.events.find({ limit: 10 }).sort({ createdAt: -1 })<br>
-⬜ db.events.find().sort({ createdAt: -1, _id: 1 }).limit(10)</p>
-<h6 id="a-developer-writes-the-following-projection-for-a-find-query--name-1-email-1-password-0--what-is-wrong-with-this-projection">A developer writes the following projection for a find() query: { name: 1, email: 1, password: 0 }. What is wrong with this projection?</h6>
+<h6 id="a-developer-wants-the-10-most-recently-created-documents-in-an-events-collection-ordered-consistently-even-when-multiple-documents-share-the-same-createdat-timestamp-which-query-pattern-does-mongodb-recommend">A developer wants the 10 most recently created documents in an events collection, ordered consistently even when multiple documents share the same <code>createdAt</code> timestamp. Which query pattern does MongoDB recommend?</h6>
+<p>⬜ <code>db.events.find().limit(10).sort({ createdAt: -1 })</code><br>
+⬜ <code>db.events.find().sort({ createdAt: -1 }).limit(10)</code> with no unique tiebreaker field<br>
+⬜ <code>db.events.find({ limit: 10 }).sort({ createdAt: -1 })</code><br>
+⬜ <code>db.events.find().sort({ createdAt: -1, _id: 1 }).limit(10)</code></p>
+<h6 id="a-developer-writes-the-following-projection-for-a-find-query--name-1-email-1-password-0--what-is-wrong-with-this-projection">A developer writes the following projection for a <code>find()</code> query: { name: 1, email: 1, password: 0 }. What is wrong with this projection?</h6>
 <p>⬜ It illegally mixes inclusion (name, email) and exclusion (password) specifications — a projection cannot contain both, except for the _id field<br>
 ⬜ Nothing is wrong; MongoDB automatically resolves the conflict by including all three fields<br>
 ⬜ Projections cannot exclude any field under any circumstances<br>
 ⬜ Projections are limited to exactly two fields</p>
-<h6 id="a-developer-runs-let-mycursor--dbusersfind-type-user--and-wants-every-matching-document-loaded-into-a-single-in-memory-array-to-pass-to-another-function-which-method-call-accomplishes-this">A developer runs let myCursor = db.users.find({ type: &ldquo;user&rdquo; }) and wants every matching document loaded into a single in-memory array to pass to another function. Which method call accomplishes this?</h6>
-<p>⬜ myCursor.explain()<br>
-⬜ myCursor.toArray()<br>
-⬜ myCursor.count()<br>
-⬜ myCursor.close()</p>
+<h6 id="a-developer-runs-let-mycursor--dbusersfind-type-user--and-wants-every-matching-document-loaded-into-a-single-in-memory-array-to-pass-to-another-function-which-method-call-accomplishes-this">A developer runs <code>let myCursor = db.users.find({ type: &quot;user&quot; })</code> and wants every matching document loaded into a single in-memory array to pass to another function. Which method call accomplishes this?</h6>
+<p>⬜ <code>myCursor.explain()</code><br>
+⬜ <code>myCursor.toArray()</code><br>
+⬜ <code>myCursor.count()</code><br>
+⬜ <code>myCursor.close()</code></p>
 <h6 id="a-developer-needs-an-accurate-count-of-the-number-of-documents-in-an-orders-collection-where-status-equals-pending-correct-even-in-the-presence-of-an-unclean-shutdown-or-orphaned-documents-in-a-sharded-cluster-which-method-should-be-used">A developer needs an accurate count of the number of documents in an orders collection where status equals &ldquo;pending&rdquo;, correct even in the presence of an unclean shutdown or orphaned documents in a sharded cluster. Which method should be used?</h6>
-<p>⬜ db.orders.find({ status: &ldquo;pending&rdquo; }).toArray().length only when length is small<br>
-⬜ db.orders.estimatedDocumentCount({ status: &ldquo;pending&rdquo; })<br>
-⬜ db.orders.countDocuments({ status: &ldquo;pending&rdquo; })<br>
-⬜ db.orders.getIndexes({ status: &ldquo;pending&rdquo; })</p>
+<p>⬜ <code>db.orders.find({ status: &quot;pending&quot; }).toArray().length</code> only when length is small<br>
+⬜ <code>db.orders.estimatedDocumentCount({ status: &quot;pending&quot; })</code><br>
+⬜ <code>db.orders.countDocuments({ status: &quot;pending&quot; })</code><br>
+⬜ <code>db.orders.getIndexes({ status: &quot;pending&quot; })</code></p>
 <h6 id="a-developer-needs-to-enable-full-text-search-on-a-movies-collections-plot-and-title-fields-in-atlas-before-any-search-queries-can-be-run-against-them-what-must-be-created-first">A developer needs to enable full-text search on a movies collection&rsquo;s plot and title fields in Atlas, before any $search queries can be run against them. What must be created first?</h6>
 <p>⬜ A capped collection<br>
 ⬜ A read-only Atlas Data API endpoint<br>
@@ -960,21 +960,21 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ $match to filter by year, followed by $group with $sum and $avg accumulators on _id: &ldquo;$year&rdquo;<br>
 ⬜ $group first, followed by $match to filter the grouped results by year<br>
 ⬜ $sort by year, followed by $limit to the first matching document</p>
-<h6 id="a-developer-wants-each-document-in-a-movies-collection-to-include-an-array-field-containing-every-matching-document-from-a-comments-collection-whose-movie_id-equals-the-movies-_id-which-aggregation-stage-accomplishes-this">A developer wants each document in a movies collection to include an array field containing every matching document from a comments collection whose movie_id equals the movie&rsquo;s _id. Which aggregation stage accomplishes this?</h6>
+<h6 id="a-developer-wants-each-document-in-a-movies-collection-to-include-an-array-field-containing-every-matching-document-from-a-comments-collection-whose-movie_id-equals-the-movies-_id-which-aggregation-stage-accomplishes-this">A developer wants each document in a movies collection to include an array field containing every matching document from a comments collection whose <code>movie_id</code> equals the movie&rsquo;s _id. Which aggregation stage accomplishes this?</h6>
 <p>⬜ $merge<br>
 ⬜ $facet<br>
 ⬜ $lookup<br>
 ⬜ $redact</p>
-<h6 id="a-developer-builds-an-aggregation-pipeline-that-filters-and-groups-a-large-movies-collection-by-year-and-wants-to-write-the-final-results-into-a-new-movies_by_year-collection-instead-of-returning-them-to-the-application-which-stage-should-be-the-last-one-in-the-pipeline">A developer builds an aggregation pipeline that filters and groups a large movies collection by year, and wants to write the final results into a new movies_by_year collection instead of returning them to the application. Which stage should be the last one in the pipeline?</h6>
+<h6 id="a-developer-builds-an-aggregation-pipeline-that-filters-and-groups-a-large-movies-collection-by-year-and-wants-to-write-the-final-results-into-a-new-movies_by_year-collection-instead-of-returning-them-to-the-application-which-stage-should-be-the-last-one-in-the-pipeline">A developer builds an aggregation pipeline that filters and groups a large movies collection by year, and wants to write the final results into a new <code>movies_by_year</code> collection instead of returning them to the application. Which stage should be the last one in the pipeline?</h6>
 <p>⬜ $match<br>
 ⬜ $skip<br>
 ⬜ $count<br>
 ⬜ $out</p>
 <h6 id="a-developer-needs-to-insert-two-new-pizza-documents-update-the-price-on-one-existing-pizza-and-delete-one-discontinued-pizza--all-as-part-of-a-single-controlled-call-to-the-database-rather-than-four-separate-round-trips-which-method-is-designed-for-this">A developer needs to insert two new pizza documents, update the price on one existing pizza, and delete one discontinued pizza — all as part of a single, controlled call to the database rather than four separate round trips. Which method is designed for this?</h6>
-<p>⬜ db.pizzas.bulkWrite([&hellip;]) with a mix of insertOne, updateOne, and deleteOne operation documents<br>
-⬜ Four separate calls to insertOne(), insertOne(), updateOne(), and deleteOne(), run sequentially<br>
-⬜ db.pizzas.aggregate([{ $merge: { into: &ldquo;pizzas&rdquo; } }])<br>
-⬜ db.pizzas.watch() with a change stream handler that performs each operation</p>
+<p>⬜ <code>db.pizzas.bulkWrite([...])</code> with a mix of <code>insertOne</code>, <code>updateOne</code>, and <code>deleteOne</code> operation documents<br>
+⬜ Four separate calls to <code>insertOne()</code>, <code>insertOne()</code>, <code>updateOne()</code>, and <code>deleteOne()</code>, run sequentially<br>
+⬜ <code>db.pizzas.aggregate([{ $merge: { into: &quot;pizzas&quot; } }])</code><br>
+⬜ <code>db.pizzas.watch()</code> with a change stream handler that performs each operation</p>
 <h6 id="a-developer-needs-an-aggregation-stage-that-returns-only-the-title-and-rated-fields-plus-a-computed-field-from-each-matching-movie-document-dropping-every-other-field-which-stage-is-designed-for-this">A developer needs an aggregation stage that returns only the title and rated fields (plus a computed field) from each matching movie document, dropping every other field. Which stage is designed for this?</h6>
 <p>⬜ $facet<br>
 ⬜ $project<br>
@@ -986,25 +986,25 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ Three separate output documents, each identical to the original except sizes is replaced with a single string value: &ldquo;S&rdquo;, &ldquo;M&rdquo;, and &ldquo;L&rdquo; respectively<br>
 ⬜ No output documents, because $unwind requires a numeric field</p>
 <h6 id="an-e-commerce-application-needs-to-transfer-funds-between-two-customer-wallet-documents-in-a-single-logical-operation-debit-one-document-and-credit-another-with-a-guarantee-that-either-both-writes-succeed-or-neither-does-what-should-the-developer-use-and-what-does-mongodbs-own-guidance-say-about-when-this-is-necessary">An e-commerce application needs to transfer funds between two customer wallet documents in a single logical operation: debit one document and credit another, with a guarantee that either both writes succeed or neither does. What should the developer use, and what does MongoDB&rsquo;s own guidance say about when this is necessary?</h6>
-<p>⬜ Two separate, unrelated updateOne() calls with no session, since MongoDB guarantees cross-document atomicity by default<br>
+<p>⬜ Two separate, unrelated <code>updateOne()</code> calls with no session, since MongoDB guarantees cross-document atomicity by default<br>
 ⬜ A capped collection, since capped collections automatically roll back partial writes across documents<br>
 ⬜ A change stream watching both documents, which automatically retries a failed second write<br>
 ⬜ A multi-document ACID transaction using a session — but MongoDB&rsquo;s guidance is that for many use cases, embedding related data in a single document avoids the need for one, since single-document writes are already atomic</p>
 <h6 id="a-developer-wants-to-insert-a-single-document-into-the-students-collection-in-the-school-database-which-command-should-the-developer-use">A developer wants to insert a single document into the students collection in the school database. Which command should the developer use?</h6>
-<p>⬜ db.students.insertOne({ name: &ldquo;Ava&rdquo;, grade: 10 })<br>
-⬜ db.students.insertMany({ name: &ldquo;Ava&rdquo;, grade: 10 })<br>
-⬜ db.students.insert([{ name: &ldquo;Ava&rdquo;, grade: 10 }])<br>
-⬜ db.students.save({ name: &ldquo;Ava&rdquo;, grade: 10 })</p>
+<p>⬜ <code>db.students.insertOne({ name: &quot;Ava&quot;, grade: 10 })</code><br>
+⬜ <code>db.students.insertMany({ name: &quot;Ava&quot;, grade: 10 })</code><br>
+⬜ <code>db.students.insert([{ name: &quot;Ava&quot;, grade: 10 }])</code><br>
+⬜ <code>db.students.save({ name: &quot;Ava&quot;, grade: 10 })</code></p>
 <h6 id="what-is-the-main-difference-between-the-set-and-project-aggregation-stages">What is the main difference between the $set and $project aggregation stages?</h6>
 <p>⬜ $set and $project are interchangeable aliases for the exact same aggregation stage<br>
 ⬜ $set adds new fields or overwrites existing field values while automatically keeping every other field in the document, whereas $project must explicitly specify which fields to include, exclude, or compute<br>
 ⬜ $set can exclude fields from the output, whereas $project is only able to add new fields<br>
 ⬜ $project automatically keeps every existing field by default, whereas $set requires every field to be explicitly listed</p>
 <h6 id="which-atlas-search-operator-groups-search-results-into-buckets--such-as-by-string-values-numeric-ranges-or-date-ranges--and-returns-a-count-for-each-group">Which Atlas Search operator groups search results into buckets — such as by string values, numeric ranges, or date ranges — and returns a count for each group?</h6>
-<p>⬜ $group<br>
-⬜ compound<br>
-⬜ near<br>
-⬜ facet</p>
+<p>⬜ <code>$group</code><br>
+⬜ <code>compound</code><br>
+⬜ <code>near</code><br>
+⬜ <code>facet</code></p>
 <h6 id="a-software-developer-is-considering-mongodb-for-an-applications-search-functionality-the-application-needs-to-support-an-increasing-number-of-search-queries-while-maintaining-optimal-operational-database-performance-and-managing-infrastructure-costs-how-do-atlas-dedicated-search-nodes-support-this-requirement">A software developer is considering MongoDB for an application&rsquo;s search functionality. The application needs to support an increasing number of search queries while maintaining optimal operational database performance and managing infrastructure costs. How do Atlas Dedicated Search Nodes support this requirement?</h6>
 <p>⬜ By requiring every search operation to be processed through the operational database&rsquo;s own query engine<br>
 ⬜ By storing vector embeddings in a format that only the operational database&rsquo;s primary nodes can read<br>
@@ -1032,12 +1032,12 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ A multikey index, since tags holds array values, with a separate index entry created for each element in the array<br>
 ⬜ A single, unsplit index entry that stores the entire array as one opaque value<br>
 ⬜ MongoDB would reject the request, since array fields cannot be indexed</p>
-<h6 id="a-query-with-no-filter-conditions-sorts-results-by-lastname-ascending-and-then-firstname-ascending-and-is-currently-performing-a-collection-scan-followed-by-an-in-memory-sort-which-index-would-best-support-this-query">A query with no filter conditions sorts results by lastName (ascending) and then firstName (ascending), and is currently performing a collection scan followed by an in-memory sort. Which index would best support this query?</h6>
-<p>⬜ Two separate single field indexes, one on lastName and one on firstName<br>
-⬜ A partial index that only indexes documents where lastName exists<br>
-⬜ A compound index: db.users.createIndex({ lastName: 1, firstName: 1 })<br>
-⬜ A hashed index on lastName</p>
-<h6 id="a-developer-runs-dbordersgetindexes-on-a-brand-new-collection-that-has-never-had-a-custom-index-created-on-it-how-many-indexes-does-the-result-show-and-why">A developer runs db.orders.getIndexes() on a brand-new collection that has never had a custom index created on it. How many indexes does the result show, and why?</h6>
+<h6 id="a-query-with-no-filter-conditions-sorts-results-by-lastname-ascending-and-then-firstname-ascending-and-is-currently-performing-a-collection-scan-followed-by-an-in-memory-sort-which-index-would-best-support-this-query">A query with no filter conditions sorts results by <code>lastName</code> (ascending) and then <code>firstName</code> (ascending), and is currently performing a collection scan followed by an in-memory sort. Which index would best support this query?</h6>
+<p>⬜ Two separate single field indexes, one on <code>lastName</code> and one on <code>firstName</code><br>
+⬜ A partial index that only indexes documents where <code>lastName</code> exists<br>
+⬜ A compound index: <code>db.users.createIndex({ lastName: 1, firstName: 1 })</code><br>
+⬜ A hashed index on <code>lastName</code></p>
+<h6 id="a-developer-runs-dbordersgetindexes-on-a-brand-new-collection-that-has-never-had-a-custom-index-created-on-it-how-many-indexes-does-the-result-show-and-why">A developer runs <code>db.orders.getIndexes()</code> on a brand-new collection that has never had a custom index created on it. How many indexes does the result show, and why?</h6>
 <p>⬜ Zero — collections have no indexes until a developer explicitly creates one<br>
 ⬜ It depends entirely on how many documents are in the collection<br>
 ⬜ One per shard the collection is distributed across, regardless of custom indexes<br>
@@ -1046,17 +1046,17 @@ div[autonumbering] p { font-size: 15px;}
 <p>⬜ Indexes make matching queries much more efficient, but MongoDB must also update every relevant index on every write, so indexes add write overhead — a real cost on a write-heavy collection<br>
 ⬜ Indexes only affect read performance and have absolutely no impact on write operations<br>
 ⬜ Adding more indexes always improves both read and write performance simultaneously with no downside<br>
-⬜ Indexes are free to maintain; only the initial createIndex() call has any performance cost</p>
+⬜ Indexes are free to maintain; only the initial <code>createIndex()</code> call has any performance cost</p>
 <h6 id="a-developer-is-about-to-drop-an-index-that-several-production-queries-currently-rely-on-what-does-mongodbs-documentation-say-happens-to-those-queries-afterward-and-what-does-it-recommend-doing-first">A developer is about to drop an index that several production queries currently rely on. What does MongoDB&rsquo;s documentation say happens to those queries afterward, and what does it recommend doing first?</h6>
 <p>⬜ The queries immediately start returning incorrect or incomplete results<br>
 ⬜ The queries still return correct results, but likely suffer performance degradation; MongoDB recommends hiding the index first to evaluate the impact before actually dropping it<br>
 ⬜ Dropping an index automatically and instantly recreates an equivalent index in the background<br>
 ⬜ Dropping an index has no effect on any query, since MongoDB never actually relies on indexes to answer queries</p>
-<h6 id="a-developer-runs-dbordersfind-status-shipped-explainexecutionstats-and-inspects-the-winningplan-which-field-and-which-specific-value-tells-the-developer-the-query-used-a-full-collection-scan-rather-than-an-index">A developer runs db.orders.find({ status: &ldquo;shipped&rdquo; }).explain(&ldquo;executionStats&rdquo;) and inspects the winningPlan. Which field, and which specific value, tells the developer the query used a full collection scan rather than an index?</h6>
-<p>⬜ winningPlan.stage equal to &ldquo;IXSCAN&rdquo;<br>
-⬜ executionStats.nReturned equal to 0<br>
-⬜ winningPlan.stage equal to &ldquo;COLLSCAN&rdquo;<br>
-⬜ queryPlanner.namespace containing the collection&rsquo;s name</p>
+<h6 id="a-developer-runs-dbordersfind-status-shipped-explainexecutionstats-and-inspects-the-winningplan-which-field-and-which-specific-value-tells-the-developer-the-query-used-a-full-collection-scan-rather-than-an-index">A developer runs <code>db.orders.find({ status: &quot;shipped&quot; }).explain(&quot;executionStats&quot;)</code> and inspects the <code>winningPlan</code>. Which field, and which specific value, tells the developer the query used a full collection scan rather than an index?</h6>
+<p>⬜ <code>winningPlan.stage</code> equal to &ldquo;IXSCAN&rdquo;<br>
+⬜ <code>executionStats.nReturned</code> equal to 0<br>
+⬜ <code>winningPlan.stage</code> equal to &ldquo;COLLSCAN&rdquo;<br>
+⬜ <code>queryPlanner.namespace</code> containing the collection&rsquo;s name</p>
 <h6 id="a-developer-needs-to-add-an-index-on-a-field-named-zip-that-is-nested-inside-an-embedded-address-sub-document-eg--address--zip-02139---can-mongodb-index-this-nested-field-directly">A developer needs to add an index on a field named zip that is nested inside an embedded address sub-document (e.g., { address: { zip: &ldquo;02139&rdquo; } }). Can MongoDB index this nested field directly?</h6>
 <p>⬜ No — only top-level fields can ever be indexed<br>
 ⬜ Only if the embedded document is first flattened into a separate collection<br>
@@ -1082,7 +1082,7 @@ div[autonumbering] p { font-size: 15px;}
 <h3 id="domain-5-tools-and-tooling-2">Domain 5: Tools and Tooling (2%)</h3>
 <hr>
 <h6 id="a-developer-wants-to-quickly-experiment-with-realistic-data-in-a-new-atlas-cluster-without-writing-their-own-dataset-first-and-then-browse-the-loaded-collections-and-their-documents-directly-in-the-atlas-ui-what-should-the-developer-use">A developer wants to quickly experiment with realistic data in a new Atlas cluster without writing their own dataset first, and then browse the loaded collections and their documents directly in the Atlas UI. What should the developer use?</h6>
-<p>⬜ Manually write and insertMany() several thousand documents by hand before any exploration can begin<br>
+<p>⬜ Manually write and <code>insertMany()</code> several thousand documents by hand before any exploration can begin<br>
 ⬜ Enable encryption at rest, which automatically populates the cluster with example documents<br>
 ⬜ Load one of Atlas&rsquo;s Sample Datasets into the cluster, then browse it using Data Explorer in the Atlas UI<br>
 ⬜ Create a new Atlas organization, which comes pre-loaded with sample collections in every project</p>
@@ -1101,41 +1101,41 @@ div[autonumbering] p { font-size: 15px;}
 <h6 id="a-nodejs-application-creates-a-single-mongoclient-and-uses-it-to-run-many-concurrent-database-operations-across-multiple-requests-what-does-the-drivers-connection-pool-do-to-support-this-and-why-does-it-help">A Node.js application creates a single MongoClient and uses it to run many concurrent database operations across multiple requests. What does the driver&rsquo;s connection pool do to support this, and why does it help?</h6>
 <p>⬜ It opens exactly one connection total for the entire application and queues every operation to run strictly one at a time<br>
 ⬜ It maintains a cache of open connections that operations borrow and return, reducing application latency and the number of new connections the driver has to create<br>
-⬜ It creates and destroys a brand-new TCP connection for every single find() or insertOne() call<br>
+⬜ It creates and destroys a brand-new TCP connection for every single <code>find()</code> or <code>insertOne()</code> call<br>
 ⬜ It has no effect on performance; connection pooling is purely a security feature with no latency benefit</p>
 <h6 id="using-the-nodejs-driver-a-developer-wants-to-insert-a-single-pizza-document-and-separately-insert-three-new-pizza-documents-at-once-which-pair-of-method-calls-is-correct">Using the Node.js driver, a developer wants to insert a single pizza document and, separately, insert three new pizza documents at once. Which pair of method calls is correct?</h6>
-<p>⬜ myColl.insertMany(doc) for the single document, and myColl.insertOne([doc1, doc2, doc3]) for the three documents<br>
-⬜ myColl.insertOne([doc]) for the single document, and myColl.insertOne([doc1, doc2, doc3]) for the three documents<br>
-⬜ myColl.insertOne(doc) for the single document, and myColl.insertMany([doc1, doc2, doc3]) for the three documents<br>
-⬜ myColl.insert(doc) for both cases, since insert() automatically detects a single document versus an array</p>
-<h6 id="using-the-nodejs-driver-a-developer-needs-to-update-the-quantity-field-on-a-single-matching-document-in-an-items-collection-and-separately-needs-to-set-a-random_review-field-on-every-movie-rated-g-in-a-movies-collection-which-pair-of-calls-is-correct">Using the Node.js driver, a developer needs to update the quantity field on a single matching document in an items collection, and separately needs to set a random_review field on every movie rated &ldquo;G&rdquo; in a movies collection. Which pair of calls is correct?</h6>
-<p>⬜ myColl.updateMany(filter, { $set: { quantity: 5 } }) for the single document, and movies.updateOne({ rated: &ldquo;G&rdquo; }, { $set: { random_review: &ldquo;&hellip;&rdquo; } }) for every matching movie<br>
-⬜ myColl.updateOne(filter, { quantity: 5 }) for the single document, omitting any update operator<br>
-⬜ myColl.replaceOne(filter, { $set: { quantity: 5 } }) for the single document<br>
-⬜ myColl.updateOne(filter, { $set: { quantity: 5 } }) for the single document, and movies.updateMany({ rated: &ldquo;G&rdquo; }, { $set: { random_review: &ldquo;&hellip;&rdquo; } }) for every matching movie</p>
+<p>⬜ <code>myColl.insertMany(doc)</code> for the single document, and <code>myColl.insertOne([doc1, doc2, doc3])</code> for the three documents<br>
+⬜ <code>myColl.insertOne([doc])</code> for the single document, and <code>myColl.insertOne([doc1, doc2, doc3])</code> for the three documents<br>
+⬜ <code>myColl.insertOne(doc)</code> for the single document, and <code>myColl.insertMany([doc1, doc2, doc3])</code> for the three documents<br>
+⬜ <code>myColl.insert(doc)</code> for both cases, since <code>insert()</code> automatically detects a single document versus an array</p>
+<h6 id="using-the-nodejs-driver-a-developer-needs-to-update-the-quantity-field-on-a-single-matching-document-in-an-items-collection-and-separately-needs-to-set-a-random_review-field-on-every-movie-rated-g-in-a-movies-collection-which-pair-of-calls-is-correct">Using the Node.js driver, a developer needs to update the quantity field on a single matching document in an items collection, and separately needs to set a <code>random_review</code> field on every movie rated &ldquo;G&rdquo; in a movies collection. Which pair of calls is correct?</h6>
+<p>⬜ <code>myColl.updateMany(filter, { $set: { quantity: 5 } })</code> for the single document, and <code>movies.updateOne({ rated: &quot;G&quot; }, { $set: { random_review: &quot;...&quot; } })</code> for every matching movie<br>
+⬜ <code>myColl.updateOne(filter, { quantity: 5 })</code> for the single document, omitting any update operator<br>
+⬜ <code>myColl.replaceOne(filter, { $set: { quantity: 5 } })</code> for the single document<br>
+⬜ <code>myColl.updateOne(filter, { $set: { quantity: 5 } })</code> for the single document, and <code>movies.updateMany({ rated: &quot;G&quot; }, { $set: { random_review: &quot;...&quot; } })</code> for every matching movie</p>
 <h6 id="using-the-nodejs-driver-a-developer-needs-to-remove-a-single-movie-document-matching-a-title-and-separately-remove-every-movie-document-whose-title-matches-a-regular-expression-which-pair-of-calls-is-correct-and-how-can-the-developer-confirm-how-many-documents-were-removed">Using the Node.js driver, a developer needs to remove a single movie document matching a title, and separately remove every movie document whose title matches a regular expression. Which pair of calls is correct, and how can the developer confirm how many documents were removed?</h6>
-<p>⬜ movies.deleteOne(query) for the single document and movies.deleteMany(query) for every matching document, checking result.deletedCount on each returned result<br>
-⬜ movies.deleteMany(query) for the single document and movies.deleteOne(query) for every matching document<br>
-⬜ movies.remove(query, { justOne: true }) for the single document, since deleteOne() does not exist in the Node.js driver<br>
-⬜ movies.deleteOne(query).count() to get the number of documents removed</p>
+<p>⬜ <code>movies.deleteOne(query)</code> for the single document and <code>movies.deleteMany(query)</code> for every matching document, checking <code>result.deletedCount</code> on each returned result<br>
+⬜ <code>movies.deleteMany(query)</code> for the single document and <code>movies.deleteOne(query)</code> for every matching document<br>
+⬜ <code>movies.remove(query, { justOne: true })</code> for the single document, since <code>deleteOne()</code> does not exist in the Node.js driver<br>
+⬜ <code>movies.deleteOne(query).count()</code> to get the number of documents removed</p>
 <h6 id="using-the-nodejs-driver-a-developer-wants-to-retrieve-every-document-in-a-movies-collection-matching-a-query-and-iterate-over-each-one-with-for-awaitof-versus-retrieving-just-a-single-matching-document-which-pair-of-methods-and-their-return-types-is-correct">Using the Node.js driver, a developer wants to retrieve every document in a movies collection matching a query and iterate over each one with for await&hellip;of, versus retrieving just a single matching document. Which pair of methods and their return types is correct?</h6>
-<p>⬜ find() returns a single document directly; findOne() returns a Cursor instance<br>
-⬜ find() returns a Cursor instance to iterate over multiple matches; findOne() returns a Promise that resolves to a single matching document or null<br>
-⬜ Both find() and findOne() always return a plain JavaScript array of every matching document<br>
-⬜ find() throws an exception if more than one document matches</p>
-<h6 id="a-developer-needs-to-run-a-pipeline-in-application-code-that-groups-renames-and-computes-new-fields-from-a-movies-collection--beyond-what-a-simple-filter-and-sort-find-query-can-express-which-driver-method-should-be-used-and-how-does-it-differ-from-find">A developer needs to run a pipeline in application code that groups, renames, and computes new fields from a movies collection — beyond what a simple filter-and-sort find() query can express. Which driver method should be used, and how does it differ from find()?</h6>
-<p>⬜ collection.find(pipeline) — find() natively accepts an aggregation pipeline array as its only argument<br>
-⬜ collection.count(pipeline) — counting is the only way to run multi-stage data transformations<br>
-⬜ collection.aggregate(pipeline) — unlike find(), which can select, sort, limit, and count documents, aggregation can additionally group results, rename fields, compute new fields, and merge data across collections<br>
-⬜ There is no dedicated aggregation method; all grouping and computed fields must be done in application code after calling find()</p>
-<h6 id="a-developer-wants-every-write-performed-through-a-particular-mongoclient-to-require-acknowledgment-from-at-least-two-replica-set-members-by-default-without-having-to-repeat-that-option-on-every-individual-insertone-or-updateone-call-where-should-this-be-configured">A developer wants every write performed through a particular MongoClient to require acknowledgment from at least two replica set members by default, without having to repeat that option on every individual insertOne() or updateOne() call. Where should this be configured?</h6>
+<p>⬜ <code>find()</code> returns a single document directly; <code>findOne()</code> returns a Cursor instance<br>
+⬜ <code>find()</code> returns a Cursor instance to iterate over multiple matches; <code>findOne()</code> returns a Promise that resolves to a single matching document or null<br>
+⬜ Both <code>find()</code> and <code>findOne()</code> always return a plain JavaScript array of every matching document<br>
+⬜ <code>find()</code> throws an exception if more than one document matches</p>
+<h6 id="a-developer-needs-to-run-a-pipeline-in-application-code-that-groups-renames-and-computes-new-fields-from-a-movies-collection--beyond-what-a-simple-filter-and-sort-find-query-can-express-which-driver-method-should-be-used-and-how-does-it-differ-from-find">A developer needs to run a pipeline in application code that groups, renames, and computes new fields from a movies collection — beyond what a simple filter-and-sort <code>find()</code> query can express. Which driver method should be used, and how does it differ from <code>find()</code>?</h6>
+<p>⬜ <code>collection.find(pipeline)</code> — <code>find()</code> natively accepts an aggregation pipeline array as its only argument<br>
+⬜ <code>collection.count(pipeline)</code> — counting is the only way to run multi-stage data transformations<br>
+⬜ <code>collection.aggregate(pipeline)</code> — unlike <code>find()</code>, which can select, sort, limit, and count documents, aggregation can additionally group results, rename fields, compute new fields, and merge data across collections<br>
+⬜ There is no dedicated aggregation method; all grouping and computed fields must be done in application code after calling <code>find()</code></p>
+<h6 id="a-developer-wants-every-write-performed-through-a-particular-mongoclient-to-require-acknowledgment-from-at-least-two-replica-set-members-by-default-without-having-to-repeat-that-option-on-every-individual-insertone-or-updateone-call-where-should-this-be-configured">A developer wants every write performed through a particular MongoClient to require acknowledgment from at least two replica set members by default, without having to repeat that option on every individual <code>insertOne()</code> or <code>updateOne()</code> call. Where should this be configured?</h6>
 <p>⬜ It cannot be configured anywhere except by editing MongoDB&rsquo;s server configuration file directly<br>
-⬜ It must be passed as a separate argument to every single insertOne() and updateOne() call, with no way to set a client-wide default<br>
+⬜ It must be passed as a separate argument to every single <code>insertOne()</code> and <code>updateOne()</code> call, with no way to set a client-wide default<br>
 ⬜ Write concern can only be set once per calendar day and then locks for 24 hours<br>
-⬜ As a writeConcern option passed when constructing the MongoClient (e.g. { writeConcern: { w: 2 } }), which sets the default for all operations run through that client unless overridden at a lower level</p>
+⬜ As a <code>writeConcern</code> option passed when constructing the MongoClient (e.g. <code>{ writeConcern: { w: 2 } }</code>), which sets the default for all operations run through that client unless overridden at a lower level</p>
 <h6 id="how-is-bson-converted-into-json-javascript-objects-when-using-the-mongodb-driver-for-nodejs">How is BSON converted into JSON (JavaScript objects) when using the MongoDB driver for Node.js?</h6>
 <p>⬜ The driver automatically serializes and deserializes between BSON and native JavaScript objects, so application code works with plain objects without any manual conversion step<br>
-⬜ The application must manually call JSON.parse() on every document returned from a query before it can be used<br>
+⬜ The application must manually call <code>JSON.parse()</code> on every document returned from a query before it can be used<br>
 ⬜ A separate, third-party JSON conversion library must be installed and called explicitly for every read and write<br>
 ⬜ The driver returns every document as a raw JSON string, which the developer must parse before accessing any field</p>
 </div>

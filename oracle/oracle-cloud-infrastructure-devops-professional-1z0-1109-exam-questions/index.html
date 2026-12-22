@@ -15,7 +15,7 @@
 <meta property="og:url" content="https://codingnconcepts.com/oracle/oracle-cloud-infrastructure-devops-professional-1z0-1109-exam-questions/" />
 <meta property="og:image" content="https://codingnconcepts.com/img/badge/oracle-cloud.png" />
 <meta property="article:published_time" content="2026-11-18T00:00:00+00:00" />
-<meta property="article:modified_time" content="2026-11-20T00:00:00+00:00" />
+<meta property="article:modified_time" content="2026-12-22T00:00:00+00:00" />
 <meta property="og:site_name" content="CodingNConcepts" />
 
 <meta property="article:author" content="https://www.facebook.com/codingnconcepts" />
@@ -86,7 +86,7 @@
     "copyrightYear": "2026",
     "dateCreated": "2026-11-18T00:00:00.00Z",
     "datePublished": "2026-11-18T00:00:00.00Z",
-    "dateModified": "2026-11-20T00:00:00.00Z",
+    "dateModified": "2026-12-22T00:00:00.00Z",
     "publisher":{
         "@type":"Organization",
         "name": "Coding N Concepts",
@@ -719,7 +719,7 @@
 </div>
 <div class="meta__item-datetime meta__item">
 	<svg class="meta__icon icon icon-time" width="16" height="14" viewBox="0 0 30 28"><path d="M15 0C7 0 1 6 1 14s6 14 14 14 14-6 14-14S23 0 15 0zm0 25C9 25 4 20 4 14S9 3 15 3s11 5 11 11-5 11-11 11zm1-18h-2v8.4l6.8 4.4L22 18l-6-3.8V7z"/></svg>
-	<time class="meta__text" datetime="2026-11-20T00:00:00Z">Last Modified: Nov 20, 2026</time>
+	<time class="meta__text" datetime="2026-12-22T00:00:00Z">Last Modified: Dec 22, 2026</time>
 </div>
 
 <div class="meta__item-categories meta__item">
@@ -912,13 +912,13 @@ div[autonumbering] p { font-size: 15px;}
 <h6 id="where-does-a-managed-build-stage-look-for-its-build-specification-by-default">Where does a Managed Build stage look for its build specification by default?</h6>
 <p>⬜ In an Object Storage bucket named after the build pipeline<br>
 ⬜ In the project&rsquo;s settings page<br>
-⬜ build_spec.yaml in the root of the primary build source<br>
+⬜ <code>build_spec.yaml</code> in the root of the primary build source<br>
 ⬜ In the Vault secret for the pipeline</p>
 <h6 id="a-build-step-needs-an-api-key-stored-as-a-secret-in-oci-without-putting-the-value-in-the-repository-where-should-it-be-referenced">A build step needs an API key stored as a secret in OCI, without putting the value in the repository. Where should it be referenced?</h6>
-<p>⬜ In env.vaultVariables with the secret&rsquo;s OCID<br>
-⬜ In env.variables, with the plaintext value of the key<br>
+<p>⬜ In <code>env.vaultVariables</code> with the secret&rsquo;s OCID<br>
+⬜ In <code>env.variables</code>, with the plaintext value of the key<br>
 ⬜ In the commit message<br>
-⬜ In outputArtifacts</p>
+⬜ In <code>outputArtifacts</code></p>
 <h6 id="which-stage-must-come-before-a-deliver-artifacts-stage-in-a-build-pipeline">Which stage must come before a Deliver Artifacts stage in a build pipeline?</h6>
 <p>⬜ A Wait stage<br>
 ⬜ A Trigger Deployment stage<br>
@@ -944,7 +944,7 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ Only Functions<br>
 ⬜ OKE clusters, compute instance groups and Functions<br>
 ⬜ Any on-premises VMware cluster connected through FastConnect</p>
-<h6 id="a-kubernetes-manifest-artifact-uses-imagetag-and-each-run-must-deploy-a-different-tag-what-makes-this-work">A Kubernetes manifest artifact uses ${imageTag}, and each run must deploy a different tag. What makes this work?</h6>
+<h6 id="a-kubernetes-manifest-artifact-uses-imagetag-and-each-run-must-deploy-a-different-tag-what-makes-this-work">A Kubernetes manifest artifact uses <code>${imageTag}</code>, and each run must deploy a different tag. What makes this work?</h6>
 <p>⬜ Editing the manifest by hand in the code repository before every pipeline run<br>
 ⬜ A Wait stage<br>
 ⬜ A pipeline parameter, with Allow parameterization enabled on the artifact<br>
@@ -1008,7 +1008,7 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ Host networking for every pod<br>
 ⬜ VCN-Native Pod Networking; fixed after cluster creation</p>
 <h6 id="how-do-you-upgrade-the-kubernetes-version-of-an-oke-clusters-control-plane">How do you upgrade the Kubernetes version of an OKE cluster&rsquo;s control plane?</h6>
-<p>⬜ SSH to each control plane node and run a kubeadm upgrade there<br>
+<p>⬜ SSH to each control plane node and run a <code>kubeadm upgrade</code> there<br>
 ⬜ Delete and recreate the cluster<br>
 ⬜ Upgrade the cluster to a newer Kubernetes version<br>
 ⬜ Upgrade only the node pools</p>
@@ -1051,7 +1051,7 @@ div[autonumbering] p { font-size: 15px;}
 <p>⬜ Delete the cluster and create it again<br>
 ⬜ Add a Wait stage before the Helm stage<br>
 ⬜ Move the chart to Artifact Registry and change nothing else in the pipeline<br>
-⬜ Set the ENFORCE_HELM_DEPLOYMENT parameter to true</p>
+⬜ Set the <code>ENFORCE_HELM_DEPLOYMENT</code> parameter to true</p>
 <h6 id="several-http-services-in-one-oke-cluster-should-share-a-single-entry-point-with-routing-by-host-and-path-what-is-commonly-set-up">Several HTTP services in one OKE cluster should share a single entry point with routing by host and path. What is commonly set up?</h6>
 <p>⬜ An ingress controller, such as NGINX, with Ingress rules<br>
 ⬜ One Service of type LoadBalancer for every pod in every service<br>

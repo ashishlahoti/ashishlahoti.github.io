@@ -30,7 +30,7 @@
 	
 	<meta name="twitter:card" content="summary_large_image">
 	<meta name="twitter:image" content="https://codingnconcepts.com/img/logo/argo-capa.png">
-	<meta name="twitter:title" content="Certified Argo Project Associate (CAPA) Exam Questions - Argo CD, Workflows, Rollouts &amp; Events">
+	<meta name="twitter:title" content="Certified Argo Project Associate (CAPA) Exam Questions - Argo CD, Workflows, Rollouts & Events">
 	<meta name="twitter:description" content="Free Certified Argo Project Associate (CAPA) exam questions with answers and explanations: Argo Workflows templates, DAGs, parameters and artifacts, Argo CD sync, health, Helm and Kustomize, Argo Rollouts blue-green and canary with analysis, and Argo Events sources, sensors and triggers, plus a timed online practice exam.">
 
 	<link rel="dns-prefetch" href="//fonts.googleapis.com">
@@ -827,10 +827,10 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ As a job on an external CI server<br>
 ⬜ As a function in a serverless runtime</p>
 <h6 id="which-field-of-a-workflow-spec-names-the-template-that-runs-first">Which field of a Workflow spec names the template that runs first?</h6>
-<p>⬜ spec.templates[0]<br>
-⬜ spec.arguments<br>
-⬜ spec.entrypoint<br>
-⬜ spec.onExit</p>
+<p>⬜ <code>spec.templates[0]</code><br>
+⬜ <code>spec.arguments</code><br>
+⬜ <code>spec.entrypoint</code><br>
+⬜ <code>spec.onExit</code></p>
 <h6 id="a-template-needs-to-run-a-short-python-snippet-written-inline-in-the-workflow-yaml-with-its-standard-output-available-to-later-steps-which-template-type-fits">A template needs to run a short Python snippet written inline in the workflow YAML, with its standard output available to later steps. Which template type fits?</h6>
 <p>⬜ container<br>
 ⬜ resource<br>
@@ -862,21 +862,21 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ A WorkflowTemplate copied into kube-system<br>
 ⬜ A ClusterWorkflowTemplate</p>
 <h6 id="a-nightly-data-job-runs-as-a-cronworkflow-if-the-previous-run-is-still-going-the-new-run-must-be-skipped-which-setting-does-this">A nightly data job runs as a CronWorkflow. If the previous run is still going, the new run must be skipped. Which setting does this?</h6>
-<p>⬜ concurrencyPolicy: Forbid<br>
-⬜ concurrencyPolicy: Replace<br>
-⬜ suspend: true<br>
-⬜ startingDeadlineSeconds: 0</p>
+<p>⬜ <code>concurrencyPolicy: Forbid</code><br>
+⬜ <code>concurrencyPolicy: Replace</code><br>
+⬜ <code>suspend: true</code><br>
+⬜ <code>startingDeadlineSeconds: 0</code></p>
 <h6 id="a-template-declares-an-input-parameter-named-message-how-does-the-containers-args-refer-to-it">A template declares an input parameter named message. How does the container&rsquo;s args refer to it?</h6>
 <p>⬜ <code>$(message)</code><br>
 ⬜ <code>{{workflow.message}}</code><br>
 ⬜ <code>{{inputs.parameters.message}}</code><br>
 ⬜ <code>${{ inputs.parameters.message }}</code> in a run block</p>
 <h6 id="how-can-a-user-override-a-workflow-parameter-called-message-when-submitting-with-the-cli">How can a user override a workflow parameter called message when submitting with the CLI?</h6>
-<p>⬜ argo submit wf.yaml &ndash;set message=hello<br>
-⬜ argo submit wf.yaml -p message=hello<br>
-⬜ argo submit wf.yaml &ndash;env message=hello<br>
-⬜ argo submit wf.yaml &ndash;values message=hello</p>
-<h6 id="a-step-writes-a-small-value-to-tmpcounttxt-and-the-next-step-needs-that-value-as-a-parameter-how-should-the-first-steps-template-expose-it">A step writes a small value to /tmp/count.txt, and the next step needs that value as a parameter. How should the first step&rsquo;s template expose it?</h6>
+<p>⬜ <code>argo submit wf.yaml --set message=hello</code><br>
+⬜ <code>argo submit wf.yaml -p message=hello</code><br>
+⬜ <code>argo submit wf.yaml --env message=hello</code><br>
+⬜ <code>argo submit wf.yaml --values message=hello</code></p>
+<h6 id="a-step-writes-a-small-value-to-tmpcounttxt-and-the-next-step-needs-that-value-as-a-parameter-how-should-the-first-steps-template-expose-it">A step writes a small value to <code>/tmp/count.txt</code>, and the next step needs that value as a parameter. How should the first step&rsquo;s template expose it?</h6>
 <p>⬜ As an output parameter with <code>valueFrom.path</code><br>
 ⬜ As an environment variable set in the pod<br>
 ⬜ As a label that the next step reads from the pod object<br>
@@ -887,15 +887,15 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ An artifact repository such as S3, GCS or MinIO<br>
 ⬜ A Kafka topic that streams each artifact between the steps</p>
 <h6 id="a-step-outputs-a-json-list-of-file-names-and-the-next-step-must-run-once-per-file-in-parallel-which-feature-should-the-next-step-use">A step outputs a JSON list of file names, and the next step must run once per file, in parallel. Which feature should the next step use?</h6>
-<p>⬜ withItems with a fixed list<br>
-⬜ withParam set to the previous step&rsquo;s output<br>
-⬜ withSequence with count set to 10<br>
-⬜ retryStrategy with limit set to the list size</p>
+<p>⬜ <code>withItems</code> with a fixed list<br>
+⬜ <code>withParam</code> set to the previous step&rsquo;s output<br>
+⬜ <code>withSequence</code> with count set to 10<br>
+⬜ <code>retryStrategy</code> with limit set to the list size</p>
 <h6 id="a-deploy-step-must-run-only-when-an-earlier-steps-result-is-heads-what-should-the-deploy-step-use">A deploy step must run only when an earlier step&rsquo;s result is &ldquo;heads&rdquo;. What should the deploy step use?</h6>
 <p>⬜ A depends expression on the deploy step<br>
 ⬜ A suspend template before the deploy step<br>
 ⬜ An exit handler that checks the result<br>
-⬜ A when condition such as {{steps.flip.outputs.result}} == heads</p>
+⬜ A when condition such as <code>{{steps.flip.outputs.result}} == heads</code></p>
 <h6 id="a-step-calls-a-flaky-external-api-it-should-be-retried-up-to-3-times-with-growing-delays-only-when-the-step-fails-what-should-be-configured">A step calls a flaky external API. It should be retried up to 3 times, with growing delays, only when the step fails. What should be configured?</h6>
 <p>⬜ A retryStrategy with limit, retryPolicy and backoff<br>
 ⬜ An exit handler that resubmits the workflow<br>
@@ -904,8 +904,8 @@ div[autonumbering] p { font-size: 15px;}
 <h6 id="a-workflow-must-always-send-a-slack-message-when-it-finishes-whether-it-succeeded-or-failed-what-is-the-intended-feature">A workflow must always send a Slack message when it finishes, whether it succeeded or failed. What is the intended feature?</h6>
 <p>⬜ A when condition on the last step<br>
 ⬜ A suspend template at the end<br>
-⬜ An exit handler set with onExit<br>
-⬜ A podGC strategy of OnWorkflowCompletion</p>
+⬜ An exit handler set with <code>onExit</code><br>
+⬜ A <code>podGC</code> strategy of OnWorkflowCompletion</p>
 <h6 id="a-release-workflow-must-stop-before-production-until-a-person-approves-it-which-template-type-supports-this">A release workflow must stop before production until a person approves it. Which template type supports this?</h6>
 <p>⬜ resource<br>
 ⬜ suspend<br>
@@ -917,25 +917,25 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ resource with a successCondition<br>
 ⬜ steps with a when condition</p>
 <h6 id="completed-workflows-and-their-pods-are-piling-up-in-the-namespace-which-two-settings-clean-them-up-automatically-select-two">Completed workflows and their pods are piling up in the namespace. Which TWO settings clean them up automatically? (Select two)</h6>
-<p>⬜ ttlStrategy on the workflow<br>
-⬜ activeDeadlineSeconds<br>
-⬜ podGC on the workflow<br>
-⬜ serviceAccountName<br>
-⬜ parallelism</p>
+<p>⬜ <code>ttlStrategy</code> on the workflow<br>
+⬜ <code>activeDeadlineSeconds</code><br>
+⬜ <code>podGC</code> on the workflow<br>
+⬜ <code>serviceAccountName</code><br>
+⬜ <code>parallelism</code></p>
 <h6 id="workflow-records-must-be-kept-for-months-for-auditing-after-the-workflow-objects-are-removed-from-the-cluster-what-should-be-enabled">Workflow records must be kept for months for auditing, after the Workflow objects are removed from the cluster. What should be enabled?</h6>
 <p>⬜ Artifact garbage collection<br>
 ⬜ Memoization<br>
 ⬜ The emissary executor<br>
 ⬜ The workflow archive with PostgreSQL or MySQL</p>
 <h6 id="a-data-processing-workflow-fans-out-to-1000-parallel-pods-and-overloads-the-cluster-which-field-limits-how-many-pods-run-at-once">A data processing workflow fans out to 1,000 parallel pods and overloads the cluster. Which field limits how many pods run at once?</h6>
-<p>⬜ parallelism<br>
-⬜ retryStrategy.limit<br>
-⬜ activeDeadlineSeconds<br>
-⬜ podGC</p>
+<p>⬜ <code>parallelism</code><br>
+⬜ <code>retryStrategy.limit</code><br>
+⬜ <code>activeDeadlineSeconds</code><br>
+⬜ <code>podGC</code></p>
 <h3 id="domain-2-argo-cd-34">Domain 2: Argo CD (34%)</h3>
 <hr>
 <h6 id="which-statement-describes-how-argo-cd-implements-gitops">Which statement describes how Argo CD implements GitOps?</h6>
-<p>⬜ It runs kubectl apply only when a developer clicks a button<br>
+<p>⬜ It runs <code>kubectl apply</code> only when a developer clicks a button<br>
 ⬜ It compares live cluster state with the state defined in Git<br>
 ⬜ It builds and pushes a new container image on each Git commit<br>
 ⬜ It stores the desired state in its own database</p>
@@ -951,10 +951,10 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ The cluster matches Git, but resources are unhealthy<br>
 ⬜ The Git repository can&rsquo;t be reached</p>
 <h6 id="which-fields-of-an-application-spec-say-where-manifests-come-from-and-where-they-are-deployed">Which fields of an Application spec say where manifests come from and where they are deployed?</h6>
-<p>⬜ project and syncPolicy<br>
-⬜ ignoreDifferences and info<br>
-⬜ revisionHistoryLimit and project<br>
-⬜ source and destination</p>
+<p>⬜ <code>project</code> and <code>syncPolicy</code><br>
+⬜ <code>ignoreDifferences</code> and <code>info</code><br>
+⬜ <code>revisionHistoryLimit</code> and <code>project</code><br>
+⬜ <code>source</code> and <code>destination</code></p>
 <h6 id="teams-must-only-deploy-from-approved-repositories-into-their-own-namespaces-which-argo-cd-resource-enforces-this">Teams must only deploy from approved repositories into their own namespaces. Which Argo CD resource enforces this?</h6>
 <p>⬜ AppProject<br>
 ⬜ ApplicationSet<br>
@@ -966,10 +966,10 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ selfHeal is false by default<br>
 ⬜ The resource needs a sync wave</p>
 <h6 id="someone-edits-a-deployment-directly-with-kubectl-and-argo-cd-must-revert-the-change-automatically-which-setting-is-needed">Someone edits a Deployment directly with kubectl, and Argo CD must revert the change automatically. Which setting is needed?</h6>
-<p>⬜ prune: true<br>
-⬜ ApplyOutOfSyncOnly=true<br>
-⬜ selfHeal: true<br>
-⬜ CreateNamespace=true</p>
+<p>⬜ <code>prune: true</code><br>
+⬜ <code>ApplyOutOfSyncOnly=true</code><br>
+⬜ <code>selfHeal: true</code><br>
+⬜ <code>CreateNamespace=true</code></p>
 <h6 id="without-webhooks-how-often-does-argo-cd-check-git-for-changes-by-default">Without webhooks, how often does Argo CD check Git for changes by default?</h6>
 <p>⬜ Every 30 seconds<br>
 ⬜ Every 10 minutes<br>
@@ -985,21 +985,21 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ Lowest wave first, after earlier waves are healthy<br>
 ⬜ Alphabetically by resource name, within each namespace in turn<br>
 ⬜ All waves at once</p>
-<h6 id="an-application-is-deployed-from-a-helm-chart-with-argo-cd-why-doesnt-helm-list-show-the-release">An application is deployed from a Helm chart with Argo CD. Why doesn&rsquo;t helm list show the release?</h6>
+<h6 id="an-application-is-deployed-from-a-helm-chart-with-argo-cd-why-doesnt-helm-list-show-the-release">An application is deployed from a Helm chart with Argo CD. Why doesn&rsquo;t <code>helm list</code> show the release?</h6>
 <p>⬜ Argo CD deletes Helm release secrets after each sync<br>
 ⬜ Helm charts are converted to Kustomize first<br>
 ⬜ The release is stored in the argocd namespace<br>
-⬜ Argo CD renders the chart with helm template and applies it</p>
+⬜ Argo CD renders the chart with <code>helm template</code> and applies it</p>
 <h6 id="how-does-argo-cd-decide-that-a-directory-in-git-is-a-kustomize-application">How does Argo CD decide that a directory in Git is a Kustomize application?</h6>
-<p>⬜ It finds a kustomization.yaml file<br>
-⬜ The directory name ends in -kustomize<br>
-⬜ The Application has tool: kustomize in its labels<br>
-⬜ It finds a Chart.yaml file</p>
-<h6 id="a-helm-based-application-must-use-values-prodyaml-from-the-charts-directory-where-is-this-set">A Helm-based Application must use values-prod.yaml from the chart&rsquo;s directory. Where is this set?</h6>
+<p>⬜ It finds a <code>kustomization.yaml</code> file<br>
+⬜ The directory name ends in <code>-kustomize</code><br>
+⬜ The Application has <code>tool: kustomize</code> in its labels<br>
+⬜ It finds a <code>Chart.yaml</code> file</p>
+<h6 id="a-helm-based-application-must-use-values-prodyaml-from-the-charts-directory-where-is-this-set">A Helm-based Application must use <code>values-prod.yaml</code> from the chart&rsquo;s directory. Where is this set?</h6>
 <p>⬜ In a ConfigMap named after the chart<br>
 ⬜ In the destination namespace<br>
-⬜ In spec.source.helm.valueFiles<br>
-⬜ In the AppProject&rsquo;s sourceRepos</p>
+⬜ In <code>spec.source.helm.valueFiles</code><br>
+⬜ In the AppProject&rsquo;s <code>sourceRepos</code></p>
 <h6 id="an-administrator-wants-argo-cd-to-deploy-to-a-second-kubernetes-cluster-which-command-registers-it">An administrator wants Argo CD to deploy to a second Kubernetes cluster. Which command registers it?</h6>
 <p>⬜ <code>argocd repo add &lt;cluster-url&gt;</code><br>
 ⬜ <code>argocd cluster add &lt;kube-context&gt;</code><br>
@@ -1011,15 +1011,15 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ A PostSync hook that creates Applications<br>
 ⬜ An ApplicationSet with a cluster generator</p>
 <h6 id="a-horizontalpodautoscaler-changes-a-deployments-replicas-so-the-application-always-shows-outofsync-what-should-be-configured">A HorizontalPodAutoscaler changes a Deployment&rsquo;s replicas, so the Application always shows OutOfSync. What should be configured?</h6>
-<p>⬜ ignoreDifferences for /spec/replicas<br>
-⬜ prune: true<br>
+<p>⬜ <code>ignoreDifferences</code> for <code>/spec/replicas</code><br>
+⬜ <code>prune: true</code><br>
 ⬜ A higher sync wave for the HPA<br>
 ⬜ A SyncFail hook</p>
 <h6 id="the-destination-namespace-doesnt-exist-yet-which-sync-option-lets-argo-cd-create-it-during-the-sync">The destination namespace doesn&rsquo;t exist yet. Which sync option lets Argo CD create it during the sync?</h6>
-<p>⬜ PruneLast=true<br>
-⬜ Replace=true<br>
-⬜ CreateNamespace=true<br>
-⬜ Validate=false</p>
+<p>⬜ <code>PruneLast=true</code><br>
+⬜ <code>Replace=true</code><br>
+⬜ <code>CreateNamespace=true</code><br>
+⬜ <code>Validate=false</code></p>
 <h6 id="where-must-application-resources-be-created-for-argo-cd-to-manage-them-in-a-default-installation">Where must Application resources be created for Argo CD to manage them, in a default installation?</h6>
 <p>⬜ In the destination namespace of each app<br>
 ⬜ In the namespace where Argo CD is installed<br>
@@ -1043,16 +1043,16 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ It works only when a service mesh such as Istio is installed in the cluster<br>
 ⬜ It deploys virtual machines, not pods</p>
 <h6 id="in-a-blue-green-rollout-which-two-services-are-configured-select-two">In a blue-green Rollout, which TWO Services are configured? (Select two)</h6>
-<p>⬜ activeService<br>
-⬜ canaryService<br>
-⬜ previewService<br>
-⬜ stableIngress<br>
-⬜ headlessService</p>
+<p>⬜ <code>activeService</code><br>
+⬜ <code>canaryService</code><br>
+⬜ <code>previewService</code><br>
+⬜ <code>stableIngress</code><br>
+⬜ <code>headlessService</code></p>
 <h6 id="in-a-blue-green-rollout-the-new-version-must-not-receive-production-traffic-until-a-person-promotes-it-which-setting-does-this">In a blue-green Rollout, the new version must not receive production traffic until a person promotes it. Which setting does this?</h6>
-<p>⬜ scaleDownDelaySeconds: 0<br>
-⬜ autoPromotionEnabled: false<br>
-⬜ previewReplicaCount: 0 on the preview Service<br>
-⬜ maxSurge: 0</p>
+<p>⬜ <code>scaleDownDelaySeconds: 0</code><br>
+⬜ <code>autoPromotionEnabled: false</code><br>
+⬜ <code>previewReplicaCount: 0</code> on the preview Service<br>
+⬜ <code>maxSurge: 0</code></p>
 <h6 id="what-does-this-canary-step-list-do">What does this canary step list do?</h6>
 <div class="highlight"><pre tabindex="0" class="chroma"><code class="language-text" data-lang="text"><span class="line"><span class="cl">strategy:
 </span></span><span class="line"><span class="cl">  canary:
@@ -1091,13 +1091,13 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ Background analysis in the canary strategy<br>
 ⬜ An Experiment with no templates</p>
 <h6 id="an-operator-wants-to-skip-the-remaining-canary-steps-and-go-straight-to-100-which-command-does-this">An operator wants to skip the remaining canary steps and go straight to 100%. Which command does this?</h6>
-<p>⬜ kubectl argo rollouts abort my-app<br>
-⬜ kubectl rollout restart deploy/my-app<br>
-⬜ kubectl argo rollouts promote my-app &ndash;full<br>
-⬜ argocd app sync my-app &ndash;force</p>
+<p>⬜ <code>kubectl argo rollouts abort my-app</code><br>
+⬜ <code>kubectl rollout restart deploy/my-app</code><br>
+⬜ <code>kubectl argo rollouts promote my-app --full</code><br>
+⬜ <code>argocd app sync my-app --force</code></p>
 <h6 id="a-team-wants-to-use-argo-rollouts-without-rewriting-its-existing-deployment-manifest-into-a-rollout-what-can-the-rollout-use">A team wants to use Argo Rollouts without rewriting its existing Deployment manifest into a Rollout. What can the Rollout use?</h6>
-<p>⬜ An ownerReference to the Deployment<br>
-⬜ workloadRef pointing to the Deployment<br>
+<p>⬜ An <code>ownerReference</code> to the Deployment<br>
+⬜ <code>workloadRef</code> pointing to the Deployment<br>
 ⬜ A ConfigMap copy of the pod template<br>
 ⬜ A Kustomize patch that renames the kind</p>
 <h3 id="domain-4-argo-events-12">Domain 4: Argo Events (12%)</h3>
@@ -1123,11 +1123,11 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ A Kubernetes object such as a Pod or Job<br>
 ⬜ A new EventBus<br>
 ⬜ A Helm release upgrade with helm CLI</p>
-<h6 id="a-sensor-must-only-run-its-trigger-when-a-webhooks-json-body-has-env-prod-what-should-be-added-to-the-event-dependency">A Sensor must only run its trigger when a webhook&rsquo;s JSON body has &ldquo;env&rdquo;: &ldquo;prod&rdquo;. What should be added to the event dependency?</h6>
-<p>⬜ A retryStrategy<br>
+<h6 id="a-sensor-must-only-run-its-trigger-when-a-webhooks-json-body-has-env-prod-what-should-be-added-to-the-event-dependency">A Sensor must only run its trigger when a webhook&rsquo;s JSON body has <code>&quot;env&quot;: &quot;prod&quot;</code>. What should be added to the event dependency?</h6>
+<p>⬜ A <code>retryStrategy</code><br>
 ⬜ A sync wave<br>
 ⬜ A second EventBus<br>
-⬜ A data filter on body.env</p>
+⬜ A data filter on <code>body.env</code></p>
 <h6 id="a-workflow-started-by-a-sensor-needs-the-git-branch-name-from-the-webhook-payload-how-is-it-passed">A workflow started by a Sensor needs the Git branch name from the webhook payload. How is it passed?</h6>
 <p>⬜ The workflow reads the EventBus directly<br>
 ⬜ Trigger parameters copy the value into the workflow<br>

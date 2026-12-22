@@ -1025,10 +1025,10 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ A network policy that blocks a network rule for the office range<br>
 ⬜ A network policy that allows a network rule for the office range</p>
 <h6 id="a-reporting-application-will-connect-to-snowflake-on-a-schedule-with-no-person-involved-security-wants-snowflake-to-block-password-login-and-mfa-enrollment-for-it-how-should-the-administrator-create-this-user">A reporting application will connect to Snowflake on a schedule with no person involved. Security wants Snowflake to block password login and MFA enrollment for it. How should the administrator create this user?</h6>
-<p>⬜ Create it with TYPE = SERVICE and register a public key for it<br>
-⬜ Create it with TYPE = LEGACY_SERVICE and a long random password<br>
-⬜ Create it with TYPE = PERSON and let it sign in through SSO<br>
-⬜ Create it with TYPE = PERSON and require MFA at every login</p>
+<p>⬜ Create it with <code>TYPE = SERVICE</code> and register a public key for it<br>
+⬜ Create it with <code>TYPE = LEGACY_SERVICE</code> and a long random password<br>
+⬜ Create it with <code>TYPE = PERSON</code> and let it sign in through SSO<br>
+⬜ Create it with <code>TYPE = PERSON</code> and require MFA at every login</p>
 <h6 id="support-agents-may-see-only-the-last-four-digits-of-a-card-number-column-finance-analysts-must-see-the-full-value-both-read-the-same-table-and-no-copies-or-extra-views-per-team-are-allowed-what-should-be-used">Support agents may see only the last four digits of a card number column. Finance analysts must see the full value. Both read the same table, and no copies or extra views per team are allowed. What should be used?</h6>
 <p>⬜ A masked copy of the table refreshed each night for support agents<br>
 ⬜ A row access policy that hides rows from the support agent roles<br>
@@ -1045,14 +1045,14 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ Create a secure view over each table that hides the email columns<br>
 ⬜ Apply the tag to the email columns and rely on the tag alone to mask them</p>
 <h6 id="an-auditor-wants-to-know-which-columns-of-which-tables-a-user-read-during-the-last-month-which-view-provides-this">An auditor wants to know which columns of which tables a user read during the last month. Which view provides this?</h6>
-<p>⬜ QUERY_HISTORY in each database&rsquo;s INFORMATION_SCHEMA<br>
-⬜ ACCESS_HISTORY in SNOWFLAKE.ACCOUNT_USAGE<br>
-⬜ LOGIN_HISTORY in the SNOWFLAKE.ACCOUNT_USAGE schema<br>
-⬜ WAREHOUSE_METERING_HISTORY in ACCOUNT_USAGE</p>
-<h6 id="how-do-views-in-snowflakeaccount_usage-differ-from-information_schema">How do views in SNOWFLAKE.ACCOUNT_USAGE differ from INFORMATION_SCHEMA?</h6>
-<p>⬜ ACCOUNT_USAGE is real-time with no latency, but it keeps only 7 days of historical data<br>
-⬜ INFORMATION_SCHEMA covers the whole account and keeps data for one year<br>
-⬜ ACCOUNT_USAGE keeps a year of history, including dropped objects, with some latency<br>
+<p>⬜ <code>QUERY_HISTORY</code> in each database&rsquo;s <code>INFORMATION_SCHEMA</code><br>
+⬜ <code>ACCESS_HISTORY</code> in <code>SNOWFLAKE.ACCOUNT_USAGE</code><br>
+⬜ <code>LOGIN_HISTORY</code> in the <code>SNOWFLAKE.ACCOUNT_USAGE</code> schema<br>
+⬜ <code>WAREHOUSE_METERING_HISTORY</code> in <code>ACCOUNT_USAGE</code></p>
+<h6 id="how-do-views-in-snowflakeaccount_usage-differ-from-information_schema">How do views in <code>SNOWFLAKE.ACCOUNT_USAGE</code> differ from <code>INFORMATION_SCHEMA</code>?</h6>
+<p>⬜ <code>ACCOUNT_USAGE</code> is real-time with no latency, but it keeps only 7 days of historical data<br>
+⬜ <code>INFORMATION_SCHEMA</code> covers the whole account and keeps data for one year<br>
+⬜ <code>ACCOUNT_USAGE</code> keeps a year of history, including dropped objects, with some latency<br>
 ⬜ They&rsquo;re identical views that differ only in which role is allowed to query them</p>
 <h6 id="an-administrator-wants-to-be-notified-at-80-of-a-monthly-credit-quota-and-have-warehouses-suspended-at-100-what-should-be-created">An administrator wants to be notified at 80% of a monthly credit quota and have warehouses suspended at 100%. What should be created?</h6>
 <p>⬜ A network policy with notify and suspend triggers<br>
@@ -1066,13 +1066,13 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ Data is encrypted in transit only; data stored at rest isn&rsquo;t encrypted</p>
 <h6 id="a-compliance-officer-wants-the-account-checked-against-the-cis-snowflake-benchmarks-with-failed-checks-listed-for-fixing-the-check-should-run-on-a-schedule-without-custom-code-what-should-the-administrator-use">A compliance officer wants the account checked against the CIS Snowflake Benchmarks, with failed checks listed for fixing. The check should run on a schedule without custom code. What should the administrator use?</h6>
 <p>⬜ Enable the CIS Benchmarks scanner package in the Trust Center<br>
-⬜ Schedule a task that reads the ACCESS_HISTORY view each day<br>
+⬜ Schedule a task that reads the <code>ACCESS_HISTORY</code> view each day<br>
 ⬜ Run data classification across all databases in the account<br>
-⬜ Review LOGIN_HISTORY for failed sign-ins and fix each cause</p>
+⬜ Review <code>LOGIN_HISTORY</code> for failed sign-ins and fix each cause</p>
 <h6 id="a-team-inherits-a-database-with-400-columns-and-no-documentation-it-must-find-which-columns-hold-personal-data-and-tag-them-without-reviewing-each-column-by-hand-which-feature-should-it-use">A team inherits a database with 400 columns and no documentation. It must find which columns hold personal data and tag them, without reviewing each column by hand. Which feature should it use?</h6>
 <p>⬜ A masking policy set on every column in each table of the database<br>
 ⬜ The Trust Center CIS Benchmarks scanner package for the account<br>
-⬜ The ACCESS_HISTORY view to see which columns users query most<br>
+⬜ The <code>ACCESS_HISTORY</code> view to see which columns users query most<br>
 ⬜ Sensitive data classification, which assigns semantic and privacy tags</p>
 <h6 id="which-privileges-does-a-role-need-to-query-a-table-select-two">Which privileges does a role need to query a table? (Select TWO.)</h6>
 <p>⬜ SELECT on the table, plus USAGE on a running or resumable warehouse<br>
@@ -1087,14 +1087,14 @@ div[autonumbering] p { font-size: 15px;}
 <hr>
 <h3 id="domain-3-data-loading-unloading-and-connectivity-18">Domain 3: Data Loading, Unloading, and Connectivity (18%)</h3>
 <hr>
-<h6 id="which-stage-is-created-automatically-for-every-table-and-can-be-referenced-as-table_name">Which stage is created automatically for every table and can be referenced as @%table_name?</h6>
+<h6 id="which-stage-is-created-automatically-for-every-table-and-can-be-referenced-as-table_name">Which stage is created automatically for every table and can be referenced as <code>@%table_name</code>?</h6>
 <p>⬜ User stage<br>
 ⬜ Table stage<br>
 ⬜ Named internal stage<br>
 ⬜ External stage</p>
-<h6 id="a-nightly-on-premises-batch-writes-compressed-csv-files-onto-a-local-server-the-team-wants-a-scheduled-script-to-move-those-files-into-a-named-internal-stage-before-copy-into-runs-which-command-uploads-them">A nightly on-premises batch writes compressed CSV files onto a local server. The team wants a scheduled script to move those files into a named internal stage before COPY INTO runs. Which command uploads them?</h6>
+<h6 id="a-nightly-on-premises-batch-writes-compressed-csv-files-onto-a-local-server-the-team-wants-a-scheduled-script-to-move-those-files-into-a-named-internal-stage-before-copy-into-runs-which-command-uploads-them">A nightly on-premises batch writes compressed CSV files onto a local server. The team wants a scheduled script to move those files into a named internal stage before <code>COPY INTO runs.</code> Which command uploads them?</h6>
 <p>⬜ GET, issued from SnowSQL or the Snowflake CLI against the internal stage<br>
-⬜ COPY INTO location, writing the local files into the internal stage<br>
+⬜ <code>COPY INTO location,</code> writing the local files into the internal stage<br>
 ⬜ CREATE STAGE with a directory table pointing at the local file system<br>
 ⬜ PUT, issued from SnowSQL or the Snowflake CLI against the internal stage</p>
 <h6 id="a-nightly-copy-into-job-loads-one-very-large-compressed-csv-file-and-most-of-the-warehouse-sits-idle-during-the-load-the-team-wants-the-fastest-load-what-should-the-team-do-before-loading">A nightly COPY INTO job loads one very large compressed CSV file, and most of the warehouse sits idle during the load. The team wants the fastest load. What should the team do before loading?</h6>
@@ -1108,10 +1108,10 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ The target table is truncated and reloaded<br>
 ⬜ The files are skipped, because load metadata shows they&rsquo;re loaded</p>
 <h6 id="before-loading-a-team-wants-copy-into-to-check-staged-files-and-return-any-errors-without-loading-data-which-option-should-it-use">Before loading, a team wants COPY INTO to check staged files and return any errors without loading data. Which option should it use?</h6>
-<p>⬜ VALIDATION_MODE = RETURN_ERRORS<br>
-⬜ ON_ERROR = CONTINUE<br>
-⬜ PURGE = TRUE<br>
-⬜ FORCE = TRUE</p>
+<p>⬜ <code>VALIDATION_MODE = RETURN_ERRORS</code><br>
+⬜ <code>ON_ERROR = CONTINUE</code><br>
+⬜ <code>PURGE = TRUE</code><br>
+⬜ <code>FORCE = TRUE</code></p>
 <h6 id="partner-files-land-in-a-cloud-bucket-at-unpredictable-times-sometimes-a-few-an-hour-and-sometimes-none-all-day-and-must-be-loaded-within-minutes-of-arrival-a-scheduled-copy-task-is-the-alternative-under-consideration-which-is-better">Partner files land in a cloud bucket at unpredictable times, sometimes a few an hour and sometimes none all day, and must be loaded within minutes of arrival. A scheduled COPY task is the alternative under consideration. Which is better?</h6>
 <p>⬜ A task running COPY INTO every five minutes<br>
 ⬜ A task running COPY INTO once each night<br>
@@ -1143,20 +1143,20 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ Pipe<br>
 ⬜ Sequence</p>
 <h6 id="a-bi-team-needs-a-table-that-joins-three-source-tables-and-aggregates-sales-results-must-stay-within-15-minutes-of-the-source-data-and-the-team-does-not-want-to-write-refresh-code-which-object-fits">A BI team needs a table that joins three source tables and aggregates sales. Results must stay within 15 minutes of the source data, and the team does not want to write refresh code. Which object fits?</h6>
-<p>⬜ An external table with AUTO_REFRESH on the cloud storage files<br>
-⬜ A dynamic table defined with the query and a 15 minute TARGET_LAG<br>
+<p>⬜ An external table with <code>AUTO_REFRESH</code> on the cloud storage files<br>
+⬜ A dynamic table defined with the query and a 15 minute <code>TARGET_LAG</code><br>
 ⬜ A standard view over the three tables with the same query<br>
 ⬜ A materialized view that joins the three source tables</p>
 <h6 id="a-supplier-sends-json-files-whose-keys-are-stable-but-whose-field-order-varies-between-deliveries-and-occasionally-an-optional-field-is-absent-loading-by-position-keeps-misaligning-columns-which-copy-behaviour-resolves-this">A supplier sends JSON files whose keys are stable but whose field order varies between deliveries, and occasionally an optional field is absent. Loading by position keeps misaligning columns. Which COPY behaviour resolves this?</h6>
 <p>⬜ Match source fields to columns by name rather than position<br>
-⬜ Set ON_ERROR to CONTINUE so misaligned rows are skipped<br>
+⬜ Set <code>ON_ERROR</code> to CONTINUE so misaligned rows are skipped<br>
 ⬜ Load into a single VARIANT column and never parse it<br>
 ⬜ Define a file format that fixes the expected field order</p>
 <h6 id="which-function-detects-the-column-definitions-of-staged-parquet-files-so-a-table-can-be-created-to-match-them">Which function detects the column definitions of staged Parquet files so a table can be created to match them?</h6>
-<p>⬜ FLATTEN<br>
-⬜ PARSE_JSON<br>
-⬜ INFER_SCHEMA<br>
-⬜ SYSTEM$CLUSTERING_INFORMATION</p>
+<p>⬜ <code>FLATTEN</code><br>
+⬜ <code>PARSE_JSON</code><br>
+⬜ <code>INFER_SCHEMA</code><br>
+⬜ <code>SYSTEM$CLUSTERING_INFORMATION</code></p>
 <h6 id="what-does-a-directory-table-on-a-stage-provide">What does a directory table on a stage provide?</h6>
 <p>⬜ A copy of each file&rsquo;s contents, loaded into a VARIANT column automatically<br>
 ⬜ A list of the users who uploaded each file and when they were granted access<br>
@@ -1186,10 +1186,10 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ The query fails, because a suspended warehouse can&rsquo;t serve results to any user<br>
 ⬜ Snowflake returns the result only if the same user also ran the original query</p>
 <h6 id="a-manager-wants-the-total-row-count-of-an-orders-table-that-has-billions-of-rows-it-must-come-back-at-the-lowest-cost-without-a-virtual-warehouse-scanning-table-data-which-query-can-snowflake-answer-from-metadata">A manager wants the total row count of an orders table that has billions of rows. It must come back at the lowest cost, without a virtual warehouse scanning table data. Which query can Snowflake answer from metadata?</h6>
-<p>⬜ SELECT COUNT(<em>) AS open_rows FROM orders WHERE is_open<br>
-⬜ SELECT SUM(amount) AS total_amount FROM orders<br>
-⬜ SELECT COUNT(DISTINCT cust_id) AS buyers FROM orders<br>
-⬜ SELECT COUNT(</em>) AS total_rows FROM orders</p>
+<p>⬜ <code>SELECT COUNT(*) AS open_rows FROM orders WHERE is_open</code><br>
+⬜ <code>SELECT SUM(amount) AS total_amount FROM orders</code><br>
+⬜ <code>SELECT COUNT(DISTINCT cust_id) AS buyers FROM orders</code><br>
+⬜ <code>SELECT COUNT(*) AS total_rows FROM orders</code></p>
 <h6 id="in-the-query-profile-which-observation-indicates-that-a-warehouse-doesnt-have-enough-memory-for-an-operation">In the Query Profile, which observation indicates that a warehouse doesn&rsquo;t have enough memory for an operation?</h6>
 <p>⬜ A high percentage of partitions pruned<br>
 ⬜ Results returned from the result cache<br>
@@ -1205,11 +1205,11 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ Enable the Search Optimization Service on the date column<br>
 ⬜ Define a clustering key on the date column<br>
 ⬜ Rely on the query result cache for repeated runs</p>
-<h6 id="reclustering-uses-credits-so-a-team-first-wants-to-check-how-well-a-20-tb-table-is-already-clustered-on-customer_id-without-changing-the-table-which-option-returns-this-information">Reclustering uses credits, so a team first wants to check how well a 20 TB table is already clustered on customer_id, without changing the table. Which option returns this information?</h6>
-<p>⬜ SYSTEM$ESTIMATE_SEARCH_OPTIMIZATION_COSTS with the table name and one column<br>
-⬜ SYSTEM$ESTIMATE_QUERY_ACCELERATION with the query ID of a slow query on the table<br>
-⬜ The QUERY_ACCELERATION_ELIGIBLE view in the SNOWFLAKE.ACCOUNT_USAGE schema<br>
-⬜ SYSTEM$CLUSTERING_INFORMATION with the table name and the customer_id column</p>
+<h6 id="reclustering-uses-credits-so-a-team-first-wants-to-check-how-well-a-20-tb-table-is-already-clustered-on-customer_id-without-changing-the-table-which-option-returns-this-information">Reclustering uses credits, so a team first wants to check how well a 20 TB table is already clustered on <code>customer_id</code>, without changing the table. Which option returns this information?</h6>
+<p>⬜ <code>SYSTEM$ESTIMATE_SEARCH_OPTIMIZATION_COSTS</code> with the table name and one column<br>
+⬜ <code>SYSTEM$ESTIMATE_QUERY_ACCELERATION</code> with the query ID of a slow query on the table<br>
+⬜ The <code>QUERY_ACCELERATION_ELIGIBLE</code> view in the SNOWFLAKE.ACCOUNT_USAGE schema<br>
+⬜ <code>SYSTEM$CLUSTERING_INFORMATION</code> with the table name and the <code>customer_id</code> column</p>
 <h6 id="a-customer-service-screen-fetches-one-order-row-by-order-number-from-a-two-billion-row-table-there-is-no-aggregation-and-the-current-profile-shows-almost-every-partition-scanned-which-feature-should-be-applied">A customer service screen fetches one order row by order number from a two-billion-row table. There is no aggregation, and the current profile shows almost every partition scanned. Which feature should be applied?</h6>
 <p>⬜ The Query Acceleration Service on the serving warehouse<br>
 ⬜ The Search Optimization Service on the order number column<br>
@@ -1225,21 +1225,21 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ Create a materialized view for each ad hoc query shape<br>
 ⬜ Add clusters so the outliers run on their own cluster<br>
 ⬜ Enable the Query Acceleration Service on the warehouse</p>
-<h6 id="a-table-has-a-variant-column-named-payload-that-holds-json-with-a-user-object-and-a-city-field-a-query-selects-payloadusercity-and-the-values-show-with-double-quotes-the-report-needs-plain-text-what-should-the-query-add">A table has a VARIANT column named payload that holds JSON with a user object and a city field. A query selects payload:user.city, and the values show with double quotes. The report needs plain text. What should the query add?</h6>
-<p>⬜ A TO_JSON call around the path to turn the value into plain text<br>
+<h6 id="a-table-has-a-variant-column-named-payload-that-holds-json-with-a-user-object-and-a-city-field-a-query-selects-payloadusercity-and-the-values-show-with-double-quotes-the-report-needs-plain-text-what-should-the-query-add">A table has a VARIANT column named payload that holds JSON with a user object and a city field. A query selects <code>payload:user.city</code>, and the values show with double quotes. The report needs plain text. What should the query add?</h6>
+<p>⬜ A <code>TO_JSON</code> call around the path to turn the value into plain text<br>
 ⬜ A cast to a string at the end of the path, written as ::STRING<br>
 ⬜ A TYPEOF call around the path so the value returns as plain text<br>
 ⬜ A LATERAL FLATTEN on the payload column to unwrap the city value</p>
 <h6 id="an-orders-table-has-a-variant-column-named-details-that-holds-an-object-with-an-items-array-of-line-items-a-report-needs-one-output-row-for-each-line-item-shown-next-to-the-order-id-which-approach-does-this">An orders table has a VARIANT column named details that holds an object with an items array of line items. A report needs one output row for each line item, shown next to the order id. Which approach does this?</h6>
-<p>⬜ Join orders to LATERAL FLATTEN(input =&gt; details:items) and select the order id with each value<br>
-⬜ Use ARRAY_AGG on details:items grouped by order id so that each line item gets its own output row<br>
-⬜ Use GET(details:items, 0) to return each item beside the order id in the output<br>
-⬜ Use ARRAY_SIZE(details:items) to return each item beside the order id in the output</p>
+<p>⬜ Join orders to LATERAL <code>FLATTEN(input =&gt; details:items)</code> and select the order id with each value<br>
+⬜ Use <code>ARRAY_AGG</code> on details:items grouped by order id so that each line item gets its own output row<br>
+⬜ Use <code>GET(details:items, 0)</code> to return each item beside the order id in the output<br>
+⬜ Use <code>ARRAY_SIZE(details:items)</code> to return each item beside the order id in the output</p>
 <h6 id="invoice-pdfs-are-stored-on-a-stage-a-partner-without-a-snowflake-login-must-open-one-file-in-a-web-browser-and-the-link-must-stop-working-after-a-short-time-which-function-should-the-team-use">Invoice PDFs are stored on a stage. A partner without a Snowflake login must open one file in a web browser, and the link must stop working after a short time. Which function should the team use?</h6>
-<p>⬜ GET_PRESIGNED_URL with the stage name, the file path and an expiry time<br>
-⬜ BUILD_STAGE_FILE_URL with the stage name and the relative file path of the invoice<br>
-⬜ GET_STAGE_LOCATION with the stage name of the stage that holds the invoice file<br>
-⬜ BUILD_SCOPED_FILE_URL with the stage name and the relative file path of the invoice</p>
+<p>⬜ <code>GET_PRESIGNED_URL</code> with the stage name, the file path and an expiry time<br>
+⬜ <code>BUILD_STAGE_FILE_URL</code> with the stage name and the relative file path of the invoice<br>
+⬜ <code>GET_STAGE_LOCATION</code> with the stage name of the stage that holds the invoice file<br>
+⬜ <code>BUILD_SCOPED_FILE_URL</code> with the stage name and the relative file path of the invoice</p>
 <h6 id="which-statement-correctly-compares-udfs-and-stored-procedures">Which statement correctly compares UDFs and stored procedures?</h6>
 <p>⬜ A UDF can run DDL statements, while a stored procedure can only ever return one scalar value<br>
 ⬜ UDFs can be written only in SQL, while procedures can be written only in Python<br>
@@ -1251,33 +1251,33 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ A user-defined table function (UDTF)<br>
 ⬜ A stored procedure</p>
 <h6 id="a-nightly-job-fills-a-staging-table-with-changed-customer-rows-matching-customer-ids-in-the-target-table-must-be-updated-and-new-ids-must-be-inserted-all-in-one-statement-which-statement-fits">A nightly job fills a staging table with changed customer rows. Matching customer IDs in the target table must be updated, and new IDs must be inserted, all in one statement. Which statement fits?</h6>
-<p>⬜ INSERT INTO the target table by selecting all of the rows from the staging table<br>
-⬜ INSERT OVERWRITE INTO the target table from the staging table rows<br>
-⬜ MERGE INTO the target table using the staging table, matched on customer ID<br>
-⬜ COPY INTO the target table with the staging table as the data source</p>
-<h6 id="a-table-orders-has-customer_id-and-order_ts-columns-a-query-must-return-only-the-latest-order-row-for-each-customer-with-all-columns-in-one-select-and-with-no-subquery-which-approach-works">A table orders has customer_id and order_ts columns. A query must return only the latest order row for each customer, with all columns, in one SELECT and with no subquery. Which approach works?</h6>
-<p>⬜ Add HAVING ROW_NUMBER() OVER (PARTITION BY customer_id ORDER BY order_ts DESC) = 1<br>
-⬜ Add GROUP BY customer_id and select MAX(order_ts) together with all the other columns<br>
-⬜ Add WHERE ROW_NUMBER() OVER (PARTITION BY customer_id ORDER BY order_ts DESC) = 1<br>
-⬜ Add QUALIFY ROW_NUMBER() OVER (PARTITION BY customer_id ORDER BY order_ts DESC) = 1</p>
+<p>⬜ <code>INSERT INTO</code> the target table by selecting all of the rows from the staging table<br>
+⬜ <code>INSERT OVERWRITE INTO</code> the target table from the staging table rows<br>
+⬜ <code>MERGE INTO</code> the target table using the staging table, matched on customer ID<br>
+⬜ <code>COPY INTO</code> the target table with the staging table as the data source</p>
+<h6 id="a-table-orders-has-customer_id-and-order_ts-columns-a-query-must-return-only-the-latest-order-row-for-each-customer-with-all-columns-in-one-select-and-with-no-subquery-which-approach-works">A table orders has <code>customer_id</code> and <code>order_ts</code> columns. A query must return only the latest order row for each customer, with all columns, in one SELECT and with no subquery. Which approach works?</h6>
+<p>⬜ Add <code>HAVING ROW_NUMBER() OVER (PARTITION BY customer_id ORDER BY order_ts DESC) = 1</code><br>
+⬜ Add <code>GROUP BY customer_id</code> and select <code>MAX(order_ts)</code> together with all the other columns<br>
+⬜ Add <code>WHERE ROW_NUMBER() OVER (PARTITION BY customer_id ORDER BY order_ts DESC) = 1</code><br>
+⬜ Add <code>QUALIFY ROW_NUMBER() OVER (PARTITION BY customer_id ORDER BY order_ts DESC) = 1</code></p>
 <h6 id="which-statements-about-time-travel-queries-and-commands-are-correct-select-two">Which statements about Time Travel queries and commands are correct? (Select TWO.)</h6>
-<p>⬜ UNDROP TABLE restores a dropped table that is still within its retention period<br>
-⬜ UNDROP can restore a table only after it has entered Fail-safe<br>
-⬜ SELECT … AT(OFFSET =&gt; -3600) returns data as it was an hour ago<br>
+<p>⬜ <code>UNDROP TABLE</code> restores a dropped table that is still within its retention period<br>
+⬜ <code>UNDROP</code> can restore a table only after it has entered Fail-safe<br>
+⬜ <code>SELECT … AT(OFFSET =&gt; -3600)</code> returns data as it was an hour ago<br>
 ⬜ Time Travel queries require a separate restore warehouse</p>
 <h6 id="a-warehouse-has-many-queries-waiting-in-the-queue-which-view-or-column-helps-confirm-this">A warehouse has many queries waiting in the queue. Which view or column helps confirm this?</h6>
-<p>⬜ QUEUED_OVERLOAD_TIME in QUERY_HISTORY<br>
-⬜ BYTES_SPILLED_TO_REMOTE_STORAGE in QUERY_HISTORY<br>
-⬜ PARTITIONS_SCANNED in QUERY_HISTORY<br>
-⬜ CREDITS_USED_CLOUD_SERVICES in METERING_HISTORY</p>
+<p>⬜ <code>QUEUED_OVERLOAD_TIME</code> in <code>QUERY_HISTORY</code><br>
+⬜ <code>BYTES_SPILLED_TO_REMOTE_STORAGE</code> in <code>QUERY_HISTORY</code><br>
+⬜ <code>PARTITIONS_SCANNED</code> in <code>QUERY_HISTORY</code><br>
+⬜ <code>CREDITS_USED_CLOUD_SERVICES</code> in <code>METERING_HISTORY</code></p>
 <h6 id="an-accidental-cross-join-on-a-large-warehouse-ran-for-nine-hours-overnight-before-anyone-noticed-which-setting-would-have-limited-the-credits-burned-by-that-single-statement">An accidental cross join on a large warehouse ran for nine hours overnight before anyone noticed. Which setting would have limited the credits burned by that single statement?</h6>
-<p>⬜ STATEMENT_TIMEOUT_IN_SECONDS on the warehouse<br>
-⬜ AUTO_SUSPEND on the warehouse<br>
-⬜ MAX_CLUSTER_COUNT on the warehouse<br>
-⬜ MAX_DATA_EXTENSION_TIME_IN_DAYS on the source tables</p>
-<h6 id="a-table-is-loaded-each-day-in-order-of-event_date-analysts-query-one-day-at-a-time-with-a-filter-on-event_date-and-the-queries-scan-very-few-micro-partitions-what-makes-this-pruning-work">A table is loaded each day in order of event_date. Analysts query one day at a time with a filter on event_date, and the queries scan very few micro-partitions. What makes this pruning work?</h6>
+<p>⬜ <code>STATEMENT_TIMEOUT_IN_SECONDS</code> on the warehouse<br>
+⬜ <code>AUTO_SUSPEND</code> on the warehouse<br>
+⬜ <code>MAX_CLUSTER_COUNT</code> on the warehouse<br>
+⬜ <code>MAX_DATA_EXTENSION_TIME_IN_DAYS</code> on the source tables</p>
+<h6 id="a-table-is-loaded-each-day-in-order-of-event_date-analysts-query-one-day-at-a-time-with-a-filter-on-event_date-and-the-queries-scan-very-few-micro-partitions-what-makes-this-pruning-work">A table is loaded each day in order of <code>event_date</code>. Analysts query one day at a time with a filter on <code>event_date</code>, and the queries scan very few micro-partitions. What makes this pruning work?</h6>
 <p>⬜ Each micro-partition stores min and max values, and date-ordered loads keep those ranges narrow<br>
-⬜ Snowflake builds an automatic index on event_date and then reads only the matching rows from storage<br>
+⬜ Snowflake builds an automatic index on <code>event_date</code> and then reads only the matching rows from storage<br>
 ⬜ The result cache saves each day as its own answer, so the filter reads a saved result<br>
 ⬜ The warehouse cache keeps recent days in memory and skips the older days of data</p>
 <h6 id="an-analyst-is-exploring-distributions-in-a-40-tb-table-and-reruns-variations-of-the-same-query-dozens-of-times-spending-large-amounts-of-compute-on-work-that-only-needs-to-be-indicative-what-should-they-use">An analyst is exploring distributions in a 40 TB table and reruns variations of the same query dozens of times, spending large amounts of compute on work that only needs to be indicative. What should they use?</h6>

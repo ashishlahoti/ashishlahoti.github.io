@@ -15,7 +15,7 @@
 <meta property="og:url" content="https://codingnconcepts.com/oracle/oracle-agentic-ai-foundations-associate-1z0-1157-exam-questions/" />
 <meta property="og:image" content="https://codingnconcepts.com/img/logo/oracle.png" />
 <meta property="article:published_time" content="2026-11-17T00:00:00+00:00" />
-<meta property="article:modified_time" content="2026-12-06T00:00:00+00:00" />
+<meta property="article:modified_time" content="2026-12-22T00:00:00+00:00" />
 <meta property="og:site_name" content="CodingNConcepts" />
 
 <meta property="article:author" content="https://www.facebook.com/codingnconcepts" />
@@ -87,7 +87,7 @@
     "copyrightYear": "2026",
     "dateCreated": "2026-11-17T00:00:00.00Z",
     "datePublished": "2026-11-17T00:00:00.00Z",
-    "dateModified": "2026-12-06T00:00:00.00Z",
+    "dateModified": "2026-12-22T00:00:00.00Z",
     "publisher":{
         "@type":"Organization",
         "name": "Coding N Concepts",
@@ -720,7 +720,7 @@
 </div>
 <div class="meta__item-datetime meta__item">
 	<svg class="meta__icon icon icon-time" width="16" height="14" viewBox="0 0 30 28"><path d="M15 0C7 0 1 6 1 14s6 14 14 14 14-6 14-14S23 0 15 0zm0 25C9 25 4 20 4 14S9 3 15 3s11 5 11 11-5 11-11 11zm1-18h-2v8.4l6.8 4.4L22 18l-6-3.8V7z"/></svg>
-	<time class="meta__text" datetime="2026-12-06T00:00:00Z">Last Modified: Dec 06, 2026</time>
+	<time class="meta__text" datetime="2026-12-22T00:00:00Z">Last Modified: Dec 22, 2026</time>
 </div>
 
 <div class="meta__item-categories meta__item">
@@ -861,7 +861,7 @@ div[autonumbering] p { font-size: 15px;}
 <hr>
 <h3 id="domain-2-langchain-for-ai-agents">Domain 2: LangChain for AI Agents</h3>
 <hr>
-<h6 id="what-does-langchains-create_agent-build">What does LangChain&rsquo;s create_agent build?</h6>
+<h6 id="what-does-langchains-create_agent-build">What does LangChain&rsquo;s <code>create_agent</code> build?</h6>
 <p>⬜ A vector database for storing documents<br>
 ⬜ A fine-tuned version of the model<br>
 ⬜ A tool-calling agent loop<br>
@@ -878,7 +878,7 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ Change the model ID</p>
 <h6 id="how-does-a-langchain-agent-keep-a-conversations-history-across-separate-invocations">How does a LangChain agent keep a conversation&rsquo;s history across separate invocations?</h6>
 <p>⬜ It re-reads the whole database each time<br>
-⬜ State holds messages; pass a thread_id<br>
+⬜ State holds messages; pass a <code>thread_id</code><br>
 ⬜ It fine-tunes itself after each message<br>
 ⬜ It can&rsquo;t; every call starts from nothing</p>
 <h6 id="inside-a-langchain-agent-what-happens-after-the-model-responds-with-a-tool-call">Inside a LangChain agent, what happens after the model responds with a tool call?</h6>
@@ -927,13 +927,13 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ It can&rsquo;t call tools<br>
 ⬜ One API for model calls, tools and multi-step flows<br>
 ⬜ It requires you to train a new model for each application</p>
-<h6 id="in-the-openai-agents-sdk-what-does-runnerrun_syncagent-prompt-do">In the OpenAI Agents SDK, what does Runner.run_sync(agent, prompt) do?</h6>
+<h6 id="in-the-openai-agents-sdk-what-does-runnerrun_syncagent-prompt-do">In the OpenAI Agents SDK, what does <code>Runner.run_sync(agent, prompt)</code> do?</h6>
 <p>⬜ It deploys the agent to a server<br>
-⬜ It runs the agent loop and returns a result with final_output<br>
+⬜ It runs the agent loop and returns a result with <code>final_output</code><br>
 ⬜ It only checks the agent&rsquo;s syntax<br>
 ⬜ It trains the agent on the prompt before answering it</p>
 <h6 id="how-does-the-agents-sdk-turn-a-python-function-into-a-tool">How does the Agents SDK turn a Python function into a tool?</h6>
-<p>⬜ Decorate with @function_tool<br>
+<p>⬜ Decorate with <code>@function_tool</code><br>
 ⬜ By writing the JSON schema by hand in the prompt<br>
 ⬜ By uploading it to a vector store<br>
 ⬜ By running it in a guardrail</p>
@@ -941,13 +941,13 @@ div[autonumbering] p { font-size: 15px;}
 <p>⬜ As a separate API endpoint<br>
 ⬜ As a guardrail<br>
 ⬜ As a system prompt<br>
-⬜ As a tool named transfer_to_refund_agent</p>
+⬜ As a tool named <code>transfer_to_refund_agent</code></p>
 <h6 id="a-support-system-has-billing-refund-and-technical-specialists-a-front-line-agent-should-pass-each-conversation-to-the-right-specialist-who-then-handles-the-rest-which-pattern-fits">A support system has billing, refund and technical specialists. A front-line agent should pass each conversation to the right specialist, who then handles the rest. Which pattern fits?</h6>
 <p>⬜ A single agent with no tools<br>
 ⬜ A triage agent with handoffs to specialist agents<br>
 ⬜ A guardrail per specialist<br>
 ⬜ Fine-tuning one model for all three areas</p>
-<h6 id="an-input-guardrails-function-returns-tripwire_triggeredtrue-what-happens">An input guardrail&rsquo;s function returns tripwire_triggered=True. What happens?</h6>
+<h6 id="an-input-guardrails-function-returns-tripwire_triggeredtrue-what-happens">An input guardrail&rsquo;s function returns <code>tripwire_triggered=True</code>. What happens?</h6>
 <p>⬜ The agent continues and adds a warning to the answer<br>
 ⬜ The guardrail retries the request<br>
 ⬜ It raises a tripwire exception<br>
@@ -990,11 +990,11 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ Autoscale replicas on a metric like RPS<br>
 ⬜ By adding more vector stores<br>
 ⬜ It can&rsquo;t scale; it always runs exactly one replica</p>
-<h6 id="after-calling-clientresponsescreate-with-the-openai-sdk-against-oci-which-property-gives-the-models-text-answer">After calling client.responses.create(&hellip;) with the OpenAI SDK against OCI, which property gives the model&rsquo;s text answer?</h6>
-<p>⬜ response.embedding<br>
-⬜ response.sql<br>
-⬜ response.vector_store_ids<br>
-⬜ response.output_text</p>
+<h6 id="after-calling-clientresponsescreate-with-the-openai-sdk-against-oci-which-property-gives-the-models-text-answer">After calling <code>client.responses.create(...)</code> with the OpenAI SDK against OCI, which property gives the model&rsquo;s text answer?</h6>
+<p>⬜ <code>response.embedding</code><br>
+⬜ <code>response.sql</code><br>
+⬜ <code>response.vector_store_ids</code><br>
+⬜ <code>response.output_text</code></p>
 <hr>
 <h3 id="domain-6-agentic-ai-for-oracle-ai-database">Domain 6: Agentic AI for Oracle AI Database</h3>
 <hr>
@@ -1009,15 +1009,15 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ Text, chunks, tokens, vectors, then the vector index<br>
 ⬜ Chunks, vector index, text, tokens</p>
 <h6 id="how-can-you-generate-embeddings-inside-oracle-ai-database-without-calling-an-external-service">How can you generate embeddings inside Oracle AI Database without calling an external service?</h6>
-<p>⬜ Load an ONNX model; use VECTOR_EMBEDDING<br>
+<p>⬜ Load an ONNX model; use <code>VECTOR_EMBEDDING</code><br>
 ⬜ Run a Python script on every row from a client<br>
 ⬜ Use Oracle Text keyword indexes<br>
 ⬜ Export the table to CSV and embed it elsewhere</p>
 <h6 id="which-sql-pattern-returns-the-10-rows-most-similar-to-a-query-vector">Which SQL pattern returns the 10 rows most similar to a query vector?</h6>
-<p>⬜ WHERE doc_text LIKE &lsquo;%query%&rsquo;<br>
-⬜ GROUP BY doc_vector<br>
-⬜ ORDER BY VECTOR_DISTANCE(&hellip;) DESC FETCH FIRST 10 ROWS ONLY<br>
-⬜ ORDER BY VECTOR_DISTANCE(&hellip;) FETCH FIRST 10 ROWS ONLY</p>
+<p>⬜ <code>WHERE doc_text LIKE '%query%'</code><br>
+⬜ <code>GROUP BY doc_vector</code><br>
+⬜ <code>ORDER BY VECTOR_DISTANCE(...) DESC FETCH FIRST 10 ROWS ONLY</code><br>
+⬜ <code>ORDER BY VECTOR_DISTANCE(...) FETCH FIRST 10 ROWS ONLY</code></p>
 <h6 id="a-search-must-combine-semantic-similarity-with-exact-keyword-matching-on-the-same-documents-which-index-type-fits">A search must combine semantic similarity with exact keyword matching on the same documents. Which index type fits?</h6>
 <p>⬜ A B-tree index on the ID column<br>
 ⬜ A bitmap index<br>
@@ -1037,7 +1037,7 @@ div[autonumbering] p { font-size: 15px;}
 <p>⬜ Select AI with showsql<br>
 ⬜ Select AI with narrate<br>
 ⬜ Oracle Text CONTAINS<br>
-⬜ DBMS_VECTOR.LOAD_ONNX_MODEL</p>
+⬜ <code>DBMS_VECTOR.LOAD_ONNX_MODEL</code></p>
 <h6 id="what-does-the-oracle-autonomous-ai-database-mcp-server-provide">What does the Oracle Autonomous AI Database MCP Server provide?</h6>
 <p>⬜ A self-hosted server you must install on a VM<br>
 ⬜ A desktop chat app<br>

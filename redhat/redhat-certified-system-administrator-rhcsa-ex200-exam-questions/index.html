@@ -863,63 +863,63 @@ div[autonumbering] p { font-size: 15px;}
 <h3 id="domain-1-understand-and-use-essential-tools">Domain 1: Understand and use essential tools</h3>
 <hr>
 <h6 id="a-script-must-be-readable-writable-and-executable-by-its-owner-readable-and-executable-by-its-group-and-only-readable-by-everyone-else-which-command-sets-this">A script must be readable, writable and executable by its owner, readable and executable by its group, and only readable by everyone else. Which command sets this?</h6>
-<p>⬜ chmod 755 script.sh<br>
-⬜ chmod 754 script.sh<br>
-⬜ chmod 644 script.sh<br>
-⬜ chmod 777 script.sh</p>
-<h6 id="an-administrator-needs-every-file-under-var-owned-by-the-user-alice-which-command-finds-them">An administrator needs every file under /var owned by the user alice. Which command finds them?</h6>
-<p>⬜ grep -r alice /var<br>
-⬜ ls -la /var | grep alice<br>
-⬜ find /var -user alice<br>
-⬜ locate -user alice /var</p>
-<h6 id="which-command-creates-a-gzip-compressed-tar-archive-of-etcmyapp-named-archivetargz">Which command creates a gzip-compressed tar archive of /etc/myapp named archive.tar.gz?</h6>
-<p>⬜ tar -xzvf archive.tar.gz /etc/myapp<br>
-⬜ gzip -r /etc/myapp &gt; archive.tar.gz<br>
-⬜ tar -cjvf archive.tar.gz /etc/myapp<br>
-⬜ tar -czvf archive.tar.gz /etc/myapp</p>
+<p>⬜ <code>chmod 755 script.sh</code><br>
+⬜ <code>chmod 754 script.sh</code><br>
+⬜ <code>chmod 644 script.sh</code><br>
+⬜ <code>chmod 777 script.sh</code></p>
+<h6 id="an-administrator-needs-every-file-under-var-owned-by-the-user-alice-which-command-finds-them">An administrator needs every file under <code>/var</code> owned by the user alice. Which command finds them?</h6>
+<p>⬜ <code>grep -r alice /var</code><br>
+⬜ <code>ls -la /var | grep alice</code><br>
+⬜ <code>find /var -user alice</code><br>
+⬜ <code>locate -user alice /var</code></p>
+<h6 id="which-command-creates-a-gzip-compressed-tar-archive-of-etcmyapp-named-archivetargz">Which command creates a gzip-compressed tar archive of <code>/etc/myapp</code> named <code>archive.tar.gz</code>?</h6>
+<p>⬜ <code>tar -xzvf archive.tar.gz /etc/myapp</code><br>
+⬜ <code>gzip -r /etc/myapp &gt; archive.tar.gz</code><br>
+⬜ <code>tar -cjvf archive.tar.gz /etc/myapp</code><br>
+⬜ <code>tar -czvf archive.tar.gz /etc/myapp</code></p>
 <h6 id="what-is-the-key-difference-between-a-hard-link-and-a-symbolic-link">What is the key difference between a hard link and a symbolic link?</h6>
 <p>⬜ A hard link is another name for the same inode; a symbolic link is a separate file that stores a path to its target<br>
 ⬜ A symbolic link shares the target&rsquo;s inode<br>
 ⬜ Hard links can point to directories on other file systems<br>
 ⬜ There is no practical difference</p>
-<h6 id="df-shows-free-space-per-file-system-but-the-administrator-needs-the-total-size-of-the-varlog-directory-which-command-shows-it">df shows free space per file system, but the administrator needs the total size of the /var/log directory. Which command shows it?</h6>
-<p>⬜ du -sh /var/log<br>
-⬜ df -h /var/log<br>
-⬜ ls -lh /var/log<br>
-⬜ fdisk -l</p>
+<h6 id="df-shows-free-space-per-file-system-but-the-administrator-needs-the-total-size-of-the-varlog-directory-which-command-shows-it">df shows free space per file system, but the administrator needs the total size of the <code>/var/log</code> directory. Which command shows it?</h6>
+<p>⬜ <code>du -sh /var/log</code><br>
+⬜ <code>df -h /var/log</code><br>
+⬜ <code>ls -lh /var/log</code><br>
+⬜ <code>fdisk -l</code></p>
 <h6 id="an-administrator-wants-to-log-in-to-a-server-over-ssh-with-a-key-instead-of-a-password-what-are-the-usual-steps">An administrator wants to log in to a server over SSH with a key instead of a password. What are the usual steps?</h6>
 <p>⬜ Run ssh-agent on the server<br>
-⬜ Copy the private key to the server&rsquo;s authorized_keys file<br>
-⬜ Edit /etc/hosts on the client<br>
+⬜ Copy the private key to the server&rsquo;s <code>authorized_keys</code> file<br>
+⬜ Edit <code>/etc/hosts</code> on the client<br>
 ⬜ Run ssh-keygen on the client, then copy the public key to the server with ssh-copy-id</p>
 <h6 id="an-administrator-needs-a-files-inode-number-size-permissions-in-octal-and-access-modify-and-change-times-which-command-shows-all-of-these">An administrator needs a file&rsquo;s inode number, size, permissions in octal and access, modify and change times. Which command shows all of these?</h6>
-<p>⬜ file file<br>
-⬜ ls file<br>
-⬜ stat file<br>
-⬜ du file</p>
+<p>⬜ <code>file file</code><br>
+⬜ <code>ls file</code><br>
+⬜ <code>stat file</code><br>
+⬜ <code>du file</code></p>
 <hr>
 <h3 id="domain-2-manage-software">Domain 2: Manage software</h3>
 <hr>
 <h6 id="on-rhel-which-commands-search-for-the-httpd-package-and-install-it">On RHEL, which commands search for the httpd package and install it?</h6>
-<p>⬜ rpm -search httpd, then rpm -i httpd<br>
-⬜ dnf search httpd, then dnf install httpd<br>
-⬜ apt search httpd, then apt install httpd<br>
-⬜ flatpak search httpd, then flatpak install httpd</p>
+<p>⬜ <code>rpm -search httpd</code>, then <code>rpm -i httpd</code><br>
+⬜ <code>dnf search httpd</code>, then <code>dnf install httpd</code><br>
+⬜ <code>apt search httpd</code>, then <code>apt install httpd</code><br>
+⬜ <code>flatpak search httpd</code>, then <code>flatpak install httpd</code></p>
 <h6 id="a-host-without-internet-access-must-install-rpms-from-a-directory-of-packages-what-is-needed-so-dnf-can-use-it">A host without internet access must install RPMs from a directory of packages. What is needed so dnf can use it?</h6>
-<p>⬜ Only copy the RPMs into /var/cache/dnf<br>
+<p>⬜ Only copy the RPMs into <code>/var/cache/dnf</code><br>
 ⬜ Only run createrepo in the directory<br>
 ⬜ Add the directory to PATH<br>
-⬜ Repository metadata for the directory (createrepo) and a .repo file in /etc/yum.repos.d/ with a file:// baseurl</p>
+⬜ Repository metadata for the directory (createrepo) and a .repo file in <code>/etc/yum.repos.d/</code> with a file:// baseurl</p>
 <h6 id="a-new-rhel-host-can-only-see-the-repositories-on-its-installation-media-what-must-be-done-to-get-updates-from-the-red-hat-content-delivery-network">A new RHEL host can only see the repositories on its installation media. What must be done to get updates from the Red Hat Content Delivery Network?</h6>
-<p>⬜ Edit /etc/redhat-release<br>
+<p>⬜ Edit <code>/etc/redhat-release</code><br>
 ⬜ Register the system with subscription-manager<br>
 ⬜ Install the epel-release package<br>
-⬜ Run dnf clean all</p>
+⬜ Run <code>dnf clean all</code></p>
 <h6 id="an-administrator-needs-to-add-the-flathub-repository-for-flatpak-applications-without-failing-if-it-is-already-configured-which-command-does-this">An administrator needs to add the Flathub repository for Flatpak applications, without failing if it is already configured. Which command does this?</h6>
-<p>⬜ dnf config-manager &ndash;add-repo flathub<br>
-⬜ flatpak install flathub<br>
-⬜ flatpak remote-add &ndash;if-not-exists flathub <a href="https://dl.flathub.org/repo/flathub.flatpakrepo">https://dl.flathub.org/repo/flathub.flatpakrepo</a><br>
-⬜ flatpak remotes &ndash;add flathub</p>
+<p>⬜ <code>dnf config-manager --add-repo flathub</code><br>
+⬜ <code>flatpak install flathub</code><br>
+⬜ <code>flatpak remote-add --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo</code><br>
+⬜ <code>flatpak remotes --add flathub</code></p>
 <h6 id="how-does-an-administrator-install-an-application-from-a-configured-flatpak-remote-and-later-remove-it">How does an administrator install an application from a configured Flatpak remote and later remove it?</h6>
 <p>⬜ <code>flatpak install &lt;remote&gt; &lt;app-id&gt;</code>, then <code>flatpak uninstall &lt;app-id&gt;</code><br>
 ⬜ <code>dnf install &lt;app-id&gt;</code>, then <code>dnf remove &lt;app-id&gt;</code><br>
@@ -928,64 +928,64 @@ div[autonumbering] p { font-size: 15px;}
 <hr>
 <h3 id="domain-3-create-simple-shell-scripts">Domain 3: Create simple shell scripts</h3>
 <hr>
-<h6 id="inside-a-script-run-as-backupsh-data-mntbackup-which-variable-holds-mntbackup">Inside a script run as ./backup.sh /data /mnt/backup, which variable holds /mnt/backup?</h6>
+<h6 id="inside-a-script-run-as-backupsh-data-mntbackup-which-variable-holds-mntbackup">Inside a script run as <code>./backup.sh /data /mnt/backup</code>, which variable holds <code>/mnt/backup</code>?</h6>
 <p>⬜ $1<br>
 ⬜ $0<br>
 ⬜ $#<br>
 ⬜ $2</p>
-<h6 id="a-script-should-print-a-message-only-if-etcmyappconf-exists-and-is-a-regular-file-which-test-is-correct">A script should print a message only if /etc/myapp.conf exists and is a regular file. Which test is correct?</h6>
-<p>⬜ if [ -f /etc/myapp.conf ]; then echo found; fi<br>
-⬜ if [ -d /etc/myapp.conf ]; then echo found; fi<br>
-⬜ if [ -z /etc/myapp.conf ]; then echo found; fi<br>
-⬜ if (/etc/myapp.conf); then echo found; fi</p>
-<h6 id="a-script-must-run-useradd-for-each-name-listed-one-per-line-in-userstxt-which-loop-does-this">A script must run useradd for each name listed, one per line, in users.txt. Which loop does this?</h6>
-<p>⬜ if u in users.txt; then useradd $u; fi<br>
-⬜ for u in users.txt; do useradd &ldquo;$u&rdquo;; done<br>
-⬜ for u in $(cat users.txt); do useradd &ldquo;$u&rdquo;; done<br>
-⬜ while users.txt; do useradd; done</p>
+<h6 id="a-script-should-print-a-message-only-if-etcmyappconf-exists-and-is-a-regular-file-which-test-is-correct">A script should print a message only if <code>/etc/myapp.conf</code> exists and is a regular file. Which test is correct?</h6>
+<p>⬜ <code>if [ -f /etc/myapp.conf ]; then echo found; fi</code><br>
+⬜ <code>if [ -d /etc/myapp.conf ]; then echo found; fi</code><br>
+⬜ <code>if [ -z /etc/myapp.conf ]; then echo found; fi</code><br>
+⬜ <code>if (/etc/myapp.conf); then echo found; fi</code></p>
+<h6 id="a-script-must-run-useradd-for-each-name-listed-one-per-line-in-userstxt-which-loop-does-this">A script must run useradd for each name listed, one per line, in <code>users.txt</code>. Which loop does this?</h6>
+<p>⬜ <code>if u in users.txt; then useradd $u; fi</code><br>
+⬜ <code>for u in users.txt; do useradd &quot;$u&quot;; done</code><br>
+⬜ <code>for u in $(cat users.txt); do useradd &quot;$u&quot;; done</code><br>
+⬜ <code>while users.txt; do useradd; done</code></p>
 <hr>
 <h3 id="domain-4-operate-running-systems">Domain 4: Operate running systems</h3>
 <hr>
 <h6 id="on-rhel-10-the-root-password-is-lost-which-approach-regains-access-from-the-boot-menu">On RHEL 10 the root password is lost. Which approach regains access from the boot menu?</h6>
 <p>⬜ Run systemctl set-password root from the login screen<br>
-⬜ Edit the GRUB entry to boot into a shell (for example with init=/bin/bash), remount / read-write, run passwd, then touch /.autorelabel<br>
+⬜ Edit the GRUB entry to boot into a shell (for example with <code>init=/bin/bash</code>), remount / read-write, run passwd, then touch /.autorelabel<br>
 ⬜ Boot normally and run passwd as an ordinary user<br>
-⬜ Delete /etc/shadow from rescue media</p>
+⬜ Delete <code>/etc/shadow</code> from rescue media</p>
 <h6 id="which-command-lists-all-processes-sorted-with-the-highest-cpu-use-first">Which command lists all processes sorted with the highest CPU use first?</h6>
-<p>⬜ ps aux &ndash;sort=-%cpu<br>
-⬜ ps -ef &ndash;sort=pid<br>
-⬜ free -h<br>
-⬜ uptime</p>
+<p>⬜ <code>ps aux --sort=-%cpu</code><br>
+⬜ <code>ps -ef --sort=pid</code><br>
+⬜ <code>free -h</code><br>
+⬜ <code>uptime</code></p>
 <h6 id="a-batch-job-should-run-at-a-lower-cpu-priority-so-it-doesnt-slow-interactive-users-which-command-starts-it-that-way">A batch job should run at a lower CPU priority so it doesn&rsquo;t slow interactive users. Which command starts it that way?</h6>
-<p>⬜ nice -n -10 ./batch.sh<br>
-⬜ renice 10 ./batch.sh<br>
-⬜ nice -n 10 ./batch.sh<br>
-⬜ kill -STOP ./batch.sh</p>
+<p>⬜ <code>nice -n -10 ./batch.sh</code><br>
+⬜ <code>renice 10 ./batch.sh</code><br>
+⬜ <code>nice -n 10 ./batch.sh</code><br>
+⬜ <code>kill -STOP ./batch.sh</code></p>
 <h6 id="several-processes-named-myapp-are-misbehaving-which-command-signals-all-of-them-by-name">Several processes named myapp are misbehaving. Which command signals all of them by name?</h6>
-<p>⬜ kill myapp<br>
-⬜ pkill myapp<br>
-⬜ stop myapp<br>
-⬜ ps -k myapp</p>
+<p>⬜ <code>kill myapp</code><br>
+⬜ <code>pkill myapp</code><br>
+⬜ <code>stop myapp</code><br>
+⬜ <code>ps -k myapp</code></p>
 <h6 id="a-server-should-use-the-throughput-performance-tuning-profile-which-commands-list-the-profiles-and-apply-it">A server should use the throughput-performance tuning profile. Which commands list the profiles and apply it?</h6>
-<p>⬜ tune2fs -l, then tune2fs -o throughput-performance<br>
-⬜ systemctl list tuned-profiles<br>
-⬜ sysctl -p throughput-performance<br>
-⬜ tuned-adm list, then tuned-adm profile throughput-performance</p>
+<p>⬜ <code>tune2fs -l</code>, then <code>tune2fs -o throughput-performance</code><br>
+⬜ <code>systemctl list tuned-profiles</code><br>
+⬜ <code>sysctl -p throughput-performance</code><br>
+⬜ <code>tuned-adm list</code>, then <code>tuned-adm profile throughput-performance</code></p>
 <h6 id="an-administrator-wants-to-watch-all-new-journal-entries-live-while-a-service-starts-which-command">An administrator wants to watch all new journal entries live while a service starts. Which command?</h6>
-<p>⬜ journalctl &ndash;vacuum-size=500M<br>
-⬜ journalctl -f<br>
-⬜ dmesg &ndash;clear<br>
-⬜ cat /var/log/syslog</p>
+<p>⬜ <code>journalctl --vacuum-size=500M</code><br>
+⬜ <code>journalctl -f</code><br>
+⬜ <code>dmesg --clear</code><br>
+⬜ <code>cat /var/log/syslog</code></p>
 <h6 id="journal-entries-disappear-after-every-reboot-what-makes-the-journal-persistent">Journal entries disappear after every reboot. What makes the journal persistent?</h6>
-<p>⬜ Run journalctl &ndash;vacuum-time=30d<br>
+<p>⬜ Run <code>journalctl --vacuum-time=30d</code><br>
 ⬜ Set Storage=volatile<br>
-⬜ Set Storage=persistent in /etc/systemd/journald.conf (or create /var/log/journal) and restart systemd-journald<br>
-⬜ Run journalctl -f at boot</p>
-<h6 id="a-nightly-job-must-copy-only-changed-files-from-vardata-to-backupremotebackupsdata-over-ssh-keeping-permissions-and-times-with-compression-which-command">A nightly job must copy only changed files from /var/data/ to backup@remote:/backups/data/ over SSH, keeping permissions and times, with compression. Which command?</h6>
-<p>⬜ rsync -avz /var/data/ backup@remote:/backups/data/<br>
-⬜ scp -r /var/data backup@remote:/backups/data<br>
-⬜ cp -a /var/data /backups/data<br>
-⬜ ftp put /var/data</p>
+⬜ Set Storage=persistent in <code>/etc/systemd/journald.conf</code> (or create <code>/var/log/journal</code>) and restart systemd-journald<br>
+⬜ Run <code>journalctl -f</code> at boot</p>
+<h6 id="a-nightly-job-must-copy-only-changed-files-from-vardata-to-backupremotebackupsdata-over-ssh-keeping-permissions-and-times-with-compression-which-command">A nightly job must copy only changed files from <code>/var/data/</code> to backup@remote:/backups/data/ over SSH, keeping permissions and times, with compression. Which command?</h6>
+<p>⬜ <code>rsync -avz /var/data/ backup@remote:/backups/data/</code><br>
+⬜ <code>scp -r /var/data backup@remote:/backups/data</code><br>
+⬜ <code>cp -a /var/data /backups/data</code><br>
+⬜ <code>ftp put /var/data</code></p>
 <h6 id="what-is-proc">What is /proc?</h6>
 <p>⬜ A directory of crash dumps<br>
 ⬜ Persistent storage for system logs<br>
@@ -995,10 +995,10 @@ div[autonumbering] p { font-size: 15px;}
 <h3 id="domain-5-configure-local-storage">Domain 5: Configure local storage</h3>
 <hr>
 <h6 id="volume-group-vg0-has-free-space-which-command-creates-a-5-gib-logical-volume-named-data">Volume group vg0 has free space. Which command creates a 5 GiB logical volume named data?</h6>
-<p>⬜ lvcreate -s 5G data vg0<br>
-⬜ vgcreate -L 5G data vg0<br>
-⬜ pvcreate -L 5G -n data vg0<br>
-⬜ lvcreate -L 5G -n data vg0</p>
+<p>⬜ <code>lvcreate -s 5G data vg0</code><br>
+⬜ <code>vgcreate -L 5G data vg0</code><br>
+⬜ <code>pvcreate -L 5G -n data vg0</code><br>
+⬜ <code>lvcreate -L 5G -n data vg0</code></p>
 <h6 id="an-xfs-file-system-on-devvg0data-must-mount-at-mntdata-at-every-boot-what-should-be-added">An XFS file system on /dev/vg0/data must mount at /mnt/data at every boot. What should be added?</h6>
 <p>⬜ A mount command in <code>/etc/rc.local</code><br>
 ⬜ Run <code>mount /dev/vg0/data /mnt/data</code> once<br>
@@ -1009,34 +1009,34 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ <code>mkswap /dev/sdb2</code>, <code>swapon /dev/sdb2</code>, and an <code>/etc/fstab</code> entry with type <code>swap</code><br>
 ⬜ <code>mkswap /dev/sdb2</code> only<br>
 ⬜ <code>swapon -a</code> only</p>
-<h6 id="a-new-xfs-file-system-on-devsdb1-must-be-mounted-at-data-automatically-after-every-reboot-which-two-steps-are-required-select-two">A new XFS file system on /dev/sdb1 must be mounted at /data automatically after every reboot. Which two steps are required? (select two)</h6>
-<p>⬜ Add an entry for the file system (ideally by UUID) to /etc/fstab<br>
+<h6 id="a-new-xfs-file-system-on-devsdb1-must-be-mounted-at-data-automatically-after-every-reboot-which-two-steps-are-required-select-two">A new XFS file system on <code>/dev/sdb1</code> must be mounted at <code>/data</code> automatically after every reboot. Which two steps are required? (select two)</h6>
+<p>⬜ Add an entry for the file system (ideally by UUID) to <code>/etc/fstab</code><br>
 ⬜ Reboot the system to create the mount<br>
-⬜ Create the /data mount point directory if it doesn&rsquo;t exist<br>
-⬜ Run mkfs.xfs again before each boot</p>
+⬜ Create the <code>/data</code> mount point directory if it doesn&rsquo;t exist<br>
+⬜ Run <code>mkfs.xfs</code> again before each boot</p>
 <hr>
 <h3 id="domain-6-create-and-configure-file-systems">Domain 6: Create and configure file systems</h3>
 <hr>
-<h6 id="a-logical-volume-holding-an-xfs-file-system-mounted-at-mntdata-was-extended-but-df-still-shows-the-old-size-which-command-grows-the-file-system">A logical volume holding an XFS file system mounted at /mnt/data was extended, but df still shows the old size. Which command grows the file system?</h6>
-<p>⬜ xfs_growfs /mnt/data<br>
-⬜ resize2fs /mnt/data<br>
-⬜ fsck -r /mnt/data<br>
-⬜ mkfs.xfs /dev/vg0/data</p>
-<h6 id="an-nfs-export-nfsservershare-must-be-mounted-at-mntnfs-at-every-boot-what-should-the-etcfstab-line-look-like">An NFS export nfsserver:/share must be mounted at /mnt/nfs at every boot. What should the /etc/fstab line look like?</h6>
-<p>⬜ /mnt/nfs nfsserver:/share nfs defaults 0 0<br>
-⬜ nfsserver:/share /mnt/nfs nfs defaults,_netdev 0 0<br>
-⬜ nfsserver:/share /mnt/nfs xfs defaults 0 0<br>
-⬜ //nfsserver/share /mnt/nfs cifs defaults 0 0</p>
+<h6 id="a-logical-volume-holding-an-xfs-file-system-mounted-at-mntdata-was-extended-but-df-still-shows-the-old-size-which-command-grows-the-file-system">A logical volume holding an XFS file system mounted at <code>/mnt/data</code> was extended, but df still shows the old size. Which command grows the file system?</h6>
+<p>⬜ <code>xfs_growfs /mnt/data</code><br>
+⬜ <code>resize2fs /mnt/data</code><br>
+⬜ <code>fsck -r /mnt/data</code><br>
+⬜ <code>mkfs.xfs /dev/vg0/data</code></p>
+<h6 id="an-nfs-export-nfsservershare-must-be-mounted-at-mntnfs-at-every-boot-what-should-the-etcfstab-line-look-like">An NFS export <code>nfsserver:/share</code> must be mounted at <code>/mnt/nfs</code> at every boot. What should the <code>/etc/fstab</code> line look like?</h6>
+<p>⬜ <code>/mnt/nfs nfsserver:/share</code> nfs defaults 0 0<br>
+⬜ <code>nfsserver:/share /mnt/nfs</code> nfs defaults,_netdev 0 0<br>
+⬜ <code>nfsserver:/share /mnt/nfs</code> xfs defaults 0 0<br>
+⬜ //nfsserver/share <code>/mnt/nfs</code> cifs defaults 0 0</p>
 <h6 id="nfs-shares-should-mount-automatically-when-mntautoname-is-accessed-and-unmount-when-idle-what-should-be-configured">NFS shares should mount automatically when <code>/mnt/auto/&lt;name&gt;</code> is accessed and unmount when idle. What should be configured?</h6>
 <p>⬜ autofs, with a master map entry for <code>/mnt/auto</code> pointing to a map file of NFS shares<br>
 ⬜ An <code>/etc/fstab</code> entry with the <code>auto</code> option<br>
 ⬜ A cron job that runs <code>mount -a</code> every minute<br>
 ⬜ A systemd timer that mounts all shares at boot</p>
-<h6 id="an-ext4-file-system-on-devsdb1-needs-repair-after-a-power-loss-what-should-be-done">An ext4 file system on /dev/sdb1 needs repair after a power loss. What should be done?</h6>
+<h6 id="an-ext4-file-system-on-devsdb1-needs-repair-after-a-power-loss-what-should-be-done">An ext4 file system on <code>/dev/sdb1</code> needs repair after a power loss. What should be done?</h6>
 <p>⬜ Run fsck while it is mounted<br>
-⬜ Run mkfs.ext4 /dev/sdb1<br>
-⬜ Run tune2fs &ndash;repair /dev/sdb1<br>
-⬜ Unmount it, then run fsck -y /dev/sdb1</p>
+⬜ Run <code>mkfs.ext4 /dev/sdb1</code><br>
+⬜ Run tune2fs <code>--repair /dev/sdb1</code><br>
+⬜ Unmount it, then run <code>fsck -y /dev/sdb1</code></p>
 <h6 id="five-users-need-different-permissions-on-one-file-beyond-what-owner-group-and-other-allow-what-should-be-used">Five users need different permissions on one file, beyond what owner, group and other allow. What should be used?</h6>
 <p>⬜ SELinux booleans<br>
 ⬜ firewalld rich rules<br>
@@ -1050,41 +1050,41 @@ div[autonumbering] p { font-size: 15px;}
 <hr>
 <h3 id="domain-7-deploy-configure-and-maintain-systems">Domain 7: Deploy, configure, and maintain systems</h3>
 <hr>
-<h6 id="a-custom-service-myappservice-works-with-systemctl-start-but-doesnt-start-after-a-reboot-which-command-makes-it-start-at-boot">A custom service myapp.service works with systemctl start but doesn&rsquo;t start after a reboot. Which command makes it start at boot?</h6>
-<p>⬜ systemctl enable myapp.service<br>
-⬜ systemctl start myapp.service<br>
-⬜ systemctl activate myapp.service<br>
-⬜ systemctl isolate myapp.service</p>
-<h6 id="backupsh-must-run-every-night-at-0230-for-the-current-user-which-crontab-line-added-with-crontab--e-does-this">backup.sh must run every night at 02:30 for the current user. Which crontab line, added with crontab -e, does this?</h6>
-<p>⬜ 2 30 * * * /path/to/backup.sh<br>
-⬜ 30 2 * * * /path/to/backup.sh<br>
-⬜ 30 2 * * 0 /path/to/backup.sh<br>
-⬜ @reboot /path/to/backup.sh</p>
+<h6 id="a-custom-service-myappservice-works-with-systemctl-start-but-doesnt-start-after-a-reboot-which-command-makes-it-start-at-boot">A custom service <code>myapp.service</code> works with <code>systemctl start</code> but doesn&rsquo;t start after a reboot. Which command makes it start at boot?</h6>
+<p>⬜ <code>systemctl enable myapp.service</code><br>
+⬜ <code>systemctl start myapp.service</code><br>
+⬜ <code>systemctl activate myapp.service</code><br>
+⬜ <code>systemctl isolate myapp.service</code></p>
+<h6 id="backupsh-must-run-every-night-at-0230-for-the-current-user-which-crontab-line-added-with-crontab--e-does-this"><code>backup.sh</code> must run every night at 02:30 for the current user. Which crontab line, added with <code>crontab -e</code>, does this?</h6>
+<p>⬜ <code>2 30 * * * /path/to/backup.sh</code><br>
+⬜ <code>30 2 * * * /path/to/backup.sh</code><br>
+⬜ <code>30 2 * * 0 /path/to/backup.sh</code><br>
+⬜ <code>@reboot /path/to/backup.sh</code></p>
 <h6 id="a-script-must-run-once-at-1500-today-and-never-again-which-tool-fits">A script must run once at 15:00 today and never again. Which tool fits?</h6>
 <p>⬜ <code>crontab -e</code> with <code>0 15 * * *</code><br>
 ⬜ <code>systemctl enable</code><br>
 ⬜ <code>nice -n 15</code><br>
 ⬜ <code>at 15:00</code></p>
 <h6 id="the-server-should-boot-to-a-text-console-instead-of-the-graphical-desktop-every-time-which-command">The server should boot to a text console instead of the graphical desktop, every time. Which command?</h6>
-<p>⬜ systemctl isolate multi-user.target<br>
-⬜ init 3<br>
-⬜ systemctl set-default multi-user.target<br>
-⬜ systemctl get-default</p>
+<p>⬜ <code>systemctl isolate multi-user.target</code><br>
+⬜ <code>init 3</code><br>
+⬜ <code>systemctl set-default multi-user.target</code><br>
+⬜ <code>systemctl get-default</code></p>
 <h6 id="the-server-must-synchronize-time-from-timeexamplecom-what-should-the-administrator-do">The server must synchronize time from time.example.com. What should the administrator do?</h6>
-<p>⬜ Add server time.example.com iburst to /etc/chrony.conf and restart chronyd<br>
+<p>⬜ Add server time.example.com iburst to <code>/etc/chrony.conf</code> and restart chronyd<br>
 ⬜ Start the ntpd service<br>
 ⬜ Run ntpdate time.example.com once<br>
-⬜ Run timedatectl set-timezone time.example.com</p>
-<h6 id="backupsh-must-run-monday-to-friday-at-0800-which-crontab-line">backup.sh must run Monday to Friday at 08:00. Which crontab line?</h6>
-<p>⬜ 0 8 1-5 * * /path/to/backup.sh<br>
-⬜ 0 8 * * 1-5 /path/to/backup.sh<br>
-⬜ 8 0 * * 1-5 /path/to/backup.sh<br>
-⬜ 0 8 * 1-5 * /path/to/backup.sh</p>
+⬜ Run <code>timedatectl set-timezone time.example.com</code></p>
+<h6 id="backupsh-must-run-monday-to-friday-at-0800-which-crontab-line"><code>backup.sh</code> must run Monday to Friday at 08:00. Which crontab line?</h6>
+<p>⬜ <code>0 8 1-5 * * /path/to/backup.sh</code><br>
+⬜ <code>0 8 * * 1-5 /path/to/backup.sh</code><br>
+⬜ <code>8 0 * * 1-5 /path/to/backup.sh</code><br>
+⬜ <code>0 8 * 1-5 * /path/to/backup.sh</code></p>
 <h6 id="a-cleanup-should-run-daily-through-systemd-instead-of-cron-what-is-created-besides-the-service-unit">A cleanup should run daily through systemd instead of cron. What is created besides the .service unit?</h6>
 <p>⬜ A .path unit with OnCalendar=daily<br>
 ⬜ A .socket unit that listens every day<br>
-⬜ A line in /etc/crontab pointing to the service<br>
-⬜ A .timer unit with OnCalendar=daily, enabled with systemctl enable &ndash;now cleanup.timer</p>
+⬜ A line in <code>/etc/crontab</code> pointing to the service<br>
+⬜ A .timer unit with OnCalendar=daily, enabled with <code>systemctl enable --now cleanup.timer</code></p>
 <h6 id="a-kernel-parameter-must-be-added-to-every-installed-kernels-boot-entry-which-command-does-this">A kernel parameter must be added to every installed kernel&rsquo;s boot entry. Which command does this?</h6>
 <p>⬜ <code>grub2-install --args=&quot;&lt;parameter&gt;&quot;</code><br>
 ⬜ <code>sysctl -w &lt;parameter&gt;</code><br>
@@ -1094,63 +1094,63 @@ div[autonumbering] p { font-size: 15px;}
 <h3 id="domain-8-manage-basic-networking">Domain 8: Manage basic networking</h3>
 <hr>
 <h6 id="connection-eth0-needs-a-static-19216811024-gateway-19216811-and-dns-8888-that-persist-across-reboots-which-approach">Connection eth0 needs a static 192.168.1.10/24, gateway 192.168.1.1 and DNS 8.8.8.8 that persist across reboots. Which approach?</h6>
-<p>⬜ ip addr add 192.168.1.10/24 dev eth0<br>
-⬜ ifconfig eth0 192.168.1.10 netmask 255.255.255.0<br>
-⬜ Edit /etc/network/interfaces<br>
-⬜ nmcli con mod eth0 ipv4.addresses 192.168.1.10/24 ipv4.gateway 192.168.1.1 ipv4.dns 8.8.8.8 ipv4.method manual, then nmcli con up eth0</p>
+<p>⬜ <code>ip addr add 192.168.1.10/24 dev eth0</code><br>
+⬜ <code>ifconfig eth0 192.168.1.10 netmask 255.255.255.0</code><br>
+⬜ Edit <code>/etc/network/interfaces</code><br>
+⬜ <code>nmcli con mod eth0 ipv4.addresses 192.168.1.10/24 ipv4.gateway 192.168.1.1 ipv4.dns 8.8.8.8 ipv4.method manual</code>, then <code>nmcli con up eth0</code></p>
 <h6 id="network-1020024-must-be-reached-through-1921681254-now-and-after-reboots-on-connection-eth0-what-is-the-persistent-method">Network 10.2.0.0/24 must be reached through 192.168.1.254, now and after reboots, on connection eth0. What is the persistent method?</h6>
-<p>⬜ nmcli con mod eth0 +ipv4.routes &ldquo;10.2.0.0/24 192.168.1.254&rdquo;, then nmcli con up eth0<br>
-⬜ ip route add 10.2.0.0/24 via 192.168.1.254 only<br>
-⬜ route add -net 10.2.0.0/24 gw 192.168.1.254<br>
-⬜ netstat -r add 10.2.0.0/24</p>
+<p>⬜ <code>nmcli con mod eth0 +ipv4.routes &quot;10.2.0.0/24 192.168.1.254&quot;</code>, then <code>nmcli con up eth0</code><br>
+⬜ <code>ip route add 10.2.0.0/24 via 192.168.1.254</code> only<br>
+⬜ <code>route add -net 10.2.0.0/24 gw 192.168.1.254</code><br>
+⬜ <code>netstat -r add 10.2.0.0/24</code></p>
 <h6 id="an-administrator-adds-100542-internalexamplecom-to-etchosts-what-happens">An administrator adds 10.0.5.42 internal.example.com to /etc/hosts. What happens?</h6>
 <p>⬜ DNS servers are replaced by this file<br>
 ⬜ The host resolves internal.example.com to 10.0.5.42 locally, normally before asking DNS<br>
 ⬜ Only localhost can use the name<br>
 ⬜ The system hostname changes</p>
 <h6 id="which-command-lists-all-listening-tcp-and-udp-sockets-with-numeric-ports-and-the-owning-processes">Which command lists all listening TCP and UDP sockets with numeric ports and the owning processes?</h6>
-<p>⬜ ip link show<br>
-⬜ ss -tulnp<br>
-⬜ netstat -r<br>
-⬜ ping -c 1 localhost</p>
-<h6 id="netipv4ip_forward1-must-survive-reboots-what-should-be-done">net.ipv4.ip_forward=1 must survive reboots. What should be done?</h6>
-<p>⬜ Run sysctl -w net.ipv4.ip_forward=1 only<br>
-⬜ echo 1 &gt; /proc/sys/net/ipv4/ip_forward only<br>
-⬜ Put it in a file under /etc/sysctl.d/ and load it with sysctl &ndash;system<br>
-⬜ modprobe ip_forward</p>
+<p>⬜ <code>ip link show</code><br>
+⬜ <code>ss -tulnp</code><br>
+⬜ <code>netstat -r</code><br>
+⬜ <code>ping -c 1 localhost</code></p>
+<h6 id="netipv4ip_forward1-must-survive-reboots-what-should-be-done"><code>net.ipv4.ip_forward=1</code> must survive reboots. What should be done?</h6>
+<p>⬜ Run <code>sysctl -w net.ipv4.ip_forward=1</code> only<br>
+⬜ <code>echo 1 &gt; /proc/sys/net/ipv4/ip_forward</code> only<br>
+⬜ Put it in a file under <code>/etc/sysctl.d/</code> and load it with <code>sysctl --system</code><br>
+⬜ <code>modprobe ip_forward</code></p>
 <hr>
 <h3 id="domain-9-manage-users-and-groups">Domain 9: Manage users and groups</h3>
 <hr>
-<h6 id="create-user-bob-with-uid-1500-shell-binbash-and-a-home-directory-which-command">Create user bob with UID 1500, shell /bin/bash and a home directory. Which command?</h6>
-<p>⬜ useradd -u 1500 -m -s /bin/bash bob<br>
-⬜ usermod -u 1500 -s /bin/bash bob<br>
-⬜ useradd bob &ndash;home<br>
-⬜ passwd -u 1500 bob</p>
+<h6 id="create-user-bob-with-uid-1500-shell-binbash-and-a-home-directory-which-command">Create user bob with UID 1500, shell <code>/bin/bash</code> and a home directory. Which command?</h6>
+<p>⬜ <code>useradd -u 1500 -m -s /bin/bash bob</code><br>
+⬜ <code>usermod -u 1500 -s /bin/bash bob</code><br>
+⬜ <code>useradd bob --home</code><br>
+⬜ <code>passwd -u 1500 bob</code></p>
 <h6 id="alice-must-join-the-wheel-group-without-leaving-her-other-supplementary-groups-which-command">alice must join the wheel group without leaving her other supplementary groups. Which command?</h6>
-<p>⬜ usermod -G wheel alice<br>
-⬜ groupadd wheel alice<br>
-⬜ gpasswd -d alice wheel<br>
-⬜ usermod -aG wheel alice</p>
+<p>⬜ <code>usermod -G wheel alice</code><br>
+⬜ <code>groupadd wheel alice</code><br>
+⬜ <code>gpasswd -d alice wheel</code><br>
+⬜ <code>usermod -aG wheel alice</code></p>
 <h6 id="alices-password-must-expire-every-90-days-with-a-warning-7-days-before-which-command">alice&rsquo;s password must expire every 90 days with a warning 7 days before. Which command?</h6>
-<p>⬜ passwd -e alice<br>
-⬜ usermod -e 90 alice<br>
-⬜ chage -M 90 -W 7 alice<br>
-⬜ chage -E 90 alice</p>
+<p>⬜ <code>passwd -e alice</code><br>
+⬜ <code>usermod -e 90 alice</code><br>
+⬜ <code>chage -M 90 -W 7 alice</code><br>
+⬜ <code>chage -E 90 alice</code></p>
 <h6 id="which-file-holds-password-hashes-and-aging-data-readable-only-by-privileged-users">Which file holds password hashes and aging data, readable only by privileged users?</h6>
-<p>⬜ /etc/shadow<br>
-⬜ /etc/passwd<br>
-⬜ /etc/group<br>
-⬜ /etc/login.defs</p>
+<p>⬜ <code>/etc/shadow</code><br>
+⬜ <code>/etc/passwd</code><br>
+⬜ <code>/etc/group</code><br>
+⬜ <code>/etc/login.defs</code></p>
 <h6 id="how-should-an-administrator-safely-edit-sudo-rules">How should an administrator safely edit sudo rules?</h6>
-<p>⬜ Edit /etc/sudoers with any editor<br>
+<p>⬜ Edit <code>/etc/sudoers</code> with any editor<br>
 ⬜ Use visudo, which checks the syntax before saving<br>
-⬜ Add rules to /etc/passwd<br>
-⬜ Use chmod on /usr/bin/sudo</p>
-<h6 id="project_homesrvproj-must-be-set-for-all-users-sessions-which-file-can-hold-it-as-a-simple-keyvalue-line">PROJECT_HOME=/srv/proj must be set for all users&rsquo; sessions. Which file can hold it as a simple KEY=VALUE line?</h6>
-<p>⬜ ~/.bashrc<br>
-⬜ /etc/hosts<br>
-⬜ /etc/shadow<br>
-⬜ /etc/environment</p>
+⬜ Add rules to <code>/etc/passwd</code><br>
+⬜ Use chmod on <code>/usr/bin/sudo</code></p>
+<h6 id="project_homesrvproj-must-be-set-for-all-users-sessions-which-file-can-hold-it-as-a-simple-keyvalue-line"><code>PROJECT_HOME=/srv/proj</code> must be set for all users&rsquo; sessions. Which file can hold it as a simple KEY=VALUE line?</h6>
+<p>⬜ <code>~/.bashrc</code><br>
+⬜ <code>/etc/hosts</code><br>
+⬜ <code>/etc/shadow</code><br>
+⬜ <code>/etc/environment</code></p>
 <hr>
 <h3 id="domain-10-manage-security">Domain 10: Manage security</h3>
 <hr>
@@ -1160,30 +1160,30 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ A kernel module loader<br>
 ⬜ A password authentication system</p>
 <h6 id="which-command-shows-the-active-firewalld-zones-interfaces-services-and-ports-in-one-view">Which command shows the active firewalld zone&rsquo;s interfaces, services and ports in one view?</h6>
-<p>⬜ iptables -L<br>
-⬜ ss -tuln<br>
-⬜ firewall-cmd &ndash;reload<br>
-⬜ firewall-cmd &ndash;list-all</p>
+<p>⬜ <code>iptables -L</code><br>
+⬜ <code>ss -tuln</code><br>
+⬜ <code>firewall-cmd --reload</code><br>
+⬜ <code>firewall-cmd --list-all</code></p>
 <h6 id="what-is-a-firewalld-zone">What is a firewalld zone?</h6>
 <p>⬜ One global rule set for every interface<br>
 ⬜ A rule set only for virtual interfaces<br>
 ⬜ A named trust level with its own rules, applied to the interfaces or sources bound to it<br>
 ⬜ A group of users</p>
 <h6 id="which-command-lists-all-selinux-booleans-related-to-httpd-with-their-current-values">Which command lists all SELinux booleans related to httpd with their current values?</h6>
-<p>⬜ sestatus httpd<br>
-⬜ getsebool -a | grep httpd<br>
-⬜ setsebool -P httpd<br>
-⬜ semanage port -l | grep httpd</p>
-<h6 id="apaches-documentroot-moved-to-srvweb-and-selinux-blocks-access-what-gives-the-files-the-web-content-type-persistently">Apache&rsquo;s DocumentRoot moved to /srv/web and SELinux blocks access. What gives the files the web content type persistently?</h6>
-<p>⬜ restorecon -Rv /srv/web only<br>
-⬜ semanage fcontext -a -t httpd_sys_content_t &ldquo;/srv/web(/.*)?&rdquo;, then restorecon -Rv /srv/web<br>
-⬜ chcon -t httpd_sys_content_t /srv/web only<br>
-⬜ setenforce 0</p>
+<p>⬜ <code>sestatus httpd</code><br>
+⬜ <code>getsebool -a | grep httpd</code><br>
+⬜ <code>setsebool -P httpd</code><br>
+⬜ <code>semanage port -l | grep httpd</code></p>
+<h6 id="apaches-documentroot-moved-to-srvweb-and-selinux-blocks-access-what-gives-the-files-the-web-content-type-persistently">Apache&rsquo;s DocumentRoot moved to <code>/srv/web</code> and SELinux blocks access. What gives the files the web content type persistently?</h6>
+<p>⬜ <code>restorecon -Rv /srv/web</code> only<br>
+⬜ <code>semanage fcontext -a -t httpd_sys_content_t &quot;/srv/web(/.*)?&quot;</code>, then <code>restorecon -Rv /srv/web</code><br>
+⬜ <code>chcon -t httpd_sys_content_t /srv/web</code> only<br>
+⬜ <code>setenforce 0</code></p>
 <h6 id="apache-must-listen-on-tcp-port-3131-and-selinux-blocks-it-which-command-fixes-this">Apache must listen on TCP port 3131, and SELinux blocks it. Which command fixes this?</h6>
-<p>⬜ setsebool -P httpd_can_network_connect on<br>
-⬜ restorecon -Rv /etc/httpd<br>
-⬜ semanage port -a -t http_port_t -p tcp 3131<br>
-⬜ firewall-cmd &ndash;add-port=3131/tcp only</p>
+<p>⬜ <code>setsebool -P httpd_can_network_connect</code> on<br>
+⬜ <code>restorecon -Rv /etc/httpd</code><br>
+⬜ <code>semanage port -a -t http_port_t -p tcp 3131</code><br>
+⬜ <code>firewall-cmd --add-port=3131/tcp</code> only</p>
 <h6 id="with-a-umask-of-022-what-permissions-do-new-files-and-directories-get">With a umask of 022, what permissions do new files and directories get?</h6>
 <p>⬜ Files 755, directories 644<br>
 ⬜ Files 022, directories 022<br>

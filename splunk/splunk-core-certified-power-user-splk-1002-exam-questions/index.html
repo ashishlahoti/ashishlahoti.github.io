@@ -860,10 +860,10 @@ div[autonumbering] p { font-size: 15px;}
 <h3 id="topic-1-using-transforming-commands-for-visualizations-5">Topic 1: Using Transforming Commands for Visualizations (5%)</h3>
 <hr>
 <h6 id="you-need-a-column-chart-of-average-response-time-per-host-split-by-http-method-which-search-produces-that-table">You need a column chart of average response time per host, split by HTTP method. Which search produces that table?</h6>
-<p>⬜ &hellip; | timechart avg(response_time) by host, method<br>
-⬜ &hellip; | chart avg(response_time) by _time span=1h<br>
-⬜ &hellip; | chart avg(response_time) over host by method<br>
-⬜ &hellip; | stats avg(response_time) host method</p>
+<p>⬜ <code>... | timechart avg(response_time) by host, method</code><br>
+⬜ <code>... | chart avg(response_time) by _time span=1h</code><br>
+⬜ <code>... | chart avg(response_time) over host by method</code><br>
+⬜ <code>... | stats avg(response_time) host method</code></p>
 <h6 id="which-statement-about-timechart-is-correct">Which statement about timechart is correct?</h6>
 <p>⬜ It can only count events and can&rsquo;t use avg or sum<br>
 ⬜ It needs an over clause to choose the x-axis field<br>
@@ -877,36 +877,36 @@ div[autonumbering] p { font-size: 15px;}
 <hr>
 <h3 id="topic-2-filtering-and-formatting-results-10">Topic 2: Filtering and Formatting Results (10%)</h3>
 <hr>
-<h6 id="which-search-keeps-only-events-where-the-field-bytes_out-is-greater-than-bytes_in">Which search keeps only events where the field bytes_out is greater than bytes_in?</h6>
-<p>⬜ &hellip; | eval bytes_out &gt; bytes_in<br>
-⬜ &hellip; | where bytes_out &gt; bytes_in<br>
-⬜ &hellip; | fillnull bytes_out bytes_in<br>
-⬜ &hellip; | search bytes_out &gt; bytes_in</p>
+<h6 id="which-search-keeps-only-events-where-the-field-bytes_out-is-greater-than-bytes_in">Which search keeps only events where the field <code>bytes_out</code> is greater than <code>bytes_in</code>?</h6>
+<p>⬜ <code>... | eval bytes_out &gt; bytes_in</code><br>
+⬜ <code>... | where bytes_out &gt; bytes_in</code><br>
+⬜ <code>... | fillnull bytes_out bytes_in</code><br>
+⬜ <code>... | search bytes_out &gt; bytes_in</code></p>
 <h6 id="how-do-you-use-a-wildcard-with-the-where-command-to-match-usernames-that-start-with-adm">How do you use a wildcard with the where command to match usernames that start with adm?</h6>
 <p>⬜ &hellip; | where user==adm.*<br>
 ⬜ &hellip; | where match(user) adm*<br>
-⬜ &hellip; | where like(user, &ldquo;adm%&rdquo;)<br>
+⬜ &hellip; | where <code>like(user, &quot;adm%&quot;)</code><br>
 ⬜ &hellip; | where user=&ldquo;adm*&rdquo;</p>
 <h6 id="several-events-have-no-value-in-the-field-errors-which-command-replaces-those-null-values-with-0-in-the-results">Several events have no value in the field errors. Which command replaces those null values with 0 in the results?</h6>
-<p>⬜ rex<br>
-⬜ fillnull<br>
-⬜ rename<br>
-⬜ dedup</p>
-<h6 id="which-eval-expression-creates-a-field-status_type-that-is-error-when-status-is-500-or-above-and-ok-otherwise">Which eval expression creates a field status_type that is &ldquo;error&rdquo; when status is 500 or above and &ldquo;ok&rdquo; otherwise?</h6>
-<p>⬜ eval status_type=case(status&gt;=500, &ldquo;error&rdquo;)<br>
-⬜ eval status_type=if(status&gt;=500, &ldquo;error&rdquo;, &ldquo;ok&rdquo;)<br>
-⬜ eval if(status&gt;=500) status_type=&ldquo;error&rdquo;<br>
-⬜ eval status_type=status&gt;=500 ? &ldquo;error&rdquo; : &ldquo;ok&rdquo;</p>
+<p>⬜ <code>rex</code><br>
+⬜ <code>fillnull</code><br>
+⬜ <code>rename</code><br>
+⬜ <code>dedup</code></p>
+<h6 id="which-eval-expression-creates-a-field-status_type-that-is-error-when-status-is-500-or-above-and-ok-otherwise">Which eval expression creates a field <code>status_type</code> that is &ldquo;error&rdquo; when status is 500 or above and &ldquo;ok&rdquo; otherwise?</h6>
+<p>⬜ <code>eval status_type=case(status&gt;=500, &quot;error&quot;)</code><br>
+⬜ <code>eval status_type=if(status&gt;=500, &quot;error&quot;, &quot;ok&quot;)</code><br>
+⬜ <code>eval if(status&gt;=500) status_type=&quot;error&quot;</code><br>
+⬜ <code>eval status_type=status&gt;=500 ? &quot;error&quot; : &quot;ok&quot;</code></p>
 <h6 id="what-does-the-eval-command-do-when-the-field-it-assigns-already-exists-in-the-results">What does the eval command do when the field it assigns already exists in the results?</h6>
 <p>⬜ It stops the search with an error<br>
 ⬜ It creates a second field with a numbered suffix<br>
 ⬜ It overwrites the field&rsquo;s value<br>
 ⬜ It keeps the old value and discards the result</p>
-<h6 id="which-eval-expression-joins-first_name-and-last_name-with-a-space-between-them">Which eval expression joins first_name and last_name with a space between them?</h6>
-<p>⬜ eval full=concat(first_name, last_name)<br>
-⬜ eval full=first_name&amp;&quot; &ldquo;&amp;last_name<br>
-⬜ eval full=first_name|&rdquo; &ldquo;|last_name<br>
-⬜ eval full=first_name.&rdquo; &ldquo;.last_name</p>
+<h6 id="which-eval-expression-joins-first_name-and-last_name-with-a-space-between-them">Which eval expression joins <code>first_name</code> and <code>last_name</code> with a space between them?</h6>
+<p>⬜ <code>eval full=concat(first_name, last_name)</code><br>
+⬜ <code>eval full=first_name&amp;&quot; &quot;&amp;last_name</code><br>
+⬜ <code>eval full=first_name|&quot; &quot;|last_name</code><br>
+⬜ <code>eval full=first_name.&quot; &quot;.last_name</code></p>
 <h6 id="after-a-stats-search-you-want-to-show-only-rows-whose-count-is-at-least-10-which-approach-works">After a stats search, you want to show only rows whose count is at least 10. Which approach works?</h6>
 <p>⬜ &hellip; | fillnull count=10 | stats count by host<br>
 ⬜ &hellip; | where count &gt;= 10 | stats count by host<br>
@@ -916,50 +916,50 @@ div[autonumbering] p { font-size: 15px;}
 <h3 id="topic-3-correlating-events-15">Topic 3: Correlating Events (15%)</h3>
 <hr>
 <h6 id="which-command-groups-events-into-transactions-based-on-shared-field-values-and-time-constraints">Which command groups events into transactions based on shared field values and time constraints?</h6>
-<p>⬜ eventstats<br>
-⬜ append<br>
-⬜ transaction<br>
-⬜ bucket</p>
+<p>⬜ <code>eventstats</code><br>
+⬜ <code>append</code><br>
+⬜ <code>transaction</code><br>
+⬜ <code>bucket</code></p>
 <h6 id="which-two-fields-does-the-transaction-command-add-to-each-transaction-it-creates">Which two fields does the transaction command add to each transaction it creates?</h6>
-<p>⬜ count and dc<br>
-⬜ start_time and end_time<br>
-⬜ _txn and _span<br>
-⬜ duration and eventcount</p>
+<p>⬜ <code>count</code> and <code>dc</code><br>
+⬜ <code>start_time</code> and <code>end_time</code><br>
+⬜ <code>_txn</code> and <code>_span</code><br>
+⬜ <code>duration</code> and <code>eventcount</code></p>
 <h6 id="you-want-each-transaction-to-cover-at-most-30-minutes-from-its-first-to-its-last-event-which-option-do-you-set">You want each transaction to cover at most 30 minutes from its first to its last event. Which option do you set?</h6>
-<p>⬜ maxpause=30m<br>
-⬜ maxevents=30<br>
-⬜ maxspan=30m<br>
-⬜ span=30m</p>
+<p>⬜ <code>maxpause=30m</code><br>
+⬜ <code>maxevents=30</code><br>
+⬜ <code>maxspan=30m</code><br>
+⬜ <code>span=30m</code></p>
 <h6 id="a-web-session-should-end-if-there-is-more-than-5-minutes-between-consecutive-events-from-the-same-client-which-option-enforces-this">A web session should end if there is more than 5 minutes between consecutive events from the same client. Which option enforces this?</h6>
-<p>⬜ maxspan=5m<br>
-⬜ keepevicted=5m<br>
-⬜ endswith=5m<br>
-⬜ maxpause=5m</p>
+<p>⬜ <code>maxspan=5m</code><br>
+⬜ <code>keepevicted=5m</code><br>
+⬜ <code>endswith=5m</code><br>
+⬜ <code>maxpause=5m</code></p>
 <h6 id="which-transaction-search-starts-a-new-transaction-at-each-login-event-and-ends-it-at-logout">Which transaction search starts a new transaction at each login event and ends it at logout?</h6>
-<p>⬜ &hellip; | transaction user startswith=&ldquo;login&rdquo; endswith=&ldquo;logout&rdquo;<br>
-⬜ &hellip; | stats values(action) by user startswith=&ldquo;login&rdquo; endswith=&ldquo;logout&rdquo;<br>
-⬜ &hellip; | transaction login logout<br>
-⬜ &hellip; | transaction user maxspan=&ldquo;login&rdquo; maxpause=&ldquo;logout&rdquo; keepevicted=true</p>
-<h6 id="you-need-average-minimum-and-maximum-session-duration-for-sessions-identified-only-by-session_id-what-do-the-docs-recommend">You need average, minimum and maximum session duration for sessions identified only by session_id. What do the docs recommend?</h6>
-<p>⬜ stats on min(_time) and max(_time) by session_id<br>
-⬜ transaction session_id, then stats on duration<br>
-⬜ timechart span=1s by session_id<br>
-⬜ eventstats count by session_id</p>
+<p>⬜ <code>... | transaction user startswith=&quot;login&quot; endswith=&quot;logout&quot;</code><br>
+⬜ <code>... | stats values(action) by user startswith=&quot;login&quot; endswith=&quot;logout&quot;</code><br>
+⬜ <code>... | transaction login logout</code><br>
+⬜ <code>... | transaction user maxspan=&quot;login&quot; maxpause=&quot;logout&quot; keepevicted=true</code></p>
+<h6 id="you-need-average-minimum-and-maximum-session-duration-for-sessions-identified-only-by-session_id-what-do-the-docs-recommend">You need average, minimum and maximum session duration for sessions identified only by <code>session_id</code>. What do the docs recommend?</h6>
+<p>⬜ <code>stats</code> on <code>min(_time)</code> and <code>max(_time)</code> by <code>session_id</code><br>
+⬜ <code>transaction session_id</code>, then <code>stats</code> on duration<br>
+⬜ <code>timechart span=1s by session_id</code><br>
+⬜ <code>eventstats count by session_id</code></p>
 <h6 id="when-is-the-transaction-command-more-appropriate-than-stats">When is the transaction command more appropriate than stats?</h6>
 <p>⬜ When you only need a count of events for each host value<br>
 ⬜ When the data set is very large and search speed matters most<br>
 ⬜ When groups need time limits or start and end markers<br>
 ⬜ When you need a sum of bytes for each source type</p>
 <h6 id="after-building-transactions-which-search-reports-the-average-transaction-length-per-user">After building transactions, which search reports the average transaction length per user?</h6>
-<p>⬜ &hellip; | transaction user | stats avg(eventcount) by _time<br>
-⬜ &hellip; | transaction user | fillnull duration<br>
-⬜ &hellip; | transaction user | stats avg(duration) by user<br>
-⬜ &hellip; | stats avg(duration) by user | transaction user</p>
+<p>⬜ <code>... | transaction user | stats avg(eventcount) by _time</code><br>
+⬜ <code>... | transaction user | fillnull duration</code><br>
+⬜ <code>... | transaction user | stats avg(duration) by user</code><br>
+⬜ <code>... | stats avg(duration) by user | transaction user</code></p>
 <h6 id="mail-logs-record-a-message-across-several-events-that-share-a-message-id-field-mid-which-search-groups-each-messages-events-together">Mail logs record a message across several events that share a message ID field, mid. Which search groups each message&rsquo;s events together?</h6>
-<p>⬜ &hellip; | sort mid<br>
-⬜ &hellip; | transaction mid<br>
-⬜ &hellip; | dedup mid<br>
-⬜ &hellip; | rare mid</p>
+<p>⬜ <code>... | sort mid</code><br>
+⬜ <code>... | transaction mid</code><br>
+⬜ <code>... | dedup mid</code><br>
+⬜ <code>... | rare mid</code></p>
 <h6 id="where-can-you-define-a-reusable-transaction-type-so-users-can-call-it-by-name-in-searches">Where can you define a reusable transaction type so users can call it by name in searches?</h6>
 <p>⬜ In <code>inputs.conf</code><br>
 ⬜ In <code>transactiontypes.conf</code><br>
@@ -984,7 +984,7 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ Rename fields<br>
 ⬜ Save</p>
 <h6 id="during-the-validate-step-of-the-field-extractor-what-can-you-do">During the Validate step of the field extractor, what can you do?</h6>
-<p>⬜ Change the event&rsquo;s source type permanently in props.conf<br>
+<p>⬜ Change the event&rsquo;s source type permanently in <code>props.conf</code><br>
 ⬜ Choose which index the matching events are stored in<br>
 ⬜ Set the time range used for the source data sample<br>
 ⬜ Review matches and flag wrong ones to refine the regex</p>
@@ -1006,9 +1006,9 @@ div[autonumbering] p { font-size: 15px;}
 <hr>
 <h3 id="topic-5-creating-field-aliases-and-calculated-fields-10">Topic 5: Creating Field Aliases and Calculated Fields (10%)</h3>
 <hr>
-<h6 id="you-create-the-field-alias-src_ip-for-the-field-clientip-what-happens-to-clientip">You create the field alias src_ip for the field clientip. What happens to clientip?</h6>
-<p>⬜ It is renamed to src_ip in the index<br>
-⬜ It remains, and src_ip is added<br>
+<h6 id="you-create-the-field-alias-src_ip-for-the-field-clientip-what-happens-to-clientip">You create the field alias <code>src_ip</code> for the field clientip. What happens to clientip?</h6>
+<p>⬜ It is renamed to <code>src_ip</code> in the index<br>
+⬜ It remains, and <code>src_ip</code> is added<br>
 ⬜ It is removed from the search results<br>
 ⬜ It is converted into a calculated field</p>
 <h6 id="why-cant-you-create-a-field-alias-for-a-calculated-field">Why can&rsquo;t you create a field alias for a calculated field?</h6>
@@ -1041,25 +1041,25 @@ div[autonumbering] p { font-size: 15px;}
 <hr>
 <h6 id="you-tag-hostweb01-and-hostweb02-with-webserver-which-search-returns-events-from-both-hosts">You tag host=web01 and host=web02 with webserver. Which search returns events from both hosts?</h6>
 <p>⬜ <code>webserver</code><br>
-⬜ host=webserver<br>
-⬜ eventtype=webserver<br>
-⬜ tag=webserver</p>
+⬜ <code>host=webserver</code><br>
+⬜ <code>eventtype=webserver</code><br>
+⬜ <code>tag=webserver</code></p>
 <h6 id="where-are-tags-applied-in-the-sequence-of-search-time-operations">Where are tags applied in the sequence of search-time operations?</h6>
 <p>⬜ Last, after event types<br>
 ⬜ Before lookups<br>
 ⬜ Before field aliases<br>
 ⬜ First, before field extraction</p>
 <h6 id="which-search-can-not-be-saved-as-an-event-type">Which search can NOT be saved as an event type?</h6>
-<p>⬜ sourcetype=access_* status=404 | stats count<br>
-⬜ sourcetype=access_* status=404 OR status=403<br>
-⬜ index=web sourcetype=access_* action=purchase<br>
-⬜ host=db* (error OR failed) NOT debug</p>
-<h6 id="you-save-status500-or-status503-as-the-event-type-server_error-what-happens-at-search-time">You save status=500 OR status=503 as the event type server_error. What happens at search time?</h6>
+<p>⬜ <code>sourcetype=access_* status=404 | stats count</code><br>
+⬜ <code>sourcetype=access_* status=404 OR status=403</code><br>
+⬜ <code>index=web sourcetype=access_* action=purchase</code><br>
+⬜ <code>host=db* (error OR failed) NOT debug</code></p>
+<h6 id="you-save-status500-or-status503-as-the-event-type-server_error-what-happens-at-search-time">You save status=500 OR status=503 as the event type <code>server_error</code>. What happens at search time?</h6>
 <p>⬜ Matching events are moved to a new index<br>
-⬜ Matching events get eventtype=server_error<br>
+⬜ Matching events get <code>eventtype=server_error</code><br>
 ⬜ A scheduled alert is created automatically<br>
 ⬜ The status field is renamed</p>
-<h6 id="how-can-you-make-all-events-of-the-event-type-failed_login-easy-to-find-along-with-other-authentication-failures">How can you make all events of the event type failed_login easy to find along with other authentication failures?</h6>
+<h6 id="how-can-you-make-all-events-of-the-event-type-failed_login-easy-to-find-along-with-other-authentication-failures">How can you make all events of the event type <code>failed_login</code> easy to find along with other authentication failures?</h6>
 <p>⬜ Tag the event type, e.g. authentication<br>
 ⬜ Add the event type to a GET workflow action<br>
 ⬜ Change the event type&rsquo;s search mode to Verbose<br>
@@ -1077,16 +1077,16 @@ div[autonumbering] p { font-size: 15px;}
 <hr>
 <h3 id="topic-7-creating-and-using-macros-10">Topic 7: Creating and Using Macros (10%)</h3>
 <hr>
-<h6 id="how-do-you-call-the-search-macro-web_filter-inside-a-search">How do you call the search macro web_filter inside a search?</h6>
-<p>⬜ Use the eventtype field: eventtype=web_filter<br>
-⬜ Prefix it with macro=: macro=web_filter<br>
+<h6 id="how-do-you-call-the-search-macro-web_filter-inside-a-search">How do you call the search macro <code>web_filter</code> inside a search?</h6>
+<p>⬜ Use the eventtype field: <code>eventtype=web_filter</code><br>
+⬜ Prefix it with macro=: <code>macro=web_filter</code><br>
 ⬜ Wrap the name in backticks: <code>web_filter</code><br>
-⬜ Wrap the name in dollar signs: $web_filter$</p>
+⬜ Wrap the name in dollar signs: <code>$web_filter$</code></p>
 <h6 id="a-macro-takes-two-arguments-how-must-it-be-named">A macro takes two arguments. How must it be named?</h6>
-<p>⬜ With the arguments listed, for example mymacro(a,b)<br>
+<p>⬜ With the arguments listed, for example <code>mymacro(a,b)</code><br>
 ⬜ With the argument count, for example mymacro(2)<br>
 ⬜ With a $ prefix, for example $mymacro<br>
-⬜ With a .conf suffix, for example mymacro.conf</p>
+⬜ With a <code>.conf</code> suffix, for example <code>mymacro.conf</code></p>
 <h6 id="how-are-argument-values-referenced-inside-a-macro-definition">How are argument values referenced inside a macro definition?</h6>
 <p>⬜ As positional values, such as {0}<br>
 ⬜ As tokens with percent signs, such as %arg1%<br>
@@ -1097,7 +1097,7 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ A validation expression and error message<br>
 ⬜ The Overwrite field values option<br>
 ⬜ An eval-based definition for the macro</p>
-<h6 id="a-search-contains-audituserslocal-in-double-quotes-what-happens-to-the-macro-users">A search contains &ldquo;audit<code>users</code>local&rdquo; in double quotes. What happens to the macro users?</h6>
+<h6 id="a-search-contains-audituserslocal-in-double-quotes-what-happens-to-the-macro-users">A search contains <code>&quot;audit`users`local&quot;</code> in double quotes. What happens to the macro users?</h6>
 <p>⬜ It causes a syntax error in the search bar<br>
 ⬜ It is expanded as usual before the search runs<br>
 ⬜ It is expanded twice, once per backtick<br>
@@ -1191,7 +1191,7 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ With a fixed dashboard layout<br>
 ⬜ With a set of field names and tags<br>
 ⬜ With a dedicated index per vendor</p>
-<h6 id="two-firewalls-record-the-source-address-as-src_addr-and-source_ip-to-make-them-cim-compliant-what-should-you-do-first">Two firewalls record the source address as src_addr and source_ip. To make them CIM-compliant, what should you do first?</h6>
+<h6 id="two-firewalls-record-the-source-address-as-src_addr-and-source_ip-to-make-them-cim-compliant-what-should-you-do-first">Two firewalls record the source address as <code>src_addr</code> and <code>source_ip</code>. To make them CIM-compliant, what should you do first?</h6>
 <p>⬜ Delete the original fields from the raw events<br>
 ⬜ Alias both fields to the CIM field src<br>
 ⬜ Create a search macro named src for each device<br>

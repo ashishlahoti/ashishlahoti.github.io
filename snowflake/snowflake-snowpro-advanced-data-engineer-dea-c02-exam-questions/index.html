@@ -830,15 +830,15 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ The command fails with an error about duplicate file names<br>
 ⬜ Only files older than 7 days are loaded again</p>
 <h6 id="before-running-a-bulk-load-a-data-engineer-wants-to-see-all-errors-in-the-staged-files-without-loading-any-rows-which-copy-into-option-should-be-used">Before running a bulk load, a data engineer wants to see all errors in the staged files without loading any rows. Which COPY INTO option should be used?</h6>
-<p>⬜ ON_ERROR = CONTINUE<br>
-⬜ FORCE = TRUE<br>
-⬜ VALIDATION_MODE = RETURN_ERRORS<br>
-⬜ PURGE = TRUE</p>
-<h6 id="what-is-the-default-on_error-behavior-of-snowpipe-compared-with-a-bulk-copy-into-statement">What is the default ON_ERROR behavior of Snowpipe, compared with a bulk COPY INTO statement?</h6>
-<p>⬜ Snowpipe uses ABORT_STATEMENT, the same as bulk COPY INTO<br>
-⬜ Snowpipe uses CONTINUE, while bulk COPY INTO uses SKIP_FILE<br>
-⬜ Snowpipe uses SKIP_FILE; bulk COPY INTO uses ABORT_STATEMENT<br>
-⬜ Both use SKIP_FILE_10%, which skips files with over 10% bad rows</p>
+<p>⬜ <code>ON_ERROR = CONTINUE</code><br>
+⬜ <code>FORCE = TRUE</code><br>
+⬜ <code>VALIDATION_MODE = RETURN_ERRORS</code><br>
+⬜ <code>PURGE = TRUE</code></p>
+<h6 id="what-is-the-default-on_error-behavior-of-snowpipe-compared-with-a-bulk-copy-into-statement">What is the default <code>ON_ERROR</code> behavior of Snowpipe, compared with a bulk <code>COPY INTO</code> statement?</h6>
+<p>⬜ Snowpipe uses <code>ABORT_STATEMENT</code>, the same as bulk <code>COPY INTO</code><br>
+⬜ Snowpipe uses <code>CONTINUE</code>, while bulk <code>COPY INTO</code> uses <code>SKIP_FILE</code><br>
+⬜ Snowpipe uses <code>SKIP_FILE</code>; bulk <code>COPY INTO</code> uses <code>ABORT_STATEMENT</code><br>
+⬜ Both use <code>SKIP_FILE_10%</code>, which skips files with over 10% bad rows</p>
 <h6 id="which-file-size-does-snowflake-recommend-for-efficient-parallel-loading">Which file size does Snowflake recommend for efficient parallel loading?</h6>
 <p>⬜ 1 to 10 MB uncompressed per file<br>
 ⬜ About 100 to 250 MB compressed per file<br>
@@ -847,27 +847,27 @@ div[autonumbering] p { font-size: 15px;}
 <h6 id="files-arrive-continuously-in-an-amazon-s3-bucket-and-must-load-automatically-within-minutes-without-a-schedule-which-approach-fits-best">Files arrive continuously in an Amazon S3 bucket and must load automatically within minutes, without a schedule. Which approach fits best?</h6>
 <p>⬜ A task that runs COPY INTO once every 24 hours<br>
 ⬜ An external table that is queried directly by reports<br>
-⬜ Snowpipe with AUTO_INGEST and S3 events<br>
+⬜ Snowpipe with <code>AUTO_INGEST</code> and S3 events<br>
 ⬜ Manually running COPY INTO whenever a file is uploaded</p>
 <h6 id="files-are-staged-in-a-named-internal-stage-and-must-be-loaded-with-snowpipe-on-any-cloud-platform-which-method-triggers-the-pipe">Files are staged in a named internal stage and must be loaded with Snowpipe on any cloud platform. Which method triggers the pipe?</h6>
-<p>⬜ With AUTO_INGEST, using cloud storage event notifications<br>
-⬜ By calling the Snowpipe REST API insertFiles endpoint<br>
+<p>⬜ With <code>AUTO_INGEST</code>, using cloud storage event notifications<br>
+⬜ By calling the Snowpipe REST API <code>insertFiles</code> endpoint<br>
 ⬜ By creating a stream on the internal stage<br>
 ⬜ By setting a CRON schedule on the pipe</p>
 <h6 id="event-notifications-for-a-pipe-were-misconfigured-and-some-files-staged-in-the-last-few-days-were-never-loaded-how-can-they-be-loaded-through-the-pipe">Event notifications for a pipe were misconfigured, and some files staged in the last few days were never loaded. How can they be loaded through the pipe?</h6>
 <p>⬜ Recreate the pipe, which loads every file in the stage<br>
-⬜ Run SYSTEM$PIPE_STATUS, which reloads the missing files<br>
+⬜ Run <code>SYSTEM$PIPE_STATUS</code>, which reloads the missing files<br>
 ⬜ Set FORCE = TRUE on the pipe&rsquo;s COPY statement<br>
 ⬜ Run ALTER PIPE &hellip; REFRESH</p>
 <h6 id="an-application-must-send-rows-to-snowflake-with-low-latency-directly-without-writing-files-to-a-stage-which-feature-fits">An application must send rows to Snowflake with low latency directly, without writing files to a stage. Which feature fits?</h6>
 <p>⬜ Snowpipe Streaming with the Ingest SDK<br>
 ⬜ Snowpipe with auto-ingest on an external stage<br>
-⬜ An external table with AUTO_REFRESH enabled<br>
+⬜ An external table with <code>AUTO_REFRESH</code> enabled<br>
 ⬜ A scheduled task with a COPY INTO statement</p>
 <h6 id="the-snowflake-connector-for-kafka-creates-a-target-table-for-a-topic-automatically-which-columns-does-the-table-have">The Snowflake Connector for Kafka creates a target table for a topic automatically. Which columns does the table have?</h6>
 <p>⬜ One column per field in the message, inferred from the first record<br>
 ⬜ A single VALUE column of type VARCHAR<br>
-⬜ RECORD_CONTENT and RECORD_METADATA, both of type VARIANT<br>
+⬜ <code>RECORD_CONTENT</code> and <code>RECORD_METADATA</code>, both of type VARIANT<br>
 ⬜ KEY, VALUE and TIMESTAMP columns of type STRING</p>
 <h6 id="a-task-should-run-only-when-a-stream-on-the-source-table-has-new-change-records-to-avoid-wasting-compute-what-should-the-task-definition-include">A task should run only when a stream on the source table has new change records, to avoid wasting compute. What should the task definition include?</h6>
 <p>⬜ A CRON schedule of every minute and no condition<br>
@@ -883,7 +883,7 @@ div[autonumbering] p { font-size: 15px;}
 <p>⬜ A materialized view over the joined tables<br>
 ⬜ A secure view refreshed by a task<br>
 ⬜ A dynamic table with a 10-minute target lag<br>
-⬜ An external table with AUTO_REFRESH</p>
+⬜ An external table with <code>AUTO_REFRESH</code></p>
 <h6 id="which-statement-about-external-tables-is-correct">Which statement about external tables is correct?</h6>
 <p>⬜ They store data in micro-partitions inside Snowflake storage<br>
 ⬜ They are read-only, with records in a VARIANT VALUE column<br>
@@ -900,16 +900,16 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ Create a reader account in the provider&rsquo;s region<br>
 ⬜ Export the data to CSV and email it to the consumer</p>
 <h6 id="which-two-statements-about-loading-semi-structured-parquet-files-into-an-existing-table-are-correct-select-two">Which TWO statements about loading semi-structured Parquet files into an existing table are correct? (select two)</h6>
-<p>⬜ MATCH_BY_COLUMN_NAME loads columns into same-named table columns<br>
+<p>⬜ <code>MATCH_BY_COLUMN_NAME</code> loads columns into same-named table columns<br>
 ⬜ Parquet files must be converted to CSV before they can be loaded<br>
-⬜ INFER_SCHEMA can detect column definitions from the staged files<br>
+⬜ <code>INFER_SCHEMA</code> can detect column definitions from the staged files<br>
 ⬜ Parquet data can only be stored in a single VARCHAR column<br>
 ⬜ COPY INTO can&rsquo;t read Parquet from an internal stage</p>
-<h6 id="a-copy-into-job-ran-yesterday-with-on_error--continue-how-can-the-data-engineer-see-which-rows-were-rejected">A COPY INTO job ran yesterday with ON_ERROR = CONTINUE. How can the data engineer see which rows were rejected?</h6>
-<p>⬜ Query the table with Time Travel AT the job&rsquo;s timestamp<br>
-⬜ Rerun the COPY with FORCE = TRUE and watch the output<br>
-⬜ Call VALIDATE with the job&rsquo;s query ID<br>
-⬜ Check SYSTEM$PIPE_STATUS for the table</p>
+<h6 id="a-copy-into-job-ran-yesterday-with-on_error--continue-how-can-the-data-engineer-see-which-rows-were-rejected">A <code>COPY INTO</code> job ran yesterday with <code>ON_ERROR = CONTINUE</code>. How can the data engineer see which rows were rejected?</h6>
+<p>⬜ Query the table with Time Travel <code>AT</code> the job&rsquo;s timestamp<br>
+⬜ Rerun the <code>COPY</code> with <code>FORCE = TRUE</code> and watch the output<br>
+⬜ Call <code>VALIDATE</code> with the job&rsquo;s query ID<br>
+⬜ Check <code>SYSTEM$PIPE_STATUS</code> for the table</p>
 <hr>
 <h3 id="domain-2-performance-optimization-21">Domain 2: Performance Optimization (21%)</h3>
 <hr>
@@ -922,13 +922,13 @@ div[autonumbering] p { font-size: 15px;}
 <p>⬜ Use a multi-cluster warehouse with auto-scale<br>
 ⬜ Increase the warehouse size from Medium to 4X-Large<br>
 ⬜ Add a clustering key to every table<br>
-⬜ Reduce STATEMENT_TIMEOUT_IN_SECONDS for the warehouse</p>
+⬜ Reduce <code>STATEMENT_TIMEOUT_IN_SECONDS</code> for the warehouse</p>
 <h6 id="a-warehouse-runs-mostly-small-queries-but-occasional-ad-hoc-queries-scan-huge-amounts-of-data-and-slow-everything-down-which-feature-can-offload-parts-of-those-outlier-queries-to-shared-compute">A warehouse runs mostly small queries, but occasional ad hoc queries scan huge amounts of data and slow everything down. Which feature can offload parts of those outlier queries to shared compute?</h6>
 <p>⬜ Search optimization service<br>
 ⬜ Materialized views<br>
 ⬜ Query acceleration service<br>
 ⬜ Automatic clustering</p>
-<h6 id="users-frequently-run-point-lookups-such-as-where-customer_email---on-a-multi-terabyte-table-which-feature-best-improves-these-queries">Users frequently run point lookups such as WHERE customer_email = &lsquo;<a href="mailto:x@example.com">x@example.com</a>&rsquo; on a multi-terabyte table. Which feature best improves these queries?</h6>
+<h6 id="users-frequently-run-point-lookups-such-as-where-customer_email--xexamplecom-on-a-multi-terabyte-table-which-feature-best-improves-these-queries">Users frequently run point lookups such as <code>WHERE customer_email = 'x@example.com'</code> on a multi-terabyte table. Which feature best improves these queries?</h6>
 <p>⬜ Query acceleration service<br>
 ⬜ Search optimization service<br>
 ⬜ A larger result cache retention period<br>
@@ -954,9 +954,9 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ From Fail-safe storage, which keeps every query result<br>
 ⬜ By recomputing it fully, as results are never reused</p>
 <h6 id="a-data-engineer-needs-query-history-from-the-last-30-days-including-queries-from-20-minutes-ago-which-source-fits">A data engineer needs query history from the last 30 days, including queries from 20 minutes ago. Which source fits?</h6>
-<p>⬜ INFORMATION_SCHEMA.QUERY_HISTORY, which keeps a year of history<br>
-⬜ SNOWFLAKE.ACCOUNT_USAGE.QUERY_HISTORY<br>
-⬜ SYSTEM$CLUSTERING_INFORMATION<br>
+<p>⬜ <code>INFORMATION_SCHEMA.QUERY_HISTORY</code>, which keeps a year of history<br>
+⬜ <code>SNOWFLAKE.ACCOUNT_USAGE.QUERY_HISTORY</code><br>
+⬜ <code>SYSTEM$CLUSTERING_INFORMATION</code><br>
 ⬜ The VALIDATE table function</p>
 <h6 id="a-join-query-returns-far-more-rows-than-either-input-table-the-query-profile-shows-a-join-producing-many-times-its-input-rows-what-is-the-likely-cause">A join query returns far more rows than either input table. The query profile shows a join producing many times its input rows. What is the likely cause?</h6>
 <p>⬜ An exploding join from a bad join condition<br>
@@ -964,19 +964,19 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ Poor pruning caused by the absence of a clustering key<br>
 ⬜ The result cache returning stale rows</p>
 <h6 id="which-two-actions-help-monitor-a-snowpipe-pipeline-select-two">Which TWO actions help monitor a Snowpipe pipeline? (select two)</h6>
-<p>⬜ Call SYSTEM$PIPE_STATUS to see the pipe&rsquo;s execution state<br>
+<p>⬜ Call <code>SYSTEM$PIPE_STATUS</code> to see the pipe&rsquo;s execution state<br>
 ⬜ Query the stream&rsquo;s METADATA$ACTION column<br>
-⬜ Query COPY_HISTORY for the files the pipe loaded<br>
+⬜ Query <code>COPY_HISTORY</code> for the files the pipe loaded<br>
 ⬜ Run SHOW WAREHOUSES to see the pipe&rsquo;s warehouse<br>
-⬜ Check TASK_HISTORY for the pipe&rsquo;s last scheduled run</p>
+⬜ Check <code>TASK_HISTORY</code> for the pipe&rsquo;s last scheduled run</p>
 <h6 id="a-task-graph-sometimes-runs-past-its-next-scheduled-start-where-can-the-data-engineer-see-each-task-runs-state-errors-and-timing">A task graph sometimes runs past its next scheduled start. Where can the data engineer see each task run&rsquo;s state, errors and timing?</h6>
-<p>⬜ SYSTEM$PIPE_STATUS<br>
+<p>⬜ <code>SYSTEM$PIPE_STATUS</code><br>
 ⬜ The VALIDATE table function<br>
-⬜ The TASK_HISTORY table function or view<br>
-⬜ SHOW STREAMS</p>
+⬜ The <code>TASK_HISTORY</code> table function or view<br>
+⬜ <code>SHOW STREAMS</code></p>
 <h6 id="a-warehouse-is-suspended-overnight-and-resumed-in-the-morning-which-cache-is-lost-while-it-is-suspended">A warehouse is suspended overnight and resumed in the morning. Which cache is lost while it is suspended?</h6>
 <p>⬜ The persisted query result cache<br>
-⬜ The metadata used for COUNT(*) and MIN/MAX<br>
+⬜ The metadata used for <code>COUNT(*)</code> and MIN/MAX<br>
 ⬜ The warehouse&rsquo;s local disk (data) cache<br>
 ⬜ Time Travel data for the queried tables</p>
 <h6 id="python-code-that-trains-a-model-in-a-stored-procedure-runs-out-of-memory-on-a-standard-warehouse-what-fits-best">Python code that trains a model in a stored procedure runs out of memory on a standard warehouse. What fits best?</h6>
@@ -1003,9 +1003,9 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ <code>UNDROP TABLE t</code><br>
 ⬜ <code>SELECT ... FROM t CHANGES(INFORMATION =&gt; DEFAULT)</code></p>
 <h6 id="a-team-needs-a-full-copy-of-the-production-database-for-testing-as-it-was-yesterday-at-0900-without-doubling-storage-what-should-be-used">A team needs a full copy of the production database for testing, as it was yesterday at 09:00, without doubling storage. What should be used?</h6>
-<p>⬜ CREATE DATABASE &hellip; AS SELECT for every table<br>
+<p>⬜ <code>CREATE DATABASE ... AS SELECT</code> for every table<br>
 ⬜ A share from production to the same account<br>
-⬜ CREATE DATABASE dev CLONE prod AT(TIMESTAMP =&gt; &hellip;)<br>
+⬜ <code>CREATE DATABASE dev CLONE prod AT(TIMESTAMP =&gt; ...)</code><br>
 ⬜ Export the data to a stage and load it again</p>
 <h6 id="after-a-table-is-cloned-rows-are-updated-in-the-clone-what-happens-to-storage">After a table is cloned, rows are updated in the clone. What happens to storage?</h6>
 <p>⬜ The whole source table is copied the moment the first row changes<br>
@@ -1013,20 +1013,20 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ Nothing changes, because clones are read-only<br>
 ⬜ Only the changed micro-partitions use new storage</p>
 <h6 id="which-function-shows-how-well-a-table-is-clustered-on-given-columns-including-average-depth-and-a-histogram-of-partition-depths">Which function shows how well a table is clustered on given columns, including average depth and a histogram of partition depths?</h6>
-<p>⬜ SYSTEM$CLUSTERING_INFORMATION<br>
-⬜ SYSTEM$PIPE_STATUS<br>
-⬜ SYSTEM$STREAM_HAS_DATA<br>
-⬜ GET_DDL</p>
+<p>⬜ <code>SYSTEM$CLUSTERING_INFORMATION</code><br>
+⬜ <code>SYSTEM$PIPE_STATUS</code><br>
+⬜ <code>SYSTEM$STREAM_HAS_DATA</code><br>
+⬜ <code>GET_DDL</code></p>
 <h6 id="a-tables-average-clustering-depth-on-the-filter-column-is-very-high-what-does-this-mean">A table&rsquo;s average clustering depth on the filter column is very high. What does this mean?</h6>
 <p>⬜ Micro-partitions overlap little, so pruning is efficient<br>
 ⬜ Many partitions overlap for the same values<br>
 ⬜ The table uses too few micro-partitions to store its data<br>
 ⬜ The table is too small to need clustering</p>
 <h6 id="an-administrator-wants-to-make-sure-no-table-in-the-account-can-be-given-a-time-travel-retention-shorter-than-7-days-which-parameter-fits">An administrator wants to make sure no table in the account can be given a Time Travel retention shorter than 7 days. Which parameter fits?</h6>
-<p>⬜ DATA_RETENTION_TIME_IN_DAYS on each table<br>
-⬜ MAX_DATA_EXTENSION_TIME_IN_DAYS<br>
-⬜ STATEMENT_TIMEOUT_IN_SECONDS<br>
-⬜ MIN_DATA_RETENTION_TIME_IN_DAYS at the account level</p>
+<p>⬜ <code>DATA_RETENTION_TIME_IN_DAYS</code> on each table<br>
+⬜ <code>MAX_DATA_EXTENSION_TIME_IN_DAYS</code><br>
+⬜ <code>STATEMENT_TIMEOUT_IN_SECONDS</code><br>
+⬜ <code>MIN_DATA_RETENTION_TIME_IN_DAYS</code> at the account level</p>
 <h6 id="a-stream-on-a-table-has-not-been-consumed-for-a-long-time-what-protects-it-from-becoming-stale">A stream on a table has not been consumed for a long time. What protects it from becoming stale?</h6>
 <p>⬜ Fail-safe keeps the stream&rsquo;s offset for 7 days<br>
 ⬜ Streams never become stale, whatever the retention<br>
@@ -1035,11 +1035,11 @@ div[autonumbering] p { font-size: 15px;}
 <hr>
 <h3 id="domain-4-data-governance-14">Domain 4: Data Governance (14%)</h3>
 <hr>
-<h6 id="a-column-must-show-full-email-addresses-to-the-hr_admin-role-and-a-masked-value-to-everyone-else-what-should-be-created">A column must show full email addresses to the HR_ADMIN role and a masked value to everyone else. What should be created?</h6>
+<h6 id="a-column-must-show-full-email-addresses-to-the-hr_admin-role-and-a-masked-value-to-everyone-else-what-should-be-created">A column must show full email addresses to the <code>HR_ADMIN</code> role and a masked value to everyone else. What should be created?</h6>
 <p>⬜ A row access policy on the table<br>
 ⬜ A masking policy that checks the role<br>
 ⬜ A secure view for every role<br>
-⬜ A network policy for the HR_ADMIN role</p>
+⬜ A network policy for the <code>HR_ADMIN</code> role</p>
 <h6 id="sales-managers-must-see-only-rows-for-their-own-region-in-a-shared-sales-table-which-feature-fits-best">Sales managers must see only rows for their own region in a shared SALES table. Which feature fits best?</h6>
 <p>⬜ A masking policy on the REGION column<br>
 ⬜ A projection policy on the REGION column<br>
@@ -1051,14 +1051,14 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ Replace every table with a secure view<br>
 ⬜ Restrict access with network policies</p>
 <h6 id="an-auditor-asks-which-users-read-a-sensitive-column-in-the-last-month-including-reads-through-views-which-source-answers-this-enterprise-edition">An auditor asks which users read a sensitive column in the last month, including reads through views. Which source answers this? (Enterprise Edition)</h6>
-<p>⬜ QUERY_HISTORY, which lists the columns each query read<br>
-⬜ The ACCOUNT_USAGE.ACCESS_HISTORY view<br>
-⬜ LOGIN_HISTORY, which records each data read<br>
-⬜ SHOW GRANTS on the column</p>
+<p>⬜ <code>QUERY_HISTORY</code>, which lists the columns each query read<br>
+⬜ The <code>ACCOUNT_USAGE.ACCESS_HISTORY</code> view<br>
+⬜ <code>LOGIN_HISTORY</code>, which records each data read<br>
+⬜ <code>SHOW GRANTS</code> on the column</p>
 <h6 id="a-data-engineer-wants-snowflake-to-identify-columns-that-probably-contain-personal-data-such-as-email-addresses-or-names-which-feature-fits">A data engineer wants Snowflake to identify columns that probably contain personal data, such as email addresses or names. Which feature fits?</h6>
 <p>⬜ Search optimization<br>
 ⬜ Automatic clustering<br>
-⬜ INFER_SCHEMA on the table<br>
+⬜ <code>INFER_SCHEMA</code> on the table<br>
 ⬜ Sensitive data classification</p>
 <h6 id="in-a-schema-object-owners-keep-granting-access-to-their-tables-bypassing-central-control-which-feature-makes-only-the-schema-owner-or-a-role-with-manage-grants-able-to-grant-privileges-on-objects">In a schema, object owners keep granting access to their tables, bypassing central control. Which feature makes only the schema owner (or a role with MANAGE GRANTS) able to grant privileges on objects?</h6>
 <p>⬜ A secure schema<br>
@@ -1088,7 +1088,7 @@ div[autonumbering] p { font-size: 15px;}
 <p>⬜ A scalar SQL UDF<br>
 ⬜ A user-defined table function (UDTF)<br>
 ⬜ A secure view<br>
-⬜ An aggregate function using ARRAY_AGG</p>
+⬜ An aggregate function using <code>ARRAY_AGG</code></p>
 <h6 id="a-udf-contains-proprietary-logic-that-consumers-of-a-share-must-not-see-what-should-be-used">A UDF contains proprietary logic that consumers of a share must not see. What should be used?</h6>
 <p>⬜ A Java UDF, because compiled code is always hidden<br>
 ⬜ A UDF in a managed access schema<br>
@@ -1115,35 +1115,35 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ A secure UDF, which runs faster than a normal UDF<br>
 ⬜ A stored procedure called once per row</p>
 <h6 id="a-json-file-contains-one-large-outer-array-of-records-what-should-the-file-format-include-so-each-element-loads-as-a-separate-row">A JSON file contains one large outer array of records. What should the file format include so each element loads as a separate row?</h6>
-<p>⬜ SKIP_HEADER = 1<br>
-⬜ ALLOW_DUPLICATE = TRUE<br>
-⬜ STRIP_OUTER_ARRAY = TRUE<br>
-⬜ BINARY_AS_TEXT = TRUE</p>
-<h6 id="a-table-orders-has-a-variant-column-v-like-id-7-items-sku-a-sku-b-which-query-returns-one-row-per-item-with-its-sku-as-text">A table ORDERS has a VARIANT column V like {&ldquo;id&rdquo;: 7, &ldquo;items&rdquo;: [{&ldquo;sku&rdquo;: &ldquo;A&rdquo;}, {&ldquo;sku&rdquo;: &ldquo;B&rdquo;}]}. Which query returns one row per item with its SKU as text?</h6>
-<p>⬜ SELECT v:id, f.value:sku::string FROM orders, LATERAL FLATTEN(v:items) f<br>
-⬜ SELECT v:id, v:items:sku::string FROM orders WHERE v:items IS NOT NULL<br>
-⬜ SELECT v:id, ARRAY_AGG(v:items) WITHIN GROUP (ORDER BY 1) FROM orders GROUP BY 1<br>
-⬜ SELECT PARSE_JSON(v:items):sku FROM orders</p>
-<h6 id="when-flatten-is-used-on-an-array-that-is-empty-for-some-rows-those-parent-rows-disappear-from-the-result-how-can-they-be-kept">When FLATTEN is used on an array that is empty for some rows, those parent rows disappear from the result. How can they be kept?</h6>
-<p>⬜ Add RECURSIVE =&gt; TRUE<br>
-⬜ Add OUTER =&gt; TRUE<br>
-⬜ Add MODE =&gt; &lsquo;OBJECT&rsquo;<br>
-⬜ Use STRIP_NULL_VALUES = TRUE</p>
+<p>⬜ <code>SKIP_HEADER = 1</code><br>
+⬜ <code>ALLOW_DUPLICATE = TRUE</code><br>
+⬜ <code>STRIP_OUTER_ARRAY = TRUE</code><br>
+⬜ <code>BINARY_AS_TEXT = TRUE</code></p>
+<h6 id="a-table-orders-has-a-variant-column-v-like-id-7-items-sku-a-sku-b-which-query-returns-one-row-per-item-with-its-sku-as-text">A table ORDERS has a VARIANT column V like <code>{&quot;id&quot;: 7, &quot;items&quot;: [{&quot;sku&quot;: &quot;A&quot;}, {&quot;sku&quot;: &quot;B&quot;}]}</code>. Which query returns one row per item with its SKU as text?</h6>
+<p>⬜ <code>SELECT v:id, f.value:sku::string FROM orders, LATERAL FLATTEN(v:items) f</code><br>
+⬜ <code>SELECT v:id, v:items:sku::string FROM orders WHERE v:items IS NOT NULL</code><br>
+⬜ <code>SELECT v:id, ARRAY_AGG(v:items) WITHIN GROUP (ORDER BY 1) FROM orders GROUP BY 1</code><br>
+⬜ <code>SELECT PARSE_JSON(v:items):sku FROM orders</code></p>
+<h6 id="when-flatten-is-used-on-an-array-that-is-empty-for-some-rows-those-parent-rows-disappear-from-the-result-how-can-they-be-kept">When <code>FLATTEN</code> is used on an array that is empty for some rows, those parent rows disappear from the result. How can they be kept?</h6>
+<p>⬜ Add <code>RECURSIVE =&gt; TRUE</code><br>
+⬜ Add <code>OUTER =&gt; TRUE</code><br>
+⬜ Add <code>MODE =&gt; 'OBJECT'</code><br>
+⬜ Use <code>STRIP_NULL_VALUES = TRUE</code></p>
 <h6 id="a-semi-structured-field-contains-a-value-that-is-sometimes-invalid-json-text-which-function-parses-it-without-failing-the-query">A semi-structured field contains a value that is sometimes invalid JSON text. Which function parses it without failing the query?</h6>
-<p>⬜ PARSE_JSON<br>
-⬜ TO_VARIANT<br>
-⬜ OBJECT_CONSTRUCT<br>
-⬜ TRY_PARSE_JSON</p>
+<p>⬜ <code>PARSE_JSON</code><br>
+⬜ <code>TO_VARIANT</code><br>
+⬜ <code>OBJECT_CONSTRUCT</code><br>
+⬜ <code>TRY_PARSE_JSON</code></p>
 <h6 id="in-snowpark-for-python-when-is-a-dataframes-query-actually-executed">In Snowpark for Python, when is a DataFrame&rsquo;s query actually executed?</h6>
-<p>⬜ As soon as each transformation such as filter() is called<br>
-⬜ When an action such as collect() runs<br>
+<p>⬜ As soon as each transformation such as <code>filter()</code> is called<br>
+⬜ When an action such as <code>collect()</code> runs<br>
 ⬜ Only when the session is closed<br>
 ⬜ Locally on the client, after downloading all data</p>
 <h6 id="change-records-from-a-stream-on-a-staging-table-must-be-applied-to-a-target-table-new-rows-inserted-changed-rows-updated-which-statement-fits-best">Change records from a stream on a staging table must be applied to a target table: new rows inserted, changed rows updated. Which statement fits best?</h6>
-<p>⬜ INSERT INTO target SELECT * FROM stream<br>
-⬜ CREATE OR REPLACE TABLE target CLONE staging<br>
-⬜ COPY INTO target FROM @stage<br>
-⬜ MERGE INTO target USING the stream, matching on the key</p>
+<p>⬜ <code>INSERT INTO target SELECT * FROM stream</code><br>
+⬜ <code>CREATE OR REPLACE TABLE target CLONE staging</code><br>
+⬜ <code>COPY INTO target FROM @stage</code><br>
+⬜ <code>MERGE INTO target USING</code> the stream, matching on the key</p>
 <h6 id="in-a-standard-stream-how-does-an-update-to-a-source-row-appear">In a standard stream, how does an UPDATE to a source row appear?</h6>
 <p>⬜ As one row with METADATA$ACTION = &lsquo;UPDATE&rsquo;<br>
 ⬜ As a DELETE and INSERT pair marked as an update<br>
@@ -1153,7 +1153,7 @@ div[autonumbering] p { font-size: 15px;}
 <p>⬜ A standard stream<br>
 ⬜ An insert-only stream<br>
 ⬜ An append-only stream<br>
-⬜ A stream with SHOW_INITIAL_ROWS = TRUE</p>
+⬜ A stream with <code>SHOW_INITIAL_ROWS = TRUE</code></p>
 <h6 id="which-two-statements-about-snowflake-udfs-are-correct-select-two">Which TWO statements about Snowflake UDFs are correct? (select two)</h6>
 <p>⬜ UDFs can be written in SQL, JavaScript, Python, Java or Scala<br>
 ⬜ UDFs are invoked with the CALL statement<br>

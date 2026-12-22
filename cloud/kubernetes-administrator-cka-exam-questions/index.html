@@ -915,8 +915,8 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ PersistentVolumeClaim<br>
 ⬜ ResourceQuota</p>
 <h6 id="a-team-notices-that-one-pod-is-consuming-so-much-cpu-that-it-starves-other-pods-on-the-same-node-which-pod-spec-fields-should-be-set-to-prevent-a-single-container-from-exceeding-a-defined-cpu-ceiling">A team notices that one Pod is consuming so much CPU that it starves other Pods on the same node. Which Pod spec fields should be set to prevent a single container from exceeding a defined CPU ceiling?</h6>
-<p>⬜ requests.memory only<br>
-⬜ limits.cpu (and limits.memory as needed)<br>
+<p>⬜ <code>requests.memory</code> only<br>
+⬜ <code>limits.cpu</code> (and limits.memory as needed)<br>
 ⬜ affinity rules only<br>
 ⬜ A NetworkPolicy</p>
 <h6 id="a-company-wants-pods-to-be-scheduled-only-on-nodes-that-have-gpus-using-a-required-hard-scheduling-rule-based-on-node-labels-which-mechanism-should-they-use">A company wants Pods to be scheduled only on nodes that have GPUs, using a required (hard) scheduling rule based on node labels. Which mechanism should they use?</h6>
@@ -952,10 +952,10 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ A Secret<br>
 ⬜ A StorageClass</p>
 <h6 id="within-a-kubernetes-cluster-using-the-default-cluster-dns-add-on-what-is-the-standard-dns-name-format-used-to-reach-a-service-named-payments-in-namespace-prod-from-another-namespace">Within a Kubernetes cluster using the default cluster DNS add-on, what is the standard DNS name format used to reach a Service named <code>payments</code> in namespace <code>prod</code> from another namespace?</h6>
-<p>⬜ payments.svc.cluster.local only<br>
-⬜ payments.prod.svc.cluster.local<br>
-⬜ prod-payments.default.svc<br>
-⬜ payments://prod</p>
+<p>⬜ <code>payments.svc.cluster.local</code> only<br>
+⬜ <code>payments.prod.svc.cluster.local</code><br>
+⬜ <code>prod-payments.default.svc</code><br>
+⬜ <code>payments://prod</code></p>
 <h6 id="which-statement-about-the-container-network-interface-cni-in-kubernetes-is-correct">Which statement about the Container Network Interface (CNI) in Kubernetes is correct?</h6>
 <p>⬜ Kubernetes includes one single, built-in networking implementation with no plugin architecture.<br>
 ⬜ CNI is a plugin specification that allows different networking providers (such as Calico, Cilium, or Flannel) to implement Pod networking, and a cluster requires a CNI plugin to be installed for Pod-to-Pod networking to function.<br>
@@ -995,9 +995,9 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ A LimitRange</p>
 <h6 id="a-pod-needs-temporary-scratch-space-that-is-shared-between-two-containers-in-the-same-pod-but-the-data-does-not-need-to-survive-if-the-pod-is-deleted-which-volume-type-is-most-appropriate">A Pod needs temporary scratch space that is shared between two containers in the same Pod, but the data does NOT need to survive if the Pod is deleted. Which volume type is MOST appropriate?</h6>
 <p>⬜ A PersistentVolumeClaim backed by network storage<br>
-⬜ An emptyDir volume<br>
+⬜ An <code>emptyDir</code> volume<br>
 ⬜ A StorageClass<br>
-⬜ A hostPath volume pointing to a critical system directory</p>
+⬜ A <code>hostPath</code> volume pointing to a critical system directory</p>
 <h6 id="which-persistentvolume-access-mode-allows-the-volume-to-be-mounted-as-read-write-by-a-single-node-at-a-time">Which PersistentVolume access mode allows the volume to be mounted as read-write by a single node at a time?</h6>
 <p>⬜ ReadWriteMany (RWX)<br>
 ⬜ ReadOnlyMany (ROX)<br>
@@ -1022,7 +1022,7 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ <code>kubectl scale deployment &lt;name&gt; --replicas=0</code></p>
 <h6 id="an-administrator-suspects-that-the-kube-scheduler-static-pod-on-the-control-plane-node-has-failed-to-start-where-should-they-look-to-find-the-relevant-static-pod-manifest-and-container-logs-on-that-node">An administrator suspects that the kube-scheduler static Pod on the control-plane node has failed to start. Where should they look to find the relevant static Pod manifest and container logs on that node?</h6>
 <p>⬜ Inside a ConfigMap named <code>kube-scheduler-config</code>.<br>
-⬜ The static Pod manifests directory (commonly /etc/kubernetes/manifests) and the container runtime/kubelet logs on that node.<br>
+⬜ The static Pod manifests directory (commonly <code>/etc/kubernetes/manifests</code>) and the container runtime/kubelet logs on that node.<br>
 ⬜ Only inside the etcd database.<br>
 ⬜ In the developer&rsquo;s local kubeconfig file.</p>
 <h6 id="kubectl-get-componentstatuses-or-checking-control-plane-health-shows-the-kube-controller-manager-appears-unhealthy-on-a-kubeadm-cluster-what-is-a-reasonable-next-troubleshooting-step"><code>kubectl get componentstatuses</code> (or checking control-plane health) shows the kube-controller-manager appears unhealthy on a kubeadm cluster. What is a reasonable next troubleshooting step?</h6>
@@ -1036,10 +1036,10 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ Increase the CPU limit on the backend Pods.<br>
 ⬜ Change the container image tag to <code>latest</code>.</p>
 <h6 id="an-administrator-wants-to-view-real-time-cpu-and-memory-usage-of-all-pods-in-a-namespace-to-identify-which-one-is-consuming-excessive-resources-which-command-and-supporting-component-are-required">An administrator wants to view real-time CPU and memory usage of all Pods in a namespace to identify which one is consuming excessive resources. Which command and supporting component are required?</h6>
-<p>⬜ kubectl top pods, which requires the Metrics Server to be installed in the cluster.<br>
-⬜ kubectl get events, with no additional components required.<br>
-⬜ kubectl describe node, which always shows live Pod-level CPU/memory usage.<br>
-⬜ kubectl logs, which shows historical CPU/memory graphs.</p>
+<p>⬜ <code>kubectl top pods</code>, which requires the Metrics Server to be installed in the cluster.<br>
+⬜ <code>kubectl get events</code>, with no additional components required.<br>
+⬜ <code>kubectl describe node</code>, which always shows live Pod-level CPU/memory usage.<br>
+⬜ <code>kubectl logs</code>, which shows historical CPU/memory graphs.</p>
 <h6 id="a-worker-node-shows-a-notready-status-in-kubectl-get-nodes-which-of-the-following-is-the-most-relevant-next-troubleshooting-step">A worker node shows a <code>NotReady</code> status in <code>kubectl get nodes</code>. Which of the following is the MOST relevant next troubleshooting step?</h6>
 <p>⬜ Check the kubelet&rsquo;s status and logs on that node (e.g., <code>systemctl status kubelet</code> and journal logs), since kubelet health directly determines node readiness.<br>
 ⬜ Delete the node object and assume it will self-heal with no other action.<br>

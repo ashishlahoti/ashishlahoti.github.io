@@ -899,12 +899,12 @@ div[autonumbering] p { font-size: 15px;}
 <h3 id="domain-1-declaring-plsql-variables">Domain 1: Declaring PL/SQL Variables</h3>
 <hr>
 <h6 id="which-two-are-valid-unquoted-plsql-identifiers-choose-two">Which two are valid unquoted PL/SQL identifiers? (Choose two.)</h6>
-<p>⬜ v_total$<br>
-⬜ 2nd_total<br>
-⬜ emp#count<br>
-⬜ total-amount<br>
-⬜ begin</p>
-<h6 id="what-is-the-value-of-v_count-right-after-this-declaration">What is the value of v_count right after this declaration?</h6>
+<p>⬜ <code>v_total$</code><br>
+⬜ <code>2nd_total</code><br>
+⬜ <code>emp#count</code><br>
+⬜ <code>total-amount</code><br>
+⬜ <code>begin</code></p>
+<h6 id="what-is-the-value-of-v_count-right-after-this-declaration">What is the value of <code>v_count</code> right after this declaration?</h6>
 <div class="highlight"><pre tabindex="0" class="chroma"><code class="language-sql" data-lang="sql"><span class="line"><span class="cl"><span class="k">DECLARE</span><span class="w">
 </span></span></span><span class="line"><span class="cl"><span class="w">  </span><span class="n">v_count</span><span class="w"> </span><span class="nb">NUMBER</span><span class="p">;</span><span class="w">
 </span></span></span><span class="line"><span class="cl"><span class="k">BEGIN</span><span class="w">
@@ -913,7 +913,7 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ NULL<br>
 ⬜ 1<br>
 ⬜ The declaration fails without a value</p>
-<h6 id="why-declare-v_sal-employeessalarytype-rather-than-number82">Why declare v_sal employees.salary%TYPE rather than NUMBER(8,2)?</h6>
+<h6 id="why-declare-v_sal-employeessalarytype-rather-than-number82">Why declare <code>v_sal employees.salary%TYPE</code> rather than <code>NUMBER(8,2)</code>?</h6>
 <p>⬜ %TYPE makes the variable a constant<br>
 ⬜ %TYPE always gives better performance<br>
 ⬜ It uses the column&rsquo;s type, so code adapts when it changes<br>
@@ -928,19 +928,19 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ Cursors<br>
 ⬜ Packages</p>
 <h6 id="which-assignment-is-invalid-in-a-plsql-procedural-statement">Which assignment is invalid in a PL/SQL procedural statement?</h6>
-<p>⬜ v_len := LENGTH(v_name);<br>
-⬜ v_id := emp_seq.NEXTVAL;<br>
-⬜ v_up := UPPER(v_name);<br>
-⬜ v_max := MAX(v_sal);</p>
-<h6 id="v_text-is-varchar2-and-holds-42-what-happens-with-v_num--v_text--1-when-v_num-is-number">v_text is VARCHAR2 and holds &lsquo;42&rsquo;. What happens with v_num := v_text + 1 when v_num is NUMBER?</h6>
+<p>⬜ <code>v_len := LENGTH(v_name);</code><br>
+⬜ <code>v_id := emp_seq.NEXTVAL;</code><br>
+⬜ <code>v_up := UPPER(v_name);</code><br>
+⬜ <code>v_max := MAX(v_sal);</code></p>
+<h6 id="v_text-is-varchar2-and-holds-42-what-happens-with-v_num--v_text--1-when-v_num-is-number"><code>v_text</code> is VARCHAR2 and holds &lsquo;42&rsquo;. What happens with <code>v_num := v_text + 1</code> when <code>v_num</code> is NUMBER?</h6>
 <p>⬜ It fails to compile because the two data types differ<br>
-⬜ v_num becomes &lsquo;421&rsquo;<br>
-⬜ &lsquo;42&rsquo; is converted to a number, so v_num is 43<br>
-⬜ v_num becomes NULL</p>
-<h6 id="an-inner-block-declares-v_x-hiding-the-outer-blocks-v_x-the-outer-block-is-labeled-outer-how-does-the-inner-block-read-the-outer-v_x">An inner block declares v_x, hiding the outer block&rsquo;s v_x. The outer block is labeled outer. How does the inner block read the outer v_x?</h6>
-<p>⬜ PARENT.v_x<br>
-⬜ outer.v_x<br>
-⬜ v_x@outer<br>
+⬜ <code>v_num</code> becomes &lsquo;421&rsquo;<br>
+⬜ &lsquo;42&rsquo; is converted to a number, so <code>v_num</code> is 43<br>
+⬜ <code>v_num</code> becomes NULL</p>
+<h6 id="an-inner-block-declares-v_x-hiding-the-outer-blocks-v_x-the-outer-block-is-labeled-outer-how-does-the-inner-block-read-the-outer-v_x">An inner block declares <code>v_x</code>, hiding the outer block&rsquo;s <code>v_x</code>. The outer block is labeled outer. How does the inner block read the outer <code>v_x</code>?</h6>
+<p>⬜ <code>PARENT.v_x</code><br>
+⬜ <code>outer.v_x</code><br>
+⬜ <code>v_x@outer</code><br>
 ⬜ It can&rsquo;t; the outer variable is out of scope</p>
 <h6 id="which-comment-styles-does-plsql-support">Which comment styles does PL/SQL support?</h6>
 <p>⬜ Only <code>--</code> single-line comments<br>
@@ -950,16 +950,16 @@ div[autonumbering] p { font-size: 15px;}
 <hr>
 <h3 id="domain-3-writing-sql-in-plsql">Domain 3: Writing SQL in PL/SQL</h3>
 <hr>
-<h6 id="a-select-into-statement-finds-no-rows-what-happens">A SELECT INTO statement finds no rows. What happens?</h6>
+<h6 id="a-select-into-statement-finds-no-rows-what-happens">A <code>SELECT INTO</code> statement finds no rows. What happens?</h6>
 <p>⬜ The variables are set to NULL and processing continues<br>
-⬜ NO_DATA_FOUND is raised<br>
-⬜ TOO_MANY_ROWS is raised<br>
+⬜ <code>NO_DATA_FOUND</code> is raised<br>
+⬜ <code>TOO_MANY_ROWS</code> is raised<br>
 ⬜ The block commits automatically</p>
 <h6 id="after-an-update-in-plsql-how-do-you-find-how-many-rows-it-changed">After an UPDATE in PL/SQL, how do you find how many rows it changed?</h6>
 <p>⬜ Read the cursor&rsquo;s %ISOPEN attribute<br>
-⬜ Query USER_TABLES.NUM_ROWS for the updated table<br>
+⬜ Query <code>USER_TABLES.NUM_ROWS</code> for the updated table<br>
 ⬜ Read SQL%ROWCOUNT right after the statement<br>
-⬜ Call DBMS_OUTPUT.GET_LINE</p>
+⬜ Call <code>DBMS_OUTPUT.GET_LINE</code></p>
 <h6 id="which-statement-about-commit-in-a-plsql-block-is-true">Which statement about COMMIT in a PL/SQL block is true?</h6>
 <p>⬜ COMMIT can&rsquo;t be used inside PL/SQL<br>
 ⬜ A PL/SQL block always commits when it ends<br>
@@ -972,7 +972,7 @@ div[autonumbering] p { font-size: 15px;}
 <p>⬜ Nothing; execution continues after END CASE<br>
 ⬜ The CASE statement returns NULL<br>
 ⬜ The first WHEN branch runs<br>
-⬜ CASE_NOT_FOUND is raised</p>
+⬜ <code>CASE_NOT_FOUND</code> is raised</p>
 <h6 id="what-does-this-loop-print">What does this loop print?</h6>
 <div class="highlight"><pre tabindex="0" class="chroma"><code class="language-sql" data-lang="sql"><span class="line"><span class="cl"><span class="k">FOR</span><span class="w"> </span><span class="n">i</span><span class="w"> </span><span class="k">IN</span><span class="w"> </span><span class="mi">1</span><span class="p">..</span><span class="mi">5</span><span class="w"> </span><span class="n">LOOP</span><span class="w">
 </span></span></span><span class="line"><span class="cl"><span class="w">  </span><span class="k">CONTINUE</span><span class="w"> </span><span class="k">WHEN</span><span class="w"> </span><span class="k">MOD</span><span class="p">(</span><span class="n">i</span><span class="p">,</span><span class="w"> </span><span class="mi">2</span><span class="p">)</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span><span class="w">
@@ -1002,18 +1002,18 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ Record</p>
 <h6 id="what-happens-when-you-call-extend-on-a-nested-table-variable-that-was-declared-but-never-initialized">What happens when you call EXTEND on a nested table variable that was declared but never initialized?</h6>
 <p>⬜ One NULL element is added<br>
-⬜ COLLECTION_IS_NULL is raised<br>
+⬜ <code>COLLECTION_IS_NULL</code> is raised<br>
 ⬜ The collection is created automatically<br>
-⬜ SUBSCRIPT_BEYOND_COUNT is raised</p>
+⬜ <code>SUBSCRIPT_BEYOND_COUNT</code> is raised</p>
 <h6 id="which-declaration-creates-a-record-matching-every-column-of-departments">Which declaration creates a record matching every column of DEPARTMENTS?</h6>
-<p>⬜ v_dept departments%TYPE;<br>
-⬜ v_dept RECORD OF departments;<br>
-⬜ v_dept TABLE OF departments;<br>
-⬜ v_dept departments%ROWTYPE;</p>
+<p>⬜ <code>v_dept</code> departments%TYPE;<br>
+⬜ <code>v_dept</code> RECORD OF departments;<br>
+⬜ <code>v_dept</code> TABLE OF departments;<br>
+⬜ <code>v_dept</code> departments%ROWTYPE;</p>
 <h6 id="an-associative-array-has-elements-at-indexes-1-5-and-9-what-does-for-i-in-arrfirstarrlast-do-when-it-reads-arri">An associative array has elements at indexes 1, 5 and 9. What does FOR i IN arr.FIRST..arr.LAST do when it reads arr(i)?</h6>
 <p>⬜ It reads three elements<br>
 ⬜ It reads indexes 1, 5 and 9 only<br>
-⬜ It raises NO_DATA_FOUND at index 2<br>
+⬜ It raises <code>NO_DATA_FOUND</code> at index 2<br>
 ⬜ It returns NULL for missing elements</p>
 <h6 id="which-two-statements-about-records-and-collections-are-true-choose-two">Which two statements about records and collections are true? (Choose two.)</h6>
 <p>⬜ A record&rsquo;s fields can have different data types<br>
@@ -1026,8 +1026,8 @@ div[autonumbering] p { font-size: 15px;}
 <hr>
 <h6 id="what-happens-when-you-fetch-from-an-explicit-cursor-that-hasnt-been-opened">What happens when you FETCH from an explicit cursor that hasn&rsquo;t been opened?</h6>
 <p>⬜ The cursor is opened automatically<br>
-⬜ NO_DATA_FOUND is raised<br>
-⬜ INVALID_CURSOR is raised<br>
+⬜ <code>NO_DATA_FOUND</code> is raised<br>
+⬜ <code>INVALID_CURSOR</code> is raised<br>
 ⬜ The fetch returns NULLs</p>
 <h6 id="what-does-a-cursor-for-loop-do-for-you">What does a cursor FOR loop do for you?</h6>
 <p>⬜ Locks all rows it reads<br>
@@ -1035,29 +1035,29 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ Opens, fetches each row into a record, then closes<br>
 ⬜ Runs the query once per column</p>
 <h6 id="which-cursor-declaration-takes-a-department-id-when-its-opened">Which cursor declaration takes a department ID when it&rsquo;s opened?</h6>
-<p>⬜ CURSOR c_emp (p_dept NUMBER) IS SELECT * FROM employees WHERE department_id = p_dept;<br>
-⬜ CURSOR c_emp IS SELECT * FROM employees WHERE department_id = :p_dept;<br>
-⬜ CURSOR c_emp (p_dept NUMBER(4)) IS SELECT * FROM employees WHERE department_id = p_dept;<br>
-⬜ CURSOR c_emp USING p_dept IS SELECT * FROM employees;</p>
+<p>⬜ <code>CURSOR c_emp (p_dept NUMBER) IS SELECT * FROM employees WHERE department_id = p_dept;</code><br>
+⬜ <code>CURSOR c_emp IS SELECT * FROM employees WHERE department_id = :p_dept;</code><br>
+⬜ <code>CURSOR c_emp (p_dept NUMBER(4)) IS SELECT * FROM employees WHERE department_id = p_dept;</code><br>
+⬜ <code>CURSOR c_emp USING p_dept IS SELECT * FROM employees;</code></p>
 <h6 id="you-fetch-rows-and-update-each-current-row-which-two-clauses-do-you-use-choose-two">You fetch rows and update each current row. Which two clauses do you use? (Choose two.)</h6>
-<p>⬜ FOR UPDATE in the cursor query<br>
-⬜ FOR SHARE in the cursor query<br>
-⬜ WHERE CURRENT OF cursor_name in the UPDATE<br>
-⬜ WHERE ROWNUM = 1 in the UPDATE<br>
-⬜ RETURNING CURRENT in the FETCH</p>
+<p>⬜ <code>FOR UPDATE</code> in the cursor query<br>
+⬜ <code>FOR SHARE</code> in the cursor query<br>
+⬜ <code>WHERE CURRENT OF cursor_name</code> in the <code>UPDATE</code><br>
+⬜ <code>WHERE ROWNUM = 1</code> in the <code>UPDATE</code><br>
+⬜ <code>RETURNING CURRENT</code> in the <code>FETCH</code></p>
 <hr>
 <h3 id="domain-7-handling-exceptions">Domain 7: Handling Exceptions</h3>
 <hr>
 <h6 id="which-statement-raises-a-user-defined-error-with-a-custom-number-and-message-that-a-client-application-can-read">Which statement raises a user-defined error with a custom number and message that a client application can read?</h6>
-<p>⬜ RAISE_APPLICATION_ERROR(-30000, &lsquo;Bad order&rsquo;);<br>
-⬜ RAISE &lsquo;Bad order&rsquo;;<br>
-⬜ DBMS_OUTPUT.PUT_LINE(&lsquo;ORA-20001 Bad order&rsquo;);<br>
-⬜ RAISE_APPLICATION_ERROR(-20001, &lsquo;Bad order&rsquo;);</p>
+<p>⬜ <code>RAISE_APPLICATION_ERROR(-30000, 'Bad order');</code><br>
+⬜ <code>RAISE 'Bad order';</code><br>
+⬜ <code>DBMS_OUTPUT.PUT_LINE('ORA-20001 Bad order');</code><br>
+⬜ <code>RAISE_APPLICATION_ERROR(-20001, 'Bad order');</code></p>
 <h6 id="how-do-you-give-a-name-to-oracle-error-ora-02292-so-you-can-handle-it">How do you give a name to Oracle error ORA-02292 so you can handle it?</h6>
-<p>⬜ Declare it, then call RAISE_APPLICATION_ERROR with -2292<br>
-⬜ Declare an exception and use PRAGMA EXCEPTION_INIT<br>
-⬜ Use WHEN ORA_02292 THEN<br>
-⬜ Use SQLCODE in the DECLARE section</p>
+<p>⬜ Declare it, then call <code>RAISE_APPLICATION_ERROR</code> with <code>-2292</code><br>
+⬜ Declare an exception and use <code>PRAGMA EXCEPTION_INIT</code><br>
+⬜ Use <code>WHEN ORA_02292 THEN</code><br>
+⬜ Use <code>SQLCODE</code> in the <code>DECLARE</code> section</p>
 <h6 id="an-exception-is-raised-in-an-inner-block-that-has-no-handler-for-it-what-happens">An exception is raised in an inner block that has no handler for it. What happens?</h6>
 <p>⬜ The program ends at once<br>
 ⬜ The exception is ignored<br>
@@ -1082,11 +1082,11 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ They&rsquo;re easier to maintain, since logic lives in one place<br>
 ⬜ They always run faster than SQL<br>
 ⬜ They can&rsquo;t be invalidated</p>
-<h6 id="how-do-you-call-procedure-raise_salary-from-an-anonymous-block">How do you call procedure raise_salary from an anonymous block?</h6>
-<p>⬜ CALL BLOCK raise_salary(101);<br>
-⬜ EXECUTE raise_salary(101) inside BEGIN&hellip;END<br>
-⬜ BEGIN raise_salary(101); END;<br>
-⬜ SELECT raise_salary(101) FROM DUAL;</p>
+<h6 id="how-do-you-call-procedure-raise_salary-from-an-anonymous-block">How do you call procedure <code>raise_salary</code> from an anonymous block?</h6>
+<p>⬜ <code>CALL BLOCK raise_salary(101);</code><br>
+⬜ <code>EXECUTE raise_salary(101)</code> inside <code>BEGIN...END</code><br>
+⬜ <code>BEGIN raise_salary(101); END;</code><br>
+⬜ <code>SELECT raise_salary(101) FROM DUAL;</code></p>
 <hr>
 <h3 id="domain-9-creating-procedures-and-using-parameters">Domain 9: Creating Procedures and Using Parameters</h3>
 <hr>
@@ -1095,21 +1095,21 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ OUT<br>
 ⬜ IN OUT<br>
 ⬜ RETURN</p>
-<h6 id="procedure-pa-number-b-number-default-0-c-number-which-call-passes-only-a-and-c">Procedure p(a NUMBER, b NUMBER DEFAULT 0, c NUMBER). Which call passes only a and c?</h6>
-<p>⬜ p(1, , 3);<br>
-⬜ p(a =&gt; 1, c =&gt; 3);<br>
-⬜ p(1, 3);<br>
-⬜ p(c =&gt; 3, a =&gt; 1, b =&gt; );</p>
+<h6 id="procedure-pa-number-b-number-default-0-c-number-which-call-passes-only-a-and-c">Procedure <code>p(a NUMBER, b NUMBER DEFAULT 0, c NUMBER)</code>. Which call passes only a and c?</h6>
+<p>⬜ <code>p(1, , 3);</code><br>
+⬜ <code>p(a =&gt; 1, c =&gt; 3);</code><br>
+⬜ <code>p(1, 3);</code><br>
+⬜ <code>p(c =&gt; 3, a =&gt; 1, b =&gt; );</code></p>
 <h6 id="which-actual-parameter-is-invalid-for-an-out-parameter">Which actual parameter is invalid for an OUT parameter?</h6>
 <p>⬜ A local variable<br>
 ⬜ A record field<br>
 ⬜ A literal<br>
 ⬜ A collection element</p>
 <h6 id="where-can-you-see-the-source-code-of-procedures-you-own">Where can you see the source code of procedures you own?</h6>
-<p>⬜ USER_OBJECTS.TEXT<br>
-⬜ USER_ERRORS<br>
-⬜ USER_PROCEDURES.BODY<br>
-⬜ USER_SOURCE</p>
+<p>⬜ <code>USER_OBJECTS.TEXT</code><br>
+⬜ <code>USER_ERRORS</code><br>
+⬜ <code>USER_PROCEDURES.BODY</code><br>
+⬜ <code>USER_SOURCE</code></p>
 <hr>
 <h3 id="domain-10-creating-functions">Domain 10: Creating Functions</h3>
 <hr>
@@ -1123,11 +1123,11 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ The query fails, since it can&rsquo;t change data there<br>
 ⬜ The update runs only once, for the first row<br>
 ⬜ The update is ignored</p>
-<h6 id="which-statement-removes-function-get_tax">Which statement removes function get_tax?</h6>
-<p>⬜ DELETE FUNCTION get_tax;<br>
-⬜ ALTER FUNCTION get_tax DROP;<br>
-⬜ TRUNCATE FUNCTION get_tax;<br>
-⬜ DROP FUNCTION get_tax;</p>
+<h6 id="which-statement-removes-function-get_tax">Which statement removes function <code>get_tax</code>?</h6>
+<p>⬜ <code>DELETE FUNCTION get_tax;</code><br>
+⬜ <code>ALTER FUNCTION get_tax DROP;</code><br>
+⬜ <code>TRUNCATE FUNCTION get_tax;</code><br>
+⬜ <code>DROP FUNCTION get_tax;</code></p>
 <hr>
 <h3 id="domain-11-creating-packages">Domain 11: Creating Packages</h3>
 <hr>
@@ -1160,10 +1160,10 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ When the package is compiled<br>
 ⬜ When the database starts</p>
 <h6 id="helper-package-util-must-be-callable-only-from-package-payroll-what-do-you-use">Helper package util must be callable only from package payroll. What do you use?</h6>
-<p>⬜ AUTHID CURRENT_USER on util<br>
-⬜ GRANT EXECUTE ON util TO payroll<br>
-⬜ ACCESSIBLE BY (PACKAGE payroll)<br>
-⬜ PRAGMA SERIALLY_REUSABLE on util</p>
+<p>⬜ AUTHID <code>CURRENT_USER</code> on util<br>
+⬜ <code>GRANT EXECUTE ON util TO payroll</code><br>
+⬜ <code>ACCESSIBLE BY</code> (PACKAGE payroll)<br>
+⬜ PRAGMA <code>SERIALLY_REUSABLE</code> on util</p>
 <hr>
 <h3 id="domain-13-using-dynamic-sql">Domain 13: Using Dynamic SQL</h3>
 <hr>
@@ -1176,10 +1176,10 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ Because VARCHAR2 needs a length<br>
 ⬜ It doesn&rsquo;t; the block runs as written</p>
 <h6 id="which-statement-runs-a-dynamic-update-safely-with-a-value-from-a-variable">Which statement runs a dynamic UPDATE safely with a value from a variable?</h6>
-<p>⬜ EXECUTE IMMEDIATE &lsquo;UPDATE emp SET sal = &rsquo; || v_sal || &rsquo; WHERE id = &rsquo; || v_id;<br>
-⬜ EXECUTE IMMEDIATE &lsquo;UPDATE emp SET sal = :1 WHERE id = :2&rsquo; USING v_sal, v_id;<br>
-⬜ EXECUTE IMMEDIATE &lsquo;UPDATE emp SET sal = v_sal WHERE id = v_id&rsquo;;<br>
-⬜ EXECUTE IMMEDIATE &lsquo;UPDATE emp SET sal = :1&rsquo; INTO v_sal;</p>
+<p>⬜ <code>EXECUTE IMMEDIATE 'UPDATE emp SET sal = ' || v_sal || ' WHERE id = ' || v_id;</code><br>
+⬜ <code>EXECUTE IMMEDIATE 'UPDATE emp SET sal = :1 WHERE id = :2' USING v_sal, v_id;</code><br>
+⬜ <code>EXECUTE IMMEDIATE 'UPDATE emp SET sal = v_sal WHERE id = v_id';</code><br>
+⬜ <code>EXECUTE IMMEDIATE 'UPDATE emp SET sal = :1' INTO v_sal;</code></p>
 <h6 id="what-cant-be-supplied-as-a-bind-variable-in-dynamic-sql">What can&rsquo;t be supplied as a bind variable in dynamic SQL?</h6>
 <p>⬜ A WHERE clause value<br>
 ⬜ An inserted value<br>
@@ -1189,14 +1189,14 @@ div[autonumbering] p { font-size: 15px;}
 <h3 id="domain-14-design-considerations-for-plsql-code">Domain 14: Design Considerations for PL/SQL Code</h3>
 <hr>
 <h6 id="a-procedure-must-run-with-the-privileges-of-the-user-who-calls-it-which-clause-do-you-use">A procedure must run with the privileges of the user who calls it. Which clause do you use?</h6>
-<p>⬜ AUTHID DEFINER<br>
-⬜ AUTHID CURRENT_USER<br>
-⬜ ACCESSIBLE BY CURRENT_USER<br>
-⬜ PRAGMA INVOKER</p>
+<p>⬜ <code>AUTHID DEFINER</code><br>
+⬜ <code>AUTHID CURRENT_USER</code><br>
+⬜ <code>ACCESSIBLE BY CURRENT_USER</code><br>
+⬜ <code>PRAGMA INVOKER</code></p>
 <h6 id="an-error-logging-procedure-must-save-its-log-row-even-if-the-caller-rolls-back-what-do-you-use">An error-logging procedure must save its log row even if the caller rolls back. What do you use?</h6>
 <p>⬜ A COMMIT in the caller before the error<br>
 ⬜ A SAVEPOINT at the start of the logging procedure<br>
-⬜ PRAGMA AUTONOMOUS_TRANSACTION with a COMMIT<br>
+⬜ PRAGMA <code>AUTONOMOUS_TRANSACTION</code> with a COMMIT<br>
 ⬜ A DDL statement in the procedure</p>
 <h6 id="what-does-the-nocopy-hint-ask-the-compiler-to-do">What does the NOCOPY hint ask the compiler to do?</h6>
 <p>⬜ Pass OUT and IN OUT parameters by reference<br>
@@ -1204,20 +1204,20 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ Stop the function&rsquo;s result from being cached in the SGA<br>
 ⬜ Disable bulk binding</p>
 <h6 id="which-clause-tells-the-optimizer-a-function-always-returns-the-same-result-for-the-same-inputs">Which clause tells the optimizer a function always returns the same result for the same inputs?</h6>
-<p>⬜ PARALLEL_ENABLE<br>
-⬜ PIPELINED<br>
-⬜ DETERMINISTIC<br>
-⬜ AUTHID DEFINER</p>
+<p>⬜ <code>PARALLEL_ENABLE</code><br>
+⬜ <code>PIPELINED</code><br>
+⬜ <code>DETERMINISTIC</code><br>
+⬜ <code>AUTHID DEFINER</code></p>
 <h6 id="you-loop-over-100000-rows-and-run-an-insert-for-each-which-change-reduces-context-switches-the-most">You loop over 100,000 rows and run an INSERT for each. Which change reduces context switches the most?</h6>
 <p>⬜ Commit after every insert<br>
 ⬜ Use a cursor FOR loop<br>
 ⬜ Use dynamic SQL for each insert<br>
 ⬜ Use FORALL with a collection</p>
 <h6 id="how-do-you-get-the-id-generated-for-a-row-by-an-insert-without-a-second-query">How do you get the ID generated for a row by an INSERT without a second query?</h6>
-<p>⬜ SELECT MAX(id) after the insert<br>
-⬜ INSERT &hellip; RETURNING id INTO v<br>
-⬜ SQL%ROWCOUNT<br>
-⬜ CURRVAL of the table&rsquo;s ID column</p>
+<p>⬜ <code>SELECT MAX(id)</code> after the insert<br>
+⬜ <code>INSERT ... RETURNING id INTO v</code><br>
+⬜ <code>SQL%ROWCOUNT</code><br>
+⬜ <code>CURRVAL</code> of the table&rsquo;s ID column</p>
 <hr>
 <h3 id="domain-15-creating-compound-ddl-and-event-database-triggers">Domain 15: Creating Compound, DDL, and Event Database Triggers</h3>
 <hr>
@@ -1227,16 +1227,16 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ To fire for several tables at once<br>
 ⬜ To replace constraints</p>
 <h6 id="which-trigger-records-every-create-statement-run-in-schema-hr">Which trigger records every CREATE statement run in schema HR?</h6>
-<p>⬜ CREATE TRIGGER t AFTER CREATE ON hr.SCHEMA BEGIN &hellip; END;<br>
-⬜ CREATE TRIGGER t AFTER INSERT ON hr.objects BEGIN &hellip; END;<br>
-⬜ CREATE TRIGGER t AFTER LOGON ON hr.SCHEMA BEGIN &hellip; END;<br>
-⬜ CREATE TRIGGER t BEFORE DDL ON DUAL BEGIN &hellip; END;</p>
+<p>⬜ <code>CREATE TRIGGER t AFTER CREATE ON hr.SCHEMA BEGIN ... END;</code><br>
+⬜ <code>CREATE TRIGGER t AFTER INSERT ON hr.objects BEGIN ... END;</code><br>
+⬜ <code>CREATE TRIGGER t AFTER LOGON ON hr.SCHEMA BEGIN ... END;</code><br>
+⬜ <code>CREATE TRIGGER t BEFORE DDL ON DUAL BEGIN ... END;</code></p>
 <h6 id="which-two-are-database-event-triggers-choose-two">Which two are database event triggers? (Choose two.)</h6>
 <p>⬜ AFTER LOGON ON DATABASE<br>
 ⬜ BEFORE INSERT ON employees<br>
 ⬜ AFTER STARTUP ON DATABASE<br>
-⬜ INSTEAD OF UPDATE ON emp_view<br>
-⬜ AFTER UPDATE OF salary ON employees</p>
+⬜ INSTEAD OF <code>UPDATE ON emp_view</code><br>
+⬜ AFTER <code>UPDATE OF salary ON</code> employees</p>
 <h6 id="which-trigger-lets-users-update-a-complex-view-that-isnt-otherwise-updatable">Which trigger lets users update a complex view that isn&rsquo;t otherwise updatable?</h6>
 <p>⬜ A BEFORE UPDATE trigger on the view<br>
 ⬜ An AFTER STATEMENT trigger on the base table<br>
@@ -1246,25 +1246,25 @@ div[autonumbering] p { font-size: 15px;}
 <h3 id="domain-16-using-the-plsql-compiler">Domain 16: Using the PL/SQL Compiler</h3>
 <hr>
 <h6 id="which-parameter-sets-how-much-the-plsql-compiler-optimizes-code-with-2-as-the-default">Which parameter sets how much the PL/SQL compiler optimizes code, with 2 as the default?</h6>
-<p>⬜ PLSQL_CODE_TYPE<br>
-⬜ PLSQL_WARNINGS<br>
-⬜ PLSQL_OPTIMIZE_LEVEL<br>
-⬜ PLSQL_CCFLAGS</p>
+<p>⬜ <code>PLSQL_CODE_TYPE</code><br>
+⬜ <code>PLSQL_WARNINGS</code><br>
+⬜ <code>PLSQL_OPTIMIZE_LEVEL</code><br>
+⬜ <code>PLSQL_CCFLAGS</code></p>
 <h6 id="what-does-plsql_code_type--native-do">What does PLSQL_CODE_TYPE = NATIVE do?</h6>
 <p>⬜ Compiles units to Java bytecode for the JVM<br>
 ⬜ Compiles units to native machine code<br>
 ⬜ Disables compiler optimization<br>
 ⬜ Stores source in clear text</p>
 <h6 id="how-do-you-turn-on-all-compile-time-warnings-for-your-session">How do you turn on all compile-time warnings for your session?</h6>
-<p>⬜ ALTER SESSION SET PLSQL_DEBUG = TRUE;<br>
-⬜ SET SERVEROUTPUT ON<br>
-⬜ ALTER SESSION SET PLSQL_OPTIMIZE_LEVEL = 3;<br>
-⬜ ALTER SESSION SET PLSQL_WARNINGS = &lsquo;ENABLE:ALL&rsquo;;</p>
+<p>⬜ <code>ALTER SESSION SET PLSQL_DEBUG = TRUE;</code><br>
+⬜ <code>SET SERVEROUTPUT ON</code><br>
+⬜ <code>ALTER SESSION SET PLSQL_OPTIMIZE_LEVEL = 3;</code><br>
+⬜ <code>ALTER SESSION SET PLSQL_WARNINGS = 'ENABLE:ALL';</code></p>
 <hr>
 <h3 id="domain-17-managing-plsql-code">Domain 17: Managing PL/SQL Code</h3>
 <hr>
 <h6 id="which-construct-includes-code-only-when-compiled-on-a-given-database-version">Which construct includes code only when compiled on a given database version?</h6>
-<p>⬜ Conditional compilation with $IF<br>
+<p>⬜ Conditional compilation with <code>$IF</code><br>
 ⬜ An IF statement that checks a session variable<br>
 ⬜ EXECUTE IMMEDIATE around the code<br>
 ⬜ A DEPRECATE pragma</p>

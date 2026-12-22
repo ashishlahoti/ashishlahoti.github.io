@@ -15,7 +15,7 @@
 <meta property="og:url" content="https://codingnconcepts.com/aws/aws-certified-developer-associate-exam-questions/" />
 <meta property="og:image" content="https://codingnconcepts.com/img/logo/aws.png" />
 <meta property="article:published_time" content="2026-12-08T00:00:00+00:00" />
-<meta property="article:modified_time" content="2026-12-08T00:00:00+00:00" />
+<meta property="article:modified_time" content="2026-12-22T00:00:00+00:00" />
 <meta property="og:site_name" content="CodingNConcepts" />
 
 <meta property="article:author" content="https://www.facebook.com/codingnconcepts" />
@@ -85,7 +85,7 @@
     "copyrightYear": "2026",
     "dateCreated": "2026-12-08T00:00:00.00Z",
     "datePublished": "2026-12-08T00:00:00.00Z",
-    "dateModified": "2026-12-08T00:00:00.00Z",
+    "dateModified": "2026-12-22T00:00:00.00Z",
     "publisher":{
         "@type":"Organization",
         "name": "Coding N Concepts",
@@ -718,7 +718,7 @@
 </div>
 <div class="meta__item-datetime meta__item">
 	<svg class="meta__icon icon icon-time" width="16" height="14" viewBox="0 0 30 28"><path d="M15 0C7 0 1 6 1 14s6 14 14 14 14-6 14-14S23 0 15 0zm0 25C9 25 4 20 4 14S9 3 15 3s11 5 11 11-5 11-11 11zm1-18h-2v8.4l6.8 4.4L22 18l-6-3.8V7z"/></svg>
-	<time class="meta__text" datetime="2026-12-08T00:00:00Z">Last Modified: Dec 08, 2026</time>
+	<time class="meta__text" datetime="2026-12-22T00:00:00Z">Last Modified: Dec 22, 2026</time>
 </div>
 
 <div class="meta__item-categories meta__item">
@@ -849,10 +849,10 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ The current timestamp rounded to the minute so that records from the same minute land in the same shard together<br>
 ⬜ A fixed string such as &ldquo;readings&rdquo; so that every record from every device goes through one shard in strict order<br>
 ⬜ A random UUID generated for every record so that records spread evenly across all shards of the stream</p>
-<h6 id="a-developer-reads-an-item-with-the-low-level-dynamodb-api-and-gets-values-such-as-price-n-1999-instead-of-plain-json-what-is-the-simplest-way-to-work-with-native-language-types-in-the-application-code">A developer reads an item with the low-level DynamoDB API and gets values such as {&ldquo;price&rdquo;: {&ldquo;N&rdquo;: &ldquo;19.99&rdquo;}} instead of plain JSON. What is the simplest way to work with native language types in the application code?</h6>
+<h6 id="a-developer-reads-an-item-with-the-low-level-dynamodb-api-and-gets-values-such-as-price-n-1999-instead-of-plain-json-what-is-the-simplest-way-to-work-with-native-language-types-in-the-application-code">A developer reads an item with the low-level DynamoDB API and gets values such as <code>{&quot;price&quot;: {&quot;N&quot;: &quot;19.99&quot;}}</code> instead of plain JSON. What is the simplest way to work with native language types in the application code?</h6>
 <p>⬜ Use the SDK&rsquo;s higher-level document interface (for example, the DynamoDB Document Client or a resource or enhanced client) that converts types automatically<br>
 ⬜ Request the item with ConsistentRead set to true in the GetItem call, because only eventually consistent reads return typed attribute values<br>
-⬜ Turn on DynamoDB Streams for the table with the NEW_IMAGE view type so that changed items are delivered to the application as plain JSON documents<br>
+⬜ Turn on DynamoDB Streams for the table with the <code>NEW_IMAGE</code> view type so that changed items are delivered to the application as plain JSON documents<br>
 ⬜ Store every attribute as a string in DynamoDB so that the low-level API stops adding S, N and M type descriptors to the attribute values it returns</p>
 <h6 id="several-microservices-publish-events-to-a-custom-amazon-eventbridge-event-bus-the-billing-service-must-receive-only-events-whose-detail-type-is-orderplaced-and-whose-detailamount-is-present-what-should-the-developer-create">Several microservices publish events to a custom Amazon EventBridge event bus. The billing service must receive only events whose detail-type is &ldquo;OrderPlaced&rdquo; and whose detail.amount is present. What should the developer create?</h6>
 <p>⬜ An EventBridge rule with an event pattern that matches the detail-type and the detail field, targeting the billing service<br>
@@ -937,7 +937,7 @@ div[autonumbering] p { font-size: 15px;}
 <p>⬜ Environment variables that hold the root user&rsquo;s access keys<br>
 ⬜ A cron job on each laptop that creates a new access key for the IAM user every day and deletes the previous key<br>
 ⬜ An instance profile attached to each laptop<br>
-⬜ A CLI profile that uses IAM Identity Center, configured with aws configure sso</p>
+⬜ A CLI profile that uses IAM Identity Center, configured with <code>aws configure sso</code></p>
 <h6 id="a-lambda-function-generates-s3-presigned-urls-that-should-be-valid-for-7-days-but-users-report-that-the-links-stop-working-after-a-few-hours-what-is-the-most-likely-cause">A Lambda function generates S3 presigned URLs that should be valid for 7 days, but users report that the links stop working after a few hours. What is the most likely cause?</h6>
 <p>⬜ The bucket has S3 Versioning enabled, which invalidates every presigned URL each time a new version of any object is written<br>
 ⬜ S3 presigned URLs are limited to one hour for objects stored with SSE-S3 encryption, regardless of the expiry set by the caller<br>
@@ -1038,25 +1038,25 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ Create a method with a mock integration that returns the sample response<br>
 ⬜ Configure an HTTP proxy integration that points to a public sample-data website returning the same JSON structure</p>
 <h6 id="a-developer-wants-to-test-a-lambda-function-locally-with-a-realistic-amazon-s3-put-event-before-deploying-it-which-aws-sam-cli-command-creates-the-sample-event-payload">A developer wants to test a Lambda function locally with a realistic Amazon S3 put event before deploying it. Which AWS SAM CLI command creates the sample event payload?</h6>
-<p>⬜ sam validate &ndash;event s3 put<br>
-⬜ sam local generate-event s3 put<br>
-⬜ sam sync &ndash;event s3 put, which deploys the function and sends a sample S3 event to it from the AWS Cloud<br>
-⬜ sam build &ndash;use-container s3 put, which builds the function and writes an S3 event file into the .aws-sam directory</p>
+<p>⬜ <code>sam validate --event s3 put</code><br>
+⬜ <code>sam local generate-event s3 put</code><br>
+⬜ <code>sam sync --event s3 put</code>, which deploys the function and sends a sample S3 event to it from the AWS Cloud<br>
+⬜ <code>sam build --use-container s3 put</code>, which builds the function and writes an S3 event file into the .aws-sam directory</p>
 <h6 id="a-team-wants-to-send-10-of-a-lambda-functions-traffic-to-a-new-version-and-the-rest-to-the-current-version-then-shift-all-traffic-once-the-new-version-looks-healthy-what-should-they-use">A team wants to send 10% of a Lambda function&rsquo;s traffic to a new version and the rest to the current version, then shift all traffic once the new version looks healthy. What should they use?</h6>
-<p>⬜ The $LATEST version with provisioned concurrency<br>
+<p>⬜ The <code>$LATEST</code> version with provisioned concurrency<br>
 ⬜ A Lambda alias with a weighted routing configuration between the two versions<br>
 ⬜ Two separate functions behind an Application Load Balancer with sticky sessions turned on for the new function<br>
 ⬜ Reserved concurrency set to 10% of the account limit on the new version so that it receives a tenth of the requests</p>
 <h6 id="a-python-lambda-function-needs-machine-learning-libraries-whose-total-unzipped-size-is-about-2-gb-which-deployment-package-type-should-the-developer-use">A Python Lambda function needs machine learning libraries whose total unzipped size is about 2 GB. Which deployment package type should the developer use?</h6>
-<p>⬜ A .zip file that downloads the libraries from S3 into the /tmp directory at the start of every invocation<br>
+<p>⬜ A .zip file that downloads the libraries from S3 into the <code>/tmp</code> directory at the start of every invocation<br>
 ⬜ A .zip file archive uploaded through Amazon S3, which raises the unzipped limit from 250 MB to 10 GB<br>
 ⬜ A container image, which can be up to 10 GB<br>
 ⬜ A .zip file with the libraries split across five Lambda layers of about 400 MB each</p>
 <h6 id="an-amazon-ecs-service-runs-4-tasks-and-uses-the-rolling-update-deployment-type-during-deployments-the-team-needs-at-least-4-healthy-tasks-running-at-all-times-which-settings-achieve-this">An Amazon ECS service runs 4 tasks and uses the rolling update deployment type. During deployments the team needs at least 4 healthy tasks running at all times. Which settings achieve this?</h6>
-<p>⬜ minimumHealthyPercent 50 and maximumPercent 100, so that ECS replaces two tasks at a time without starting extra tasks<br>
-⬜ minimumHealthyPercent 100 and maximumPercent 200<br>
-⬜ minimumHealthyPercent 100 and maximumPercent 100, so that ECS replaces each task in place without changing the task count<br>
-⬜ minimumHealthyPercent 0 and maximumPercent 100</p>
+<p>⬜ <code>minimumHealthyPercent</code> 50 and <code>maximumPercent</code> 100, so that ECS replaces two tasks at a time without starting extra tasks<br>
+⬜ <code>minimumHealthyPercent</code> 100 and <code>maximumPercent</code> 200<br>
+⬜ <code>minimumHealthyPercent</code> 100 and <code>maximumPercent</code> 100, so that ECS replaces each task in place without changing the task count<br>
+⬜ <code>minimumHealthyPercent</code> 0 and <code>maximumPercent</code> 100</p>
 <h6 id="a-serverless-application-is-defined-in-an-aws-sam-template-the-team-wants-each-new-lambda-version-to-receive-10-of-traffic-for-5-minutes-and-roll-back-automatically-if-an-error-alarm-fires-what-should-they-add-to-the-function">A serverless application is defined in an AWS SAM template. The team wants each new Lambda version to receive 10% of traffic for 5 minutes and roll back automatically if an error alarm fires. What should they add to the function?</h6>
 <p>⬜ A ReservedConcurrentExecutions value of 10<br>
 ⬜ A ProvisionedConcurrencyConfig of 10% with the alarm listed under AutoPublishAlias<br>
@@ -1092,15 +1092,15 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ CloudTrail data events for the function<br>
 ⬜ Detailed monitoring for the function</p>
 <h6 id="a-developer-must-find-the-20-most-recent-log-events-that-contain-error-in-a-lambda-functions-log-group-which-cloudwatch-logs-insights-query-does-this">A developer must find the 20 most recent log events that contain ERROR in a Lambda function&rsquo;s log group. Which CloudWatch Logs Insights query does this?</h6>
-<p>⬜ SELECT @timestamp, @message FROM log_group WHERE message CONTAINS &lsquo;ERROR&rsquo; ORDER BY time LIMIT 20<br>
-⬜ fields @message | stats count(*) by ERROR | sort @timestamp asc | head 20<br>
-⬜ filter @logStream = &lsquo;ERROR&rsquo; | display @timestamp | sort @message desc | limit 20<br>
-⬜ fields @timestamp, @message | filter @message like /ERROR/ | sort @timestamp desc | limit 20</p>
+<p>⬜ <code>SELECT @timestamp, @message FROM log_group WHERE message CONTAINS 'ERROR' ORDER BY time LIMIT 20</code><br>
+⬜ <code>fields @message | stats count(*) by ERROR | sort @timestamp asc | head 20</code><br>
+⬜ <code>filter @logStream = 'ERROR' | display @timestamp | sort @message desc | limit 20</code><br>
+⬜ <code>fields @timestamp, @message | filter @message like /ERROR/ | sort @timestamp desc | limit 20</code></p>
 <h6 id="a-cloudformation-stack-creation-failed-and-rolled-back-the-console-shows-many-failure-messages-where-should-the-developer-look-first-to-find-the-root-cause">A CloudFormation stack creation failed and rolled back. The console shows many failure messages. Where should the developer look first to find the root cause?</h6>
 <p>⬜ The last event in the list<br>
 ⬜ The drift detection results for the stack<br>
 ⬜ The CloudTrail event history for DeleteStack calls<br>
-⬜ The stack events, at the first resource with a CREATE_FAILED status and its status reason</p>
+⬜ The stack events, at the first resource with a <code>CREATE_FAILED</code> status and its status reason</p>
 <h6 id="clients-calling-a-lambda-function-synchronously-receive-toomanyrequestsexception-http-429-errors-during-peak-hours-although-the-account-has-plenty-of-unused-concurrency-what-is-the-most-likely-cause">Clients calling a Lambda function synchronously receive TooManyRequestsException (HTTP 429) errors during peak hours, although the account has plenty of unused concurrency. What is the most likely cause?</h6>
 <p>⬜ The function&rsquo;s timeout is shorter than the time each request needs, so Lambda rejects new requests with 429<br>
 ⬜ The function&rsquo;s memory is set too low, so Lambda refuses new requests<br>
@@ -1135,7 +1135,7 @@ div[autonumbering] p { font-size: 15px;}
 <p>⬜ Increase the memory setting, because Lambda allocates CPU power in proportion to memory<br>
 ⬜ Raise the timeout to 15 minutes<br>
 ⬜ Decrease the memory setting to 256 MB<br>
-⬜ Increase the ephemeral storage in /tmp to 10 GB</p>
+⬜ Increase the ephemeral storage in <code>/tmp</code> to 10 GB</p>
 <h6 id="a-lambda-function-that-connects-to-an-amazon-rds-for-postgresql-database-fails-during-traffic-spikes-with-too-many-connections-errors-what-is-the-best-fix">A Lambda function that connects to an Amazon RDS for PostgreSQL database fails during traffic spikes with &ldquo;too many connections&rdquo; errors. What is the best fix?</h6>
 <p>⬜ Raise the function&rsquo;s memory so that each execution environment can hold more open connections at the same time<br>
 ⬜ Turn on Multi-AZ for the database so that the standby instance accepts half of the incoming connections<br>

@@ -833,20 +833,20 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ Write 1 to <code>/proc/sys/net/ipv4/ip_forward</code> once with <code>echo</code>, which the kernel saves for every later boot<br>
 ⬜ Add <code>ip_forward=1</code> to <code>/etc/fstab</code></p>
 <h6 id="which-command-shows-the-last-50-log-lines-for-the-nginx-service">Which command shows the last 50 log lines for the nginx service?</h6>
-<p>⬜ systemctl logs nginx -n 50<br>
-⬜ tail -n 50 /var/log/nginx.service<br>
-⬜ dmesg -u nginx<br>
-⬜ journalctl -u nginx -n 50</p>
+<p>⬜ <code>systemctl logs nginx -n 50</code><br>
+⬜ <code>tail -n 50 /var/log/nginx.service</code><br>
+⬜ <code>dmesg -u nginx</code><br>
+⬜ <code>journalctl -u nginx -n 50</code></p>
 <h6 id="a-process-ignores-sigterm-and-must-be-stopped-immediately-which-signal-should-be-sent">A process ignores SIGTERM and must be stopped immediately. Which signal should be sent?</h6>
 <p>⬜ SIGKILL (9)<br>
 ⬜ SIGHUP<br>
 ⬜ SIGSTOP followed by SIGCONT<br>
 ⬜ SIGINT</p>
 <h6 id="which-command-lowers-the-priority-of-running-process-4321-so-it-uses-less-cpu">Which command lowers the priority of running process 4321 so it uses less CPU?</h6>
-<p>⬜ nice -n -10 4321<br>
-⬜ kill -19 4321<br>
-⬜ renice -n 10 -p 4321<br>
-⬜ chrt 4321</p>
+<p>⬜ <code>nice -n -10 4321</code><br>
+⬜ <code>kill -19 4321</code><br>
+⬜ <code>renice -n 10 -p 4321</code><br>
+⬜ <code>chrt 4321</code></p>
 <h6 id="a-script-must-run-every-weekday-at-0615-which-crontab-line-is-correct">A script must run every weekday at 06:15. Which crontab line is correct?</h6>
 <p>⬜ <code>6 15 * * 1-5 /usr/local/bin/report.sh</code><br>
 ⬜ <code>15 6 * * 1-5 /usr/local/bin/report.sh</code><br>
@@ -857,46 +857,46 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ An at job that reschedules itself at the end of every run until the host is shut down<br>
 ⬜ A .socket unit<br>
 ⬜ A .timer unit with Persistent=true</p>
-<h6 id="which-command-searches-for-a-package-that-provides-the-file-usrbindig-on-a-dnf-based-system">Which command searches for a package that provides the file /usr/bin/dig on a DNF-based system?</h6>
-<p>⬜ dnf provides /usr/bin/dig<br>
-⬜ dnf search dig.bin<br>
-⬜ rpm -qa dig<br>
-⬜ dnf info /usr/bin/dig</p>
+<h6 id="which-command-searches-for-a-package-that-provides-the-file-usrbindig-on-a-dnf-based-system">Which command searches for a package that provides the file <code>/usr/bin/dig</code> on a DNF-based system?</h6>
+<p>⬜ <code>dnf provides /usr/bin/dig</code><br>
+⬜ <code>dnf search dig.bin</code><br>
+⬜ <code>rpm -qa dig</code><br>
+⬜ <code>dnf info /usr/bin/dig</code></p>
 <h6 id="on-ubuntu-which-commands-refresh-the-package-index-and-then-install-updates">On Ubuntu, which commands refresh the package index and then install updates?</h6>
-<p>⬜ apt install &amp;&amp; apt clean<br>
-⬜ dpkg -i &ndash;update<br>
-⬜ apt update, then apt upgrade<br>
-⬜ apt-get remove &ndash;upgrade</p>
+<p>⬜ <code>apt install &amp;&amp; apt clean</code><br>
+⬜ <code>dpkg -i --update</code><br>
+⬜ <code>apt update</code>, then <code>apt upgrade</code><br>
+⬜ <code>apt-get remove --upgrade</code></p>
 <h6 id="a-file-system-reports-errors-after-an-unclean-shutdown-what-should-be-done-before-repairing-it">A file system reports errors after an unclean shutdown. What should be done before repairing it?</h6>
-<p>⬜ Run fsck -y on the mounted file system immediately so users aren&rsquo;t disconnected during the repair<br>
-⬜ Unmount it, then run fsck (or xfs_repair for XFS)<br>
+<p>⬜ Run <code>fsck -y</code> on the mounted file system immediately so users aren&rsquo;t disconnected during the repair<br>
+⬜ Unmount it, then run fsck (or <code>xfs_repair</code> for XFS)<br>
 ⬜ Delete the lost+found directory<br>
-⬜ Remove the entry from /etc/fstab permanently</p>
+⬜ Remove the entry from <code>/etc/fstab</code> permanently</p>
 <h6 id="which-command-lists-all-libvirt-virtual-machines-including-stopped-ones">Which command lists all libvirt virtual machines, including stopped ones?</h6>
-<p>⬜ virsh list<br>
-⬜ virt-install &ndash;list<br>
-⬜ qemu-img info<br>
-⬜ virsh list &ndash;all</p>
+<p>⬜ <code>virsh list</code><br>
+⬜ <code>virt-install --list</code><br>
+⬜ <code>qemu-img info</code><br>
+⬜ <code>virsh list --all</code></p>
 <h6 id="which-command-makes-a-libvirt-vm-named-web01-start-automatically-when-the-host-boots">Which command makes a libvirt VM named web01 start automatically when the host boots?</h6>
-<p>⬜ virsh autostart web01<br>
-⬜ virsh start web01 &ndash;boot<br>
-⬜ virsh define web01<br>
-⬜ systemctl enable web01</p>
+<p>⬜ <code>virsh autostart web01</code><br>
+⬜ <code>virsh start web01 --boot</code><br>
+⬜ <code>virsh define web01</code><br>
+⬜ <code>systemctl enable web01</code></p>
 <h6 id="which-command-runs-an-nginx-container-in-the-background-maps-host-port-8080-to-container-port-80-and-restarts-it-automatically">Which command runs an nginx container in the background, maps host port 8080 to container port 80 and restarts it automatically?</h6>
-<p>⬜ docker run -p 80:8080 &ndash;restart always nginx, which also detaches it to the background<br>
-⬜ docker start nginx -port 8080<br>
-⬜ docker run -d -p 8080:80 &ndash;restart unless-stopped nginx<br>
-⬜ docker build -t nginx 8080:80</p>
+<p>⬜ <code>docker run -p 80:8080 --restart always nginx</code>, which also detaches it to the background<br>
+⬜ <code>docker start nginx -port 8080</code><br>
+⬜ <code>docker run -d -p 8080:80 --restart unless-stopped nginx</code><br>
+⬜ <code>docker build -t nginx 8080:80</code></p>
 <h6 id="which-command-shows-the-current-selinux-mode">Which command shows the current SELinux mode?</h6>
-<p>⬜ sestatus -d<br>
-⬜ getenforce<br>
-⬜ semanage mode<br>
-⬜ restorecon -v</p>
-<h6 id="a-web-server-must-serve-content-from-srvweb-with-selinux-enforcing-which-commands-fix-the-context-persistently">A web server must serve content from /srv/web with SELinux enforcing. Which commands fix the context persistently?</h6>
-<p>⬜ chcon -t httpd_sys_content_t /srv/web only<br>
-⬜ setenforce 0<br>
-⬜ chmod -R 777 /srv/web so httpd can read the files regardless of their SELinux context label<br>
-⬜ semanage fcontext -a -t httpd_sys_content_t &ldquo;/srv/web(/.*)?&rdquo; then restorecon -Rv /srv/web</p>
+<p>⬜ <code>sestatus -d</code><br>
+⬜ <code>getenforce</code><br>
+⬜ <code>semanage mode</code><br>
+⬜ <code>restorecon -v</code></p>
+<h6 id="a-web-server-must-serve-content-from-srvweb-with-selinux-enforcing-which-commands-fix-the-context-persistently">A web server must serve content from <code>/srv/web</code> with SELinux enforcing. Which commands fix the context persistently?</h6>
+<p>⬜ <code>chcon -t httpd_sys_content_t /srv/web</code> only<br>
+⬜ <code>setenforce 0</code><br>
+⬜ <code>chmod -R 777 /srv/web</code> so httpd can read the files regardless of their SELinux context label<br>
+⬜ <code>semanage fcontext -a -t httpd_sys_content_t &quot;/srv/web(/.*)?&quot;</code> then <code>restorecon -Rv /srv/web</code></p>
 <h6 id="which-two-commands-help-find-why-a-service-failed-to-start-select-two">Which TWO commands help find why a service failed to start? (Select two)</h6>
 <p>⬜ <code>systemctl status &lt;service&gt;</code><br>
 ⬜ <code>systemctl mask &lt;service&gt;</code><br>
@@ -906,60 +906,60 @@ div[autonumbering] p { font-size: 15px;}
 <h3 id="domain-2-networking-25">Domain 2: Networking (25%)</h3>
 <hr>
 <h6 id="which-command-temporarily-adds-ip-19216810524-to-interface-eth1">Which command temporarily adds IP 192.168.10.5/24 to interface eth1?</h6>
-<p>⬜ ip addr add 192.168.10.5/24 dev eth1<br>
-⬜ ip route add 192.168.10.5/24 eth1<br>
-⬜ ifconfig eth1 192.168.10.5/24 permanent<br>
-⬜ ip link set eth1 192.168.10.5</p>
+<p>⬜ <code>ip addr add 192.168.10.5/24 dev eth1</code><br>
+⬜ <code>ip route add 192.168.10.5/24 eth1</code><br>
+⬜ <code>ifconfig eth1 192.168.10.5/24 permanent</code><br>
+⬜ <code>ip link set eth1 192.168.10.5</code></p>
 <h6 id="on-ubuntu-server-where-is-persistent-network-configuration-usually-defined">On Ubuntu Server, where is persistent network configuration usually defined?</h6>
-<p>⬜ ifcfg files in /etc/sysconfig/network-scripts, applied with ifup on every boot<br>
-⬜ /etc/network.conf<br>
-⬜ YAML files in /etc/netplan/, applied with netplan apply<br>
-⬜ /proc/net/dev</p>
+<p>⬜ ifcfg files in <code>/etc/sysconfig/network-scripts</code>, applied with ifup on every boot<br>
+⬜ <code>/etc/network.conf</code><br>
+⬜ YAML files in <code>/etc/netplan/</code>, applied with netplan apply<br>
+⬜ <code>/proc/net/dev</code></p>
 <h6 id="which-command-adds-a-static-route-to-10200016-via-gateway-1921681254">Which command adds a static route to 10.20.0.0/16 via gateway 192.168.1.254?</h6>
 <p>⬜ <code>ip addr add 10.20.0.0/16 via 192.168.1.254 dev eth0</code>, which installs the route<br>
 ⬜ <code>ip route add 10.20.0.0/16 via 192.168.1.254</code><br>
 ⬜ <code>route -n 10.20.0.0</code><br>
 ⬜ <code>ip neigh add 10.20.0.0/16</code></p>
 <h6 id="which-command-shows-listening-tcp-sockets-with-the-process-that-owns-them">Which command shows listening TCP sockets with the process that owns them?</h6>
-<p>⬜ ip link show<br>
-⬜ netstat -r<br>
-⬜ ping -l<br>
-⬜ ss -tlnp</p>
+<p>⬜ <code>ip link show</code><br>
+⬜ <code>netstat -r</code><br>
+⬜ <code>ping -l</code><br>
+⬜ <code>ss -tlnp</code></p>
 <h6 id="which-file-controls-the-dns-servers-used-for-name-resolution-on-many-systems-often-managed-by-systemd-resolved">Which file controls the DNS servers used for name resolution on many systems (often managed by systemd-resolved)?</h6>
-<p>⬜ /etc/resolv.conf<br>
-⬜ /etc/hosts.allow<br>
-⬜ /etc/services<br>
-⬜ /etc/hostname</p>
+<p>⬜ <code>/etc/resolv.conf</code><br>
+⬜ <code>/etc/hosts.allow</code><br>
+⬜ <code>/etc/services</code><br>
+⬜ <code>/etc/hostname</code></p>
 <h6 id="which-command-enables-ntp-synchronization-with-systemd">Which command enables NTP synchronization with systemd?</h6>
-<p>⬜ date &ndash;ntp on<br>
-⬜ hwclock &ndash;sync<br>
-⬜ timedatectl set-ntp true<br>
-⬜ ntpdate -enable</p>
+<p>⬜ <code>date --ntp on</code><br>
+⬜ <code>hwclock --sync</code><br>
+⬜ <code>timedatectl set-ntp true</code><br>
+⬜ <code>ntpdate -enable</code></p>
 <h6 id="which-chrony-command-shows-the-time-sources-and-their-state">Which chrony command shows the time sources and their state?</h6>
-<p>⬜ chronyd -q<br>
-⬜ chronyc sources -v<br>
-⬜ timedatectl list-sources<br>
-⬜ ntpq -enable</p>
-<h6 id="which-sshd_config-setting-prevents-root-logins-with-passwords-while-still-allowing-keys">Which sshd_config setting prevents root logins with passwords while still allowing keys?</h6>
+<p>⬜ <code>chronyd -q</code><br>
+⬜ <code>chronyc sources -v</code><br>
+⬜ <code>timedatectl list-sources</code><br>
+⬜ <code>ntpq -enable</code></p>
+<h6 id="which-sshd_config-setting-prevents-root-logins-with-passwords-while-still-allowing-keys">Which <code>sshd_config</code> setting prevents root logins with passwords while still allowing keys?</h6>
 <p>⬜ PermitRootLogin yes<br>
 ⬜ PasswordAuthentication yes<br>
 ⬜ AllowUsers root<br>
 ⬜ PermitRootLogin prohibit-password</p>
 <h6 id="which-command-generates-an-ed25519-key-pair-for-ssh">Which command generates an Ed25519 key pair for SSH?</h6>
-<p>⬜ ssh-keygen -t ed25519<br>
-⬜ ssh-add -t ed25519<br>
-⬜ ssh-copy-id -t ed25519<br>
-⬜ openssl genrsa ed25519</p>
+<p>⬜ <code>ssh-keygen -t ed25519</code><br>
+⬜ <code>ssh-add -t ed25519</code><br>
+⬜ <code>ssh-copy-id -t ed25519</code><br>
+⬜ <code>openssl genrsa ed25519</code></p>
 <h6 id="traffic-arriving-on-port-80-must-be-redirected-to-a-local-service-on-port-8080-using-iptables-which-rule-fits">Traffic arriving on port 80 must be redirected to a local service on port 8080 using iptables. Which rule fits?</h6>
-<p>⬜ iptables -A INPUT -p tcp &ndash;dport 80 -j ACCEPT<br>
-⬜ iptables -A FORWARD -p tcp &ndash;dport 8080 -j DROP, then iptables -A INPUT -p tcp &ndash;dport 80 -j ACCEPT<br>
-⬜ iptables -t nat -A PREROUTING -p tcp &ndash;dport 80 -j REDIRECT &ndash;to-ports 8080<br>
-⬜ iptables -t mangle -A OUTPUT -j MASQUERADE</p>
+<p>⬜ <code>iptables -A INPUT -p tcp --dport 80 -j ACCEPT</code><br>
+⬜ <code>iptables -A FORWARD -p tcp --dport 8080 -j DROP</code>, then <code>iptables -A INPUT -p tcp --dport 80 -j ACCEPT</code><br>
+⬜ <code>iptables -t nat -A PREROUTING -p tcp --dport 80 -j REDIRECT --to-ports 8080</code><br>
+⬜ <code>iptables -t mangle -A OUTPUT -j MASQUERADE</code></p>
 <h6 id="a-linux-router-must-let-internal-hosts-reach-the-internet-through-its-public-interface-eth0-which-iptables-rule-provides-source-nat">A Linux router must let internal hosts reach the internet through its public interface eth0. Which iptables rule provides source NAT?</h6>
-<p>⬜ iptables -t nat -A PREROUTING -i eth0 -j DNAT<br>
-⬜ iptables -t nat -A POSTROUTING -o eth0 -j MASQUERADE<br>
-⬜ iptables -A INPUT -i eth0 -j MASQUERADE<br>
-⬜ iptables -t filter -A OUTPUT -o eth0 -j SNAT &ndash;to-source with the public address</p>
+<p>⬜ <code>iptables -t nat -A PREROUTING -i eth0 -j DNAT</code><br>
+⬜ <code>iptables -t nat -A POSTROUTING -o eth0 -j MASQUERADE</code><br>
+⬜ <code>iptables -A INPUT -i eth0 -j MASQUERADE</code><br>
+⬜ <code>iptables -t filter -A OUTPUT -o eth0 -j SNAT --to-source</code> with the public address</p>
 <h6 id="which-bonding-mode-provides-failover-only-with-one-active-interface-and-others-on-standby">Which bonding mode provides failover only, with one active interface and others on standby?</h6>
 <p>⬜ balance-rr (mode 0)<br>
 ⬜ 802.3ad (mode 4)<br>
@@ -971,79 +971,79 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ <code>server_name</code><br>
 ⬜ <code>listen</code></p>
 <h6 id="which-nginx-directive-forwards-requests-in-a-location-to-a-backend-application-making-nginx-a-reverse-proxy">Which nginx directive forwards requests in a location to a backend application, making nginx a reverse proxy?</h6>
-<p>⬜ root<br>
-⬜ try_files<br>
-⬜ proxy_pass<br>
-⬜ return 301</p>
+<p>⬜ <code>root</code><br>
+⬜ <code>try_files</code><br>
+⬜ <code>proxy_pass</code><br>
+⬜ <code>return 301</code></p>
 <h6 id="which-two-commands-help-troubleshoot-a-host-that-cant-reach-a-web-server-by-name-select-two">Which TWO commands help troubleshoot a host that can&rsquo;t reach a web server by name? (Select two)</h6>
-<p>⬜ dig or nslookup to test DNS resolution<br>
-⬜ useradd<br>
-⬜ ping or tracepath to test reachability<br>
-⬜ lvdisplay<br>
-⬜ crontab -l</p>
+<p>⬜ <code>dig</code> or <code>nslookup</code> to test DNS resolution<br>
+⬜ <code>useradd</code><br>
+⬜ <code>ping</code> or <code>tracepath</code> to test reachability<br>
+⬜ <code>lvdisplay</code><br>
+⬜ <code>crontab -l</code></p>
 <h3 id="domain-3-storage-20">Domain 3: Storage (20%)</h3>
 <hr>
-<h6 id="which-command-sequence-creates-an-lvm-logical-volume-from-a-new-disk-devsdb">Which command sequence creates an LVM logical volume from a new disk /dev/sdb?</h6>
-<p>⬜ lvcreate -n lvdata -L 10G /dev/sdb; vgcreate vgdata lvdata; pvcreate vgdata, in that order<br>
-⬜ pvcreate /dev/sdb; vgcreate vgdata /dev/sdb; lvcreate -n lvdata -L 10G vgdata<br>
-⬜ mkfs.ext4 /dev/sdb; lvcreate -L 10G<br>
-⬜ vgextend /dev/sdb lvdata</p>
+<h6 id="which-command-sequence-creates-an-lvm-logical-volume-from-a-new-disk-devsdb">Which command sequence creates an LVM logical volume from a new disk <code>/dev/sdb</code>?</h6>
+<p>⬜ <code>lvcreate -n lvdata -L 10G /dev/sdb</code>; <code>vgcreate vgdata lvdata</code>; <code>pvcreate vgdata</code>, in that order<br>
+⬜ <code>pvcreate /dev/sdb</code>; <code>vgcreate vgdata /dev/sdb</code>; <code>lvcreate -n lvdata -L 10G vgdata</code><br>
+⬜ <code>mkfs.ext4 /dev/sdb</code>; <code>lvcreate -L 10G</code><br>
+⬜ <code>vgextend /dev/sdb lvdata</code></p>
 <h6 id="which-command-grows-a-logical-volume-by-5-gib-and-resizes-its-file-system-in-one-step">Which command grows a logical volume by 5 GiB and resizes its file system in one step?</h6>
-<p>⬜ lvextend -L 5G /dev/vgdata/lvdata &ndash;resizefs off<br>
-⬜ lvresize &ndash;fs off 5G<br>
-⬜ resize2fs -L +5G<br>
-⬜ lvextend -r -L +5G /dev/vgdata/lvdata</p>
-<h6 id="which-etcfstab-line-mounts-an-xfs-file-system-by-uuid-at-data-at-boot">Which /etc/fstab line mounts an XFS file system by UUID at /data at boot?</h6>
-<p>⬜ UUID=1234 /data xfs defaults 0 0<br>
-⬜ /data UUID=1234 xfs defaults 0 0<br>
-⬜ UUID=1234 xfs /data defaults<br>
-⬜ mount UUID=1234 /data</p>
+<p>⬜ <code>lvextend -L 5G /dev/vgdata/lvdata --resizefs off</code><br>
+⬜ <code>lvresize --fs off 5G</code><br>
+⬜ <code>resize2fs -L +5G</code><br>
+⬜ <code>lvextend -r -L +5G /dev/vgdata/lvdata</code></p>
+<h6 id="which-etcfstab-line-mounts-an-xfs-file-system-by-uuid-at-data-at-boot">Which <code>/etc/fstab</code> line mounts an XFS file system by UUID at <code>/data</code> at boot?</h6>
+<p>⬜ <code>UUID=1234 /data xfs defaults 0 0</code><br>
+⬜ <code>/data UUID=1234 xfs defaults 0 0</code><br>
+⬜ <code>UUID=1234 xfs /data defaults</code><br>
+⬜ <code>mount UUID=1234 /data</code></p>
 <h6 id="which-commands-create-and-activate-a-2-gib-swap-file-persistently">Which commands create and activate a 2 GiB swap file persistently?</h6>
-<p>⬜ mkfs.swap /swapfile; mount /swapfile<br>
-⬜ swapon -a /swapfile only<br>
-⬜ fallocate -l 2G /swapfile; chmod 600 /swapfile; mkswap /swapfile; swapon /swapfile; add to /etc/fstab<br>
-⬜ dd if=/dev/zero of=/swapfile bs=1M count=2048; mount -t swap /swapfile /swap; add the mount to /etc/fstab so it persists</p>
+<p>⬜ <code>mkfs.swap /swapfile</code>; <code>mount /swapfile</code><br>
+⬜ <code>swapon -a /swapfile</code> only<br>
+⬜ <code>fallocate -l 2G /swapfile</code>; <code>chmod 600 /swapfile</code>; <code>mkswap /swapfile</code>; <code>swapon /swapfile</code>; add to <code>/etc/fstab</code><br>
+⬜ <code>dd if=/dev/zero of=/swapfile bs=1M count=2048</code>; <code>mount -t swap /swapfile /swap</code>; add the mount to <code>/etc/fstab</code> so it persists</p>
 <h6 id="which-file-lists-nfs-exports-on-a-server">Which file lists NFS exports on a server?</h6>
-<p>⬜ /etc/fstab<br>
-⬜ /etc/exports<br>
-⬜ /etc/auto.master<br>
-⬜ /etc/nfs.conf.d/mounts</p>
-<h6 id="which-autofs-configuration-mounts-nfs-shares-under-shares-only-when-accessed">Which autofs configuration mounts NFS shares under /shares only when accessed?</h6>
-<p>⬜ A line in /etc/exports with automount<br>
-⬜ A systemd timer that runs mount -a every minute and unmounts the shares again at midnight each day<br>
+<p>⬜ <code>/etc/fstab</code><br>
+⬜ <code>/etc/exports</code><br>
+⬜ <code>/etc/auto.master</code><br>
+⬜ <code>/etc/nfs.conf.d/mounts</code></p>
+<h6 id="which-autofs-configuration-mounts-nfs-shares-under-shares-only-when-accessed">Which autofs configuration mounts NFS shares under <code>/shares</code> only when accessed?</h6>
+<p>⬜ A line in <code>/etc/exports</code> with automount<br>
+⬜ A systemd timer that runs <code>mount -a</code> every minute and unmounts the shares again at midnight each day<br>
 ⬜ An fstab entry with noauto only<br>
-⬜ An entry in /etc/auto.master pointing /shares to a map file, such as /etc/auto.shares</p>
+⬜ An entry in <code>/etc/auto.master</code> pointing <code>/shares</code> to a map file, such as <code>/etc/auto.shares</code></p>
 <h6 id="which-command-shows-per-device-io-utilization-and-wait-times-to-diagnose-slow-storage">Which command shows per-device I/O utilization and wait times to diagnose slow storage?</h6>
-<p>⬜ iostat -x<br>
-⬜ df -h<br>
-⬜ lsblk -f<br>
-⬜ blkid</p>
-<h6 id="which-virtual-file-system-exposes-kernel-and-process-information-such-as-procmeminfo">Which virtual file system exposes kernel and process information, such as /proc/meminfo?</h6>
-<p>⬜ tmpfs<br>
-⬜ ext4<br>
-⬜ procfs mounted at /proc<br>
-⬜ devpts</p>
+<p>⬜ <code>iostat -x</code><br>
+⬜ <code>df -h</code><br>
+⬜ <code>lsblk -f</code><br>
+⬜ <code>blkid</code></p>
+<h6 id="which-virtual-file-system-exposes-kernel-and-process-information-such-as-procmeminfo">Which virtual file system exposes kernel and process information, such as <code>/proc/meminfo</code>?</h6>
+<p>⬜ <code>tmpfs</code><br>
+⬜ <code>ext4</code><br>
+⬜ <code>procfs</code> mounted at <code>/proc</code><br>
+⬜ <code>devpts</code></p>
 <h6 id="which-command-attaches-a-remote-nbd-export-as-a-local-block-device">Which command attaches a remote NBD export as a local block device?</h6>
 <p>⬜ <code>mount -t nbd server:/export /mnt</code>, which loads the kernel module and creates /dev/nbd0 automatically<br>
 ⬜ <code>nbd-client &lt;server&gt; /dev/nbd0</code> (with the nbd module loaded)<br>
 ⬜ <code>iscsiadm -m nbd</code><br>
 ⬜ <code>nfsstat -c</code></p>
 <h6 id="which-command-shows-block-devices-with-their-file-system-types-and-uuids">Which command shows block devices with their file system types and UUIDs?</h6>
-<p>⬜ fdisk -v<br>
-⬜ free -h<br>
-⬜ mount -l only<br>
-⬜ lsblk -f</p>
-<h6 id="a-volume-group-is-full-which-commands-add-a-new-disk-devsdc-to-it">A volume group is full. Which commands add a new disk /dev/sdc to it?</h6>
-<p>⬜ pvcreate /dev/sdc; vgextend vgdata /dev/sdc<br>
-⬜ lvextend vgdata /dev/sdc<br>
-⬜ vgcreate vgdata /dev/sdc<br>
-⬜ mkfs /dev/sdc; mount</p>
+<p>⬜ <code>fdisk -v</code><br>
+⬜ <code>free -h</code><br>
+⬜ <code>mount -l</code> only<br>
+⬜ <code>lsblk -f</code></p>
+<h6 id="a-volume-group-is-full-which-commands-add-a-new-disk-devsdc-to-it">A volume group is full. Which commands add a new disk <code>/dev/sdc</code> to it?</h6>
+<p>⬜ <code>pvcreate /dev/sdc</code>; <code>vgextend vgdata /dev/sdc</code><br>
+⬜ <code>lvextend vgdata /dev/sdc</code><br>
+⬜ <code>vgcreate vgdata /dev/sdc</code><br>
+⬜ <code>mkfs /dev/sdc</code>; <code>mount</code></p>
 <h6 id="which-two-commands-show-swap-usage-select-two">Which TWO commands show swap usage? (Select two)</h6>
-<p>⬜ swapon &ndash;show<br>
-⬜ mkswap -L<br>
-⬜ free -h<br>
-⬜ fdisk -l<br>
-⬜ lvs</p>
+<p>⬜ <code>swapon --show</code><br>
+⬜ <code>mkswap -L</code><br>
+⬜ <code>free -h</code><br>
+⬜ <code>fdisk -l</code><br>
+⬜ <code>lvs</code></p>
 <h3 id="domain-4-essential-commands-20">Domain 4: Essential Commands (20%)</h3>
 <hr>
 <h6 id="which-commands-copy-a-remote-repository-create-a-branch-and-commit-a-change">Which commands copy a remote repository, create a branch and commit a change?</h6>
@@ -1052,55 +1052,55 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ <code>git clone &lt;url&gt;</code>; <code>git checkout -b fix</code>; <code>git add .</code>; <code>git commit -m &quot;fix&quot;</code><br>
 ⬜ <code>git fetch</code>; <code>git tag</code>; <code>git diff</code></p>
 <h6 id="which-systemd-unit-setting-restarts-a-service-automatically-if-it-crashes">Which systemd unit setting restarts a service automatically if it crashes?</h6>
-<p>⬜ WantedBy=multi-user.target<br>
-⬜ Restart=on-failure<br>
-⬜ Type=oneshot<br>
-⬜ After=network.target</p>
-<h6 id="after-editing-a-unit-file-in-etcsystemdsystem-what-must-be-run-before-restarting-the-service">After editing a unit file in /etc/systemd/system, what must be run before restarting the service?</h6>
-<p>⬜ systemctl reboot<br>
-⬜ systemctl isolate<br>
-⬜ systemctl reset-failed<br>
-⬜ systemctl daemon-reload</p>
-<h6 id="the-root-file-system-is-100-full-which-command-finds-the-largest-directories-under-var">The root file system is 100% full. Which command finds the largest directories under /var?</h6>
-<p>⬜ du -h &ndash;max-depth=1 /var | sort -h<br>
-⬜ df -i /var<br>
-⬜ ls -laR /var | sort -k5 -n | tail, which totals each directory&rsquo;s size<br>
-⬜ find /var -empty</p>
+<p>⬜ <code>WantedBy=multi-user.target</code><br>
+⬜ <code>Restart=on-failure</code><br>
+⬜ <code>Type=oneshot</code><br>
+⬜ <code>After=network.target</code></p>
+<h6 id="after-editing-a-unit-file-in-etcsystemdsystem-what-must-be-run-before-restarting-the-service">After editing a unit file in <code>/etc/systemd/system</code>, what must be run before restarting the service?</h6>
+<p>⬜ <code>systemctl reboot</code><br>
+⬜ <code>systemctl isolate</code><br>
+⬜ <code>systemctl reset-failed</code><br>
+⬜ <code>systemctl daemon-reload</code></p>
+<h6 id="the-root-file-system-is-100-full-which-command-finds-the-largest-directories-under-var">The root file system is 100% full. Which command finds the largest directories under <code>/var</code>?</h6>
+<p>⬜ <code>du -h --max-depth=1 /var | sort -h</code><br>
+⬜ <code>df -i /var</code><br>
+⬜ <code>ls -laR /var | sort -k5 -n | tail</code>, which totals each directory&rsquo;s size<br>
+⬜ <code>find /var -empty</code></p>
 <h6 id="df-shows-a-full-disk-but-du-cant-find-the-space-what-is-a-likely-cause">df shows a full disk, but du can&rsquo;t find the space. What is a likely cause?</h6>
-<p>⬜ Too many inodes in /tmp, which df reports as used blocks<br>
+<p>⬜ Too many inodes in <code>/tmp</code>, which df reports as used blocks<br>
 ⬜ The disk is unmounted<br>
 ⬜ A process still holds a deleted file open<br>
 ⬜ The partition table is MBR</p>
 <h6 id="which-command-shows-load-average-and-the-processes-using-the-most-cpu-interactively">Which command shows load average and the processes using the most CPU interactively?</h6>
-<p>⬜ uptime -p<br>
-⬜ top<br>
-⬜ lscpu<br>
-⬜ nproc</p>
+<p>⬜ <code>uptime -p</code><br>
+⬜ <code>top</code><br>
+⬜ <code>lscpu</code><br>
+⬜ <code>nproc</code></p>
 <h6 id="which-command-shows-a-certificates-subject-issuer-and-validity-dates">Which command shows a certificate&rsquo;s subject, issuer and validity dates?</h6>
-<p>⬜ openssl genrsa -in cert.pem<br>
-⬜ ssh-keygen -l -f cert.pem, which prints the X.509 subject, issuer and expiry<br>
-⬜ gpg &ndash;verify cert.pem<br>
-⬜ openssl x509 -in cert.pem -noout -subject -issuer -dates</p>
+<p>⬜ <code>openssl genrsa -in cert.pem</code><br>
+⬜ <code>ssh-keygen -l -f cert.pem</code>, which prints the X.509 subject, issuer and expiry<br>
+⬜ <code>gpg --verify cert.pem</code><br>
+⬜ <code>openssl x509 -in cert.pem -noout -subject -issuer -dates</code></p>
 <h6 id="which-command-creates-a-self-signed-certificate-and-key-valid-for-365-days">Which command creates a self-signed certificate and key valid for 365 days?</h6>
-<p>⬜ openssl req -x509 -newkey rsa:2048 -keyout key.pem -out cert.pem -days 365 -nodes<br>
-⬜ openssl x509 -text -days 365<br>
-⬜ openssl s_client -connect<br>
-⬜ openssl dgst -sha256 -days 365 -sign key.pem -out cert.pem, which signs and creates the certificate</p>
+<p>⬜ <code>openssl req -x509 -newkey rsa:2048 -keyout key.pem -out cert.pem -days 365 -nodes</code><br>
+⬜ <code>openssl x509 -text -days 365</code><br>
+⬜ <code>openssl s_client -connect</code><br>
+⬜ <code>openssl dgst -sha256 -days 365 -sign key.pem -out cert.pem</code>, which signs and creates the certificate</p>
 <h6 id="which-command-checks-the-certificate-a-remote-https-server-presents">Which command checks the certificate a remote HTTPS server presents?</h6>
-<p>⬜ curl -I http://server<br>
-⬜ ssh -v server -p 443, which prints the TLS certificate during the handshake debug output<br>
-⬜ openssl s_client -connect server:443 -servername server<br>
-⬜ nc -l 443</p>
+<p>⬜ <code>curl -I http://server</code><br>
+⬜ <code>ssh -v server -p 443</code>, which prints the TLS certificate during the handshake debug output<br>
+⬜ <code>openssl s_client -connect server:443 -servername server</code><br>
+⬜ <code>nc -l 443</code></p>
 <h6 id="a-service-fails-because-it-reaches-its-open-files-limit-where-can-the-limit-for-a-systemd-service-be-raised">A service fails because it reaches its open files limit. Where can the limit for a systemd service be raised?</h6>
-<p>⬜ /etc/fstab<br>
-⬜ LimitNOFILE= in the unit or a drop-in override<br>
-⬜ /etc/hosts<br>
-⬜ /proc/sys/fs/file-max only, which systemd reads for each service at start-up time</p>
+<p>⬜ <code>/etc/fstab</code><br>
+⬜ <code>LimitNOFILE=</code> in the unit or a drop-in override<br>
+⬜ <code>/etc/hosts</code><br>
+⬜ <code>/proc/sys/fs/file-max</code> only, which systemd reads for each service at start-up time</p>
 <h6 id="which-command-shows-memory-usage-including-available-memory">Which command shows memory usage including available memory?</h6>
-<p>⬜ df -h<br>
-⬜ vmstat -d<br>
-⬜ lsblk<br>
-⬜ free -h</p>
+<p>⬜ <code>df -h</code><br>
+⬜ <code>vmstat -d</code><br>
+⬜ <code>lsblk</code><br>
+⬜ <code>free -h</code></p>
 <h6 id="which-two-commands-show-why-a-service-is-consuming-resources-select-two">Which TWO commands show why a service is consuming resources? (Select two)</h6>
 <p>⬜ <code>systemctl status &lt;service&gt;</code><br>
 ⬜ <code>chage -l</code><br>
@@ -1110,35 +1110,35 @@ div[autonumbering] p { font-size: 15px;}
 <h3 id="domain-5-users-and-groups-10">Domain 5: Users and Groups (10%)</h3>
 <hr>
 <h6 id="which-command-creates-user-jane-with-a-home-directory-and-bash-as-the-shell">Which command creates user jane with a home directory and Bash as the shell?</h6>
-<p>⬜ useradd -m -s /bin/bash jane<br>
-⬜ useradd -d jane<br>
-⬜ usermod -c jane<br>
-⬜ groupadd -m jane</p>
+<p>⬜ <code>useradd -m -s /bin/bash jane</code><br>
+⬜ <code>useradd -d jane</code><br>
+⬜ <code>usermod -c jane</code><br>
+⬜ <code>groupadd -m jane</code></p>
 <h6 id="which-command-adds-jane-to-the-developers-group-without-removing-her-other-groups">Which command adds jane to the developers group without removing her other groups?</h6>
-<p>⬜ usermod -G developers jane<br>
-⬜ groupmod developers jane<br>
-⬜ usermod -aG developers jane<br>
-⬜ useradd -G developers jane</p>
-<h6 id="which-setfacl-command-gives-user-bob-read-and-write-access-to-srvproject-without-changing-ownership">Which setfacl command gives user bob read and write access to /srv/project without changing ownership?</h6>
-<p>⬜ chmod o+rw /srv/project<br>
-⬜ setfacl -m u:bob:rw /srv/project<br>
-⬜ chown bob /srv/project<br>
-⬜ getfacl -m bob /srv/project</p>
+<p>⬜ <code>usermod -G developers jane</code><br>
+⬜ <code>groupmod developers jane</code><br>
+⬜ <code>usermod -aG developers jane</code><br>
+⬜ <code>useradd -G developers jane</code></p>
+<h6 id="which-setfacl-command-gives-user-bob-read-and-write-access-to-srvproject-without-changing-ownership">Which setfacl command gives user bob read and write access to <code>/srv/project</code> without changing ownership?</h6>
+<p>⬜ <code>chmod o+rw /srv/project</code><br>
+⬜ <code>setfacl -m u:bob:rw /srv/project</code><br>
+⬜ <code>chown bob /srv/project</code><br>
+⬜ <code>getfacl -m bob /srv/project</code></p>
 <h6 id="members-of-the-students-group-must-be-limited-to-20-processes-each-where-is-this-configured">Members of the students group must be limited to 20 processes each. Where is this configured?</h6>
-<p>⬜ /etc/passwd<br>
-⬜ /etc/group<br>
-⬜ /etc/sysctl.conf with kernel.pid_max set per group name for the students group members<br>
-⬜ /etc/security/limits.conf (or limits.d) with @students hard nproc 20</p>
+<p>⬜ <code>/etc/passwd</code><br>
+⬜ <code>/etc/group</code><br>
+⬜ <code>/etc/sysctl.conf</code> with <code>kernel.pid_max</code> set per group name for the students group members<br>
+⬜ <code>/etc/security/limits.conf</code> (or limits.d) with @students hard nproc 20</p>
 <h6 id="a-variable-must-be-set-for-every-users-login-shell-where-should-it-go">A variable must be set for every user&rsquo;s login shell. Where should it go?</h6>
-<p>⬜ A script in /etc/profile.d/<br>
-⬜ ~/.bash_history<br>
-⬜ /etc/shells<br>
-⬜ /etc/motd</p>
+<p>⬜ A script in <code>/etc/profile.d/</code><br>
+⬜ <code>~/.bash_history</code><br>
+⬜ <code>/etc/shells</code><br>
+⬜ <code>/etc/motd</code></p>
 <h6 id="which-service-is-commonly-configured-so-linux-uses-ldap-for-user-and-group-accounts">Which service is commonly configured so Linux uses LDAP for user and group accounts?</h6>
-<p>⬜ chronyd<br>
-⬜ rsyslog with an LDAP output module that writes account records to /etc/passwd<br>
-⬜ SSSD, with nsswitch.conf using sss<br>
-⬜ autofs only</p>
+<p>⬜ <code>chronyd</code><br>
+⬜ <code>rsyslog</code> with an LDAP output module that writes account records to <code>/etc/passwd</code><br>
+⬜ SSSD, with <code>nsswitch.conf</code> using <code>sss</code><br>
+⬜ <code>autofs</code> only</p>
 </div>
 <hr>
 <br/>

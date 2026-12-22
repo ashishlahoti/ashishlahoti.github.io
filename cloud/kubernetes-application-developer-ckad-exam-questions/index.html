@@ -864,10 +864,10 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ Deploying two unrelated applications randomly into one Pod for convenience.<br>
 ⬜ Disabling all containers except one at runtime.</p>
 <h6 id="a-developer-wants-their-application-pod-to-automatically-restart-failed-containers-following-the-pods-restart-policy-which-field-controls-this-at-the-pod-level">A developer wants their application Pod to automatically restart failed containers, following the Pod&rsquo;s restart policy. Which field controls this at the Pod level?</h6>
-<p>⬜ spec.restartPolicy<br>
-⬜ metadata.labels<br>
-⬜ spec.nodeName<br>
-⬜ spec.serviceAccountName</p>
+<p>⬜ <code>spec.restartPolicy</code><br>
+⬜ <code>metadata.labels</code><br>
+⬜ <code>spec.nodeName</code><br>
+⬜ <code>spec.serviceAccountName</code></p>
 <h6 id="a-developer-needs-to-deploy-a-stateless-rest-api-with-5-replicas-and-wants-kubernetes-to-automatically-replace-any-replica-that-crashes-while-supporting-rolling-updates-which-object-should-they-create">A developer needs to deploy a stateless REST API with 5 replicas and wants Kubernetes to automatically replace any replica that crashes, while supporting rolling updates. Which object should they create?</h6>
 <p>⬜ A bare Pod, repeated 5 times manually.<br>
 ⬜ A Deployment with <code>replicas: 5</code>.<br>
@@ -902,14 +902,14 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ <code>kubectl cordon deployment/&lt;name&gt;</code></p>
 <h6 id="a-developer-wants-to-control-how-many-pods-can-be-unavailable-at-once-during-a-deployments-rolling-update-to-balance-rollout-speed-against-maintaining-capacity-which-deployment-fields-control-this">A developer wants to control how many Pods can be unavailable at once during a Deployment&rsquo;s rolling update, to balance rollout speed against maintaining capacity. Which Deployment fields control this?</h6>
 <p>⬜ replicas and selector<br>
-⬜ maxUnavailable and maxSurge under the RollingUpdate strategy<br>
-⬜ readinessProbe and livenessProbe<br>
-⬜ resources.requests and resources.limits</p>
+⬜ <code>maxUnavailable</code> and <code>maxSurge</code> under the RollingUpdate strategy<br>
+⬜ <code>readinessProbe</code> and <code>livenessProbe</code><br>
+⬜ <code>resources.requests</code> and <code>resources.limits</code></p>
 <h6 id="which-command-correctly-updates-only-the-container-image-of-an-existing-deployment-named-web-triggering-a-new-rollout-without-editing-the-full-yaml-manifest">Which command correctly updates only the container image of an existing Deployment named <code>web</code>, triggering a new rollout, without editing the full YAML manifest?</h6>
-<p>⬜ kubectl set image deployment/web web-container=myapp:v2<br>
-⬜ kubectl get deployment web<br>
-⬜ kubectl label deployment web app=web<br>
-⬜ kubectl top deployment web</p>
+<p>⬜ <code>kubectl set image deployment/web web-container=myapp:v2</code><br>
+⬜ <code>kubectl get deployment web</code><br>
+⬜ <code>kubectl label deployment web app=web</code><br>
+⬜ <code>kubectl top deployment web</code></p>
 <h6 id="a-developer-wants-to-temporarily-pause-an-in-progress-deployment-rollout-to-make-several-changes-without-triggering-multiple-separate-rollouts-then-resume-it-as-a-single-rollout-which-commands-support-this-workflow">A developer wants to temporarily pause an in-progress Deployment rollout to make several changes without triggering multiple separate rollouts, then resume it as a single rollout. Which commands support this workflow?</h6>
 <p>⬜ <code>kubectl rollout pause deployment/&lt;name&gt;</code> &hellip; <code>kubectl rollout resume deployment/&lt;name&gt;</code><br>
 ⬜ <code>kubectl delete deployment/&lt;name&gt;</code> then <code>kubectl apply -f</code><br>
@@ -948,10 +948,10 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ <code>kubectl exec &lt;pod-name&gt; -- logs sidecar</code><br>
 ⬜ <code>kubectl describe pod &lt;pod-name&gt; -c sidecar</code></p>
 <h6 id="which-command-displays-real-time-cpu-and-memory-usage-for-all-pods-in-the-current-namespace-assuming-the-metrics-server-is-installed">Which command displays real-time CPU and memory usage for all Pods in the current namespace, assuming the Metrics Server is installed?</h6>
-<p>⬜ kubectl get events<br>
-⬜ kubectl top pods<br>
-⬜ kubectl describe namespace<br>
-⬜ kubectl get componentstatuses</p>
+<p>⬜ <code>kubectl get events</code><br>
+⬜ <code>kubectl top pods</code><br>
+⬜ <code>kubectl describe namespace</code><br>
+⬜ <code>kubectl get componentstatuses</code></p>
 <h6 id="a-developer-wants-their-application-to-expose-custom-metrics-like-request-count-or-queue-depth-in-a-format-that-a-prometheus-compatible-monitoring-stack-can-scrape-what-is-the-standard-approach">A developer wants their application to expose custom metrics (like request count or queue depth) in a format that a Prometheus-compatible monitoring stack can scrape. What is the standard approach?</h6>
 <p>⬜ Expose the metrics on an HTTP endpoint (commonly <code>/metrics</code>) in the Prometheus text exposition format, using a client library, so a Prometheus server can scrape it.<br>
 ⬜ Write metrics directly into etcd from the application.<br>
@@ -1005,30 +1005,30 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ A ResourceQuota with a CPU limit.<br>
 ⬜ A headless Service.</p>
 <h6 id="which-securitycontext-field-when-set-to-true-prevents-a-containers-root-filesystem-from-being-written-to-reducing-the-impact-of-certain-container-escape-or-tampering-attempts">Which <code>securityContext</code> field, when set to <code>true</code>, prevents a container&rsquo;s root filesystem from being written to, reducing the impact of certain container escape or tampering attempts?</h6>
-<p>⬜ runAsNonRoot<br>
-⬜ readOnlyRootFilesystem<br>
-⬜ allowPrivilegeEscalation<br>
-⬜ privileged</p>
+<p>⬜ <code>runAsNonRoot</code><br>
+⬜ <code>readOnlyRootFilesystem</code><br>
+⬜ <code>allowPrivilegeEscalation</code><br>
+⬜ <code>privileged</code></p>
 <h6 id="a-namespace-administrator-wants-to-cap-the-total-amount-of-cpu-and-memory-that-can-be-requested-across-all-pods-in-a-namespace-to-prevent-one-team-from-consuming-the-entire-clusters-capacity-which-object-should-they-create">A namespace administrator wants to cap the total amount of CPU and memory that can be requested across ALL Pods in a namespace, to prevent one team from consuming the entire cluster&rsquo;s capacity. Which object should they create?</h6>
 <p>⬜ A LimitRange<br>
 ⬜ A ResourceQuota<br>
 ⬜ A NetworkPolicy<br>
 ⬜ A PodDisruptionBudget</p>
 <h6 id="a-developer-wants-a-pods-container-to-automatically-pick-up-environment-variables-named-after-every-key-in-a-configmap-without-listing-each-key-individually-which-field-should-they-use-in-the-container-spec">A developer wants a Pod&rsquo;s container to automatically pick up environment variables named after EVERY key in a ConfigMap, without listing each key individually. Which field should they use in the container spec?</h6>
-<p>⬜ env, listing each key one at a time<br>
-⬜ envFrom, referencing the ConfigMap<br>
-⬜ volumeMounts, with no ConfigMap reference<br>
-⬜ resources.requests</p>
+<p>⬜ <code>env</code>, listing each key one at a time<br>
+⬜ <code>envFrom</code>, referencing the ConfigMap<br>
+⬜ <code>volumeMounts</code>, with no ConfigMap reference<br>
+⬜ <code>resources.requests</code></p>
 <h6 id="which-of-these-is-generally-considered-a-best-practice-regarding-secrets-in-kubernetes">Which of these is generally considered a best practice regarding Secrets in Kubernetes?</h6>
 <p>⬜ Store Secrets in plain-text ConfigMaps to simplify management.<br>
 ⬜ Limit which ServiceAccounts, Roles, and namespaces can access a given Secret using RBAC, and avoid printing Secret values into logs.<br>
 ⬜ Commit raw Secret manifests containing plain-text sensitive values directly into a public source-code repository.<br>
 ⬜ Grant every ServiceAccount in the cluster access to every Secret by default.</p>
 <h6 id="a-developer-wants-to-prevent-a-container-from-being-able-to-escalate-its-privileges-beyond-its-parent-process-as-an-additional-hardening-measure-alongside-running-as-a-non-root-user-which-securitycontext-field-controls-this-directly">A developer wants to prevent a container from being able to escalate its privileges beyond its parent process, as an additional hardening measure alongside running as a non-root user. Which <code>securityContext</code> field controls this directly?</h6>
-<p>⬜ allowPrivilegeEscalation, set to false<br>
-⬜ readOnlyRootFilesystem, set to true<br>
-⬜ runAsUser, set to 0<br>
-⬜ hostNetwork, set to true</p>
+<p>⬜ <code>allowPrivilegeEscalation</code>, set to false<br>
+⬜ <code>readOnlyRootFilesystem</code>, set to true<br>
+⬜ <code>runAsUser</code>, set to 0<br>
+⬜ <code>hostNetwork</code>, set to true</p>
 <h3 id="domain-5-services-and-networking-20">Domain 5: Services and Networking (20%)</h3>
 <hr>
 <h6 id="a-security-team-wants-to-restrict-a-group-of-pods-labeled-tierbackend-so-they-can-only-receive-traffic-from-pods-labeled-tierfrontend-denying-all-other-ingress-traffic-which-object-correctly-enforces-this">A security team wants to restrict a group of Pods labeled <code>tier=backend</code> so they can only receive traffic from Pods labeled <code>tier=frontend</code>, denying all other ingress traffic. Which object correctly enforces this?</h6>

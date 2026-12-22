@@ -965,7 +965,7 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ An Ingress or Gateway API route with a controller<br>
 ⬜ A headless Service with DNS round robin</p>
 <h6 id="how-do-pods-usually-find-a-service-called-orders-in-the-namespace-shop">How do pods usually find a Service called orders in the namespace shop?</h6>
-<p>⬜ By reading the node&rsquo;s /etc/hosts file maintained by the administrator<br>
+<p>⬜ By reading the node&rsquo;s <code>/etc/hosts</code> file maintained by the administrator<br>
 ⬜ Through cluster DNS, for example orders.shop.svc.cluster.local<br>
 ⬜ By querying etcd directly from the application code at startup time<br>
 ⬜ By hard-coding the IP address of one of the backend pods in the app</p>
@@ -994,12 +994,12 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ NetworkPolicies with a pod security selector<br>
 ⬜ Pod Security Admission with namespace labels<br>
 ⬜ ResourceQuotas that cap privileged containers</p>
-<h6 id="which-securitycontext-settings-help-harden-a-container-select-two">Which securityContext settings help harden a container? (Select TWO.)</h6>
-<p>⬜ privileged: true<br>
-⬜ runAsNonRoot: true<br>
-⬜ readOnlyRootFilesystem: false<br>
-⬜ hostNetwork: true with hostPID: true<br>
-⬜ allowPrivilegeEscalation: false</p>
+<h6 id="which-securitycontext-settings-help-harden-a-container-select-two">Which <code>securityContext</code> settings help harden a container? (Select TWO.)</h6>
+<p>⬜ <code>privileged: true</code><br>
+⬜ <code>runAsNonRoot: true</code><br>
+⬜ <code>readOnlyRootFilesystem: false</code><br>
+⬜ <code>hostNetwork: true</code> with <code>hostPID: true</code><br>
+⬜ <code>allowPrivilegeEscalation: false</code></p>
 <h6 id="a-pod-stays-in-pending-status-which-command-shows-the-scheduler-events-explaining-why">A pod stays in Pending status. Which command shows the scheduler events explaining why?</h6>
 <p>⬜ <code>kubectl logs &lt;name&gt;</code><br>
 ⬜ <code>kubectl describe pod &lt;name&gt;</code><br>
@@ -1022,10 +1022,10 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ A ConfigMap listing all the disks<br>
 ⬜ Dynamic provisioning through a StorageClass</p>
 <h6 id="two-containers-in-the-same-pod-need-a-scratch-directory-that-exists-only-for-the-pods-lifetime-which-volume-type-fits">Two containers in the same pod need a scratch directory that exists only for the pod&rsquo;s lifetime. Which volume type fits?</h6>
-<p>⬜ PersistentVolumeClaim<br>
-⬜ emptyDir<br>
-⬜ hostPath<br>
-⬜ nfs</p>
+<p>⬜ <code>PersistentVolumeClaim</code><br>
+⬜ <code>emptyDir</code><br>
+⬜ <code>hostPath</code><br>
+⬜ <code>nfs</code></p>
 <h6 id="what-is-the-role-of-the-container-storage-interface-csi">What is the role of the Container Storage Interface (CSI)?</h6>
 <p>⬜ A command-line tool that backs up etcd snapshots to object storage every night<br>
 ⬜ A standard that lets storage vendors ship drivers without changing Kubernetes<br>
@@ -1062,8 +1062,8 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ crictl</p>
 <h6 id="a-team-needs-the-same-base-manifests-with-small-differences-per-environment-dev-staging-prod-without-templating-which-tool-is-built-into-kubectl-for-this">A team needs the same base manifests with small differences per environment (dev, staging, prod), without templating. Which tool is built into kubectl for this?</h6>
 <p>⬜ Helm with a values file<br>
-⬜ kubectl exec into each pod<br>
-⬜ Kustomize (kubectl apply -k)<br>
+⬜ <code>kubectl exec</code> into each pod<br>
+⬜ Kustomize (<code>kubectl apply -k</code>)<br>
 ⬜ A Job that edits live objects</p>
 <h6 id="a-new-deployment-version-is-causing-errors-which-command-returns-to-the-previous-revision">A new Deployment version is causing errors. Which command returns to the previous revision?</h6>
 <p>⬜ <code>kubectl delete deployment/&lt;name&gt;</code><br>
@@ -1076,15 +1076,15 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ Canary deployment<br>
 ⬜ Blue/green with an instant full switch</p>
 <h6 id="which-deployment-settings-control-how-many-pods-can-be-unavailable-and-how-many-extra-pods-can-be-created-during-a-rolling-update">Which Deployment settings control how many pods can be unavailable and how many extra pods can be created during a rolling update?</h6>
-<p>⬜ maxUnavailable and maxSurge<br>
-⬜ minReadySeconds and revisionHistoryLimit<br>
+<p>⬜ <code>maxUnavailable</code> and <code>maxSurge</code><br>
+⬜ <code>minReadySeconds</code> and <code>revisionHistoryLimit</code><br>
 ⬜ replicas and selector<br>
-⬜ terminationGracePeriodSeconds and dnsPolicy</p>
+⬜ <code>terminationGracePeriodSeconds</code> and <code>dnsPolicy</code></p>
 <h6 id="a-running-container-has-no-shell-and-an-engineer-needs-to-debug-it-with-tools-what-can-they-use">A running container has no shell, and an engineer needs to debug it with tools. What can they use?</h6>
-<p>⬜ kubectl exec &ndash; sh, because every image always includes a shell<br>
-⬜ kubectl debug to add an ephemeral debug container to the pod<br>
-⬜ kubectl apply to replace the pod&rsquo;s image in place while it runs<br>
-⬜ kubectl cordon on the node, which opens a debug shell automatically</p>
+<p>⬜ <code>kubectl exec -- sh</code>, because every image always includes a shell<br>
+⬜ <code>kubectl debug</code> to add an ephemeral debug container to the pod<br>
+⬜ <code>kubectl apply</code> to replace the pod&rsquo;s image in place while it runs<br>
+⬜ <code>kubectl cordon</code> on the node, which opens a debug shell automatically</p>
 <h6 id="in-a-cicd-pipeline-for-kubernetes-what-typically-happens-in-the-ci-stage">In a CI/CD pipeline for Kubernetes, what typically happens in the CI stage?</h6>
 <p>⬜ Code is built and tested, and a versioned container image is built and pushed to a registry<br>
 ⬜ The production cluster is upgraded to a new Kubernetes minor version every time code is committed<br>
@@ -1111,7 +1111,7 @@ div[autonumbering] p { font-size: 15px;}
 <h6 id="how-does-prometheus-usually-collect-metrics-from-applications">How does Prometheus usually collect metrics from applications?</h6>
 <p>⬜ Applications push all logs to Prometheus, which converts them into metrics using regular expressions<br>
 ⬜ It reads metrics directly from etcd, where every pod writes its CPU and memory usage<br>
-⬜ It scrapes metrics over HTTP from targets&rsquo; /metrics endpoints and stores them as time series<br>
+⬜ It scrapes metrics over HTTP from targets&rsquo; <code>/metrics</code> endpoints and stores them as time series<br>
 ⬜ It captures network packets between services and builds distributed traces from them</p>
 <h6 id="which-kubernetes-feature-automatically-changes-the-number-of-pod-replicas-based-on-cpu-utilization-or-other-metrics">Which Kubernetes feature automatically changes the number of pod replicas based on CPU utilization or other metrics?</h6>
 <p>⬜ HorizontalPodAutoscaler (HPA)<br>

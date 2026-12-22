@@ -15,7 +15,7 @@
 <meta property="og:url" content="https://codingnconcepts.com/databricks/databricks-machine-learning-associate-exam-questions/" />
 <meta property="og:image" content="https://codingnconcepts.com/img/badge/databricks-ml-associate.png" />
 <meta property="article:published_time" content="2026-10-25T00:00:00+00:00" />
-<meta property="article:modified_time" content="2026-11-04T00:00:00+00:00" />
+<meta property="article:modified_time" content="2026-12-22T00:00:00+00:00" />
 <meta property="og:site_name" content="CodingNConcepts" />
 
 <meta property="article:author" content="https://www.facebook.com/codingnconcepts" />
@@ -85,7 +85,7 @@
     "copyrightYear": "2026",
     "dateCreated": "2026-10-25T00:00:00.00Z",
     "datePublished": "2026-10-25T00:00:00.00Z",
-    "dateModified": "2026-11-04T00:00:00.00Z",
+    "dateModified": "2026-12-22T00:00:00.00Z",
     "publisher":{
         "@type":"Organization",
         "name": "Coding N Concepts",
@@ -718,7 +718,7 @@
 </div>
 <div class="meta__item-datetime meta__item">
 	<svg class="meta__icon icon icon-time" width="16" height="14" viewBox="0 0 30 28"><path d="M15 0C7 0 1 6 1 14s6 14 14 14 14-6 14-14S23 0 15 0zm0 25C9 25 4 20 4 14S9 3 15 3s11 5 11 11-5 11-11 11zm1-18h-2v8.4l6.8 4.4L22 18l-6-3.8V7z"/></svg>
-	<time class="meta__text" datetime="2026-11-04T00:00:00Z">Last Modified: Nov 04, 2026</time>
+	<time class="meta__text" datetime="2026-12-22T00:00:00Z">Last Modified: Dec 22, 2026</time>
 </div>
 
 <div class="meta__item-categories meta__item">
@@ -839,7 +839,7 @@ div[autonumbering] p { font-size: 15px;}
 <h6 id="an-automl-notebook-doesnt-show-shap-feature-importance-why-and-how-do-you-get-it">An AutoML notebook doesn&rsquo;t show SHAP feature importance. Why, and how do you get it?</h6>
 <p>⬜ SHAP isn&rsquo;t available for classification models<br>
 ⬜ SHAP needs a GPU cluster and can&rsquo;t be turned on otherwise<br>
-⬜ SHAP calculations are off by default because they&rsquo;re memory-intensive; set shap_enabled = True in the notebook and run it again<br>
+⬜ SHAP calculations are off by default because they&rsquo;re memory-intensive; set <code>shap_enabled = True</code> in the notebook and run it again<br>
 ⬜ SHAP only appears in Model Serving logs</p>
 <h6 id="whats-a-main-advantage-of-running-ml-work-on-databricks-runtime-for-machine-learning-instead-of-the-standard-runtime">What&rsquo;s a main advantage of running ML work on Databricks Runtime for Machine Learning instead of the standard runtime?</h6>
 <p>⬜ It only supports R notebooks<br>
@@ -857,17 +857,17 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ Unity Catalog feature tables can only be read by one notebook<br>
 ⬜ Unity Catalog removes the need for primary keys</p>
 <h6 id="a-nightly-job-recomputes-features-for-some-customers-and-must-update-only-those-rows-in-an-existing-feature-table-which-call-is-appropriate">A nightly job recomputes features for some customers and must update only those rows in an existing feature table. Which call is appropriate?</h6>
-<p>⬜ fe.create_table(&hellip;) every night<br>
-⬜ fe.drop_table(&hellip;) then rewrite everything<br>
-⬜ spark.sql(&lsquo;TRUNCATE TABLE &hellip;&rsquo;) before each write<br>
-⬜ fe.write_table(name=&hellip;, df=updates_df, mode=&lsquo;merge&rsquo;)</p>
-<h6 id="a-model-is-trained-with-featurelookup-and-create_training_set-and-logged-with-the-feature-engineering-client-what-happens-at-batch-inference-with-score_batch">A model is trained with FeatureLookup and create_training_set and logged with the Feature Engineering client. What happens at batch inference with score_batch?</h6>
-<p>⬜ score_batch retrains the model on new data<br>
+<p>⬜ <code>fe.create_table(...)</code> every night<br>
+⬜ <code>fe.drop_table(...)</code> then rewrite everything<br>
+⬜ <code>spark.sql('TRUNCATE TABLE ...')</code> before each write<br>
+⬜ <code>fe.write_table(name=..., df=updates_df, mode='merge')</code></p>
+<h6 id="a-model-is-trained-with-featurelookup-and-create_training_set-and-logged-with-the-feature-engineering-client-what-happens-at-batch-inference-with-score_batch">A model is trained with FeatureLookup and <code>create_training_set</code> and logged with the Feature Engineering client. What happens at batch inference with <code>score_batch</code>?</h6>
+<p>⬜ <code>score_batch</code> retrains the model on new data<br>
 ⬜ It automatically looks up the required features from the feature tables using the lookup keys before scoring<br>
-⬜ score_batch only works for real-time endpoints<br>
-⬜ You must join every feature manually before calling score_batch</p>
+⬜ <code>score_batch</code> only works for real-time endpoints<br>
+⬜ You must join every feature manually before calling <code>score_batch</code></p>
 <h6 id="at-scoring-time-a-team-wants-to-override-one-feature-value-with-fresher-data-while-letting-the-others-be-looked-up-as-usual-how">At scoring time, a team wants to override one feature value with fresher data while letting the others be looked up as usual. How?</h6>
-<p>⬜ Include a column with that feature&rsquo;s name in the DataFrame passed to score_batch<br>
+<p>⬜ Include a column with that feature&rsquo;s name in the DataFrame passed to <code>score_batch</code><br>
 ⬜ It&rsquo;s impossible to override a looked-up feature<br>
 ⬜ Edit the feature table by hand before every call<br>
 ⬜ Retrain the model without that feature</p>
@@ -882,9 +882,9 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ In the run&rsquo;s details in the MLflow UI, with metrics and artifacts that can be compared across runs in the experiment<br>
 ⬜ Nowhere — custom items can&rsquo;t be logged</p>
 <h6 id="which-mlflow-registry-setting-does-a-team-use-to-register-models-in-unity-catalog">Which MLflow registry setting does a team use to register models in Unity Catalog?</h6>
-<p>⬜ mlflow.set_registry_uri(&ldquo;workspace&rdquo;) with a single-word name<br>
-⬜ mlflow.set_registry_uri(&ldquo;databricks-uc&rdquo;), with model names in the form catalog.schema.model<br>
-⬜ mlflow.set_experiment(&ldquo;uc&rdquo;)<br>
+<p>⬜ <code>mlflow.set_registry_uri(&quot;workspace&quot;)</code> with a single-word name<br>
+⬜ <code>mlflow.set_registry_uri(&quot;databricks-uc&quot;)</code>, with model names in the form <code>catalog.schema.model</code><br>
+⬜ <code>mlflow.set_experiment(&quot;uc&quot;)</code><br>
 ⬜ No setting — models can&rsquo;t go in Unity Catalog</p>
 <h6 id="what-benefits-do-models-in-unity-catalog-offer-over-the-legacy-workspace-model-registry">What benefits do Models in Unity Catalog offer over the legacy Workspace Model Registry?</h6>
 <p>⬜ Webhooks on every model event<br>
@@ -897,7 +897,7 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ Reassign the &ldquo;Champion&rdquo; alias to the new version<br>
 ⬜ Delete the old version and rename the new one</p>
 <h6 id="a-team-wants-to-mark-a-model-version-as-approved-after-validation-what-should-they-use">A team wants to mark a model version as approved after validation. What should they use?</h6>
-<p>⬜ A model version tag, such as validation_status:approved, set with set_model_version_tag()<br>
+<p>⬜ A model version tag, such as <code>validation_status:approved</code>, set with <code>set_model_version_tag()</code><br>
 ⬜ A cluster tag<br>
 ⬜ A stage transition to Approved<br>
 ⬜ A notebook comment</p>
@@ -911,29 +911,29 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ When training is very expensive or hard to reproduce, everything is in a single workspace, and no external repos or CI/CD are used<br>
 ⬜ Whenever automated retraining is required<br>
 ⬜ Whenever production data access is restricted</p>
-<h6 id="an-engineer-wants-mlflow-to-log-a-scikit-learn-model-with-its-parameters-and-metrics-without-writing-log_param-and-log_metric-calls-which-call-does-this">An engineer wants MLflow to log a scikit-learn model with its parameters and metrics without writing log_param and log_metric calls. Which call does this?</h6>
-<p>⬜ mlflow.autolog() (or mlflow.sklearn.autolog())<br>
-⬜ mlflow.set_tracking_uri(&lsquo;databricks&rsquo;)<br>
-⬜ mlflow.register_model()<br>
-⬜ mlflow.set_experiment(&rsquo;/Shared/exp&rsquo;)</p>
-<h6 id="a-training-set-has-customer_id-and-event_ts-and-features-change-over-time-how-should-features-be-joined-without-leaking-values-from-after-each-event">A training set has customer_id and event_ts, and features change over time. How should features be joined without leaking values from after each event?</h6>
-<p>⬜ Join on customer_id, then filter by timestamp<br>
-⬜ Add customer_id and event_ts to a VectorAssembler<br>
+<h6 id="an-engineer-wants-mlflow-to-log-a-scikit-learn-model-with-its-parameters-and-metrics-without-writing-log_param-and-log_metric-calls-which-call-does-this">An engineer wants MLflow to log a scikit-learn model with its parameters and metrics without writing <code>log_param</code> and <code>log_metric</code> calls. Which call does this?</h6>
+<p>⬜ <code>mlflow.autolog()</code> (or <code>mlflow.sklearn.autolog()</code>)<br>
+⬜ <code>mlflow.set_tracking_uri('databricks')</code><br>
+⬜ <code>mlflow.register_model()</code><br>
+⬜ <code>mlflow.set_experiment('/Shared/exp')</code></p>
+<h6 id="a-training-set-has-customer_id-and-event_ts-and-features-change-over-time-how-should-features-be-joined-without-leaking-values-from-after-each-event">A training set has <code>customer_id</code> and <code>event_ts</code>, and features change over time. How should features be joined without leaking values from after each event?</h6>
+<p>⬜ Join on <code>customer_id</code>, then filter by timestamp<br>
+⬜ Add <code>customer_id</code> and <code>event_ts</code> to a VectorAssembler<br>
 ⬜ Use a 30-day window function on the label query<br>
-⬜ Use a time series feature table and a FeatureLookup with timestamp_lookup_key=&lsquo;event_ts&rsquo; in create_training_set</p>
-<h6 id="a-data-scientist-wants-the-top-5-runs-of-an-experiment-by-validation-auc-only-for-runs-with-model_type-xgboost-as-a-pandas-dataframe-in-python-which-api-fits">A data scientist wants the top 5 runs of an experiment by validation AUC, only for runs with model_type xgboost, as a pandas DataFrame in Python. Which API fits?</h6>
-<p>⬜ mlflow.register_model<br>
-⬜ mlflow ui &ndash;top 5<br>
-⬜ mlflow.search_runs with filter_string, order_by and max_results<br>
-⬜ mlflow.autolog</p>
+⬜ Use a time series feature table and a FeatureLookup with <code>timestamp_lookup_key='event_ts'</code> in <code>create_training_set</code></p>
+<h6 id="a-data-scientist-wants-the-top-5-runs-of-an-experiment-by-validation-auc-only-for-runs-with-model_type-xgboost-as-a-pandas-dataframe-in-python-which-api-fits">A data scientist wants the top 5 runs of an experiment by validation AUC, only for runs with <code>model_type</code> xgboost, as a pandas DataFrame in Python. Which API fits?</h6>
+<p>⬜ <code>mlflow.register_model</code><br>
+⬜ <code>mlflow ui --top 5</code><br>
+⬜ <code>mlflow.search_runs</code> with <code>filter_string</code>, <code>order_by</code> and <code>max_results</code><br>
+⬜ <code>mlflow.autolog</code></p>
 <hr>
 <h3 id="domain-2-data-processing-19">Domain 2: Data Processing (19%)</h3>
 <hr>
 <h6 id="a-data-scientist-wants-quick-summary-statistics-and-approximate-distributions-for-a-spark-dataframe-in-a-databricks-notebook-which-command-fits-and-how-can-they-get-more-precise-statistics">A data scientist wants quick summary statistics and approximate distributions for a Spark DataFrame in a Databricks notebook. Which command fits, and how can they get more precise statistics?</h6>
-<p>⬜ dbutils.data.summarize(df); set precise=True for higher-precision statistics<br>
-⬜ dbutils.fs.ls(df)<br>
-⬜ spark.catalog.listTables()<br>
-⬜ df.collect() and compute statistics by hand</p>
+<p>⬜ <code>dbutils.data.summarize(df)</code>; set <code>precise=True</code> for higher-precision statistics<br>
+⬜ <code>dbutils.fs.ls(df)</code><br>
+⬜ <code>spark.catalog.listTables()</code><br>
+⬜ <code>df.collect()</code> and compute statistics by hand</p>
 <h6 id="using-the-iqr-method-which-values-count-as-mild-outliers">Using the IQR method, which values count as mild outliers?</h6>
 <p>⬜ Any value above the median<br>
 ⬜ Values between Q1 and Q3<br>
@@ -944,7 +944,7 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ The mean, because it ignores outliers<br>
 ⬜ The maximum, to avoid underestimating<br>
 ⬜ The median, because it isn&rsquo;t pulled toward extreme values the way the mean is</p>
-<h6 id="a-categorical-column-such-as-payment_method-has-missing-values-which-imputation-strategy-fits">A categorical column such as payment_method has missing values. Which imputation strategy fits?</h6>
+<h6 id="a-categorical-column-such-as-payment_method-has-missing-values-which-imputation-strategy-fits">A categorical column such as <code>payment_method</code> has missing values. Which imputation strategy fits?</h6>
 <p>⬜ Drop the whole column automatically<br>
 ⬜ The median<br>
 ⬜ The mode (most frequent value), after indexing, because mean and median aren&rsquo;t meaningful for categories<br>
@@ -976,8 +976,8 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ RMSE can&rsquo;t be used for regression</p>
 <h6 id="a-scikit-learn-scoring-function-must-run-over-500-million-rows-in-a-spark-dataframe-efficiently-receiving-batches-as-pandas-series-which-construct-fits">A scikit-learn scoring function must run over 500 million rows in a Spark DataFrame efficiently, receiving batches as pandas Series. Which construct fits?</h6>
 <p>⬜ A plain row-at-a-time Python UDF<br>
-⬜ A pandas_udf (vectorized UDF)<br>
-⬜ df.collect() and scoring on the driver<br>
+⬜ A <code>pandas_udf</code> (vectorized UDF)<br>
+⬜ <code>df.collect()</code> and scoring on the driver<br>
 ⬜ A Scala aggregate function</p>
 <hr>
 <h3 id="domain-3-model-development-31">Domain 3: Model Development (31%)</h3>
@@ -988,7 +988,7 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ A clustering model<br>
 ⬜ A regression model</p>
 <h6 id="only-2-of-transactions-in-a-training-set-are-fraud-which-approach-helps-mitigate-the-imbalance">Only 2% of transactions in a training set are fraud. Which approach helps mitigate the imbalance?</h6>
-<p>⬜ Weight classes inversely to their frequency, for example class_weight=&lsquo;balanced&rsquo;<br>
+<p>⬜ Weight classes inversely to their frequency, for example <code>class_weight='balanced'</code><br>
 ⬜ Remove all fraud examples<br>
 ⬜ Evaluate only with accuracy<br>
 ⬜ Duplicate the majority class</p>
@@ -996,7 +996,7 @@ div[autonumbering] p { font-size: 15px;}
 <p>⬜ A Transformer is fit on data to produce an Estimator<br>
 ⬜ They&rsquo;re the same thing<br>
 ⬜ Estimators only work on images<br>
-⬜ An Estimator is fit on a DataFrame to produce a Transformer; a Transformer converts one DataFrame into another with transform()</p>
+⬜ An Estimator is fit on a DataFrame to produce a Transformer; a Transformer converts one DataFrame into another with <code>transform()</code></p>
 <h6 id="a-spark-ml-pipeline-contains-a-stringindexer-a-vectorassembler-and-a-logisticregression-what-does-pipelinefittrain-return">A Spark ML Pipeline contains a StringIndexer, a VectorAssembler and a LogisticRegression. What does pipeline.fit(train) return?</h6>
 <p>⬜ A CrossValidator<br>
 ⬜ An Estimator that must be fit again<br>
@@ -1017,10 +1017,10 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ Hyperopt is no longer maintained and isn&rsquo;t included after Databricks Runtime 16.4 LTS ML; Databricks recommends Optuna for single-node tuning and Ray Tune for distributed tuning<br>
 ⬜ Hyperopt replaces MLflow<br>
 ⬜ Hyperopt is the recommended tuning library for new projects</p>
-<h6 id="in-hyperopts-fmin-what-does-the-objective-function-return-and-how-is-the-search-algorithm-chosen">In Hyperopt&rsquo;s fmin(), what does the objective function return, and how is the search algorithm chosen?</h6>
+<h6 id="in-hyperopts-fmin-what-does-the-objective-function-return-and-how-is-the-search-algorithm-chosen">In Hyperopt&rsquo;s <code>fmin()</code>, what does the objective function return, and how is the search algorithm chosen?</h6>
 <p>⬜ It returns nothing; algo is always grid search<br>
 ⬜ It returns the best model; algo sets the number of folds<br>
-⬜ It returns a loss value; algo selects the search, such as hyperopt.tpe.suggest (TPE) or hyperopt.rand.suggest (random)<br>
+⬜ It returns a loss value; algo selects the search, such as <code>hyperopt.tpe.suggest</code> (TPE) or <code>hyperopt.rand.suggest</code> (random)<br>
 ⬜ It returns accuracy to maximize; algo picks the cluster size</p>
 <h6 id="a-team-tunes-a-single-node-scikit-learn-model-with-hyperopt-and-wants-trials-to-run-in-parallel-across-the-cluster-which-trials-class-fits-and-when-should-it-not-be-used">A team tunes a single-node scikit-learn model with Hyperopt and wants trials to run in parallel across the cluster. Which Trials class fits, and when should it NOT be used?</h6>
 <p>⬜ SparkTrials; don&rsquo;t use it with distributed algorithms such as MLlib or Horovod, which should use the default Trials class<br>
@@ -1058,10 +1058,10 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ Log loss<br>
 ⬜ R-squared (coefficient of determination)</p>
 <h6 id="a-team-needs-train-validation-and-test-splits-that-come-out-the-same-every-time-the-code-reruns-which-spark-api-supports-this">A team needs train, validation and test splits that come out the same every time the code reruns. Which Spark API supports this?</h6>
-<p>⬜ df.sample(0.7) three times without a seed<br>
-⬜ df.repartition(3), using each partition as a split<br>
-⬜ df.orderBy(rand()).limit(n)<br>
-⬜ df.randomSplit([0.7, 0.15, 0.15], seed=42)</p>
+<p>⬜ <code>df.sample(0.7)</code> three times without a seed<br>
+⬜ <code>df.repartition(3)</code>, using each partition as a split<br>
+⬜ <code>df.orderBy(rand()).limit(n)</code><br>
+⬜ <code>df.randomSplit([0.7, 0.15, 0.15], seed=42)</code></p>
 <hr>
 <h3 id="domain-4-model-deployment-12">Domain 4: Model Deployment (12%)</h3>
 <hr>
@@ -1076,18 +1076,18 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ Export predictions to a CSV file<br>
 ⬜ Weekly retraining only</p>
 <h6 id="a-team-wants-to-apply-a-registered-mlflow-model-to-a-large-spark-dataframe-for-batch-scoring-which-mlflow-function-wraps-the-model-for-this">A team wants to apply a registered MLflow model to a large Spark DataFrame for batch scoring. Which MLflow function wraps the model for this?</h6>
-<p>⬜ mlflow.log_metric<br>
-⬜ mlflow.set_experiment<br>
-⬜ mlflow.autolog<br>
-⬜ mlflow.pyfunc.spark_udf</p>
+<p>⬜ <code>mlflow.log_metric</code><br>
+⬜ <code>mlflow.set_experiment</code><br>
+⬜ <code>mlflow.autolog</code><br>
+⬜ <code>mlflow.pyfunc.spark_udf</code></p>
 <h6 id="a-data-scientist-wants-to-score-a-small-pandas-dataframe-with-a-registered-mlflow-model-in-a-notebook-what-works">A data scientist wants to score a small pandas DataFrame with a registered MLflow model in a notebook. What works?</h6>
-<p>⬜ Load it with mlflow.pyfunc.load_model and call predict() on the pandas DataFrame<br>
+<p>⬜ Load it with <code>mlflow.pyfunc.load_model</code> and call <code>predict()</code> on the pandas DataFrame<br>
 ⬜ Deploy a Model Serving endpoint first; pandas can&rsquo;t be used<br>
 ⬜ Retrain the model on the pandas data<br>
 ⬜ Convert the model to SQL</p>
 <h6 id="a-team-wants-to-ab-test-a-new-model-version-against-the-current-one-on-the-same-model-serving-endpoint-what-should-they-configure">A team wants to A/B test a new model version against the current one on the same Model Serving endpoint. What should they configure?</h6>
 <p>⬜ Create two separate workspaces<br>
-⬜ Serve both models on the endpoint and set a traffic split in traffic_config, for example 90/10<br>
+⬜ Serve both models on the endpoint and set a traffic split in <code>traffic_config</code>, for example 90/10<br>
 ⬜ Replace the old model and compare later<br>
 ⬜ Mix a custom model with an external model on the same endpoint</p>
 <h6 id="new-events-arrive-continuously-and-the-business-wants-predictions-updated-incrementally-without-rescoring-everything-which-approach-fits-best">New events arrive continuously and the business wants predictions updated incrementally without rescoring everything. Which approach fits best?</h6>

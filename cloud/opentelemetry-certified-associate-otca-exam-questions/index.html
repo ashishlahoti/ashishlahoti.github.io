@@ -15,7 +15,7 @@
 <meta property="og:url" content="https://codingnconcepts.com/cloud/opentelemetry-certified-associate-otca-exam-questions/" />
 <meta property="og:image" content="https://codingnconcepts.com/img/logo/opentelemetry-otca.png" />
 <meta property="article:published_time" content="2026-11-10T00:00:00+00:00" />
-<meta property="article:modified_time" content="2026-11-12T00:00:00+00:00" />
+<meta property="article:modified_time" content="2026-12-22T00:00:00+00:00" />
 <meta property="og:site_name" content="CodingNConcepts" />
 
 <meta property="article:author" content="https://www.facebook.com/codingnconcepts" />
@@ -86,7 +86,7 @@
     "copyrightYear": "2026",
     "dateCreated": "2026-11-10T00:00:00.00Z",
     "datePublished": "2026-11-10T00:00:00.00Z",
-    "dateModified": "2026-11-12T00:00:00.00Z",
+    "dateModified": "2026-12-22T00:00:00.00Z",
     "publisher":{
         "@type":"Organization",
         "name": "Coding N Concepts",
@@ -719,7 +719,7 @@
 </div>
 <div class="meta__item-datetime meta__item">
 	<svg class="meta__icon icon icon-time" width="16" height="14" viewBox="0 0 30 28"><path d="M15 0C7 0 1 6 1 14s6 14 14 14 14-6 14-14S23 0 15 0zm0 25C9 25 4 20 4 14S9 3 15 3s11 5 11 11-5 11-11 11zm1-18h-2v8.4l6.8 4.4L22 18l-6-3.8V7z"/></svg>
-	<time class="meta__text" datetime="2026-11-12T00:00:00Z">Last Modified: Nov 12, 2026</time>
+	<time class="meta__text" datetime="2026-12-22T00:00:00Z">Last Modified: Dec 22, 2026</time>
 </div>
 
 <div class="meta__item-categories meta__item">
@@ -843,10 +843,10 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ The wire format that SDKs use to send telemetry to a backend<br>
 ⬜ The order in which processors run</p>
 <h6 id="which-resource-attribute-identifies-the-logical-name-of-the-service-producing-telemetry">Which resource attribute identifies the logical name of the service producing telemetry?</h6>
-<p>⬜ host.name<br>
-⬜ telemetry.sdk.name<br>
-⬜ service.name<br>
-⬜ process.pid</p>
+<p>⬜ <code>host.name</code><br>
+⬜ <code>telemetry.sdk.name</code><br>
+⬜ <code>service.name</code><br>
+⬜ <code>process.pid</code></p>
 <h6 id="what-is-the-difference-between-code-based-and-zero-code-instrumentation">What is the difference between code-based and zero-code instrumentation?</h6>
 <p>⬜ Zero-code instrumentation produces no telemetry<br>
 ⬜ Code-based calls the API in your code; zero-code needs no code changes<br>
@@ -943,33 +943,33 @@ div[autonumbering] p { font-size: 15px;}
 <p>⬜ Injects context into carriers such as headers and extracts it<br>
 ⬜ Sends spans to the backend<br>
 ⬜ Decides which traces to keep<br>
-⬜ Adds resource attributes such as service.name to all telemetry</p>
+⬜ Adds resource attributes such as <code>service.name</code> to all telemetry</p>
 <h6 id="which-statement-about-baggage-is-correct">Which statement about baggage is correct?</h6>
 <p>⬜ It&rsquo;s stored only in the local process<br>
 ⬜ It&rsquo;s encrypted by default, so it can hold secrets<br>
 ⬜ It crosses services, but isn&rsquo;t added to spans automatically<br>
 ⬜ It replaces span attributes</p>
 <h6 id="which-environment-variable-sets-the-otlp-endpoint-that-sdk-exporters-send-to">Which environment variable sets the OTLP endpoint that SDK exporters send to?</h6>
-<p>⬜ OTEL_COLLECTOR_URL<br>
-⬜ OTEL_EXPORTER_OTLP_ENDPOINT<br>
-⬜ OTEL_ENDPOINT<br>
-⬜ OTLP_SERVER</p>
+<p>⬜ <code>OTEL_COLLECTOR_URL</code><br>
+⬜ <code>OTEL_EXPORTER_OTLP_ENDPOINT</code><br>
+⬜ <code>OTEL_ENDPOINT</code><br>
+⬜ <code>OTLP_SERVER</code></p>
 <h6 id="which-two-environment-variables-set-resource-attributes-for-an-application-select-two">Which TWO environment variables set resource attributes for an application? (Select two)</h6>
-<p>⬜ OTEL_SERVICE_NAME<br>
-⬜ OTEL_TRACES_SAMPLER<br>
-⬜ OTEL_RESOURCE_ATTRIBUTES<br>
-⬜ OTEL_BSP_SCHEDULE_DELAY<br>
-⬜ OTEL_PROPAGATORS</p>
+<p>⬜ <code>OTEL_SERVICE_NAME</code><br>
+⬜ <code>OTEL_TRACES_SAMPLER</code><br>
+⬜ <code>OTEL_RESOURCE_ATTRIBUTES</code><br>
+⬜ <code>OTEL_BSP_SCHEDULE_DELAY</code><br>
+⬜ <code>OTEL_PROPAGATORS</code></p>
 <h6 id="what-is-the-default-sampler-in-opentelemetry-sdks">What is the default sampler in OpenTelemetry SDKs?</h6>
 <p>⬜ AlwaysOff<br>
 ⬜ TraceIdRatioBased with 10%<br>
 ⬜ Tail-based sampling<br>
 ⬜ ParentBased with an AlwaysOn root sampler</p>
 <h6 id="a-team-wants-to-keep-about-10-of-new-traces-while-keeping-child-spans-consistent-with-their-parents-decision-which-sampler-configuration-fits">A team wants to keep about 10% of new traces while keeping child spans consistent with their parent&rsquo;s decision. Which sampler configuration fits?</h6>
-<p>⬜ ParentBased with TraceIdRatioBased(0.1) as root<br>
-⬜ AlwaysOn<br>
-⬜ AlwaysOff for root spans and AlwaysOn for children<br>
-⬜ TraceIdRatioBased(10)</p>
+<p>⬜ ParentBased with <code>TraceIdRatioBased(0.1)</code> as root<br>
+⬜ <code>AlwaysOn</code><br>
+⬜ <code>AlwaysOff</code> for root spans and AlwaysOn for children<br>
+⬜ <code>TraceIdRatioBased(10)</code></p>
 <h6 id="why-is-head-sampling-simpler-but-less-flexible-than-tail-sampling">Why is head sampling simpler but less flexible than tail sampling?</h6>
 <p>⬜ Head sampling needs all spans of a trace first<br>
 ⬜ Tail sampling runs inside each SDK before any spans are exported<br>
@@ -991,13 +991,13 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ A metric emitted by the span<br>
 ⬜ An alert raised by the backend</p>
 <h6 id="which-attribute-name-follows-the-current-http-semantic-conventions-for-the-request-method">Which attribute name follows the current HTTP semantic conventions for the request method?</h6>
-<p>⬜ http.method_name<br>
-⬜ httpMethod<br>
-⬜ http.request.method<br>
-⬜ request.http.verb</p>
+<p>⬜ <code>http.method_name</code><br>
+⬜ <code>httpMethod</code><br>
+⬜ <code>http.request.method</code><br>
+⬜ <code>request.http.verb</code></p>
 <h6 id="which-metric-exporter-setup-lets-a-prometheus-server-scrape-metrics-from-an-application">Which metric exporter setup lets a Prometheus server scrape metrics from an application?</h6>
 <p>⬜ A BatchSpanProcessor<br>
-⬜ A Prometheus exporter that exposes a /metrics endpoint<br>
+⬜ A Prometheus exporter that exposes a <code>/metrics</code> endpoint<br>
 ⬜ An OTLP trace exporter pointed at the Prometheus server<br>
 ⬜ A console log exporter</p>
 <h6 id="what-is-an-instrumentation-scope">What is an instrumentation scope?</h6>
@@ -1034,10 +1034,10 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ It&rsquo;s added to the traces pipeline by default<br>
 ⬜ It isn&rsquo;t enabled</p>
 <h6 id="which-processor-should-be-placed-first-in-a-collector-pipeline-to-protect-it-from-running-out-of-memory">Which processor should be placed first in a Collector pipeline to protect it from running out of memory?</h6>
-<p>⬜ memory_limiter<br>
-⬜ batch<br>
-⬜ attributes<br>
-⬜ resource</p>
+<p>⬜ <code>memory_limiter</code><br>
+⬜ <code>batch</code><br>
+⬜ <code>attributes</code><br>
+⬜ <code>resource</code></p>
 <h6 id="what-is-the-agent-deployment-pattern-for-the-collector">What is the agent deployment pattern for the Collector?</h6>
 <p>⬜ One central Collector that every cluster and service sends its data to<br>
 ⬜ No Collector at all; SDKs export directly<br>
@@ -1059,16 +1059,16 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ Encrypts data between Collectors<br>
 ⬜ Stores telemetry in a local database between two Collector instances</p>
 <h6 id="which-two-are-collector-extensions-select-two">Which TWO are Collector extensions? (Select two)</h6>
-<p>⬜ health_check<br>
-⬜ otlp receiver<br>
-⬜ zpages<br>
-⬜ batch processor<br>
-⬜ debug exporter</p>
+<p>⬜ <code>health_check</code><br>
+⬜ <code>otlp</code> receiver<br>
+⬜ <code>zpages</code><br>
+⬜ <code>batch</code> processor<br>
+⬜ <code>debug</code> exporter</p>
 <h6 id="a-team-needs-to-rename-an-attribute-and-drop-a-noisy-attribute-using-ottl-statements-in-the-collector-which-processor-fits">A team needs to rename an attribute and drop a noisy attribute using OTTL statements in the Collector. Which processor fits?</h6>
-<p>⬜ batch<br>
-⬜ memory_limiter<br>
-⬜ transform<br>
-⬜ k8sattributes</p>
+<p>⬜ <code>batch</code><br>
+⬜ <code>memory_limiter</code><br>
+⬜ <code>transform</code><br>
+⬜ <code>k8sattributes</code></p>
 <h6 id="which-processor-adds-pod-name-namespace-and-other-kubernetes-metadata-to-telemetry">Which processor adds pod name, namespace and other Kubernetes metadata to telemetry?</h6>
 <p>⬜ resourcedetection with the env detector only<br>
 ⬜ k8sattributes<br>
@@ -1080,8 +1080,8 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ Contrib can&rsquo;t receive OTLP, so it needs a core Collector in front<br>
 ⬜ Contrib includes many more community components than core</p>
 <h6 id="how-can-a-collector-configuration-read-a-backend-api-key-from-an-environment-variable">How can a Collector configuration read a backend API key from an environment variable?</h6>
-<p>⬜ Using ${env:API_KEY} in the config file<br>
-⬜ Using $API_KEY inside double brackets<br>
+<p>⬜ Using <code>${env:API_KEY}</code> in the config file<br>
+⬜ Using <code>$API_KEY</code> inside double brackets<br>
 ⬜ Environment variables aren&rsquo;t supported<br>
 ⬜ Only through a Kubernetes Secret volume</p>
 <h6 id="which-two-default-ports-does-the-collectors-otlp-receiver-listen-on-select-two">Which TWO default ports does the Collector&rsquo;s OTLP receiver listen on? (Select two)</h6>
@@ -1116,20 +1116,20 @@ div[autonumbering] p { font-size: 15px;}
 <p>⬜ The backend uses a Histogram<br>
 ⬜ The Collector uses the batch processor<br>
 ⬜ Context isn&rsquo;t propagated, for example mismatched propagators<br>
-⬜ The two services use different service.name values in their resources</p>
+⬜ The two services use different <code>service.name</code> values in their resources</p>
 <h6 id="a-backend-is-briefly-unavailable-which-collector-exporter-settings-help-avoid-losing-data">A backend is briefly unavailable. Which Collector exporter settings help avoid losing data?</h6>
 <p>⬜ Disable the batch processor<br>
 ⬜ Enable the sending queue and retry on failure<br>
-⬜ Set the memory_limiter to zero<br>
+⬜ Set the <code>memory_limiter</code> to zero<br>
 ⬜ Remove all processors</p>
-<h6 id="why-do-resources-and-instrumentation-scopes-carry-a-schema_url">Why do resources and instrumentation scopes carry a schema_url?</h6>
+<h6 id="why-do-resources-and-instrumentation-scopes-carry-a-schema_url">Why do resources and instrumentation scopes carry a <code>schema_url</code>?</h6>
 <p>⬜ To point to the backend&rsquo;s API documentation<br>
 ⬜ To authenticate the exporter<br>
 ⬜ To choose the OTLP transport<br>
 ⬜ To state which semantic conventions version the telemetry follows</p>
-<h6 id="the-collector-logs-show-the-memory_limiter-refusing-data-what-is-the-best-first-step">The Collector logs show the memory_limiter refusing data. What is the best first step?</h6>
+<h6 id="the-collector-logs-show-the-memory_limiter-refusing-data-what-is-the-best-first-step">The Collector logs show the <code>memory_limiter</code> refusing data. What is the best first step?</h6>
 <p>⬜ Check internal metrics, then scale out or raise limits<br>
-⬜ Remove the memory_limiter<br>
+⬜ Remove the <code>memory_limiter</code><br>
 ⬜ Switch the receivers from OTLP to Zipkin to reduce payload size<br>
 ⬜ Disable all exporters</p>
 </div>

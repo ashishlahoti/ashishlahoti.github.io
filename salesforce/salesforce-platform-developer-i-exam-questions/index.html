@@ -1025,7 +1025,7 @@ public interface Drawable { void draw(); }
 <p>⬜ Lightning Data Service handles sharing rules and field-level security<br>
 ⬜ Lightning Data Service ignores field-level security<br>
 ⬜ The with sharing keyword must be used to enforce sharing rules<br>
-⬜ The isAccessible() method must be used for field-level access checks</p>
+⬜ The <code>isAccessible()</code> method must be used for field-level access checks</p>
 <h6 id="a-developer-has-the-following-requirements">A developer has the following requirements:</h6>
 <pre tabindex="0"><code>• Calculate the total amount on an Order.
 • Calculate the line amount for each Line Item based on quantity and price.
@@ -1088,7 +1088,7 @@ public interface Drawable { void draw(); }
 ⬜ Triggers are executed in the order they are modified<br>
 ⬜ Triggers are executed alphabetically by trigger name<br>
 ⬜ Triggers are executed in the order they are created</p>
-<h6 id="a-developer-migrated-functionality-from-javascript-remoting-to-a-lightning-web-component-and-wants-to-use-the-existing-getopportunities-method-to-provide-data-what-to-do-now">A developer migrated functionality from JavaScript Remoting to a Lightning web component and wants to use the existing getOpportunities() method to provide data. What to do now?</h6>
+<h6 id="a-developer-migrated-functionality-from-javascript-remoting-to-a-lightning-web-component-and-wants-to-use-the-existing-getopportunities-method-to-provide-data-what-to-do-now">A developer migrated functionality from JavaScript Remoting to a Lightning web component and wants to use the existing <code>getOpportunities()</code> method to provide data. What to do now?</h6>
 <p>⬜ The method must be decorated with (cacheable=true).<br>
 ⬜ The method must be decorated with @AuraEnabled.<br>
 ⬜ The method must return a JSON Object.<br>
@@ -1123,9 +1123,9 @@ public List&lt;Opportunity&gt; search(String term) { /*implementation*/ }
 ⬜ An invocable method</p>
 <h6 id="a-developer-needs-records-with-specific-field-values-in-order-to-test-a-new-apex-class-what-should-the-developer-do">A developer needs records with specific field values in order to test a new Apex class. What should the developer do?</h6>
 <p>⬜ Use Anonymous Apex to create the required data.<br>
-⬜ Use Test.loadData() and reference a CSV file in a static resource.<br>
+⬜ Use <code>Test.loadData()</code> and reference a CSV file in a static resource.<br>
 ⬜ Use SOQL to query the org for the required data.<br>
-⬜ Use Test.loadData() and reference a JSON file in Documents.</p>
+⬜ Use <code>Test.loadData()</code> and reference a JSON file in Documents.</p>
 <h6 id="how-can-a-developer-check-the-test-coverage-of-active-process-builder-and-flows-before-deploying-them-in-a-change-set">How can a developer check the test coverage of active Process Builder and Flows before deploying them in a Change Set?</h6>
 <p>⬜ Use the Flow properties page.<br>
 ⬜ Use the Code Coverage Setup page.<br>
@@ -1134,7 +1134,7 @@ public List&lt;Opportunity&gt; search(String term) { /*implementation*/ }
 <h6 id="universal-containers-has-visualforce-pages-built-with-third-party-javascript-they-want-to-apply-lightning-styling-quickly-what-should-the-developer-do">Universal Containers has Visualforce pages built with third-party JavaScript. They want to apply Lightning styling quickly. What should the developer do?</h6>
 <p>⬜ Incorporate the Salesforce Lightning Design System CSS stylesheet.<br>
 ⬜ Rewrite all Visualforce pages as Lightning components.<br>
-⬜ Set enableLightning=true in the definition.<br>
+⬜ Set <code>enableLightning=true</code> in the definition.<br>
 ⬜ Enable &lsquo;Available for Lightning Experience&rsquo; on Visualforce pages.</p>
 <h6 id="which-two-are-best-practices-for-component-and-application-event-handling-choose-2-answers">Which two are best practices for component and application event handling? (Choose 2 answers)</h6>
 <p>⬜ Reuse the event logic in a helper.<br>
@@ -1169,11 +1169,11 @@ public List&lt;Opportunity&gt; search(String term) { /*implementation*/ }
 ⬜ Apex Trigger<br>
 ⬜ User</p>
 <h6 id="a-developer-has-a-single-custom-controller-for-a-visualforce-wizard-which-three-statements-are-useful-in-unit-tests-choose-3-answers">A developer has a single custom controller for a Visualforce Wizard. Which three statements are useful in unit tests? (Choose 3 answers)</h6>
-<p>⬜ insert pageRef.<br>
-⬜ Test.setCurrentPage(pageRef);<br>
-⬜ public ExtendedController(ApexPages StandardController cntrl) { }<br>
-⬜ ApexPages.CurrentPage().getParameters().put(&lsquo;input&rsquo;, &lsquo;TestValue&rsquo;);<br>
-⬜ String nextPage = controller.save().getUrl();</p>
+<p>⬜ insert <code>pageRef</code>.<br>
+⬜ <code>Test.setCurrentPage(pageRef);</code><br>
+⬜ <code>public ExtendedController(ApexPages StandardController cntrl) { }</code><br>
+⬜ <code>ApexPages.CurrentPage().getParameters().put('input', 'TestValue');</code><br>
+⬜ <code>String nextPage = controller.save().getUrl();</code></p>
 <h6 id="a-developer-is-creating-an-app-with-multiple-lwcs-one-child-component-is-for-navigation-how-should-the-parent-know-when-to-navigate">A developer is creating an app with multiple LWCs. One child component is for navigation. How should the parent know when to navigate?</h6>
 <p>⬜ Fire a notification.<br>
 ⬜ Update a property on the parent.<br>
@@ -1184,9 +1184,9 @@ public List&lt;Opportunity&gt; search(String term) { /*implementation*/ }
 ⬜ Use final keyword and assign in constructor.<br>
 ⬜ Use static keyword and assign in static initializer.<br>
 ⬜ Use final keyword and assign at declaration.</p>
-<h6 id="if-apex-code-executes-inside-execute-of-a-batchable-class-which-statements-are-true-regarding-governor-limits-choose-2-answers">If Apex code executes inside execute() of a Batchable class, which statements are true regarding governor limits? (Choose 2 answers)</h6>
+<h6 id="if-apex-code-executes-inside-execute-of-a-batchable-class-which-statements-are-true-regarding-governor-limits-choose-2-answers">If Apex code executes inside <code>execute()</code> of a Batchable class, which statements are true regarding governor limits? (Choose 2 answers)</h6>
 <p>⬜ Limits might be higher due to async.<br>
-⬜ Limits reset for each iteration of execute().<br>
+⬜ Limits reset for each iteration of <code>execute()</code>.<br>
 ⬜ Limits are relaxed while calling constructor.<br>
 ⬜ Limits cannot be exceeded due to async.</p>
 <h6 id="a-developer-is-integrating-with-a-legacy-sql-database-what-should-be-used-to-ensure-integrated-data-matches-correct-salesforce-records">A developer is integrating with a legacy SQL database. What should be used to ensure integrated data matches correct Salesforce records?</h6>
@@ -1203,7 +1203,7 @@ public List&lt;Opportunity&gt; search(String term) { /*implementation*/ }
 <p>⬜ The test method has a syntax error in the code.<br>
 ⬜ The test method relies on existing data in the sandbox.<br>
 ⬜ The test method is calling an @future method.<br>
-⬜ The test method does not use System.runAs to execute as a specific user.</p>
+⬜ The test method does not use <code>System.runAs</code> to execute as a specific user.</p>
 <h6 id="which-apex-class-contains-methods-to-return-the-amount-of-resources-that-have-been-used-for-a-particular-governor-such-as-the-number-of-dml-statements">Which Apex class contains methods to return the amount of resources that have been used for a particular governor, such as the number of DML statements?</h6>
 <p>⬜ Exception<br>
 ⬜ Messaging<br>
@@ -1224,10 +1224,10 @@ public List&lt;Opportunity&gt; search(String term) { /*implementation*/ }
 ⬜ The @testSetup annotation is not supported when the @isTest(SeeAllData=True) annotation is used.<br>
 ⬜ Test data is inserted once for all test methods in a class.<br>
 ⬜ A method defined with the @testSetup annotation executes once for each test method in the test class and counts towards system limits.</p>
-<h6 id="a-primaryid__c-custom-field-exists-on-the-candidate__c-custom-object-the-field-is-used-to-store-each-candidates-id-number-and-is-marked-as-unique-in-the-schema-definition-universal-containers-wants-to-upload-a-csv-with-updates-to-existing-candidates-which-technique-should-the-developer-implement-to-streamline-the-data-upload">A primaryid__c custom field exists on the Candidate__c custom object. The field is used to store each candidate’s id number and is marked as Unique in the schema definition. Universal Containers wants to upload a CSV with updates to existing candidates. Which technique should the developer implement to streamline the data upload?</h6>
+<h6 id="a-primaryid__c-custom-field-exists-on-the-candidate__c-custom-object-the-field-is-used-to-store-each-candidates-id-number-and-is-marked-as-unique-in-the-schema-definition-universal-containers-wants-to-upload-a-csv-with-updates-to-existing-candidates-which-technique-should-the-developer-implement-to-streamline-the-data-upload">A <code>primaryid__c</code> custom field exists on the Candidate__c custom object. The field is used to store each candidate’s id number and is marked as Unique in the schema definition. Universal Containers wants to upload a CSV with updates to existing candidates. Which technique should the developer implement to streamline the data upload?</h6>
 <p>⬜ Create a Process Builder on the Candidate__c object to map the records.<br>
 ⬜ Create a before Insert trigger to correctly map the records.<br>
-⬜ Update the primaryid__c field definition to mark it as an External Id.<br>
+⬜ Update the <code>primaryid__c</code> field definition to mark it as an External Id.<br>
 ⬜ Upload the CSV into a custom object related to Candidate__c.</p>
 <h6 id="a-custom-object-trainer__c-has-a-lookup-field-to-another-custom-object-gym__c-which-soql-query-will-get-the-record-for-the-viridian-city-gym-and-its-trainers">A custom object <code>Trainer__c</code> has a lookup field to another custom object <code>Gym__c</code>. Which SOQL query will get the record for the Viridian City gym and its trainers?</h6>
 <p>⬜ <code>SELECT Id, (SELECT Id FROM Trainers__r) FROM Gym__c WHERE Name = 'Viridian City Gym'</code><br>
@@ -1284,7 +1284,7 @@ public List&lt;Opportunity&gt; search(String term) { /*implementation*/ }
 <p>⬜ Load data from a remote site with a callout.<br>
 ⬜ Set the created date of a record using a system method.<br>
 ⬜ Execute anonymous Apex as a different user.<br>
-⬜ Generate a Visualforce PDF with getContentAsPDF().</p>
+⬜ Generate a Visualforce PDF with <code>getContentAsPDF()</code>.</p>
 <h6 id="a-developer-has-an-integer-variable-called-maxattempts-it-must-preserve-its-value-during-the-apex-transaction-and-share-state-between-triggers-how-should-it-be-declared">A developer has an integer variable called maxAttempts. It must preserve its value during the Apex transaction and share state between triggers. How should it be declared?</h6>
 <p>⬜ Declare on the trigger definition.<br>
 ⬜ Private static variable on a helper class.<br>
@@ -1508,9 +1508,9 @@ insert new Account(Name=&#39;MyAccount&#39;);
 ⬜ <code>{!$Setup.Url_Settings__c[Profile.Id].URL__c}</code><br>
 ⬜ <code>{!$Setup.Url_Settings__c[$Profile.Id].URL__c}</code></p>
 <h6 id="a-developer-wants-to-display-all-of-the-available-record-types-for-a-case-object-the-developer-also-wants-to-display-the-picklist-values-for-the-casestatus-field-the-case-object-and-the-casestatus-field-are-on-a-custom-visualforce-page-which-two-actions-should-the-developer-perform-to-get-the-record-types-and-picklist-values-in-the-controller">^A developer wants to display all of the available record types for a Case object. The developer also wants to display the picklist values for the Case.Status field. The Case object and the Case.Status field are on a custom Visualforce page. Which two actions should the developer perform to get the record types and picklist values in the controller?</h6>
-<p>⬜ Use Schema.RecordTypeInfo returned by Case.SObjectType.getDescribe().getRecordTypeInfos().<br>
+<p>⬜ Use Schema.RecordTypeInfo returned by <code>Case.SObjectType.getDescribe().getRecordTypeInfos()</code>.<br>
 ⬜ Use SOQL to query case records in the org to get all the RecordType values available for Case.<br>
-⬜ Use Schema.PicklistEntry returned by Case.Status.getDescribe().getPicklistValues().<br>
+⬜ Use Schema.PicklistEntry returned by <code>Case.Status.getDescribe().getPicklistValues()</code>.<br>
 ⬜ Use SOQL to query case records in the org to get all values for the Status picklist field.</p>
 <h6 id="a-developer-needs-to-create-a-visualforce-page-that-will-override-the-standard-account-edit-button-the-page-will-be-used-to-validate-the-accounts-address-using-a-soql-query-the-page-will-also-allow-the-user-to-make-edits-to-the-address-where-should-the-developer-write-the-account-address-verification-logic">^A developer needs to create a Visualforce page that will override the standard Account edit button. The page will be used to validate the account’s address using a SOQL query. The page will also allow the user to make edits to the address. Where should the developer write the account address verification logic?</h6>
 <p>⬜ In a standard extension<br>
@@ -1540,8 +1540,8 @@ insert new Account(Name=&#39;MyAccount&#39;);
 <h6 id="what-is-the-proper-process-for-an-apex-unit-test">^What is the proper process for an Apex unit test?</h6>
 <p>⬜ Create data for testing. Call the method being tested. Verify that the results are correct.<br>
 ⬜ Query for test data using SeeAllData=true. Call the method being tested. Verify that the results are correct.<br>
-⬜ Create data for testing. Execute runAllTests(). Verify that the results are correct.<br>
-⬜ Query for test data using SeeAllData=true. Execute runAllTests(). Verify that the results are correct.</p>
+⬜ Create data for testing. Execute <code>runAllTests()</code>. Verify that the results are correct.<br>
+⬜ Query for test data using SeeAllData=true. Execute <code>runAllTests()</code>. Verify that the results are correct.</p>
 <h6 id="a-developer-has-a-single-custom-controller-class-that-works-with-a-visualforce-wizard-to-support-creating-and-editing-multiple-sobjects-the-wizard-accepts-data-from-user-inputs-across-multiple-visualforce-pages-and-from-a-parameter-on-the-initial-url-which-three-statements-are-necessary-inside-the-unit-test-for-the-custom-controller-select-three-answers">^A developer has a single custom controller class that works with a Visualforce wizard to support creating and editing multiple sObjects. The wizard accepts data from user inputs across multiple Visualforce pages and from a parameter on the initial URL. Which three statements are necessary inside the unit test for the custom controller? (Select three answers.)</h6>
 <p>⬜ <code>Test.setCurrentPage(pageRef);</code><br>
 ⬜ <code>String nextPage = controller.save().getUrl();</code><br>

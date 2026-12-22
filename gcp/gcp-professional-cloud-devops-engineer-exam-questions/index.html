@@ -15,7 +15,7 @@
 <meta property="og:url" content="https://codingnconcepts.com/gcp/gcp-professional-cloud-devops-engineer-exam-questions/" />
 <meta property="og:image" content="https://codingnconcepts.com/img/badge/gcp-pcde.png" />
 <meta property="article:published_time" content="2026-10-31T00:00:00+00:00" />
-<meta property="article:modified_time" content="2026-11-07T00:00:00+00:00" />
+<meta property="article:modified_time" content="2026-12-22T00:00:00+00:00" />
 <meta property="og:site_name" content="CodingNConcepts" />
 
 <meta property="article:author" content="https://www.facebook.com/codingnconcepts" />
@@ -85,7 +85,7 @@
     "copyrightYear": "2026",
     "dateCreated": "2026-10-31T00:00:00.00Z",
     "datePublished": "2026-10-31T00:00:00.00Z",
-    "dateModified": "2026-11-07T00:00:00.00Z",
+    "dateModified": "2026-12-22T00:00:00.00Z",
     "publisher":{
         "@type":"Organization",
         "name": "Coding N Concepts",
@@ -718,7 +718,7 @@
 </div>
 <div class="meta__item-datetime meta__item">
 	<svg class="meta__icon icon icon-time" width="16" height="14" viewBox="0 0 30 28"><path d="M15 0C7 0 1 6 1 14s6 14 14 14 14-6 14-14S23 0 15 0zm0 25C9 25 4 20 4 14S9 3 15 3s11 5 11 11-5 11-11 11zm1-18h-2v8.4l6.8 4.4L22 18l-6-3.8V7z"/></svg>
-	<time class="meta__text" datetime="2026-11-07T00:00:00Z">Last Modified: Nov 07, 2026</time>
+	<time class="meta__text" datetime="2026-12-22T00:00:00Z">Last Modified: Dec 22, 2026</time>
 </div>
 
 <div class="meta__item-categories meta__item">
@@ -866,7 +866,7 @@ div[autonumbering] p { font-size: 15px;}
 <p>⬜ Helm charts that run gcloud commands inside an init container on every deployment<br>
 ⬜ A Cloud Run job that reads the Git repository and creates resources with curl<br>
 ⬜ Config Connector, managing Google Cloud resources as Kubernetes resources<br>
-⬜ kubectl port-forward to the Google Cloud console from inside the cluster</p>
+⬜ <code>kubectl port-forward</code> to the Google Cloud console from inside the cluster</p>
 <h6 id="every-push-to-the-main-branch-of-a-github-repository-should-build-and-test-the-application-automatically-what-should-be-configured">Every push to the main branch of a GitHub repository should build and test the application automatically. What should be configured?</h6>
 <p>⬜ A Cloud Scheduler job that runs the build at midnight each day<br>
 ⬜ A Compute Engine VM where a developer runs the build manually<br>
@@ -878,7 +878,7 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ Cloud Scheduler with one cron job for each environment<br>
 ⬜ Artifact Registry cleanup policies run on each cluster</p>
 <h6 id="an-enterprise-runs-40-gke-clusters-across-regions-and-wants-to-manage-them-as-a-group-with-consistent-configuration-and-policies-applied-from-git-what-should-it-use">An enterprise runs 40 GKE clusters across regions and wants to manage them as a group, with consistent configuration and policies applied from Git. What should it use?</h6>
-<p>⬜ A separate kubectl context per cluster, managed by hand<br>
+<p>⬜ A separate <code>kubectl context</code> per cluster, managed by hand<br>
 ⬜ One huge cluster that replaces all 40 regional clusters<br>
 ⬜ Cluster labels with no central configuration tooling<br>
 ⬜ GKE fleets with Config Sync and Policy Controller</p>
@@ -1057,10 +1057,10 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ A log-based counter metric<br>
 ⬜ A Binary Authorization policy</p>
 <h6 id="in-logs-explorer-an-engineer-needs-only-error-or-worse-entries-from-a-specific-cloud-run-service-which-query-fits">In Logs Explorer, an engineer needs only error-or-worse entries from a specific Cloud Run service. Which query fits?</h6>
-<p>⬜ SELECT * FROM logs WHERE service = &lsquo;checkout&rsquo; AND level = &rsquo;error&rsquo; ORDER BY time<br>
-⬜ grep -i error /var/log/checkout/*.log | sort | uniq -c | head -n 20 | less<br>
-⬜ resource.type=&ldquo;cloud_run_revision&rdquo; AND resource.labels.service_name=&ldquo;checkout&rdquo; AND severity&gt;=ERROR<br>
-⬜ logName:checkout OR severity=DEBUG OR severity=INFO OR textPayload:&ldquo;ok&rdquo;</p>
+<p>⬜ <code>SELECT * FROM logs WHERE service = 'checkout' AND level = 'error' ORDER BY time</code><br>
+⬜ <code>grep -i error /var/log/checkout/*.log | sort | uniq -c | head -n 20 | less</code><br>
+⬜ <code>resource.type=&quot;cloud_run_revision&quot; AND resource.labels.service_name=&quot;checkout&quot; AND severity&gt;=ERROR</code><br>
+⬜ <code>logName:checkout OR severity=DEBUG OR severity=INFO OR textPayload:&quot;ok&quot;</code></p>
 <h6 id="which-two-log-routing-destinations-fit-these-needs-sql-analysis-of-recent-logs-and-low-cost-retention-of-audit-logs-for-seven-years-choose-two">Which TWO log routing destinations fit these needs: SQL analysis of recent logs, and low-cost retention of audit logs for seven years? (Choose two.)</h6>
 <p>⬜ Cloud Trace project<br>
 ⬜ BigQuery dataset<br>

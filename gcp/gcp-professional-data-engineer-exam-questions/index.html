@@ -840,10 +840,10 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ Drop the email column entirely in the pipeline<br>
 ⬜ Load the raw email and rely on analysts not querying the column</p>
 <h6 id="a-companys-regulator-requires-that-all-new-data-resources-for-its-eu-business-be-created-only-in-eu-locations-what-is-the-most-effective-way-to-enforce-this-across-every-project-in-the-eu-folder">A company&rsquo;s regulator requires that all new data resources for its EU business be created only in EU locations. What is the most effective way to enforce this across every project in the EU folder?</h6>
-<p>⬜ Ask every developer to always pass &ndash;location=EU in their commands and scripts<br>
+<p>⬜ Ask every developer to always pass <code>--location=EU</code> in their commands and scripts<br>
 ⬜ Create a Cloud Monitoring alert that fires whenever a resource is created outside an EU region<br>
 ⬜ Grant the BigQuery Admin role only to EU-based employees<br>
-⬜ Set the gcp.resourceLocations organization policy on the EU folder</p>
+⬜ Set the <code>gcp.resourceLocations</code> organization policy on the EU folder</p>
 <h6 id="a-healthcare-company-is-worried-that-a-user-with-valid-credentials-could-copy-bigquery-tables-to-a-personal-project-outside-the-organization-which-control-reduces-this-data-exfiltration-risk">A healthcare company is worried that a user with valid credentials could copy BigQuery tables to a personal project outside the organization. Which control reduces this data exfiltration risk?</h6>
 <p>⬜ Firewall rules that block outbound port 443 traffic from every VM in the VPC network<br>
 ⬜ A VPC Service Controls perimeter around the data projects<br>
@@ -870,10 +870,10 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ Daily table snapshots stored in the same region<br>
 ⬜ Exporting tables to a multi-region Cloud Storage bucket every week</p>
 <h6 id="before-migrating-dozens-of-bigquery-tables-into-a-new-data-platform-a-data-engineer-wants-column-statistics-such-as-null-percentages-distinct-values-and-value-ranges-and-suggested-quality-rules-which-feature-provides-this-with-the-least-effort">Before migrating dozens of BigQuery tables into a new data platform, a data engineer wants column statistics such as null percentages, distinct values and value ranges, and suggested quality rules. Which feature provides this with the least effort?</h6>
-<p>⬜ Writing a SELECT COUNT(*) query for each column by hand<br>
+<p>⬜ Writing a <code>SELECT COUNT(*)</code> query for each column by hand<br>
 ⬜ Cloud Monitoring dashboards for the BigQuery datasets<br>
 ⬜ Dataplex data profiling scans<br>
-⬜ BigQuery INFORMATION_SCHEMA.JOBS</p>
+⬜ BigQuery <code>INFORMATION_SCHEMA.JOBS</code></p>
 <h6 id="a-company-is-migrating-from-teradata-to-bigquery-and-has-thousands-of-sql-scripts-it-wants-to-convert-them-to-googlesql-in-bulk-and-review-the-results-which-tool-should-it-use">A company is migrating from Teradata to BigQuery and has thousands of SQL scripts. It wants to convert them to GoogleSQL in bulk and review the results. Which tool should it use?</h6>
 <p>⬜ Database Migration Service<br>
 ⬜ Transfer Appliance<br>
@@ -881,7 +881,7 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ Storage Transfer Service</p>
 <h6 id="a-media-company-must-move-600-tb-of-archived-video-from-its-data-center-to-cloud-storage-its-internet-link-is-1-gbps-and-already-busy-and-the-migration-must-finish-within-a-few-weeks-what-should-it-use">A media company must move 600 TB of archived video from its data center to Cloud Storage. Its internet link is 1 Gbps and already busy, and the migration must finish within a few weeks. What should it use?</h6>
 <p>⬜ Storage Transfer Service over the existing internet link<br>
-⬜ gcloud storage cp from a single on-premises server<br>
+⬜ <code>gcloud storage cp</code> from a single on-premises server<br>
 ⬜ Datastream<br>
 ⬜ Transfer Appliance</p>
 <hr>
@@ -947,7 +947,7 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ Assign each worker a static external IP address<br>
 ⬜ Enable Private Google Access on that subnetwork<br>
 ⬜ Create a VPC peering connection to Google&rsquo;s services network<br>
-⬜ Run the job with public IPs disabled (for example &ndash;no_use_public_ips) on a specified subnetwork</p>
+⬜ Run the job with public IPs disabled (for example <code>--no_use_public_ips</code>) on a specified subnetwork</p>
 <h6 id="a-streaming-dataflow-job-needs-a-code-fix-the-team-must-deploy-the-new-version-without-losing-in-flight-data-or-reprocessing-from-scratch-and-the-transforms-are-compatible-what-should-it-do">A streaming Dataflow job needs a code fix. The team must deploy the new version without losing in-flight data or reprocessing from scratch, and the transforms are compatible. What should it do?</h6>
 <p>⬜ Cancel the running job, then start the new version as a fresh job<br>
 ⬜ Delete the Pub/Sub subscription and create a new one for the new job<br>
@@ -961,15 +961,15 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ Cloud SQL for MySQL<br>
 ⬜ BigQuery<br>
 ⬜ Firestore</p>
-<h6 id="a-bigtable-table-stores-sensor-readings-with-the-row-key-timestampdevice_id-writes-are-slow-and-one-node-is-overloaded-which-row-key-design-fixes-the-problem">A Bigtable table stores sensor readings with the row key timestamp#device_id. Writes are slow and one node is overloaded. Which row key design fixes the problem?</h6>
-<p>⬜ timestamp#device_id with more nodes added<br>
+<h6 id="a-bigtable-table-stores-sensor-readings-with-the-row-key-timestampdevice_id-writes-are-slow-and-one-node-is-overloaded-which-row-key-design-fixes-the-problem">A Bigtable table stores sensor readings with the row key <code>timestamp#device_id</code>. Writes are slow and one node is overloaded. Which row key design fixes the problem?</h6>
+<p>⬜ <code>timestamp#device_id</code> with more nodes added<br>
 ⬜ A row key made only of a sequential reading number<br>
-⬜ device_id#timestamp, so writes spread across devices<br>
+⬜ <code>device_id#timestamp</code>, so writes spread across devices<br>
 ⬜ The current date as the row key, with each reading as a new column</p>
-<h6 id="a-50-tb-bigquery-events-table-is-queried-mostly-by-event-date-and-then-filtered-by-customer_id-costs-are-high-because-queries-scan-the-full-table-which-two-changes-reduce-the-bytes-scanned-select-two">A 50 TB BigQuery events table is queried mostly by event date and then filtered by customer_id. Costs are high because queries scan the full table. Which two changes reduce the bytes scanned? (select two)</h6>
+<h6 id="a-50-tb-bigquery-events-table-is-queried-mostly-by-event-date-and-then-filtered-by-customer_id-costs-are-high-because-queries-scan-the-full-table-which-two-changes-reduce-the-bytes-scanned-select-two">A 50 TB BigQuery events table is queried mostly by event date and then filtered by <code>customer_id</code>. Costs are high because queries scan the full table. Which two changes reduce the bytes scanned? (select two)</h6>
 <p>⬜ Partition the table by the event date column and require a partition filter<br>
 ⬜ Increase the time travel window to 7 days<br>
-⬜ Cluster the table by customer_id<br>
+⬜ Cluster the table by <code>customer_id</code><br>
 ⬜ Convert the table to an external table on Cloud Storage<br>
 ⬜ Use SELECT * with LIMIT 100 to scan fewer rows</p>
 <h6 id="log-files-in-a-cloud-storage-bucket-are-read-often-for-30-days-rarely-for-a-year-and-must-then-be-deleted-after-7-years-how-should-storage-costs-be-managed-with-no-manual-work">Log files in a Cloud Storage bucket are read often for 30 days, rarely for a year, and must then be deleted after 7 years. How should storage costs be managed with no manual work?</h6>
@@ -977,7 +977,7 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ Keep all files in Standard storage and have an operator delete old files by hand each year<br>
 ⬜ Move the files to BigQuery long-term storage<br>
 ⬜ Enable Object Versioning on the bucket</p>
-<h6 id="in-bigquery-an-orders-table-and-an-order_items-table-are-always-queried-together-and-the-join-is-expensive-the-items-are-only-ever-read-with-their-order-how-should-the-data-model-change">In BigQuery, an orders table and an order_items table are always queried together, and the join is expensive. The items are only ever read with their order. How should the data model change?</h6>
+<h6 id="in-bigquery-an-orders-table-and-an-order_items-table-are-always-queried-together-and-the-join-is-expensive-the-items-are-only-ever-read-with-their-order-how-should-the-data-model-change">In BigQuery, an orders table and an <code>order_items</code> table are always queried together, and the join is expensive. The items are only ever read with their order. How should the data model change?</h6>
 <p>⬜ Normalize further into five smaller tables<br>
 ⬜ Move the tables to Cloud SQL<br>
 ⬜ Create a separate dataset for each table<br>
@@ -1039,7 +1039,7 @@ div[autonumbering] p { font-size: 15px;}
 <h6 id="a-company-wants-to-build-a-retrieval-augmented-generation-rag-assistant-over-thousands-of-product-manuals-already-loaded-as-text-chunks-in-bigquery-without-moving-the-data-to-another-system-what-should-it-do">A company wants to build a retrieval-augmented generation (RAG) assistant over thousands of product manuals already loaded as text chunks in BigQuery, without moving the data to another system. What should it do?</h6>
 <p>⬜ Use LIKE &lsquo;%keyword%&rsquo; filters only<br>
 ⬜ Export the chunks to Memorystore for full-text search<br>
-⬜ AI.GENERATE_EMBEDDING with VECTOR_SEARCH, both in BigQuery<br>
+⬜ <code>AI.GENERATE_EMBEDDING</code> with <code>VECTOR_SEARCH</code>, both in BigQuery<br>
 ⬜ Store the manuals in Bigtable</p>
 <h6 id="a-retailer-wants-to-share-live-sales-datasets-with-40-supplier-organizations-suppliers-must-query-the-data-in-their-own-projects-without-copies-being-made-and-the-retailer-must-be-able-to-stop-them-exporting-it-what-should-it-use">A retailer wants to share live sales datasets with 40 supplier organizations. Suppliers must query the data in their own projects, without copies being made, and the retailer must be able to stop them exporting it. What should it use?</h6>
 <p>⬜ Weekly CSV exports emailed to each supplier<br>
@@ -1062,7 +1062,7 @@ div[autonumbering] p { font-size: 15px;}
 <h6 id="an-airflow-dag-loads-each-days-files-into-a-bigquery-date-partition-when-a-run-is-retried-or-backfilled-rows-get-duplicated-how-should-the-task-be-redesigned">An Airflow DAG loads each day&rsquo;s files into a BigQuery date partition. When a run is retried or backfilled, rows get duplicated. How should the task be redesigned?</h6>
 <p>⬜ Append to the table on every run and deduplicate once a year<br>
 ⬜ Make the task idempotent by overwriting only the run&rsquo;s date partition<br>
-⬜ Set the DAG&rsquo;s start_date to datetime.now()<br>
+⬜ Set the DAG&rsquo;s <code>start_date</code> to <code>datetime.now()</code><br>
 ⬜ Turn off catchup and never backfill</p>
 <h6 id="month-end-finance-reports-in-bigquery-must-always-have-guaranteed-compute-capacity-even-when-data-scientists-run-large-ad-hoc-queries-in-other-projects-how-should-capacity-be-managed">Month-end finance reports in BigQuery must always have guaranteed compute capacity, even when data scientists run large ad hoc queries in other projects. How should capacity be managed?</h6>
 <p>⬜ Keep every project on on-demand pricing and let BigQuery share capacity<br>
@@ -1077,7 +1077,7 @@ div[autonumbering] p { font-size: 15px;}
 <h6 id="a-bigquery-bill-doubled-this-month-the-data-engineer-wants-to-find-which-users-and-queries-processed-the-most-bytes-over-the-last-30-days-using-sql-where-should-they-look">A BigQuery bill doubled this month. The data engineer wants to find which users and queries processed the most bytes over the last 30 days using SQL. Where should they look?</h6>
 <p>⬜ The Cloud Storage access logs<br>
 ⬜ The table&rsquo;s partition metadata<br>
-⬜ INFORMATION_SCHEMA.JOBS<br>
+⬜ <code>INFORMATION_SCHEMA.JOBS</code><br>
 ⬜ The Pub/Sub topic&rsquo;s metrics</p>
 <h6 id="on-on-demand-pricing-a-company-wants-to-prevent-any-single-analyst-from-processing-more-than-2-tb-of-data-per-day-in-a-project-to-avoid-surprise-bills-what-should-it-configure">On on-demand pricing, a company wants to prevent any single analyst from processing more than 2 TB of data per day in a project, to avoid surprise bills. What should it configure?</h6>
 <p>⬜ A BigQuery reservation with autoscaling<br>

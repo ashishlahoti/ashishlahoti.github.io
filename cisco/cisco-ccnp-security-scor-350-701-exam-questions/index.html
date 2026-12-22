@@ -15,7 +15,7 @@
 <meta property="og:url" content="https://codingnconcepts.com/cisco/cisco-ccnp-security-scor-350-701-exam-questions/" />
 <meta property="og:image" content="https://codingnconcepts.com/img/badge/cisco-ccnp-scor.png" />
 <meta property="article:published_time" content="2026-10-27T00:00:00+00:00" />
-<meta property="article:modified_time" content="2026-10-29T00:00:00+00:00" />
+<meta property="article:modified_time" content="2026-12-22T00:00:00+00:00" />
 <meta property="og:site_name" content="CodingNConcepts" />
 
 <meta property="article:author" content="https://www.facebook.com/codingnconcepts" />
@@ -86,7 +86,7 @@
     "copyrightYear": "2026",
     "dateCreated": "2026-10-27T00:00:00.00Z",
     "datePublished": "2026-10-27T00:00:00.00Z",
-    "dateModified": "2026-10-29T00:00:00.00Z",
+    "dateModified": "2026-12-22T00:00:00.00Z",
     "publisher":{
         "@type":"Organization",
         "name": "Coding N Concepts",
@@ -719,7 +719,7 @@
 </div>
 <div class="meta__item-datetime meta__item">
 	<svg class="meta__icon icon icon-time" width="16" height="14" viewBox="0 0 30 28"><path d="M15 0C7 0 1 6 1 14s6 14 14 14 14-6 14-14S23 0 15 0zm0 25C9 25 4 20 4 14S9 3 15 3s11 5 11 11-5 11-11 11zm1-18h-2v8.4l6.8 4.4L22 18l-6-3.8V7z"/></svg>
-	<time class="meta__text" datetime="2026-10-29T00:00:00Z">Last Modified: Oct 29, 2026</time>
+	<time class="meta__text" datetime="2026-12-22T00:00:00Z">Last Modified: Dec 22, 2026</time>
 </div>
 
 <div class="meta__item-categories meta__item">
@@ -864,7 +864,7 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ FIPS 203, ML-KEM, a module-lattice key-encapsulation mechanism<br>
 ⬜ FIPS 186 RSA signatures with 4096-bit keys</p>
 <h6 id="how-many-messages-does-ikev2-normally-need-to-create-the-ike-sa-and-the-first-child-sa">How many messages does IKEv2 normally need to create the IKE SA and the first child SA?</h6>
-<p>⬜ Four: an IKE_SA_INIT exchange and an IKE_AUTH exchange<br>
+<p>⬜ Four: an <code>IKE_SA_INIT</code> exchange and an <code>IKE_AUTH</code> exchange<br>
 ⬜ Six in main mode plus three in quick mode<br>
 ⬜ Two in aggressive mode<br>
 ⬜ Eight, because each SA needs its own exchange</p>
@@ -969,8 +969,8 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ Unicast RPF in strict mode on the customer-facing interface</p>
 <h6 id="ospf-neighbours-must-use-stronger-authentication-than-md5-with-support-for-rolling-keys-what-should-be-configured">OSPF neighbours must use stronger authentication than MD5, with support for rolling keys. What should be configured?</h6>
 <p>⬜ A key chain with an HMAC-SHA-256 cryptographic algorithm and overlapping key lifetimes<br>
-⬜ ip ospf message-digest-key with MD5<br>
-⬜ ip ospf authentication null<br>
+⬜ <code>ip ospf message-digest-key</code> with MD5<br>
+⬜ <code>ip ospf authentication null</code><br>
 ⬜ A neighbour password like BGP</p>
 <h6 id="a-cis-benchmark-audit-of-an-ios-xe-switch-flags-that-the-http-server-is-enabled-but-the-switch-isnt-managed-through-the-web-interface-what-should-be-done">A CIS benchmark audit of an IOS XE switch flags that the HTTP server is enabled, but the switch isn&rsquo;t managed through the web interface. What should be done?</h6>
 <p>⬜ Change the HTTP port to 8080<br>
@@ -983,10 +983,10 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ SNMPv1 traps<br>
 ⬜ Telnet to the collector</p>
 <h6 id="routers-must-only-accept-time-from-authenticated-ntp-servers-so-attackers-cant-change-device-clocks-and-log-timestamps-which-configuration-is-correct">Routers must only accept time from authenticated NTP servers, so attackers can&rsquo;t change device clocks and log timestamps. Which configuration is correct?</h6>
-<p>⬜ ntp server 10.1.1.1 prefer<br>
-⬜ ntp master 5 on every router<br>
-⬜ ntp access-group peer with an ACL only<br>
-⬜ Configure ntp authentication-key, ntp authenticate and ntp trusted-key, then reference the key on the ntp server command</p>
+<p>⬜ <code>ntp server 10.1.1.1 prefer</code><br>
+⬜ <code>ntp master 5</code> on every router<br>
+⬜ <code>ntp access-group peer</code> with an ACL only<br>
+⬜ Configure <code>ntp authentication-key</code>, <code>ntp authenticate</code> and <code>ntp trusted-key</code>, then reference the key on the ntp server command</p>
 <h6 id="a-security-policy-says-privileged-network-administrators-must-be-authorized-and-logged-for-each-command-they-run-which-protocol-provides-this">A security policy says privileged network administrators must be authorized and logged for each command they run. Which protocol provides this?</h6>
 <p>⬜ RADIUS with Access-Challenge<br>
 ⬜ TACACS+ with command authorization and accounting<br>
@@ -1039,10 +1039,10 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ Add a Do Not Decrypt rule in the SSL policy that matches the partner&rsquo;s traffic</p>
 <h6 id="which-snort-3-rule-option-limits-the-following-content-match-to-the-http-request-uri">Which Snort 3 rule option limits the following content match to the HTTP request URI?</h6>
 <pre tabindex="0"><code>alert http any any -&gt; any any (msg:&#34;admin path&#34;; http_uri; content:&#34;admin&#34;; sid:1000001;)
-</code></pre><p>⬜ msg, which names the buffer<br>
-⬜ sid, which sets the inspected field<br>
-⬜ http_uri, which makes the content match look only in the normalized URI buffer<br>
-⬜ alert, which selects the URI</p>
+</code></pre><p>⬜ <code>msg</code>, which names the buffer<br>
+⬜ <code>sid</code>, which sets the inspected field<br>
+⬜ <code>http_uri</code>, which makes the content match look only in the normalized URI buffer<br>
+⬜ <code>alert</code>, which selects the URI</p>
 <h6 id="an-administrator-manages-one-small-office-ftd-on-its-own-and-the-company-manages-40-other-ftds-centrally-which-managers-fit">An administrator manages one small-office FTD on its own, and the company manages 40 other FTDs centrally. Which managers fit?</h6>
 <p>⬜ Firewall Device Manager for the single device, and Firewall Management Center (or cloud-delivered management) for the fleet<br>
 ⬜ FDM for all 41 devices<br>
@@ -1140,7 +1140,7 @@ div[autonumbering] p { font-size: 15px;}
 <p>⬜ A NetworkPolicy that blocks egress<br>
 ⬜ Pod Security Admission labels only<br>
 ⬜ An admission controller policy, such as OPA Gatekeeper or Kyverno, that verifies the registry and image signature<br>
-⬜ A ClusterRole that limits kubectl apply</p>
+⬜ A ClusterRole that limits <code>kubectl apply</code></p>
 <h6 id="an-application-in-containers-needs-a-database-password-how-should-it-get-it">An application in containers needs a database password. How should it get it?</h6>
 <p>⬜ Hard-coded in the container image<br>
 ⬜ In a public Git repository<br>

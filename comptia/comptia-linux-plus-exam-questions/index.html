@@ -831,40 +831,40 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ modprobe e1000e<br>
 ⬜ lsmod e1000e</p>
 <h6 id="which-command-creates-a-10-gib-logical-volume-named-datalv-in-the-existing-volume-group-datavg">Which command creates a 10 GiB logical volume named datalv in the existing volume group datavg?</h6>
-<p>⬜ vgcreate -L 10G datalv datavg<br>
-⬜ lvcreate -L 10G -n datalv datavg<br>
-⬜ lvcreate -s 10G -n datalv datavg<br>
-⬜ pvcreate -L 10G -n datalv datavg</p>
-<h6 id="an-administrator-wants-to-change-the-grub2-menu-timeout-which-file-should-be-edited-before-regenerating-grubcfg">An administrator wants to change the GRUB2 menu timeout. Which file should be edited before regenerating grub.cfg?</h6>
-<p>⬜ /boot/grub2/grub.cfg<br>
-⬜ /etc/grub.d/40_custom<br>
-⬜ /boot/grub2/grubenv<br>
-⬜ /etc/default/grub</p>
-<h6 id="after-editing-etcdefaultgrub-to-set-grub_default0-on-a-rhel-system-what-must-be-run-for-the-change-to-take-effect">After editing /etc/default/grub to set GRUB_DEFAULT=0 on a RHEL system, what must be run for the change to take effect?</h6>
-<p>⬜ grub2-mkconfig -o /boot/grub2/grub.cfg<br>
-⬜ grub2-install /dev/sda<br>
-⬜ systemctl reboot only<br>
+<p>⬜ <code>vgcreate -L 10G datalv datavg</code><br>
+⬜ <code>lvcreate -L 10G -n datalv datavg</code><br>
+⬜ <code>lvcreate -s 10G -n datalv datavg</code><br>
+⬜ <code>pvcreate -L 10G -n datalv datavg</code></p>
+<h6 id="an-administrator-wants-to-change-the-grub2-menu-timeout-which-file-should-be-edited-before-regenerating-grubcfg">An administrator wants to change the GRUB2 menu timeout. Which file should be edited before regenerating <code>grub.cfg</code>?</h6>
+<p>⬜ <code>/boot/grub2/grub.cfg</code><br>
+⬜ <code>/etc/grub.d/40_custom</code><br>
+⬜ <code>/boot/grub2/grubenv</code><br>
+⬜ <code>/etc/default/grub</code></p>
+<h6 id="after-editing-etcdefaultgrub-to-set-grub_default0-on-a-rhel-system-what-must-be-run-for-the-change-to-take-effect">After editing <code>/etc/default/grub</code> to set <code>GRUB_DEFAULT=0</code> on a RHEL system, what must be run for the change to take effect?</h6>
+<p>⬜ <code>grub2-mkconfig -o /boot/grub2/grub.cfg</code><br>
+⬜ <code>grub2-install /dev/sda</code><br>
+⬜ <code>systemctl reboot</code> only<br>
 ⬜ update-grub on RHEL</p>
 <h6 id="after-a-package-upgrade-the-administrator-wants-to-check-whether-files-installed-by-the-httpd-package-have-changed-since-installation-which-command-does-this">After a package upgrade, the administrator wants to check whether files installed by the httpd package have changed since installation. Which command does this?</h6>
-<p>⬜ rpm -qi httpd<br>
-⬜ rpm -V httpd<br>
-⬜ rpm &ndash;checksig httpd.rpm<br>
-⬜ rpm -qf httpd</p>
-<h6 id="a-logical-volume-holding-a-mounted-xfs-file-system-at-data-was-extended-but-df-still-shows-the-old-size-which-command-grows-the-file-system">A logical volume holding a mounted XFS file system at /data was extended, but df still shows the old size. Which command grows the file system?</h6>
-<p>⬜ resize2fs /dev/datavg/datalv<br>
-⬜ xfs_repair -n /dev/datavg/datalv<br>
-⬜ xfs_growfs /data<br>
-⬜ fsck.xfs /data</p>
-<h6 id="backup-ext4-must-mount-at-boot-by-uuid-read-only-and-be-checked-by-fsck-after-the-root-file-system-which-etcfstab-line-fits">/backup (ext4) must mount at boot by UUID, read-only, and be checked by fsck after the root file system. Which /etc/fstab line fits?</h6>
-<p>⬜ /dev/sdc1  /backup  ext4  ro  0  2<br>
-⬜ UUID=abc123  /backup  ext4  defaults  0  0<br>
-⬜ UUID=abc123  /backup  ext4  ro,noatime  0  0<br>
-⬜ UUID=abc123  /backup  ext4  ro  0  2</p>
-<h6 id="a-running-batch-process-with-pid-1234-must-be-given-the-lowest-cpu-priority-nice-19-without-stopping-it-which-command-is-correct">A running batch process with PID 1234 must be given the lowest CPU priority (nice +19) without stopping it. Which command is correct?</h6>
-<p>⬜ renice -n 19 -p 1234<br>
-⬜ nice -n 19 1234<br>
-⬜ kill -STOP 1234<br>
-⬜ nice &ndash;adjustment=19 -p 1234</p>
+<p>⬜ <code>rpm -qi httpd</code><br>
+⬜ <code>rpm -V httpd</code><br>
+⬜ <code>rpm --checksig httpd.rpm</code><br>
+⬜ <code>rpm -qf httpd</code></p>
+<h6 id="a-logical-volume-holding-a-mounted-xfs-file-system-at-data-was-extended-but-df-still-shows-the-old-size-which-command-grows-the-file-system">A logical volume holding a mounted XFS file system at <code>/data</code> was extended, but df still shows the old size. Which command grows the file system?</h6>
+<p>⬜ <code>resize2fs /dev/datavg/datalv</code><br>
+⬜ <code>xfs_repair -n /dev/datavg/datalv</code><br>
+⬜ <code>xfs_growfs /data</code><br>
+⬜ <code>fsck.xfs /data</code></p>
+<h6 id="backup-ext4-must-mount-at-boot-by-uuid-read-only-and-be-checked-by-fsck-after-the-root-file-system-which-etcfstab-line-fits"><code>/backup</code> (ext4) must mount at boot by UUID, read-only, and be checked by fsck after the root file system. Which <code>/etc/fstab</code> line fits?</h6>
+<p>⬜ <code>/dev/sdc1  /backup  ext4  ro  0  2</code><br>
+⬜ <code>UUID=abc123  /backup  ext4  defaults  0  0</code><br>
+⬜ <code>UUID=abc123  /backup  ext4  ro,noatime  0  0</code><br>
+⬜ <code>UUID=abc123  /backup  ext4  ro  0  2</code></p>
+<h6 id="a-running-batch-process-with-pid-1234-must-be-given-the-lowest-cpu-priority-nice-19-without-stopping-it-which-command-is-correct">A running batch process with PID 1234 must be given the lowest CPU priority (<code>nice +19</code>) without stopping it. Which command is correct?</h6>
+<p>⬜ <code>renice -n 19 -p 1234</code><br>
+⬜ <code>nice -n 19 1234</code><br>
+⬜ <code>kill -STOP 1234</code><br>
+⬜ <code>nice --adjustment=19 -p 1234</code></p>
 <h6 id="a-process-is-pinning-a-cpu-the-administrator-wants-it-to-shut-down-cleanly-and-to-force-it-only-if-it-doesnt-exit-which-signal-order-is-correct">A process is pinning a CPU. The administrator wants it to shut down cleanly, and to force it only if it doesn&rsquo;t exit. Which signal order is correct?</h6>
 <p>⬜ SIGKILL (9), then SIGTERM (15)<br>
 ⬜ SIGHUP (1), then SIGSTOP (19)<br>
@@ -872,59 +872,59 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ SIGTERM (15), then SIGKILL (9)</p>
 <h6 id="the-pcspkr-module-keeps-loading-at-boot-which-persistent-fix-stops-it-from-loading-automatically">The pcspkr module keeps loading at boot. Which persistent fix stops it from loading automatically?</h6>
 <p>⬜ Run rmmod pcspkr<br>
-⬜ Add blacklist pcspkr to a file in /etc/modprobe.d/<br>
-⬜ Add pcspkr to /etc/modules<br>
-⬜ Run modprobe -r pcspkr at login</p>
+⬜ Add blacklist pcspkr to a file in <code>/etc/modprobe.d/</code><br>
+⬜ Add pcspkr to <code>/etc/modules</code><br>
+⬜ Run <code>modprobe -r pcspkr</code> at login</p>
 <h6 id="after-installing-a-storage-driver-on-rhel-the-initramfs-must-be-rebuilt-for-the-running-kernel-which-command-does-this">After installing a storage driver on RHEL, the initramfs must be rebuilt for the running kernel. Which command does this?</h6>
-<p>⬜ update-initramfs -u<br>
-⬜ grub2-mkconfig -o /boot/grub2/grub.cfg<br>
-⬜ dracut &ndash;force /boot/initramfs-$(uname -r).img $(uname -r)<br>
-⬜ mkinitrd only on RHEL 9</p>
+<p>⬜ <code>update-initramfs -u</code><br>
+⬜ <code>grub2-mkconfig -o /boot/grub2/grub.cfg</code><br>
+⬜ <code>dracut --force /boot/initramfs-$(uname -r).img $(uname -r)</code><br>
+⬜ <code>mkinitrd</code> only on RHEL 9</p>
 <h6 id="which-command-lists-every-listening-tcp-socket-with-numeric-ports-and-the-owning-process">Which command lists every listening TCP socket with numeric ports and the owning process?</h6>
-<p>⬜ ss -tlnp<br>
-⬜ netstat -r<br>
-⬜ ip link show<br>
-⬜ lsof -i :8080</p>
+<p>⬜ <code>ss -tlnp</code><br>
+⬜ <code>netstat -r</code><br>
+⬜ <code>ip link show</code><br>
+⬜ <code>lsof -i :8080</code></p>
 <h6 id="all-tcp-traffic-on-eth0-to-or-from-port-443-must-be-written-to-a-file-for-later-analysis-which-command-is-correct">All TCP traffic on eth0 to or from port 443 must be written to a file for later analysis. Which command is correct?</h6>
-<p>⬜ tcpdump -i eth0 -w /tmp/capture.pcap tcp port 443<br>
-⬜ tcpdump -i eth0 port 443<br>
-⬜ tcpdump -i eth0 tcp:443 &gt; /tmp/capture.pcap<br>
-⬜ tcpdump &ndash;port 443 &ndash;write /tmp/capture.pcap</p>
+<p>⬜ <code>tcpdump -i eth0 -w /tmp/capture.pcap tcp port 443</code><br>
+⬜ <code>tcpdump -i eth0 port 443</code><br>
+⬜ <code>tcpdump -i eth0 tcp:443 &gt; /tmp/capture.pcap</code><br>
+⬜ <code>tcpdump --port 443 --write /tmp/capture.pcap</code></p>
 <h6 id="a-debian-12-server-needs-a-third-party-repositorys-signing-key-what-is-the-recommended-modern-approach">A Debian 12 server needs a third-party repository&rsquo;s signing key. What is the recommended modern approach?</h6>
 <p>⬜ <code>apt-key adv --recv-keys &lt;id&gt;</code><br>
 ⬜ <code>gpg --recv-keys &lt;id&gt;</code> into the user&rsquo;s keyring<br>
 ⬜ <code>dpkg --add-key &lt;id&gt;</code><br>
 ⬜ Store the key in <code>/etc/apt/keyrings</code> and reference it with <code>Signed-By</code> in the repository&rsquo;s sources entry</p>
 <h6 id="which-command-shows-block-devices-their-partitions-and-mount-points-as-a-tree">Which command shows block devices, their partitions and mount points as a tree?</h6>
-<p>⬜ df -i<br>
-⬜ lsblk<br>
-⬜ free -m<br>
-⬜ uname -r</p>
-<h6 id="an-administrator-needs-the-uuid-of-devsdb1-to-add-it-to-etcfstab-which-command-shows-it">An administrator needs the UUID of /dev/sdb1 to add it to /etc/fstab. Which command shows it?</h6>
-<p>⬜ fdisk -l /dev/sdb<br>
-⬜ mount /dev/sdb1<br>
-⬜ blkid /dev/sdb1<br>
-⬜ lsmod</p>
-<h6 id="a-2-gib-file-swapfile-was-created-with-the-right-permissions-which-commands-turn-it-into-active-swap">A 2 GiB file /swapfile was created with the right permissions. Which commands turn it into active swap?</h6>
-<p>⬜ mkfs.ext4 /swapfile; mount /swapfile<br>
-⬜ swapoff /swapfile; free<br>
-⬜ chmod 777 /swapfile; swapon<br>
-⬜ mkswap /swapfile; swapon /swapfile</p>
+<p>⬜ <code>df -i</code><br>
+⬜ <code>lsblk</code><br>
+⬜ <code>free -m</code><br>
+⬜ <code>uname -r</code></p>
+<h6 id="an-administrator-needs-the-uuid-of-devsdb1-to-add-it-to-etcfstab-which-command-shows-it">An administrator needs the UUID of <code>/dev/sdb1</code> to add it to <code>/etc/fstab</code>. Which command shows it?</h6>
+<p>⬜ <code>fdisk -l /dev/sdb</code><br>
+⬜ <code>mount /dev/sdb1</code><br>
+⬜ <code>blkid /dev/sdb1</code><br>
+⬜ <code>lsmod</code></p>
+<h6 id="a-2-gib-file-swapfile-was-created-with-the-right-permissions-which-commands-turn-it-into-active-swap">A 2 GiB file <code>/swapfile</code> was created with the right permissions. Which commands turn it into active swap?</h6>
+<p>⬜ <code>mkfs.ext4 /swapfile</code>; <code>mount /swapfile</code><br>
+⬜ <code>swapoff /swapfile</code>; <code>free</code><br>
+⬜ <code>chmod 777 /swapfile</code>; <code>swapon</code><br>
+⬜ <code>mkswap /swapfile</code>; <code>swapon /swapfile</code></p>
 <h6 id="which-command-permanently-changes-a-systemd-hosts-name-to-web01">Which command permanently changes a systemd host&rsquo;s name to web01?</h6>
-<p>⬜ hostnamectl set-hostname web01<br>
-⬜ hostname -i web01<br>
-⬜ echo web01 &gt; /etc/hosts &amp;&amp; reboot<br>
-⬜ systemctl rename web01</p>
+<p>⬜ <code>hostnamectl set-hostname web01</code><br>
+⬜ <code>hostname -i web01</code><br>
+⬜ <code>echo web01 &gt; /etc/hosts &amp;&amp; reboot</code><br>
+⬜ <code>systemctl rename web01</code></p>
 <h6 id="a-server-should-use-the-asiasingapore-time-zone-which-command-sets-it">A server should use the Asia/Singapore time zone. Which command sets it?</h6>
-<p>⬜ date &ndash;zone Asia/Singapore<br>
-⬜ hwclock &ndash;zone Asia/Singapore<br>
-⬜ timedatectl set-timezone Asia/Singapore<br>
-⬜ hwclock &ndash;systohc &ndash;zone Asia/Singapore</p>
-<h6 id="which-command-creates-a-gzip-compressed-archive-of-etc-named-etctargz">Which command creates a gzip-compressed archive of /etc named etc.tar.gz?</h6>
-<p>⬜ tar -xzf etc.tar.gz /etc<br>
-⬜ tar -tvf etc.tar.gz /etc<br>
-⬜ gzip -r /etc &gt; etc.tar.gz<br>
-⬜ tar -czf etc.tar.gz /etc</p>
+<p>⬜ <code>date --zone Asia/Singapore</code><br>
+⬜ <code>hwclock --zone Asia/Singapore</code><br>
+⬜ <code>timedatectl set-timezone Asia/Singapore</code><br>
+⬜ <code>hwclock --systohc --zone Asia/Singapore</code></p>
+<h6 id="which-command-creates-a-gzip-compressed-archive-of-etc-named-etctargz">Which command creates a gzip-compressed archive of <code>/etc</code> named <code>etc.tar.gz</code>?</h6>
+<p>⬜ <code>tar -xzf etc.tar.gz /etc</code><br>
+⬜ <code>tar -tvf etc.tar.gz /etc</code><br>
+⬜ <code>gzip -r /etc &gt; etc.tar.gz</code><br>
+⬜ <code>tar -czf etc.tar.gz /etc</code></p>
 <h6 id="how-does-a-symbolic-link-differ-from-a-hard-link">How does a symbolic link differ from a hard link?</h6>
 <p>⬜ A symbolic link shares the same inode as its target<br>
 ⬜ A symbolic link points to a path and breaks if the target is removed<br>
@@ -933,19 +933,19 @@ div[autonumbering] p { font-size: 15px;}
 <hr>
 <h3 id="domain-2-services-and-user-management-20">Domain 2: Services and User Management (20%)</h3>
 <hr>
-<h6 id="a-new-service-unit-should-start-automatically-when-the-system-reaches-multi-usertarget-after-systemctl-enable-which-install-directive-is-needed">A new service unit should start automatically when the system reaches multi-user.target after systemctl enable. Which [Install] directive is needed?</h6>
-<p>⬜ After=multi-user.target<br>
-⬜ WantedBy=multi-user.target<br>
-⬜ Requires=multi-user.target<br>
-⬜ Before=multi-user.target</p>
+<h6 id="a-new-service-unit-should-start-automatically-when-the-system-reaches-multi-usertarget-after-systemctl-enable-which-install-directive-is-needed">A new service unit should start automatically when the system reaches <code>multi-user.target</code> after <code>systemctl enable</code>. Which [Install] directive is needed?</h6>
+<p>⬜ <code>After=multi-user.target</code><br>
+⬜ <code>WantedBy=multi-user.target</code><br>
+⬜ <code>Requires=multi-user.target</code><br>
+⬜ <code>Before=multi-user.target</code></p>
 <h6 id="the-account-jsmith-must-be-blocked-from-password-logins-immediately-without-deleting-the-account-or-its-files-which-command-does-this">The account jsmith must be blocked from password logins immediately, without deleting the account or its files. Which command does this?</h6>
-<p>⬜ userdel -r jsmith<br>
-⬜ passwd -e jsmith<br>
-⬜ usermod -L jsmith<br>
-⬜ chage -I -1 jsmith</p>
+<p>⬜ <code>userdel -r jsmith</code><br>
+⬜ <code>passwd -e jsmith</code><br>
+⬜ <code>usermod -L jsmith</code><br>
+⬜ <code>chage -I -1 jsmith</code></p>
 <h6 id="chage-shows-alices-password-expired-weeks-ago-but-she-can-still-log-in-with-it-what-is-the-most-likely-reason">chage shows alice&rsquo;s password expired weeks ago, but she can still log in with it. What is the most likely reason?</h6>
-<p>⬜ chage reads a different file from /etc/shadow<br>
-⬜ The inactivity period in /etc/shadow is still giving her a grace period after expiry<br>
+<p>⬜ chage reads a different file from <code>/etc/shadow</code><br>
+⬜ The inactivity period in <code>/etc/shadow</code> is still giving her a grace period after expiry<br>
 ⬜ SSH keys bypass password expiry<br>
 ⬜ Expired passwords are always accepted</p>
 <h6 id="a-typeforking-unit-fails-with-timeout-waiting-for-pid-file-what-is-the-likely-misconfiguration">A Type=forking unit fails with &lsquo;Timeout waiting for PID file&rsquo;. What is the likely misconfiguration?</h6>
@@ -953,26 +953,26 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ The unit isn&rsquo;t enabled<br>
 ⬜ ExecStart= is missing from disk<br>
 ⬜ PIDFile= is missing or points to a path the daemon never writes</p>
-<h6 id="after-useradd--m--s-binbash--g-wheel-devuser-the-primary-group-is-devuser-not-wheel-why">After useradd -m -s /bin/bash -G wheel devuser, the primary group is devuser, not wheel. Why?</h6>
-<p>⬜ useradd creates a user-private primary group by default; -G only sets supplementary groups<br>
-⬜ -G sets the primary group<br>
-⬜ -m overrides the group flags<br>
-⬜ wheel doesn&rsquo;t exist</p>
+<h6 id="after-useradd--m--s-binbash--g-wheel-devuser-the-primary-group-is-devuser-not-wheel-why">After <code>useradd -m -s /bin/bash -G wheel devuser</code>, the primary group is devuser, not <code>wheel</code>. Why?</h6>
+<p>⬜ <code>useradd</code> creates a user-private primary group by default; <code>-G</code> only sets supplementary groups<br>
+⬜ <code>-G</code> sets the primary group<br>
+⬜ <code>-m</code> overrides the group flags<br>
+⬜ <code>wheel</code> doesn&rsquo;t exist</p>
 <h6 id="a-unit-file-was-edited-on-disk-but-systemd-still-uses-the-old-version-which-command-makes-systemd-re-read-unit-files">A unit file was edited on disk, but systemd still uses the old version. Which command makes systemd re-read unit files?</h6>
-<p>⬜ systemctl reload myapp<br>
-⬜ systemctl reset-failed myapp<br>
-⬜ systemctl daemon-reload<br>
-⬜ systemctl restart myapp only</p>
+<p>⬜ <code>systemctl reload myapp</code><br>
+⬜ <code>systemctl reset-failed myapp</code><br>
+⬜ <code>systemctl daemon-reload</code><br>
+⬜ <code>systemctl restart myapp</code> only</p>
 <h6 id="optbackupsh-must-run-every-day-at-230-am-which-crontab-entry-is-correct"><code>/opt/backup.sh</code> must run every day at 2:30 AM. Which crontab entry is correct?</h6>
 <p>⬜ <code>0 2 30 * * /opt/backup.sh</code><br>
 ⬜ <code>2 30 * * * /opt/backup.sh</code><br>
 ⬜ <code>* * 2 30 * /opt/backup.sh</code><br>
 ⬜ <code>30 2 * * * /opt/backup.sh</code></p>
 <h6 id="the-webapp-service-failed-which-command-shows-the-services-own-output-captured-by-systemd">The webapp service failed. Which command shows the service&rsquo;s own output captured by systemd?</h6>
-<p>⬜ systemctl show webapp<br>
-⬜ dmesg | grep webapp<br>
-⬜ journalctl -u webapp -n 100 &ndash;no-pager<br>
-⬜ cat /var/log/webapp.log</p>
+<p>⬜ <code>systemctl show webapp</code><br>
+⬜ <code>dmesg | grep webapp</code><br>
+⬜ <code>journalctl -u webapp -n 100 --no-pager</code><br>
+⬜ <code>cat /var/log/webapp.log</code></p>
 <h6 id="etcshadow-shows-alice6hash190000907-what-does-the--before-the-hash-mean">/etc/shadow shows alice:!$6$hash&hellip;:19000:0:90:7:::. What does the ! before the hash mean?</h6>
 <p>⬜ The account needs 2FA<br>
 ⬜ The account&rsquo;s password is locked<br>
@@ -983,46 +983,46 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ Makes the whole container filesystem read-only<br>
 ⬜ Pulls the image from a read-only registry<br>
 ⬜ Drops all container capabilities</p>
-<h6 id="a-dockerfile-ends-with-cmd-python-apppy-the-container-is-started-with-docker-run-myimage-python-debugpy-what-runs">A Dockerfile ends with CMD [&ldquo;python&rdquo;, &ldquo;app.py&rdquo;]. The container is started with docker run myimage python debug.py. What runs?</h6>
-<p>⬜ python app.py<br>
-⬜ python debug.py<br>
+<h6 id="a-dockerfile-ends-with-cmd-python-apppy-the-container-is-started-with-docker-run-myimage-python-debugpy-what-runs">A Dockerfile ends with <code>CMD [&quot;python&quot;, &quot;app.py&quot;]</code>. The container is started with <code>docker run myimage python debug.py</code>. What runs?</h6>
+<p>⬜ <code>python app.py</code><br>
+⬜ <code>python debug.py</code><br>
 ⬜ Both scripts in parallel<br>
 ⬜ An error is raised</p>
 <h6 id="a-cleanup-job-should-run-daily-through-systemd-instead-of-cron-what-is-created-alongside-the-service-unit">A cleanup job should run daily through systemd instead of cron. What is created alongside the .service unit?</h6>
 <p>⬜ A .path unit with OnCalendar=daily<br>
 ⬜ A .socket unit<br>
 ⬜ A crontab line pointing at the service<br>
-⬜ A .timer unit with OnCalendar=daily, enabled with systemctl enable &ndash;now</p>
+⬜ A .timer unit with OnCalendar=daily, enabled with <code>systemctl enable --now</code></p>
 <h6 id="alices-password-must-expire-every-90-days-which-command-sets-this">alice&rsquo;s password must expire every 90 days. Which command sets this?</h6>
-<p>⬜ passwd -d alice<br>
-⬜ usermod -e 90 alice<br>
-⬜ chage -M 90 alice<br>
-⬜ chage -E 90 alice</p>
+<p>⬜ <code>passwd -d alice</code><br>
+⬜ <code>usermod -e 90 alice</code><br>
+⬜ <code>chage -M 90 alice</code><br>
+⬜ <code>chage -E 90 alice</code></p>
 <h6 id="bob-must-be-added-to-the-docker-group-without-being-removed-from-his-other-groups-which-command">bob must be added to the docker group without being removed from his other groups. Which command?</h6>
-<p>⬜ usermod -G docker bob<br>
-⬜ useradd -G docker bob<br>
-⬜ useradd -G docker -m bob<br>
-⬜ usermod -aG docker bob</p>
+<p>⬜ <code>usermod -G docker bob</code><br>
+⬜ <code>useradd -G docker bob</code><br>
+⬜ <code>useradd -G docker -m bob</code><br>
+⬜ <code>usermod -aG docker bob</code></p>
 <h6 id="boot-takes-too-long-and-the-administrator-wants-to-see-which-units-took-longest-to-start-which-command">Boot takes too long, and the administrator wants to see which units took longest to start. Which command?</h6>
-<p>⬜ systemctl list-timers<br>
-⬜ systemd-analyze blame<br>
-⬜ journalctl &ndash;disk-usage<br>
-⬜ uptime -p</p>
+<p>⬜ <code>systemctl list-timers</code><br>
+⬜ <code>systemd-analyze blame</code><br>
+⬜ <code>journalctl --disk-usage</code><br>
+⬜ <code>uptime -p</code></p>
 <h6 id="a-script-should-run-once-each-time-the-system-boots-using-cron-which-crontab-entry-does-this">A script should run once each time the system boots, using cron. Which crontab entry does this?</h6>
 <p>⬜ <code>@reboot /opt/startup.sh</code><br>
 ⬜ <code>0 0 * * * /opt/startup.sh</code><br>
 ⬜ <code>@daily /opt/startup.sh</code><br>
 ⬜ <code>* * * * * /opt/startup.sh</code></p>
 <h6 id="a-service-must-not-be-started-even-manually-or-as-a-dependency-which-command-ensures-this">A service must not be started, even manually or as a dependency. Which command ensures this?</h6>
-<p>⬜ systemctl disable app<br>
-⬜ systemctl stop app<br>
-⬜ systemctl mask app<br>
-⬜ systemctl reset-failed app</p>
+<p>⬜ <code>systemctl disable app</code><br>
+⬜ <code>systemctl stop app</code><br>
+⬜ <code>systemctl mask app</code><br>
+⬜ <code>systemctl reset-failed app</code></p>
 <h6 id="journal-logs-disappear-after-every-reboot-which-setting-keeps-them">Journal logs disappear after every reboot. Which setting keeps them?</h6>
-<p>⬜ Storage=volatile in journald.conf<br>
-⬜ Compress=no in journald.conf<br>
-⬜ MaxLevelStore=debug in journald.conf<br>
-⬜ Storage=persistent in journald.conf</p>
+<p>⬜ Storage=volatile in <code>journald.conf</code><br>
+⬜ Compress=no in <code>journald.conf</code><br>
+⬜ MaxLevelStore=debug in <code>journald.conf</code><br>
+⬜ Storage=persistent in <code>journald.conf</code></p>
 <hr>
 <h3 id="domain-3-security-18">Domain 3: Security (18%)</h3>
 <hr>
@@ -1032,24 +1032,24 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ Create a dedicated group, make it the directory&rsquo;s group with mode 750, and add the developer<br>
 ⬜ Set the sticky bit on the directory</p>
 <h6 id="which-chmod-sets-a-script-to-rwxr-x-owner-rwx-group-r-x-others-nothing">Which chmod sets a script to rwxr-x&mdash; (owner rwx, group r-x, others nothing)?</h6>
-<p>⬜ chmod 750<br>
-⬜ chmod 755<br>
-⬜ chmod 740<br>
-⬜ chmod 754</p>
+<p>⬜ <code>chmod 750</code><br>
+⬜ <code>chmod 755</code><br>
+⬜ <code>chmod 740</code><br>
+⬜ <code>chmod 754</code></p>
 <h6 id="an-audit-finds-etcpasswd-world-writable-which-mode-should-be-restored">An audit finds /etc/passwd world-writable. Which mode should be restored?</h6>
 <p>⬜ 600<br>
 ⬜ 444<br>
 ⬜ 640<br>
 ⬜ 644</p>
-<h6 id="bob-needs-readwrite-access-to-srvproject-without-changing-its-owner-group-or-mode-bits-which-command-does-this">bob needs read/write access to /srv/project without changing its owner, group or mode bits. Which command does this?</h6>
-<p>⬜ getfacl -m u:bob:rw /srv/project<br>
-⬜ setfacl -x u:bob /srv/project<br>
-⬜ setfacl -m u:bob:rw /srv/project<br>
-⬜ chown bob /srv/project</p>
-<h6 id="members-of-the-developers-group-should-run-systemctl-restart-httpd-as-root-with-no-password-prompt-and-nothing-else-which-sudoers-line-is-correct">Members of the developers group should run systemctl restart httpd as root with no password prompt, and nothing else. Which sudoers line is correct?</h6>
-<p>⬜ developers ALL=(ALL) NOPASSWD: /bin/systemctl restart httpd<br>
-⬜ %developers ALL=(ALL) NOPASSWD: /bin/systemctl restart httpd<br>
-⬜ %developers ALL=(root) /bin/systemctl restart httpd<br>
+<h6 id="bob-needs-readwrite-access-to-srvproject-without-changing-its-owner-group-or-mode-bits-which-command-does-this">bob needs read/write access to <code>/srv/project</code> without changing its owner, group or mode bits. Which command does this?</h6>
+<p>⬜ <code>getfacl -m u:bob:rw /srv/project</code><br>
+⬜ <code>setfacl -x u:bob /srv/project</code><br>
+⬜ <code>setfacl -m u:bob:rw /srv/project</code><br>
+⬜ <code>chown bob /srv/project</code></p>
+<h6 id="members-of-the-developers-group-should-run-systemctl-restart-httpd-as-root-with-no-password-prompt-and-nothing-else-which-sudoers-line-is-correct">Members of the developers group should run <code>systemctl restart httpd</code> as root with no password prompt, and nothing else. Which sudoers line is correct?</h6>
+<p>⬜ developers ALL=(ALL) NOPASSWD: <code>/bin/systemctl</code> restart httpd<br>
+⬜ %developers ALL=(ALL) NOPASSWD: <code>/bin/systemctl</code> restart httpd<br>
+⬜ %developers ALL=(root) <code>/bin/systemctl</code> restart httpd<br>
 ⬜ %developers ALL=(root) NOPASSWD: ALL</p>
 <h6 id="an-sshd-server-must-reject-password-logins-and-forbid-direct-root-logins-which-settings-achieve-both">An sshd server must reject password logins and forbid direct root logins. Which settings achieve both?</h6>
 <p>⬜ PasswordAuthentication no and PermitRootLogin no<br>
@@ -1057,30 +1057,30 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ PubkeyAuthentication no and PermitRootLogin no<br>
 ⬜ PasswordAuthentication no and PermitRootLogin yes</p>
 <h6 id="on-a-host-using-iptables-all-incoming-tcp-traffic-to-port-23-must-be-dropped-which-rule-is-correct">On a host using iptables, all incoming TCP traffic to port 23 must be dropped. Which rule is correct?</h6>
-<p>⬜ iptables -A INPUT -p tcp &ndash;dport 23 -j DROP<br>
-⬜ iptables -A FORWARD -p tcp &ndash;dport 23 -j DROP<br>
-⬜ iptables -A INPUT -p tcp &ndash;sport 23 -j DROP<br>
-⬜ iptables -I OUTPUT -p tcp &ndash;dport 23 -j REJECT</p>
-<h6 id="with-selinux-enforcing-a-web-app-cant-write-to-varappuploads-even-though-it-is-mode-777-what-is-the-persistent-fix">With SELinux enforcing, a web app can&rsquo;t write to /var/app/uploads even though it is mode 777. What is the persistent fix?</h6>
-<p>⬜ Turn on httpd_can_network_connect<br>
+<p>⬜ <code>iptables -A INPUT -p tcp --dport 23 -j DROP</code><br>
+⬜ <code>iptables -A FORWARD -p tcp --dport 23 -j DROP</code><br>
+⬜ <code>iptables -A INPUT -p tcp --sport 23 -j DROP</code><br>
+⬜ <code>iptables -I OUTPUT -p tcp --dport 23 -j REJECT</code></p>
+<h6 id="with-selinux-enforcing-a-web-app-cant-write-to-varappuploads-even-though-it-is-mode-777-what-is-the-persistent-fix">With SELinux enforcing, a web app can&rsquo;t write to <code>/var/app/uploads</code> even though it is mode 777. What is the persistent fix?</h6>
+<p>⬜ Turn on <code>httpd_can_network_connect</code><br>
 ⬜ Add the sticky bit<br>
 ⬜ Run chcon only<br>
-⬜ Label the path for httpd writes with semanage fcontext, then apply it with restorecon</p>
-<h6 id="a-developer-has-a-colleagues-public-gpg-key-which-command-encrypts-reporttxt-so-only-the-colleague-can-decrypt-it">A developer has a colleague&rsquo;s public GPG key. Which command encrypts report.txt so only the colleague can decrypt it?</h6>
-<p>⬜ gpg &ndash;sign -r <a href="mailto:colleague@example.com">colleague@example.com</a> report.txt<br>
-⬜ gpg &ndash;gen-key <a href="mailto:colleague@example.com">colleague@example.com</a><br>
-⬜ gpg &ndash;encrypt -r <a href="mailto:colleague@example.com">colleague@example.com</a> report.txt<br>
-⬜ gpg &ndash;decrypt report.txt</p>
+⬜ Label the path for httpd writes with <code>semanage fcontext</code>, then apply it with restorecon</p>
+<h6 id="a-developer-has-a-colleagues-public-gpg-key-which-command-encrypts-reporttxt-so-only-the-colleague-can-decrypt-it">A developer has a colleague&rsquo;s public GPG key. Which command encrypts <code>report.txt</code> so only the colleague can decrypt it?</h6>
+<p>⬜ <code>gpg --sign -r colleague@example.com report.txt</code><br>
+⬜ <code>gpg --gen-key colleague@example.com</code><br>
+⬜ <code>gpg --encrypt -r colleague@example.com report.txt</code><br>
+⬜ <code>gpg --decrypt report.txt</code></p>
 <h6 id="an-apparmor-profile-for-nginx-should-log-denials-without-blocking-for-testing-which-command-does-this">An AppArmor profile for nginx should log denials without blocking, for testing. Which command does this?</h6>
-<p>⬜ aa-enforce /usr/sbin/nginx<br>
-⬜ aa-complain /usr/sbin/nginx<br>
-⬜ setenforce 0<br>
-⬜ apparmor_parser -R /etc/apparmor.d/usr.sbin.nginx</p>
+<p>⬜ <code>aa-enforce /usr/sbin/nginx</code><br>
+⬜ <code>aa-complain /usr/sbin/nginx</code><br>
+⬜ <code>setenforce 0</code><br>
+⬜ <code>apparmor_parser -R /etc/apparmor.d/usr.sbin.nginx</code></p>
 <h6 id="https-must-be-allowed-through-firewalld-now-and-after-reboots-which-commands-do-this">HTTPS must be allowed through firewalld now and after reboots. Which commands do this?</h6>
-<p>⬜ firewall-cmd &ndash;add-service=https only<br>
-⬜ iptables -A INPUT -p tcp &ndash;dport 443 -j ACCEPT only<br>
-⬜ firewall-cmd &ndash;permanent &ndash;add-service=https, then firewall-cmd &ndash;reload<br>
-⬜ systemctl restart firewalld only</p>
+<p>⬜ <code>firewall-cmd --add-service=https</code> only<br>
+⬜ <code>iptables -A INPUT -p tcp --dport 443 -j ACCEPT</code> only<br>
+⬜ <code>firewall-cmd --permanent --add-service=https</code>, then <code>firewall-cmd --reload</code><br>
+⬜ <code>systemctl restart firewalld</code> only</p>
 <h6 id="with-umask-027-what-permissions-does-a-newly-created-regular-file-get">With umask 027, what permissions does a newly created regular file get?</h6>
 <p>⬜ 750 (rwxr-x&mdash;)<br>
 ⬜ 640 (rw-r&mdash;&ndash;)<br>
@@ -1091,112 +1091,112 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ So programs there run as root<br>
 ⬜ So users can delete or rename only their own files in it<br>
 ⬜ So it&rsquo;s mounted read-only</p>
-<h6 id="new-files-in-srvshared-should-belong-to-the-project-group-automatically-which-permission-helps">New files in /srv/shared should belong to the project group automatically. Which permission helps?</h6>
-<p>⬜ The sticky bit on /srv/shared<br>
-⬜ SUID on /srv/shared<br>
-⬜ chmod 777 /srv/shared<br>
-⬜ SGID on /srv/shared</p>
+<h6 id="new-files-in-srvshared-should-belong-to-the-project-group-automatically-which-permission-helps">New files in <code>/srv/shared</code> should belong to the project group automatically. Which permission helps?</h6>
+<p>⬜ The sticky bit on <code>/srv/shared</code><br>
+⬜ SUID on <code>/srv/shared</code><br>
+⬜ chmod 777 <code>/srv/shared</code><br>
+⬜ SGID on <code>/srv/shared</code></p>
 <h6 id="which-command-creates-an-ed25519-key-pair-for-ssh-key-based-login">Which command creates an Ed25519 key pair for SSH key-based login?</h6>
-<p>⬜ ssh-copy-id -t ed25519<br>
-⬜ ssh-agent -t ed25519<br>
-⬜ ssh-keygen -t ed25519<br>
-⬜ openssl genrsa ed25519</p>
+<p>⬜ <code>ssh-copy-id -t ed25519</code><br>
+⬜ <code>ssh-agent -t ed25519</code><br>
+⬜ <code>ssh-keygen -t ed25519</code><br>
+⬜ <code>openssl genrsa ed25519</code></p>
 <h6 id="an-auditor-wants-a-list-of-all-suid-files-on-the-system-which-command-finds-them">An auditor wants a list of all SUID files on the system. Which command finds them?</h6>
-<p>⬜ getfacl -R &ndash;absolute-names /<br>
-⬜ chmod -R u-s /<br>
-⬜ lsattr -R /<br>
-⬜ find / -perm -4000 -type f</p>
+<p>⬜ <code>getfacl -R --absolute-names /</code><br>
+⬜ <code>chmod -R u-s /</code><br>
+⬜ <code>lsattr -R /</code><br>
+⬜ <code>find / -perm -4000 -type f</code></p>
 <hr>
 <h3 id="domain-4-automation-orchestration-and-scripting-17">Domain 4: Automation, Orchestration, and Scripting (17%)</h3>
 <hr>
-<h6 id="for-f-in-log-do-gzip-f-done-fails-on-filenames-with-spaces-which-fix-is-correct">for f in *.log; do gzip $f; done fails on filenames with spaces. Which fix is correct?</h6>
-<p>⬜ for f in *.log; do gzip ${f}; done<br>
-⬜ for f in <em>.log; do gzip &ldquo;$f&rdquo;; done<br>
-⬜ for f in &ldquo;</em>.log&rdquo;; do gzip $f; done<br>
-⬜ for f in *.log; do gzip &lsquo;$f&rsquo;; done</p>
+<h6 id="for-f-in-log-do-gzip-f-done-fails-on-filenames-with-spaces-which-fix-is-correct"><code>for f in *.log; do gzip $f; done</code> fails on filenames with spaces. Which fix is correct?</h6>
+<p>⬜ <code>for f in *.log; do gzip ${f}; done</code><br>
+⬜ <code>for f in *.log; do gzip &quot;$f&quot;; done</code><br>
+⬜ <code>for f in &quot;*.log&quot;; do gzip $f; done</code><br>
+⬜ <code>for f in *.log; do gzip '$f'; done</code></p>
 <h6 id="a-bash-script-exits-with-status-127-what-does-that-mean">A Bash script exits with status 127. What does that mean?</h6>
 <p>⬜ Command not found<br>
 ⬜ Permission denied<br>
 ⬜ Segmentation fault<br>
 ⬜ Success</p>
-<h6 id="which-command-prints-only-the-usernames-from-etcpasswd-one-per-line">Which command prints only the usernames from /etc/passwd, one per line?</h6>
-<p>⬜ cut -d: -f3 /etc/passwd<br>
-⬜ awk -F, &lsquo;{print $1}&rsquo; /etc/passwd<br>
-⬜ sed -n &lsquo;3p&rsquo; /etc/passwd<br>
-⬜ cut -d: -f1 /etc/passwd</p>
-<h6 id="a-script-must-check-that-varlogapplog-exists-and-is-a-regular-file-which-test-fits">A script must check that /var/log/app.log exists and is a regular file. Which test fits?</h6>
-<p>⬜ [ -e /var/log/app.log ]<br>
-⬜ [ -f /var/log/app.log ]<br>
-⬜ [ -d /var/log/app.log ]<br>
-⬜ [ -x /var/log/app.log ]</p>
-<h6 id="which-command-most-concisely-prints-how-many-lines-of-varlogapplog-contain-error">Which command most concisely prints how many lines of /var/log/app.log contain ERROR?</h6>
-<p>⬜ grep ERROR /var/log/app.log | tail -1<br>
-⬜ grep -l ERROR /var/log/app.log<br>
-⬜ grep -v ERROR /var/log/app.log<br>
-⬜ grep -c ERROR /var/log/app.log</p>
-<h6 id="every-occurrence-of-localhost-in-etcmyappconf-must-be-replaced-with-127001-in-place-which-command-does-it">Every occurrence of localhost in /etc/myapp.conf must be replaced with 127.0.0.1 in place. Which command does it?</h6>
-<p>⬜ sed -i &rsquo;s/localhost/127.0.0.1/&rsquo; /etc/myapp.conf<br>
-⬜ sed &rsquo;s/localhost/127.0.0.1/g&rsquo; /etc/myapp.conf<br>
-⬜ sed -i &rsquo;s/localhost/127.0.0.1/g&rsquo; /etc/myapp.conf<br>
-⬜ sed &lsquo;/localhost/127.0.0.1/g&rsquo; /etc/myapp.conf</p>
-<h6 id="after-git-add--a-developer-wants-to-see-exactly-what-the-next-commit-will-record-which-command-shows-it">After git add ., a developer wants to see exactly what the next commit will record. Which command shows it?</h6>
-<p>⬜ git diff &ndash;cached<br>
-⬜ git diff<br>
-⬜ git status &ndash;short<br>
-⬜ git log &ndash;stat</p>
+<h6 id="which-command-prints-only-the-usernames-from-etcpasswd-one-per-line">Which command prints only the usernames from <code>/etc/passwd</code>, one per line?</h6>
+<p>⬜ <code>cut -d: -f3 /etc/passwd</code><br>
+⬜ <code>awk -F, '{print $1}' /etc/passwd</code><br>
+⬜ <code>sed -n '3p' /etc/passwd</code><br>
+⬜ <code>cut -d: -f1 /etc/passwd</code></p>
+<h6 id="a-script-must-check-that-varlogapplog-exists-and-is-a-regular-file-which-test-fits">A script must check that <code>/var/log/app.log</code> exists and is a regular file. Which test fits?</h6>
+<p>⬜ <code>[ -e /var/log/app.log ]</code><br>
+⬜ <code>[ -f /var/log/app.log ]</code><br>
+⬜ <code>[ -d /var/log/app.log ]</code><br>
+⬜ <code>[ -x /var/log/app.log ]</code></p>
+<h6 id="which-command-most-concisely-prints-how-many-lines-of-varlogapplog-contain-error">Which command most concisely prints how many lines of <code>/var/log/app.log</code> contain ERROR?</h6>
+<p>⬜ <code>grep ERROR /var/log/app.log | tail -1</code><br>
+⬜ <code>grep -l ERROR /var/log/app.log</code><br>
+⬜ <code>grep -v ERROR /var/log/app.log</code><br>
+⬜ <code>grep -c ERROR /var/log/app.log</code></p>
+<h6 id="every-occurrence-of-localhost-in-etcmyappconf-must-be-replaced-with-127001-in-place-which-command-does-it">Every occurrence of localhost in <code>/etc/myapp.conf</code> must be replaced with 127.0.0.1 in place. Which command does it?</h6>
+<p>⬜ <code>sed -i 's/localhost/127.0.0.1/' /etc/myapp.conf</code><br>
+⬜ <code>sed 's/localhost/127.0.0.1/g' /etc/myapp.conf</code><br>
+⬜ <code>sed -i 's/localhost/127.0.0.1/g' /etc/myapp.conf</code><br>
+⬜ <code>sed '/localhost/127.0.0.1/g' /etc/myapp.conf</code></p>
+<h6 id="after-git-add--a-developer-wants-to-see-exactly-what-the-next-commit-will-record-which-command-shows-it">After <code>git add</code> ., a developer wants to see exactly what the next commit will record. Which command shows it?</h6>
+<p>⬜ <code>git diff --cached</code><br>
+⬜ <code>git diff</code><br>
+⬜ <code>git status --short</code><br>
+⬜ <code>git log --stat</code></p>
 <h6 id="which-single-command-creates-a-branch-featureauth-from-head-and-switches-to-it">Which single command creates a branch feature/auth from HEAD and switches to it?</h6>
-<p>⬜ git switch feature/auth<br>
-⬜ git checkout -b feature/auth<br>
-⬜ git branch feature/auth<br>
-⬜ git clone &ndash;branch feature/auth</p>
-<h6 id="a-dockerfile-copies-requirementstxt-and-runs-pip-install-before-copying-the-application-code-why">A Dockerfile copies requirements.txt and runs pip install before copying the application code. Why?</h6>
-<p>⬜ So the dependency layer stays cached and is rebuilt only when requirements.txt changes<br>
+<p>⬜ <code>git switch feature/auth</code><br>
+⬜ <code>git checkout -b feature/auth</code><br>
+⬜ <code>git branch feature/auth</code><br>
+⬜ <code>git clone --branch feature/auth</code></p>
+<h6 id="a-dockerfile-copies-requirementstxt-and-runs-pip-install-before-copying-the-application-code-why">A Dockerfile copies <code>requirements.txt</code> and runs <code>pip install</code> before copying the application code. Why?</h6>
+<p>⬜ So the dependency layer stays cached and is rebuilt only when <code>requirements.txt</code> changes<br>
 ⬜ COPY can&rsquo;t run after code is present<br>
 ⬜ pip can&rsquo;t read code before installing<br>
 ⬜ The base image requires it</p>
 <h6 id="an-ansible-task-must-install-the-latest-nginx-on-debian-family-hosts-which-module-and-state-fit">An Ansible task must install the latest nginx on Debian-family hosts. Which module and state fit?</h6>
-<p>⬜ yum with state latest<br>
-⬜ apt with state present<br>
-⬜ package with state absent<br>
-⬜ apt with name nginx and state latest (optionally update_cache yes)</p>
+<p>⬜ <code>yum</code> with <code>state latest</code><br>
+⬜ <code>apt</code> with <code>state present</code><br>
+⬜ <code>package</code> with <code>state absent</code><br>
+⬜ <code>apt</code> with name nginx and <code>state latest</code> (optionally <code>update_cache yes</code>)</p>
 <h6 id="a-bash-function-returns-0-or-1-how-is-its-return-code-captured-in-a-variable">A Bash function returns 0 or 1. How is its return code captured in a variable?</h6>
-<p>⬜ result=$(check_connectivity)<br>
-⬜ result=check_connectivity()<br>
-⬜ check_connectivity; result=$?<br>
-⬜ export result; check_connectivity</p>
+<p>⬜ <code>result=$(check_connectivity)</code><br>
+⬜ <code>result=check_connectivity()</code><br>
+⬜ <code>check_connectivity</code>; <code>result=$?</code><br>
+⬜ <code>export result</code>; <code>check_connectivity</code></p>
 <h6 id="to-debug-a-script-the-administrator-wants-each-executed-command-printed-with-variables-expanded-and-a--prefix-which-option-does-this">To debug a script, the administrator wants each executed command printed with variables expanded and a + prefix. Which option does this?</h6>
-<p>⬜ bash -v script.sh<br>
-⬜ bash -x script.sh<br>
-⬜ bash -n script.sh<br>
-⬜ bash -e script.sh</p>
+<p>⬜ <code>bash -v script.sh</code><br>
+⬜ <code>bash -x script.sh</code><br>
+⬜ <code>bash -n script.sh</code><br>
+⬜ <code>bash -e script.sh</code></p>
 <h6 id="which-pipeline-safely-passes-file-names-with-spaces-from-find-to-rm">Which pipeline safely passes file names with spaces from find to rm?</h6>
-<p>⬜ find . -name &lsquo;<em>.tmp&rsquo; | xargs rm<br>
-⬜ find . -name &lsquo;</em>.tmp&rsquo; -print0 | xargs -0 rm<br>
-⬜ find . -name &lsquo;<em>.tmp&rsquo; | rm<br>
-⬜ find . -name &lsquo;</em>.tmp&rsquo; -print | xargs -n1</p>
-<h6 id="which-pipeline-counts-how-many-times-each-ip-appears-in-accesslog-given-one-ip-per-line-in-ipstxt">Which pipeline counts how many times each IP appears in access.log, given one IP per line in ips.txt?</h6>
-<p>⬜ uniq -c ips.txt<br>
-⬜ wc -l ips.txt<br>
-⬜ sort ips.txt | uniq -c<br>
-⬜ cat ips.txt | head</p>
+<p>⬜ <code>find . -name '*.tmp' | xargs rm</code><br>
+⬜ <code>find . -name '*.tmp' -print0 | xargs -0 rm</code><br>
+⬜ <code>find . -name '*.tmp' | rm</code><br>
+⬜ <code>find . -name '*.tmp' -print | xargs -n1</code></p>
+<h6 id="which-pipeline-counts-how-many-times-each-ip-appears-in-accesslog-given-one-ip-per-line-in-ipstxt">Which pipeline counts how many times each IP appears in <code>access.log</code>, given one IP per line in <code>ips.txt</code>?</h6>
+<p>⬜ <code>uniq -c ips.txt</code><br>
+⬜ <code>wc -l ips.txt</code><br>
+⬜ <code>sort ips.txt | uniq -c</code><br>
+⬜ <code>cat ips.txt | head</code></p>
 <h6 id="a-bash-script-should-stop-as-soon-as-any-command-fails-which-line-helps">A Bash script should stop as soon as any command fails. Which line helps?</h6>
-<p>⬜ set -x<br>
-⬜ set -e<br>
-⬜ set -o verbose<br>
-⬜ set +e</p>
+<p>⬜ <code>set -x</code><br>
+⬜ <code>set -e</code><br>
+⬜ <code>set -o verbose</code><br>
+⬜ <code>set +e</code></p>
 <hr>
 <h3 id="domain-5-troubleshooting-22">Domain 5: Troubleshooting (22%)</h3>
 <hr>
 <h6 id="after-an-unclean-shutdown-an-ext4-partition-fails-to-mount-and-the-system-drops-to-the-emergency-shell-what-should-be-run-first-to-check-and-repair-it">After an unclean shutdown, an ext4 partition fails to mount and the system drops to the emergency shell. What should be run first to check and repair it?</h6>
-<p>⬜ xfs_repair /dev/sdb1<br>
-⬜ mount -o remount,rw /data<br>
-⬜ e2fsck -f /dev/sdb1<br>
-⬜ fsck -y on the mounted file system</p>
-<h6 id="grub-drops-to-grub-rescue-and-boot-is-on-hd0gpt2-which-sequence-continues-booting">GRUB drops to grub rescue&gt;, and /boot is on (hd0,gpt2). Which sequence continues booting?</h6>
-<p>⬜ set prefix=(hd0,gpt2)/grub2; set root=(hd0,gpt2); insmod normal; normal<br>
-⬜ grub-install (hd0); update-grub; boot<br>
-⬜ boot (hd0,gpt2)/vmlinuz<br>
-⬜ reboot only</p>
+<p>⬜ <code>xfs_repair /dev/sdb1</code><br>
+⬜ <code>mount -o remount,rw /data</code><br>
+⬜ <code>e2fsck -f /dev/sdb1</code><br>
+⬜ <code>fsck -y</code> on the mounted file system</p>
+<h6 id="grub-drops-to-grub-rescue-and-boot-is-on-hd0gpt2-which-sequence-continues-booting">GRUB drops to <code>grub rescue&gt;</code>, and <code>/boot</code> is on <code>(hd0,gpt2)</code>. Which sequence continues booting?</h6>
+<p>⬜ <code>set prefix=(hd0,gpt2)/grub2; set root=(hd0,gpt2); insmod normal; normal</code><br>
+⬜ <code>grub-install (hd0); update-grub; boot</code><br>
+⬜ <code>boot (hd0,gpt2)/vmlinuz</code><br>
+⬜ <code>reboot</code> only</p>
 <h6 id="the-journal-shows-out-of-memory-killed-process-3201-java-what-happened">The journal shows &lsquo;Out of memory: Killed process 3201 (java)&rsquo;. What happened?</h6>
 <p>⬜ The JVM threw an OutOfMemoryError itself<br>
 ⬜ A ulimit stopped an allocation<br>
@@ -1209,14 +1209,14 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ The system is heavily overloaded, with far more runnable or waiting tasks than CPUs</p>
 <h6 id="after-a-kernel-update-the-system-panics-with-vfs-unable-to-mount-root-fs-what-is-the-most-likely-cause">After a kernel update the system panics with &lsquo;VFS: Unable to mount root fs&rsquo;. What is the most likely cause?</h6>
 <p>⬜ The new kernel&rsquo;s initramfs is missing or lacks the storage driver for the root device<br>
-⬜ A wrong /etc/fstab UUID<br>
+⬜ A wrong <code>/etc/fstab</code> UUID<br>
 ⬜ A journal error on the root file system<br>
 ⬜ GRUB pointing at an old kernel</p>
 <h6 id="a-cloned-rhel-vm-has-many-wrong-selinux-labels-how-is-a-full-relabel-scheduled-for-the-next-boot">A cloned RHEL VM has many wrong SELinux labels. How is a full relabel scheduled for the next boot?</h6>
-<p>⬜ restorecon -Rv / while running<br>
-⬜ touch /.autorelabel<br>
-⬜ setenforce 0<br>
-⬜ semanage fcontext -a -t root_t &lsquo;/&rsquo;</p>
+<p>⬜ <code>restorecon -Rv /</code> while running<br>
+⬜ <code>touch /.autorelabel</code><br>
+⬜ <code>setenforce 0</code><br>
+⬜ <code>semanage fcontext -a -t root_t '/'</code></p>
 <h6 id="users-get-no-space-left-on-device-but-df--h-shows-the-file-system-only-60-full-what-is-the-most-likely-cause">Users get &lsquo;No space left on device&rsquo;, but df -h shows the file system only 60% full. What is the most likely cause?</h6>
 <p>⬜ noatime skews usage<br>
 ⬜ A thin pool is misreported<br>
@@ -1227,66 +1227,66 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ Restart networking<br>
 ⬜ Add another default route<br>
 ⬜ Set the MTU to 1500</p>
-<h6 id="var-is-full-of-old-rotated-logs-which-action-both-frees-space-now-and-prevents-recurrence">/var is full of old rotated logs. Which action both frees space now and prevents recurrence?</h6>
-<p>⬜ rm -rf /var/log/*<br>
-⬜ truncate one log and restart rsyslog<br>
+<h6 id="var-is-full-of-old-rotated-logs-which-action-both-frees-space-now-and-prevents-recurrence"><code>/var</code> is full of old rotated logs. Which action both frees space now and prevents recurrence?</h6>
+<p>⬜ <code>rm -rf /var/log/*</code><br>
+⬜ truncate one log and <code>restart rsyslog</code><br>
 ⬜ Delete old compressed logs and set a proper logrotate policy (rotation count, size or age)<br>
-⬜ Bind-mount /tmp over /var/log</p>
+⬜ Bind-mount <code>/tmp</code> over <code>/var/log</code></p>
 <h6 id="vmstat-shows-the-wa-column-steady-around-80-what-does-that-mean">vmstat shows the wa column steady around 80%. What does that mean?</h6>
 <p>⬜ User processes use 80% of CPU<br>
 ⬜ The network is saturated<br>
 ⬜ The system is swapping heavily<br>
 ⬜ CPUs are idle waiting for I/O, so I/O is the bottleneck</p>
 <h6 id="the-administrator-wants-journal-entries-written-by-the-sudo-command-that-mention-mallory-which-command-fits">The administrator wants journal entries written by the sudo command that mention mallory. Which command fits?</h6>
-<p>⬜ journalctl -u sudo | grep mallory<br>
-⬜ journalctl _COMM=sudo | grep -i mallory<br>
-⬜ journalctl -f /var/log/auth.log<br>
-⬜ journalctl -xe only</p>
+<p>⬜ <code>journalctl -u sudo | grep mallory</code><br>
+⬜ <code>journalctl _COMM=sudo | grep -i mallory</code><br>
+⬜ <code>journalctl -f /var/log/auth.log</code><br>
+⬜ <code>journalctl -xe</code> only</p>
 <h6 id="a-disk-seems-to-be-failing-which-command-shows-recent-kernel-messages-such-as-io-errors">A disk seems to be failing. Which command shows recent kernel messages such as I/O errors?</h6>
-<p>⬜ history<br>
-⬜ who<br>
-⬜ dmesg<br>
-⬜ last</p>
+<p>⬜ <code>history</code><br>
+⬜ <code>who</code><br>
+⬜ <code>dmesg</code><br>
+⬜ <code>last</code></p>
 <h6 id="free--h-shows-little-free-memory-but-plenty-available-what-does-this-mean">free -h shows little &lsquo;free&rsquo; memory but plenty &lsquo;available&rsquo;. What does this mean?</h6>
 <p>⬜ The system is about to run out of memory<br>
 ⬜ Much memory is used for cache that can be reclaimed when needed<br>
 ⬜ Swap is disabled<br>
 ⬜ The kernel has a memory leak</p>
-<h6 id="var-is-nearly-full-which-command-shows-the-size-of-each-directory-under-var">/var is nearly full. Which command shows the size of each directory under /var?</h6>
-<p>⬜ df -h /var/*<br>
-⬜ ls -la /var<br>
-⬜ lsblk /var<br>
-⬜ du -sh /var/*</p>
+<h6 id="var-is-nearly-full-which-command-shows-the-size-of-each-directory-under-var"><code>/var</code> is nearly full. Which command shows the size of each directory under <code>/var</code>?</h6>
+<p>⬜ <code>df -h /var/*</code><br>
+⬜ <code>ls -la /var</code><br>
+⬜ <code>lsblk /var</code><br>
+⬜ <code>du -sh /var/*</code></p>
 <h6 id="a-large-log-file-was-deleted-but-df-still-shows-the-space-used-whats-the-likely-cause">A large log file was deleted, but df still shows the space used. What&rsquo;s the likely cause?</h6>
 <p>⬜ The file system needs fsck<br>
 ⬜ df caches results for an hour<br>
 ⬜ A running process still has the file open, so its space isn&rsquo;t freed yet<br>
 ⬜ The inode table is full</p>
-<h6 id="ip-addr-shows-eth1-with-state-down-which-command-brings-it-up">ip addr shows eth1 with state DOWN. Which command brings it up?</h6>
-<p>⬜ ip route add eth1<br>
-⬜ ip link set eth1 up<br>
-⬜ ip neigh flush dev eth1<br>
-⬜ ss -i eth1</p>
-<h6 id="datareporttxt-is-world-readable-but-a-user-gets-permission-denied-opening-it-data-is-root-owned-with-mode-drwxrr-whats-wrong">/data/report.txt is world-readable, but a user gets &lsquo;Permission denied&rsquo; opening it. /data is root-owned with mode drwxr&ndash;r&ndash;. What&rsquo;s wrong?</h6>
+<h6 id="ip-addr-shows-eth1-with-state-down-which-command-brings-it-up"><code>ip addr</code> shows eth1 with state DOWN. Which command brings it up?</h6>
+<p>⬜ <code>ip route add eth1</code><br>
+⬜ <code>ip link set eth1 up</code><br>
+⬜ <code>ip neigh flush dev eth1</code><br>
+⬜ <code>ss -i eth1</code></p>
+<h6 id="datareporttxt-is-world-readable-but-a-user-gets-permission-denied-opening-it-data-is-root-owned-with-mode-drwxrr-whats-wrong"><code>/data/report.txt</code> is world-readable, but a user gets &lsquo;Permission denied&rsquo; opening it. <code>/data</code> is root-owned with mode drwxr&ndash;r&ndash;. What&rsquo;s wrong?</h6>
 <p>⬜ The file needs the sticky bit<br>
 ⬜ The user needs write access to the file<br>
 ⬜ The disk is full<br>
-⬜ The user lacks execute permission on /data, needed to access files in it</p>
+⬜ The user lacks execute permission on <code>/data</code>, needed to access files in it</p>
 <h6 id="which-command-lists-every-systemd-unit-currently-in-a-failed-state">Which command lists every systemd unit currently in a failed state?</h6>
-<p>⬜ systemctl list-unit-files<br>
-⬜ systemctl daemon-reload<br>
-⬜ systemctl &ndash;failed<br>
-⬜ systemctl isolate rescue</p>
-<h6 id="after-editing-etcfstab-how-can-the-administrator-check-the-entries-before-rebooting">After editing /etc/fstab, how can the administrator check the entries before rebooting?</h6>
+<p>⬜ <code>systemctl list-unit-files</code><br>
+⬜ <code>systemctl daemon-reload</code><br>
+⬜ <code>systemctl --failed</code><br>
+⬜ <code>systemctl isolate rescue</code></p>
+<h6 id="after-editing-etcfstab-how-can-the-administrator-check-the-entries-before-rebooting">After editing <code>/etc/fstab</code>, how can the administrator check the entries before rebooting?</h6>
 <p>⬜ Reboot and hope it works<br>
-⬜ Run fsck -A on every disk listed in fstab<br>
-⬜ Run mount -a and check for errors<br>
-⬜ Run df -h</p>
+⬜ Run <code>fsck -A</code> on every disk listed in fstab<br>
+⬜ Run <code>mount -a</code> and check for errors<br>
+⬜ Run <code>df -h</code></p>
 <h6 id="which-command-shows-a-files-inode-number-size-and-access-modify-and-change-times">Which command shows a file&rsquo;s inode number, size and access, modify and change times?</h6>
-<p>⬜ file report.txt<br>
-⬜ wc report.txt<br>
-⬜ touch report.txt<br>
-⬜ stat report.txt</p>
+<p>⬜ <code>file report.txt</code><br>
+⬜ <code>wc report.txt</code><br>
+⬜ <code>touch report.txt</code><br>
+⬜ <code>stat report.txt</code></p>
 </div>
 <hr>
 <br/>

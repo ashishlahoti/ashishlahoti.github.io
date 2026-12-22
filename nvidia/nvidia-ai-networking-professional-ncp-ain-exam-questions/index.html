@@ -835,10 +835,10 @@ div[autonumbering] p { font-size: 15px;}
 <h3 id="domain-1-nvidia-spectrum-networking-30">Domain 1: NVIDIA Spectrum Networking (30%)</h3>
 <hr>
 <h6 id="which-nvue-commands-enable-roce-in-the-default-lossless-mode-on-a-cumulus-linux-switch">Which NVUE commands enable RoCE in the default lossless mode on a Cumulus Linux switch?</h6>
-<p>⬜ nv set interface swp1 roce enable, then nv config save<br>
-⬜ nv set qos roce, then nv config apply<br>
-⬜ sudo cl-resource-query &ndash;roce<br>
-⬜ nv action enable qos pfc all-priorities</p>
+<p>⬜ <code>nv set interface swp1 roce enable</code>, then <code>nv config save</code><br>
+⬜ <code>nv set qos roce</code>, then <code>nv config apply</code><br>
+⬜ <code>sudo cl-resource-query --roce</code><br>
+⬜ <code>nv action enable qos pfc all-priorities</code></p>
 <h6 id="in-cumulus-linux-lossless-roce-mode-on-which-switch-priority-is-pfc-enabled-for-roce-traffic">In Cumulus Linux lossless RoCE mode, on which switch priority is PFC enabled for RoCE traffic?</h6>
 <p>⬜ Priority 0<br>
 ⬜ Priority 6<br>
@@ -855,10 +855,10 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ They get strict priority on traffic class 6<br>
 ⬜ They&rsquo;re sent only over the management network</p>
 <h6 id="an-operator-wants-roce-to-rely-only-on-ecn-with-no-pfc-pauses-which-nvue-mode-should-be-set">An operator wants RoCE to rely only on ECN, with no PFC pauses. Which NVUE mode should be set?</h6>
-<p>⬜ nv set qos roce mode lossless<br>
-⬜ nv set qos roce mode lossy<br>
-⬜ nv set qos roce mode dci-1<br>
-⬜ nv unset qos ecn</p>
+<p>⬜ <code>nv set qos roce mode lossless</code><br>
+⬜ <code>nv set qos roce mode lossy</code><br>
+⬜ <code>nv set qos roce mode dci-1</code><br>
+⬜ <code>nv unset qos ecn</code></p>
 <h6 id="which-command-shows-the-operational-roce-settings-including-pfc-ecn-and-priority-mappings">Which command shows the operational RoCE settings, including PFC, ECN and priority mappings?</h6>
 <p>⬜ <code>nv show system wjh channel</code><br>
 ⬜ <code>ibstat</code><br>
@@ -952,8 +952,8 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ Limited<br>
 ⬜ Administrator</p>
 <h6 id="how-should-custom-partition-entries-be-added-when-ufm-manages-the-subnet-manager">How should custom partition entries be added when UFM manages the subnet manager?</h6>
-<p>⬜ Edit partitions.conf directly on the UFM server and restart the UFM service afterwards<br>
-⬜ Add them to partitions.conf.user_ext, which UFM merges<br>
+<p>⬜ Edit <code>partitions.conf</code> directly on the UFM server and restart the UFM service afterwards<br>
+⬜ Add them to <code>partitions.conf.user_ext</code>, which UFM merges<br>
 ⬜ Configure them on each HCA with mlxconfig<br>
 ⬜ Restart OpenSM with a new command-line flag each time</p>
 <h6 id="what-does-the-ipoib-flag-on-a-partition-rule-do">What does the ipoib flag on a partition rule do?</h6>
@@ -996,11 +996,11 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ UFM<br>
 ⬜ Cumulus Linux<br>
 ⬜ Base Command Manager</p>
-<h6 id="after-a-partition-change-is-added-to-partitionsconfuser_ext-how-can-the-operator-push-it-to-the-sm-immediately">After a partition change is added to partitions.conf.user_ext, how can the operator push it to the SM immediately?</h6>
+<h6 id="after-a-partition-change-is-added-to-partitionsconfuser_ext-how-can-the-operator-push-it-to-the-sm-immediately">After a partition change is added to <code>partitions.conf.user_ext</code>, how can the operator push it to the SM immediately?</h6>
 <p>⬜ Reboot every HCA<br>
 ⬜ Wait for the next periodic light sweep, which merges custom partition files into the active configuration<br>
 ⬜ Re-cable the fabric<br>
-⬜ Run sync_partitions_conf.sh, which merges the file and triggers a heavy sweep</p>
+⬜ Run <code>sync_partitions_conf.sh</code>, which merges the file and triggers a heavy sweep</p>
 <h6 id="what-does-an-hca-port-with-limited-membership-in-a-partition-allow">What does an HCA port with limited membership in a partition allow?</h6>
 <p>⬜ Communication with full members only, not with other limited members<br>
 ⬜ Communication with all members, full or limited<br>
@@ -1022,10 +1022,10 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ Install NetQ agents<br>
 ⬜ Ensure an SM is running so ports move from Initialize to Active</p>
 <h6 id="where-does-ufm-write-custom-partition-entries-that-survive-logical-model-changes">Where does UFM write custom partition entries that survive logical model changes?</h6>
-<p>⬜ /opt/ufm/files/conf/partitions.conf.user_ext<br>
-⬜ /etc/opensm/opensm.conf<br>
-⬜ /var/log/ufm/partitions.log<br>
-⬜ ~/.ufmrc</p>
+<p>⬜ <code>/opt/ufm/files/conf/partitions.conf.user_ext</code><br>
+⬜ <code>/etc/opensm/opensm.conf</code><br>
+⬜ <code>/var/log/ufm/partitions.log</code><br>
+⬜ <code>~/.ufmrc</code></p>
 <h6 id="ufm-partition-configuration-lines-are-limited-in-length-what-should-be-done-for-very-long-pkey-membership-lists">UFM partition configuration lines are limited in length. What should be done for very long PKey membership lists?</h6>
 <p>⬜ Compress the file<br>
 ⬜ Use one partition per GUID only<br>
@@ -1049,21 +1049,21 @@ div[autonumbering] p { font-size: 15px;}
 <h3 id="domain-3-troubleshooting-tools-20">Domain 3: Troubleshooting Tools (20%)</h3>
 <hr>
 <h6 id="which-command-shows-an-hca-ports-state-physical-state-and-rate-on-a-host">Which command shows an HCA port&rsquo;s state, physical state and rate on a host?</h6>
-<p>⬜ nv show qos roce<br>
-⬜ ibstat<br>
-⬜ netq check bgp<br>
-⬜ cl-resource-query</p>
+<p>⬜ <code>nv show qos roce</code><br>
+⬜ <code>ibstat</code><br>
+⬜ <code>netq check bgp</code><br>
+⬜ <code>cl-resource-query</code></p>
 <h6 id="which-tool-discovers-an-infiniband-fabric-and-reports-errors-bad-links-and-topology-problems-in-one-run">Which tool discovers an InfiniBand fabric and reports errors, bad links and topology problems in one run?</h6>
-<p>⬜ ib_write_lat<br>
-⬜ ping<br>
-⬜ nvidia-smi<br>
-⬜ ibdiagnet</p>
+<p>⬜ <code>ib_write_lat</code><br>
+⬜ <code>ping</code><br>
+⬜ <code>nvidia-smi</code><br>
+⬜ <code>ibdiagnet</code></p>
 <h6 id="which-tool-measures-rdma-latency-between-two-hosts">Which tool measures RDMA latency between two hosts?</h6>
-<p>⬜ ib_write_lat<br>
-⬜ ib_write_bw<br>
-⬜ ibdiagnet<br>
-⬜ ibstat</p>
-<h6 id="an-ib_write_bw-test-between-two-nodes-reaches-only-half-the-expected-bandwidth-what-should-be-checked-first">An ib_write_bw test between two nodes reaches only half the expected bandwidth. What should be checked first?</h6>
+<p>⬜ <code>ib_write_lat</code><br>
+⬜ <code>ib_write_bw</code><br>
+⬜ <code>ibdiagnet</code><br>
+⬜ <code>ibstat</code></p>
+<h6 id="an-ib_write_bw-test-between-two-nodes-reaches-only-half-the-expected-bandwidth-what-should-be-checked-first">An <code>ib_write_bw</code> test between two nodes reaches only half the expected bandwidth. What should be checked first?</h6>
 <p>⬜ The BGP configuration on the spine switches<br>
 ⬜ The Slurm partition name<br>
 ⬜ Port rate and width with ibstat, and link errors on the path<br>
@@ -1079,14 +1079,14 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ <code>nv show system wjh packet-buffer</code><br>
 ⬜ <code>nv show platform asic &lt;asic-id&gt; resource</code></p>
 <h6 id="how-can-an-engineer-save-the-packets-that-wjh-reports-as-dropped-for-analysis-in-wireshark">How can an engineer save the packets that WJH reports as dropped for analysis in Wireshark?</h6>
-<p>⬜ Export them with nv action export system wjh packet-buffer<br>
-⬜ Run ibdiagnet with -pcap<br>
-⬜ Use netq check wjh &ndash;save<br>
+<p>⬜ Export them with <code>nv action export system wjh packet-buffer</code><br>
+⬜ Run <code>ibdiagnet</code> with <code>-pcap</code><br>
+⬜ Use <code>netq check wjh --save</code><br>
 ⬜ Enable PFC on all priorities</p>
 <h6 id="the-netq-agent-runs-on-a-cumulus-switch-what-should-be-done-with-the-wjh-service">The NetQ agent runs on a Cumulus switch. What should be done with the WJH service?</h6>
 <p>⬜ Run both, because they never conflict<br>
 ⬜ Uninstall Cumulus Linux<br>
-⬜ Disable it with nv set system wjh state disabled<br>
+⬜ Disable it with <code>nv set system wjh state disabled</code><br>
 ⬜ Move WJH to the host</p>
 <h6 id="wjh-shows-drops-with-the-reason-blackhole-route-which-category-is-this">WJH shows drops with the reason &lsquo;blackhole route&rsquo;. Which category is this?</h6>
 <p>⬜ Layer 1<br>
@@ -1096,7 +1096,7 @@ div[autonumbering] p { font-size: 15px;}
 <h6 id="which-ufm-feature-gives-a-consolidated-view-of-fabric-problems-such-as-bad-links-high-error-rates-and-sm-issues">Which UFM feature gives a consolidated view of fabric problems such as bad links, high error rates and SM issues?</h6>
 <p>⬜ NVUE templates<br>
 ⬜ WJH buffer channels<br>
-⬜ nv config history<br>
+⬜ <code>nv config history</code><br>
 ⬜ UFM system health reports</p>
 <h6 id="a-port-on-a-cumulus-switch-is-down-wjh-shows-link-training-failure-which-category-reported-it">A port on a Cumulus switch is down. WJH shows link training failure. Which category reported it?</h6>
 <p>⬜ Layer 1<br>
@@ -1109,15 +1109,15 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ The link is up but no subnet manager has configured the port yet<br>
 ⬜ The HCA firmware is corrupted and must be reflashed before the port can carry any traffic</p>
 <h6 id="an-engineer-wants-to-measure-rdma-write-bandwidth-between-node-a-and-node-b-with-perftest-how-is-the-test-run">An engineer wants to measure RDMA write bandwidth between node A and node B with perftest. How is the test run?</h6>
-<p>⬜ Run ib_write_bw on node A only, with no peer<br>
+<p>⬜ Run <code>ib_write_bw</code> on node A only, with no peer<br>
 ⬜ Run ibdiagnet from node A with its bandwidth check enabled for the path to node B<br>
-⬜ Start ib_write_bw on B as server, then on A as client with B&rsquo;s address<br>
+⬜ Start <code>ib_write_bw</code> on B as server, then on A as client with B&rsquo;s address<br>
 ⬜ Ping node B with large packets over IPoIB</p>
-<h6 id="a-host-has-several-hcas-and-an-ib_write_bw-test-uses-the-wrong-one-how-can-the-engineer-choose-the-device">A host has several HCAs, and an ib_write_bw test uses the wrong one. How can the engineer choose the device?</h6>
+<h6 id="a-host-has-several-hcas-and-an-ib_write_bw-test-uses-the-wrong-one-how-can-the-engineer-choose-the-device">A host has several HCAs, and an <code>ib_write_bw</code> test uses the wrong one. How can the engineer choose the device?</h6>
 <p>⬜ Reboot the host so the right HCA is first<br>
 ⬜ Unplug the other HCAs<br>
 ⬜ Change the subnet manager priority<br>
-⬜ Use the -d option, such as -d mlx5_1</p>
+⬜ Use the <code>-d</code> option, such as <code>-d mlx5_1</code></p>
 <h3 id="domain-4-automation-and-configuration-10">Domain 4: Automation and Configuration (10%)</h3>
 <hr>
 <h6 id="what-happens-after-nv-set-commands-until-nv-config-apply-is-run">What happens after nv set commands until nv config apply is run?</h6>
@@ -1126,10 +1126,10 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ Changes are discarded at the next command<br>
 ⬜ Changes are saved to startup but not applied</p>
 <h6 id="which-command-shows-the-differences-between-the-pending-and-applied-nvue-configuration">Which command shows the differences between the pending and applied NVUE configuration?</h6>
-<p>⬜ nv show qos roce<br>
-⬜ nv action reboot<br>
-⬜ cl-resource-query<br>
-⬜ nv config diff</p>
+<p>⬜ <code>nv show qos roce</code><br>
+⬜ <code>nv action reboot</code><br>
+⬜ <code>cl-resource-query</code><br>
+⬜ <code>nv config diff</code></p>
 <h6 id="how-can-many-switch-settings-be-applied-at-once-from-a-yaml-file-with-nvue">How can many switch settings be applied at once from a YAML file with NVUE?</h6>
 <p>⬜ <code>nv config patch &lt;file.yaml&gt;</code>, then <code>nv config apply</code><br>
 ⬜ <code>ibdiagnet -f file.yaml</code><br>
@@ -1145,16 +1145,16 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ The NVUE REST API<br>
 ⬜ The serial console only<br>
 ⬜ IPMI</p>
-<h6 id="after-nv-config-apply-what-makes-the-configuration-persist-across-reboots">After nv config apply, what makes the configuration persist across reboots?</h6>
+<h6 id="after-nv-config-apply-what-makes-the-configuration-persist-across-reboots">After <code>nv config apply</code>, what makes the configuration persist across reboots?</h6>
 <p>⬜ Nothing; applied configuration always persists automatically in every release<br>
-⬜ nv config diff<br>
-⬜ nv unset system<br>
-⬜ nv config save</p>
-<h6 id="an-engineer-made-several-nv-set-changes-but-decides-not-to-apply-them-and-wants-to-discard-them-which-command-does-this">An engineer made several nv set changes but decides not to apply them and wants to discard them. Which command does this?</h6>
-<p>⬜ nv config apply<br>
-⬜ nv config detach<br>
-⬜ nv config save<br>
-⬜ nv show &ndash;applied</p>
+⬜ <code>nv config diff</code><br>
+⬜ <code>nv unset system</code><br>
+⬜ <code>nv config save</code></p>
+<h6 id="an-engineer-made-several-nv-set-changes-but-decides-not-to-apply-them-and-wants-to-discard-them-which-command-does-this">An engineer made several <code>nv set</code> changes but decides not to apply them and wants to discard them. Which command does this?</h6>
+<p>⬜ <code>nv config apply</code><br>
+⬜ <code>nv config detach</code><br>
+⬜ <code>nv config save</code><br>
+⬜ <code>nv show --applied</code></p>
 <h3 id="domain-5-ai-data-center-design-and-optimization-5">Domain 5: AI Data Center Design and Optimization (5%)</h3>
 <hr>
 <h6 id="what-is-the-main-benefit-of-a-rail-optimized-compute-fabric">What is the main benefit of a rail-optimized compute fabric?</h6>

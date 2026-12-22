@@ -821,20 +821,20 @@ div[autonumbering] p { font-size: 15px;}
 <h3 id="domain-1-automation-coding-concepts-31">Domain 1: Automation Coding Concepts (31%)</h3>
 <hr>
 <h6 id="a-bash-function-sets-a-variable-that-must-not-change-the-same-named-variable-outside-the-function-what-should-be-used">A Bash function sets a variable that must not change the same-named variable outside the function. What should be used?</h6>
-<p>⬜ export count=0<br>
-⬜ local count=0 inside the function<br>
-⬜ readonly count=0 at the top of the script<br>
-⬜ declare -g count=0</p>
+<p>⬜ <code>export count=0</code><br>
+⬜ <code>local count=0</code> inside the function<br>
+⬜ <code>readonly count=0</code> at the top of the script<br>
+⬜ <code>declare -g count=0</code></p>
 <h6 id="which-command-extracts-the-value-of-status-from-a-json-api-response">Which command extracts the value of .status from a JSON API response?</h6>
-<p>⬜ grep status<br>
-⬜ sed &rsquo;s/status//&rsquo;<br>
-⬜ awk -F: &lsquo;{print $3}&rsquo;<br>
-⬜ jq -r &lsquo;.status&rsquo;</p>
-<h6 id="which-sed-command-replaces-every-http-with-https-in-configini-in-place">Which sed command replaces every &lsquo;http://&rsquo; with &lsquo;https://&rsquo; in config.ini in place?</h6>
-<p>⬜ sed -i &rsquo;s#http://#https://#g&rsquo; config.ini<br>
-⬜ sed &rsquo;s/http:/https:/&rsquo; config.ini &gt; config.ini<br>
-⬜ grep -r http config.ini<br>
-⬜ awk &lsquo;{print $1}&rsquo; config.ini</p>
+<p>⬜ <code>grep status</code><br>
+⬜ <code>sed 's/status//'</code><br>
+⬜ <code>awk -F: '{print $3}'</code><br>
+⬜ <code>jq -r '.status'</code></p>
+<h6 id="which-sed-command-replaces-every-http-with-https-in-configini-in-place">Which sed command replaces every &lsquo;http://&rsquo; with &lsquo;https://&rsquo; in <code>config.ini</code> in place?</h6>
+<p>⬜ <code>sed -i 's#http://#https://#g' config.ini</code><br>
+⬜ <code>sed 's/http:/https:/' config.ini &gt; config.ini</code><br>
+⬜ <code>grep -r http config.ini</code><br>
+⬜ <code>awk '{print $1}' config.ini</code></p>
 <h6 id="which-regular-expression-matches-an-ipv4-like-pattern-of-four-groups-of-one-to-three-digits-separated-by-dots">Which regular expression matches an IPv4-like pattern of four groups of one to three digits separated by dots?</h6>
 <p>⬜ <code>^\w+@\w+$</code><br>
 ⬜ <code>^[A-Z]{4}$</code><br>
@@ -842,19 +842,19 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ <code>\d*</code></p>
 <h6 id="which-file-pins-python-dependencies-for-an-automation-project">Which file pins Python dependencies for an automation project?</h6>
 <p>⬜ Jenkinsfile<br>
-⬜ requirements.txt<br>
-⬜ .gitignore<br>
-⬜ inventory.ini</p>
+⬜ <code>requirements.txt</code><br>
+⬜ <code>.gitignore</code><br>
+⬜ <code>inventory.ini</code></p>
 <h6 id="in-yaml-which-value-is-parsed-as-a-boolean-rather-than-a-string">In YAML, which value is parsed as a boolean rather than a string?</h6>
 <p>⬜ &ldquo;true&rdquo;<br>
 ⬜ &lsquo;yes please&rsquo;<br>
 ⬜ &ldquo;false&rdquo;<br>
 ⬜ true</p>
 <h6 id="which-git-commands-download-remote-changes-without-merging-them">Which Git commands download remote changes without merging them?</h6>
-<p>⬜ git fetch<br>
-⬜ git pull<br>
-⬜ git push<br>
-⬜ git commit</p>
+<p>⬜ <code>git fetch</code><br>
+⬜ <code>git pull</code><br>
+⬜ <code>git push</code><br>
+⬜ <code>git commit</code></p>
 <h6 id="a-library-moves-from-version-241-to-a-release-that-removes-a-public-function-following-semantic-versioning-what-is-the-new-version">A library moves from version 2.4.1 to a release that removes a public function. Following semantic versioning, what is the new version?</h6>
 <p>⬜ 2.4.2<br>
 ⬜ 2.5.0<br>
@@ -873,7 +873,7 @@ div[autonumbering] p { font-size: 15px;}
 <h6 id="a-team-wants-to-block-commits-that-contain-api-keys-before-they-leave-the-developers-machine-what-should-be-used">A team wants to block commits that contain API keys before they leave the developer&rsquo;s machine. What should be used?</h6>
 <p>⬜ A pre-commit hook running a secret scanner<br>
 ⬜ A post-receive hook on the server only, which rejects pushes after they reach the remote<br>
-⬜ git log<br>
+⬜ <code>git log</code><br>
 ⬜ A .gitattributes file</p>
 <h6 id="what-does-idempotency-mean-for-an-automation-script">What does idempotency mean for an automation script?</h6>
 <p>⬜ It runs only once and then deletes itself<br>
@@ -903,7 +903,7 @@ div[autonumbering] p { font-size: 15px;}
 <h6 id="a-push-fails-with-authentication-failed-after-the-company-enforced-tokens-what-is-the-likely-fix">A push fails with &lsquo;Authentication failed&rsquo; after the company enforced tokens. What is the likely fix?</h6>
 <p>⬜ Delete the local repository and clone it again with the same password, which resets the cached credentials<br>
 ⬜ Use a personal access token or SSH key instead of a password<br>
-⬜ Use git push &ndash;force<br>
+⬜ Use <code>git push --force</code><br>
 ⬜ Change the commit message</p>
 <h6 id="which-powershell-feature-performs-administrative-tasks-like-command-line-tools-in-windows-automation">Which PowerShell feature performs administrative tasks like command-line tools in Windows automation?</h6>
 <p>⬜ Bash aliases<br>
@@ -954,10 +954,10 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ Success<br>
 ⬜ Client error</p>
 <h6 id="which-curl-command-sends-json-with-a-post-and-a-bearer-token">Which curl command sends JSON with a POST and a bearer token?</h6>
-<p>⬜ curl -X GET -d @data.json -H &ldquo;Content-Type: text/plain&rdquo; URL, which converts the body into a POST request automatically<br>
-⬜ wget &ndash;delete URL<br>
-⬜ curl -I URL<br>
-⬜ curl -X POST -H &ldquo;Authorization: Bearer $TOKEN&rdquo; -H &ldquo;Content-Type: application/json&rdquo; -d @data.json URL</p>
+<p>⬜ <code>curl -X GET -d @data.json -H &quot;Content-Type: text/plain&quot; URL</code>, which converts the body into a POST request automatically<br>
+⬜ <code>wget --delete URL</code><br>
+⬜ <code>curl -I URL</code><br>
+⬜ <code>curl -X POST -H &quot;Authorization: Bearer $TOKEN&quot; -H &quot;Content-Type: application/json&quot; -d @data.json URL</code></p>
 <h6 id="an-agent-cant-reach-its-management-server-and-logs-show-certificate-has-expired-what-should-be-checked">An agent can&rsquo;t reach its management server, and logs show &lsquo;certificate has expired&rsquo;. What should be checked?</h6>
 <p>⬜ The certificate validity dates and renewal<br>
 ⬜ The YAML indentation of the playbook<br>
@@ -1023,16 +1023,16 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ To avoid versioning</p>
 <h6 id="which-file-defines-a-github-actions-workflow">Which file defines a GitHub Actions workflow?</h6>
 <p>⬜ Jenkinsfile<br>
-⬜ .gitlab-ci.yml<br>
+⬜ <code>.gitlab-ci.yml</code><br>
 ⬜ Dockerfile<br>
 ⬜ A YAML file under .github/workflows/</p>
 <h6 id="which-github-actions-trigger-runs-a-workflow-on-a-schedule">Which GitHub Actions trigger runs a workflow on a schedule?</h6>
 <p>⬜ on: schedule with a cron expression<br>
 ⬜ on: push<br>
-⬜ on: pull_request<br>
-⬜ on: workflow_dispatch</p>
+⬜ on: <code>pull_request</code><br>
+⬜ on: <code>workflow_dispatch</code></p>
 <h6 id="in-gitlab-ci-how-do-you-make-a-job-run-only-after-the-build-job-succeeds-regardless-of-stages">In GitLab CI, how do you make a job run only after the build job succeeds, regardless of stages?</h6>
-<p>⬜ Use allow_failure: true<br>
+<p>⬜ Use <code>allow_failure: true</code><br>
 ⬜ Use cache:<br>
 ⬜ Use needs: [build]<br>
 ⬜ Use image:</p>

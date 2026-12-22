@@ -929,14 +929,14 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ None of the above</p>
 <h6 id="you-add-a-new-provider-to-your-configuration-and-immediately-run-terraform-apply-in-the-cli-using-the-local-backend-why-does-the-apply-fail">*You add a new provider to your configuration and immediately run <code>terraform apply</code> in the CLI using the local backend. Why does the apply fail?</h6>
 <p>⬜ Terraform needs to install the necessary plugins first.<br>
-⬜ Terraform requires you to manually run terraform plan first.<br>
+⬜ Terraform requires you to manually run <code>terraform plan</code> first.<br>
 ⬜ The Terraform CLI needs you to log into HCP Terraform first.<br>
 ⬜ Terraform needs you to format your code according to best practices first.</p>
 <h6 id="which-provider-configuration-can-be-used-to-define-multiple-aws-providers-with-different-regions">Which provider configuration can be used to define multiple AWS providers with different regions?</h6>
-<p>⬜ provider<br>
-⬜ source<br>
-⬜ region<br>
-⬜ alias</p>
+<p>⬜ <code>provider</code><br>
+⬜ <code>source</code><br>
+⬜ <code>region</code><br>
+⬜ <code>alias</code></p>
 <h6 id="what-is-a-provider-block-without-an-alias-meta-argument">What is a provider block without an <code>alias</code> meta argument?</h6>
 <p>⬜ The default provider configuration.<br>
 ⬜ A broken provider configuration.<br>
@@ -1012,16 +1012,16 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ <code>.dependency.lock.hcl</code>   <br>
 ⬜ <code>.dependency.lock.tf</code></p>
 <h6 id="when-does-terraform-create-the-terraformlockhcl-file">When does Terraform create the <code>.terraform.lock.hcl</code> file?</h6>
-<p>⬜ After your first terraform plan<br>
-⬜ After your first terraform apply<br>
-⬜ After your first terraform init<br>
+<p>⬜ After your first <code>terraform plan</code><br>
+⬜ After your first <code>terraform apply</code><br>
+⬜ After your first <code>terraform init</code><br>
 ⬜ When you enable state locking</p>
 <h6 id="which-version-constraint-should-use-to-set-both-a-lower-and-upper-bound-on-versions-for-each-provider-also-known-as-pessimistic-constraint-operator">Which version constraint should use to set both a lower and upper bound on versions for each provider. Also known as pessimistic constraint operator?</h6>
 <p>⬜ <code>&gt;=</code><br>
 ⬜ <code>~&gt;</code><br>
 ⬜ <code>!=</code><br>
 ⬜ <code>&lt;&gt;</code></p>
-<h6 id="what-does-the-specified-contraint-version---104-means-in-required_providers-block">What does the specified contraint version = &ldquo;~&gt; 1.0.4&rdquo; means in required_providers block?</h6>
+<h6 id="what-does-the-specified-contraint-version---104-means-in-required_providers-block">What does the specified contraint version = &ldquo;~&gt; 1.0.4&rdquo; means in <code>required_providers</code> block?</h6>
 <div class="highlight"><pre tabindex="0" class="chroma"><code class="language-tf" data-lang="tf"><span class="line"><span class="cl"><span class="nx">terraform</span> <span class="p">{</span>
 </span></span><span class="line"><span class="cl">  <span class="nx">required_providers</span> <span class="p">{</span>
 </span></span><span class="line"><span class="cl">    <span class="nx">mycloud</span> <span class="o">=</span> <span class="p">{</span>
@@ -1126,8 +1126,8 @@ div[autonumbering] p { font-size: 15px;}
 <h6 id="where-is-the-default-location-that-terraform-stores-its-state-in">Where is the default location that Terraform stores its state in?</h6>
 <p>⬜ The current working directory in which Terraform was run.<br>
 ⬜ At the users root directory.<br>
-⬜ In the same location that Terraform is installed. E.g. /usr/bin/terraform<br>
-⬜ In ~/.terraform.d/plugins</p>
+⬜ In the same location that Terraform is installed. E.g. <code>/usr/bin/terraform</code><br>
+⬜ In <code>~/.terraform.d/plugins</code></p>
 <h6 id="after-you-run-terraform-init-in-a-new-working-directory-the-output-shows-the-aws-and-time-provider-plugins-being-downloaded-where-on-this-machine-does-terraform-store-those-plugins">After you run <code>terraform init</code> in a new working directory, the output shows the <code>aws</code> and <code>time</code> provider plugins being downloaded. Where on this machine does Terraform store those plugins?</h6>
 <p>⬜ In the <code>.terraform/plugins</code> directory of the current working directory<br>
 ⬜ In the <code>.terraform.d</code> directory of the current working directory<br>
@@ -1242,10 +1242,10 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ Apply, Write, Plan<br>
 ⬜ Apply, Plan, Write</p>
 <h6 id="what-is-the-workflow-for-deploying-new-infrastructure-with-terraform">*What is the workflow for deploying new infrastructure with Terraform?</h6>
-<p>⬜ Terraform plan to import the current infrastructure to the state file, make code changes, and terraform apply to update the infrastructure.<br>
-⬜ Write a Terraform configuration, run terraform show to view proposed changes, and terraform apply to create new infrastructure.<br>
-⬜ Terraform import to import the current infrastructure to the state file, make code changes, and terraform apply to update the infrastructure.<br>
-⬜ Write a Terraform configuration, run terraform init, run terraform plan to view planned infrastructure changes, and terraform apply to create new infrastructure.</p>
+<p>⬜ Terraform plan to import the current infrastructure to the state file, make code changes, and <code>terraform apply</code> to update the infrastructure.<br>
+⬜ Write a Terraform configuration, run <code>terraform show</code> to view proposed changes, and <code>terraform apply</code> to create new infrastructure.<br>
+⬜ Terraform import to import the current infrastructure to the state file, make code changes, and <code>terraform apply</code> to update the infrastructure.<br>
+⬜ Write a Terraform configuration, run <code>terraform init</code>, run <code>terraform plan</code> to view planned infrastructure changes, and <code>terraform apply</code> to create new infrastructure.</p>
 <h6 id="terraform-binary-is-available-to-download-and-install-on-different-operating-systems-and-platforms-which-of-the-following-operating-systems-are-supported">Terraform binary is available to download and install on different operating systems and platforms. Which of the following operating systems are supported?</h6>
 <p>⬜ macOS    <br>
 ⬜ Solaris  <br>
@@ -1269,10 +1269,10 @@ div[autonumbering] p { font-size: 15px;}
 <p>⬜ True<br>
 ⬜ False</p>
 <h6 id="when-should-you-run-terraform-init">When should you run terraform init?</h6>
-<p>⬜ Every time you run terraform apply<br>
+<p>⬜ Every time you run <code>terraform apply</code><br>
 ⬜ Before you start coding a new Terraform project<br>
-⬜ After you run terraform plan for the first time in a new Terraform project and before you run terraform apply<br>
-⬜ After you start coding a new Terraform project and before you run terraform plan for the first time</p>
+⬜ After you run <code>terraform plan</code> for the first time in a new Terraform project and before you run <code>terraform apply</code><br>
+⬜ After you start coding a new Terraform project and before you run <code>terraform plan</code> for the first time</p>
 <h6 id="you-have-just-developed-a-new-terraform-configuration-for-two-virtual-machines-with-a-cloud-provider-you-would-like-to-create-the-infrastructure-for-the-first-time-which-terraform-command-should-you-run-first">*You have just developed a new Terraform configuration for two virtual machines with a cloud provider. You would like to create the infrastructure for the first time. Which Terraform command should you run first?</h6>
 <p>⬜ <code>terraform apply</code><br>
 ⬜ <code>terraform show</code><br>
@@ -1309,9 +1309,9 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ <code>terraform init</code>    <br>
 ⬜ <code>terraform validate</code></p>
 <h6 id="by-default-when-running-terraform-plan-what-files-are-scanned">By default, when running <code>terraform plan</code>, what files are scanned?</h6>
-<p>⬜ All *.tf files in the current directory.<br>
-⬜ Only files in the .terraform directory<br>
-⬜ Only files you specify with the -file-path flag.<br>
+<p>⬜ All <code>*.tf</code> files in the current directory.<br>
+⬜ Only files in the <code>.terraform</code> directory<br>
+⬜ Only files you specify with the <code>-file-path</code> flag.<br>
 ⬜ All files on your hard drive.</p>
 <h6 id="what-happens-when-you-execute-terraform-plan">*What happens when you execute <code>terraform plan</code>?</h6>
 <p>⬜ Imports all of your existing cloud provider resources to the state<br>
@@ -1376,7 +1376,7 @@ div[autonumbering] p { font-size: 15px;}
 <h6 id="does-the-terraform-validate-command-connect-to-remote-apis-and-state-when-being-ran">Does the <code>terraform validate</code> command connect to remote APIs and state when being ran?</h6>
 <p>⬜ No it does not.<br>
 ⬜ Only if configured to do so on the backend.<br>
-⬜ If the -remote=True is set, yes it does.<br>
+⬜ If the <code>-remote=True</code> is set, yes it does.<br>
 ⬜ If there are providers set, it will attempt to.</p>
 <h6 id="which-command-provides-an-interactive-command-line-console-for-evaluating-and-experimenting-with-expressions">Which command provides an interactive command-line console for evaluating and experimenting with expressions?</h6>
 <p>⬜ <code>terraform show</code> <br>
@@ -1441,7 +1441,7 @@ div[autonumbering] p { font-size: 15px;}
 <h6 id="you-have-multiple-team-members-collaborating-on-infrastructure-as-code-iac-using-terraform-and-want-to-apply-formatting-standards-for-readabilityhow-can-you-format-terraform-hcl-hashicorp-configuration-language-code-according-to-standard-terraform-style-convention">You have multiple team members collaborating on infrastructure as code (IaC) using Terraform, and want to apply formatting standards for readability.How can you format Terraform HCL (HashiCorp Configuration Language) code according to standard Terraform style convention?</h6>
 <p>⬜ Run the <code>terraform fmt</code> command during the code linting phase of your CI/CD process<br>
 ⬜ Designate one person in each team to review and format everyone&rsquo;s code<br>
-⬜ Manually apply two spaces indentation and align equal sign &ldquo;=&rdquo; characters in every Terraform file (  .tf)<br>
+⬜ Manually apply two spaces indentation and align equal sign &ldquo;=&rdquo; characters in every Terraform file (  <code>.tf</code>)<br>
 ⬜ Write a shell script to transform Terraform files using tools such as AWK, Python, and sed</p>
 <h6 id="terraform-uses-parallelism-to-walk-through-the-dependency-graph-during-terraform-apply-to-provision-the-resources-what-is-the-default-value-of-parallelism">Terraform uses parallelism to walk through the dependency graph during <code>terraform apply</code> to provision the resources. What is the default value of parallelism?</h6>
 <p>⬜ 100<br>
@@ -1567,10 +1567,10 @@ div[autonumbering] p { font-size: 15px;}
 <h2 id="area-4-terraform-configuration">Area 4: Terraform Configuration</h2>
 <hr>
 <h6 id="which-file-is-typically-used-to-define-resources-in-a-terraform-configuration">Which file is typically used to define resources in a Terraform configuration?</h6>
-<p>⬜ main.tf<br>
-⬜ terraform.tfvars<br>
-⬜ variables.tf<br>
-⬜ outputs.tf</p>
+<p>⬜ <code>main.tf</code><br>
+⬜ <code>terraform.tfvars</code><br>
+⬜ <code>variables.tf</code><br>
+⬜ <code>outputs.tf</code></p>
 <h6 id="what-is-the-type-of-the-block-in-below-terraform-configuration">What is the type of the block in below Terraform configuration?</h6>
 <div class="highlight"><pre tabindex="0" class="chroma"><code class="language-tf" data-lang="tf"><span class="line"><span class="cl"><span class="kr">resource</span> <span class="s2">&#34;aws_instance&#34;</span> <span class="s2">&#34;example&#34;</span> <span class="p">{</span>
 </span></span><span class="line"><span class="cl">  <span class="nx">ami</span>           <span class="o">=</span> <span class="s2">&#34;abc123&#34;</span>
@@ -1603,10 +1603,10 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ Code in the Terraform language is stored in plain text files with the <code>.tf</code> file extension, or optionally with the <code>.tf.json</code> file extension<br>
 ⬜ Code in the Terraform language is stored in plain text files with the <code>.tf</code> file extension, or optionally with the <code>.tf.yml</code> file extension</p>
 <h6 id="you-want-to-deploy-multiple-subnets-within-a-vpc-in-aws-and-looking-for-a-for-loop-like-expression-to-iterate-over-a-list-of-subnet-cidr-blocks-which-feature-of-terraform-configuration-you-can-use">You want to deploy multiple subnets within a VPC in AWS and looking for a <code>for</code> loop-like expression to iterate over a list of subnet CIDR blocks. Which feature of Terraform configuration you can use?</h6>
-<p>⬜ terraform import  <br>
-⬜ dynamic blocks  <br>
+<p>⬜ <code>terraform import</code>  <br>
+⬜ <code>dynamic</code> blocks  <br>
 ⬜ splat expression <br>
-⬜ dynamic backend</p>
+⬜ <code>dynamic</code> backend</p>
 <h6 id="how-do-you-describe-a-dynamic-block">How do you describe a dynamic block?</h6>
 <p>⬜ It requests that Terraform read from a given data source and export the result under the given local name<br>
 ⬜ It declares a resource of a given type with a given local name <br>
@@ -1623,10 +1623,10 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ Resources nodes are added to the graph from the configuration.<br>
 ⬜ Resources are not added to the graph that are no longer present in the configuration but are present in the state file.</p>
 <h6 id="which-type-of-block-fetches-or-computes-information-for-use-elsewhere-in-a-terraform-configuration">Which type of block fetches or computes information for use elsewhere in a Terraform configuration?</h6>
-<p>⬜ provider<br>
-⬜ resource<br>
-⬜ local<br>
-⬜ data</p>
+<p>⬜ <code>provider</code><br>
+⬜ <code>resource</code><br>
+⬜ <code>local</code><br>
+⬜ <code>data</code></p>
 <h6 id="how-does-terraform-manage-most-dependencies-between-resources">How does Terraform manage most dependencies between resources?</h6>
 <p>⬜ Terraform will automatically manage most resource dependencies<br>
 ⬜ Using the <code>depends_on</code> parameter<br>
@@ -1645,18 +1645,18 @@ div[autonumbering] p { font-size: 15px;}
 </span></span><span class="line"><span class="cl">  <span class="nx">name</span>     <span class="o">=</span> <span class="s2">&#34;test&#34;</span>
 </span></span><span class="line"><span class="cl">  <span class="nx">location</span> <span class="o">=</span> <span class="s2">&#34;westus&#34;</span>
 </span></span><span class="line"><span class="cl"><span class="p">}</span>
-</span></span></code></pre></div><p>⬜ azurerm_resource_group<br>
-⬜ dev    <br>
-⬜ test <br>
-⬜ azurerm</p>
+</span></span></code></pre></div><p>⬜ <code>azurerm_resource_group</code><br>
+⬜ <code>dev</code>    <br>
+⬜ <code>test</code> <br>
+⬜ <code>azurerm</code></p>
 <h6 id="a-resource-block-is-shown-in-the-exhibit-space-what-is-the-terraform-resource-name-of-the-resource-block">*A resource block is shown in the Exhibit space. What is the Terraform resource name of the resource block?</h6>
 <div class="highlight"><pre tabindex="0" class="chroma"><code class="language-tf" data-lang="tf"><span class="line"><span class="cl"><span class="kr">resource</span> <span class="s2">&#34;google_compute_instance&#34;</span> <span class="s2">&#34;main&#34;</span> <span class="p">{</span>
 </span></span><span class="line"><span class="cl">  <span class="nx">name</span> <span class="o">=</span> <span class="s2">&#34;test&#34;</span>
 </span></span><span class="line"><span class="cl"><span class="p">}</span>
-</span></span></code></pre></div><p>⬜ test<br>
-⬜ main<br>
-⬜ compute_instance<br>
-⬜ google</p>
+</span></span></code></pre></div><p>⬜ <code>test</code><br>
+⬜ <code>main</code><br>
+⬜ <code>compute_instance</code><br>
+⬜ <code>google</code></p>
 <h6 id="which-of-the-following-is-an-implicit-dependency-in-the-below-example">Which of the following is an implicit dependency in the below example?</h6>
 <div class="highlight"><pre tabindex="0" class="chroma"><code class="language-tf" data-lang="tf"><span class="line"><span class="cl"><span class="kr">resource</span> <span class="s2">&#34;aws_s3_bucket&#34;</span> <span class="s2">&#34;financial_report&#34;</span> <span class="p">{</span> <span class="p">}</span>
 </span></span><span class="line"><span class="cl">
@@ -1701,11 +1701,11 @@ div[autonumbering] p { font-size: 15px;}
 </span></span><span class="line"><span class="cl">  <span class="nx">ami</span>           <span class="o">=</span> <span class="err">_____________</span>
 </span></span><span class="line"><span class="cl">  <span class="nx">instance_type</span> <span class="o">=</span> <span class="s2">&#34;t3.micro&#34;</span>
 </span></span><span class="line"><span class="cl"><span class="p">}</span>
-</span></span></code></pre></div><p>⬜ aws_ami.ubuntu<br>
-⬜ data.aws_ami.ubuntu<br>
-⬜ data.aws_ami.ubuntu.id<br>
-⬜ aws_ami.ubuntu.id</p>
-<h6 id="how-could-you-reference-an-attribute-from-the-vsphere_datacenter-data-source-for-use-with-the-datacenter_id-argument-within-the-vsphere_folder-resource-in-the-following-configuration">How could you reference an attribute from the vsphere_datacenter data source for use with the datacenter_id argument within the vsphere_folder resource in the following configuration?</h6>
+</span></span></code></pre></div><p>⬜ <code>aws_ami.ubuntu</code><br>
+⬜ <code>data.aws_ami.ubuntu</code><br>
+⬜ <code>data.aws_ami.ubuntu.id</code><br>
+⬜ <code>aws_ami.ubuntu.id</code></p>
+<h6 id="how-could-you-reference-an-attribute-from-the-vsphere_datacenter-data-source-for-use-with-the-datacenter_id-argument-within-the-vsphere_folder-resource-in-the-following-configuration">How could you reference an attribute from the <code>vsphere_datacenter</code> data source for use with the <code>datacenter_id</code> argument within the <code>vsphere_folder</code> resource in the following configuration?</h6>
 <div class="highlight"><pre tabindex="0" class="chroma"><code class="language-tf" data-lang="tf"><span class="line"><span class="cl"><span class="kr">data</span> <span class="s2">&#34;vsphere_datacenter&#34;</span> <span class="s2">&#34;dc&#34;</span> <span class="p">{}</span>
 </span></span><span class="line"><span class="cl">
 </span></span><span class="line"><span class="cl"><span class="kr">resource</span> <span class="s2">&#34;vsphere_folder&#34;</span> <span class="s2">&#34;parent&#34;</span> <span class="p">{</span>
@@ -1713,10 +1713,10 @@ div[autonumbering] p { font-size: 15px;}
 </span></span><span class="line"><span class="cl">  <span class="nx">type</span>          <span class="o">=</span> <span class="s2">&#34;vm&#34;</span>
 </span></span><span class="line"><span class="cl">  <span class="nx">datacenter_id</span> <span class="o">=</span> <span class="err">____________</span>
 </span></span><span class="line"><span class="cl"><span class="p">}</span>
-</span></span></code></pre></div><p>⬜ data.vsphere_datacenter.dc.id  <br>
-⬜ vsphere_datacenter.dc.id<br>
-⬜ data.dc.id<br>
-⬜ data.vsphere_datacenter.dc</p>
+</span></span></code></pre></div><p>⬜ <code>data.vsphere_datacenter.dc.id</code>  <br>
+⬜ <code>vsphere_datacenter.dc.id</code><br>
+⬜ <code>data.dc.id</code><br>
+⬜ <code>data.vsphere_datacenter.dc</code></p>
 <h6 id="whats-the-correct-syntax-for-referencing-a-resource-within-the-configuration-file">What&rsquo;s the correct syntax for referencing a resource within the configuration file?</h6>
 <p>⬜ <code>&lt;RESOURCE TYPE&gt;.&lt;NAME&gt;</code><br>
 ⬜ <code>&lt;NAME&gt;.&lt;RESOURCE TYPE&gt;</code><br>
@@ -1762,7 +1762,7 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ <code>aws_instance.example.ebs_block_device[*].volume_id</code> <br>
 ⬜ <code>aws_instance.example.ebs_block_device.*.volume_id</code>   <br>
 ⬜ <code>aws_instance.example.ebs_block_device[sda2, sda3].volume_id</code></p>
-<h6 id="terraform-can-only-manage-resource-dependencies-if-you-set-them-explicitly-with-the-depends_on-argument">Terraform can only manage resource dependencies if you set them explicitly with the depends_on argument.</h6>
+<h6 id="terraform-can-only-manage-resource-dependencies-if-you-set-them-explicitly-with-the-depends_on-argument">Terraform can only manage resource dependencies if you set them explicitly with the <code>depends_on</code> argument.</h6>
 <p>⬜ True<br>
 ⬜ False</p>
 <h6 id="how-can-you-set-the-value-to-a-variable-region-declared-in-the-configuration-file">How can you set the value to a variable &ldquo;region&rdquo; declared in the configuration file?</h6>
@@ -1786,8 +1786,8 @@ div[autonumbering] p { font-size: 15px;}
 <h6 id="how-would-you-configure-your-input-variable-to-fallback-to-a-pre-declared-value-in-your-variable-block">How would you configure your input variable to fallback to a pre-declared value in your variable block?</h6>
 <p>⬜ By specifying the default meta-argument.    <br>
 ⬜ By specifying the fallback meta-argument. <br>
-⬜ Terraform has a list of fallbacks that it will always implement if nothing is specified. E.g. aws_instance will fall back to a t2.micro if the size is not specifed. <br>
-⬜ Terraform will ask you to set a fallback when you run the terraform apply command.</p>
+⬜ Terraform has a list of fallbacks that it will always implement if nothing is specified. E.g. <code>aws_instance</code> will fall back to a t2.micro if the size is not specifed. <br>
+⬜ Terraform will ask you to set a fallback when you run the <code>terraform apply</code> command.</p>
 <h6 id="you-defined-a-variable-and-would-like-to-reference-it-in-your-terraform-configuration-file-what-is-the-syntax-required-to-do-so">You defined a variable and would like to reference it in your terraform configuration file. What is the syntax required to do so?</h6>
 <p>⬜ <code>var.&lt;VARIABLE_NAME&gt;</code><br>
 ⬜ <code>&lt;VARIABLE_NAME&gt;.var</code><br>
@@ -1935,16 +1935,16 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ map <br>
 ⬜ set</p>
 <h6 id="which-of-the-following-is-not-a-valid-string-function-in-terraform">Which of the following is not a valid string function in Terraform?</h6>
-<p>⬜ split()<br>
-⬜ join() <br>
-⬜ slice() <br>
-⬜ chomp()</p>
+<p>⬜ <code>split()</code><br>
+⬜ <code>join()</code> <br>
+⬜ <code>slice()</code> <br>
+⬜ <code>chomp()</code></p>
 <h6 id="what-are-some-built-in-functions-that-terraform-provides-choose-3-answers">What are some built-in functions that terraform provides? (Choose 3 answers)</h6>
-<p>⬜ max()<br>
-⬜ regex()<br>
-⬜ alltrue()<br>
-⬜ delete()</p>
-<h6 id="youre-writing-a-terraform-configuration-that-needs-to-read-input-from-a-local-file-called-id_rsapub-which-built-in-terraform-function-can-you-use-to-import-the-files-contents-as-a-string">*You&rsquo;re writing a Terraform configuration that needs to read input from a local file called id_rsa.pub. Which built-in Terraform function can you use to import the file&rsquo;s contents as a string?</h6>
+<p>⬜ <code>max()</code><br>
+⬜ <code>regex()</code><br>
+⬜ <code>alltrue()</code><br>
+⬜ <code>delete()</code></p>
+<h6 id="youre-writing-a-terraform-configuration-that-needs-to-read-input-from-a-local-file-called-id_rsapub-which-built-in-terraform-function-can-you-use-to-import-the-files-contents-as-a-string">*You&rsquo;re writing a Terraform configuration that needs to read input from a local file called <code>id_rsa.pub</code>. Which built-in Terraform function can you use to import the file&rsquo;s contents as a string?</h6>
 <p>⬜ <code>file(&quot;id_rsa.pub&quot;)</code><br>
 ⬜ <code>templaTefil(&quot;id_rsa.pub&quot;)</code> <br>
 ⬜ <code>filebase64(&quot;id_rsa.pub&quot;)</code> <br>
@@ -1959,35 +1959,35 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ <code>resource</code> block</p>
 <h6 id="which-option-will-you-use-to-run-provisioners-that-are-not-associated-with-any-real-infrastructure-resource">Which option will you use to run provisioners that are not associated with any real infrastructure resource?</h6>
 <p>⬜ <code>terraform_data</code> resource<br>
-⬜ file<br>
-⬜ local-exec<br>
-⬜ remote-exec</p>
+⬜ <code>file</code><br>
+⬜ <code>local-exec</code><br>
+⬜ <code>remote-exec</code></p>
 <h6 id="which-provisioner-copies-files-or-directories-from-the-machine-running-terraform-to-the-newly-created-resource">Which provisioner copies files or directories from the machine running Terraform to the newly created resource?</h6>
-<p>⬜ null_resource <br>
-⬜ file   <br>
-⬜ local-exec <br>
-⬜ remote-exec</p>
+<p>⬜ <code>null_resource</code> <br>
+⬜ <code>file</code>   <br>
+⬜ <code>local-exec</code> <br>
+⬜ <code>remote-exec</code></p>
 <h6 id="which-type-of-connections-supported-by-file-provisioner-select-all-valid-options">Which type of connections supported by file provisioner? Select all valid options.</h6>
 <p>⬜ ssh <br>
 ⬜ sftp<br>
 ⬜ winrm <br>
 ⬜ rdc</p>
 <h6 id="which-provisioner-invokes-a-process-on-the-machine-running-terraform-not-on-the-resource">Which provisioner invokes a process on the machine running Terraform, not on the resource?</h6>
-<p>⬜ null_resource     <br>
-⬜ file <br>
-⬜ local-exec <br>
-⬜ remote-exec</p>
+<p>⬜ <code>null_resource</code>     <br>
+⬜ <code>file</code> <br>
+⬜ <code>local-exec</code> <br>
+⬜ <code>remote-exec</code></p>
 <h6 id="where-does-the-local-exec-provisioner-execute-its-code-provided-in-its-block">Where does the &rsquo;local-exec&rsquo; provisioner execute its code provided in its block?</h6>
 <p>⬜ On the remote resource specified.<br>
 ⬜ On the local machine running terraform.<br>
 ⬜ On a spot-instance on your cloud provider.<br>
 ⬜ In a container on your machine provided by the Terraform binary.</p>
 <h6 id="which-provisioner-invokes-a-process-on-the-resource-created-by-terraform">Which provisioner invokes a process on the resource created by Terraform?</h6>
-<p>⬜ null_resource<br>
-⬜ file<br>
-⬜ local-exec<br>
-⬜ remote-exec</p>
-<h6 id="what-are-the-two-accepted-values-for-provisioners-that-have-the-on_failure-key-specified-choose-2-answers">What are the two accepted values for provisioners that have the &ldquo;on_failure&rdquo; key specified? (Choose 2 answers)</h6>
+<p>⬜ <code>null_resource</code><br>
+⬜ <code>file</code><br>
+⬜ <code>local-exec</code><br>
+⬜ <code>remote-exec</code></p>
+<h6 id="what-are-the-two-accepted-values-for-provisioners-that-have-the-on_failure-key-specified-choose-2-answers">What are the two accepted values for provisioners that have the &ldquo;<code>on_failure</code>&rdquo; key specified? (Choose 2 answers)</h6>
 <p>⬜ continue<br>
 ⬜ fail<br>
 ⬜ abort<br>
@@ -2265,7 +2265,7 @@ div[autonumbering] p { font-size: 15px;}
 <h6 id="when-you-initialize-terraform-from-cli-terraform-init-it-starts-downloading-all-the-necessary-modules-referenced-in-the-code-and-cache-it-to-which-directory">When you initialize Terraform from CLI <code>terraform init</code>, it starts downloading all the necessary modules referenced in the code and cache it to which directory?</h6>
 <p>⬜ in the <code>/temp</code> directory on the machine executing Terraform<br>
 ⬜ in a <code>/modules</code> directory in the current working directory<br>
-⬜ in the <code>/downloads</code> directory for the user running the terraform init<br>
+⬜ in the <code>/downloads</code> directory for the user running the <code>terraform init</code><br>
 ⬜ in the <code>.terraform/modules</code> subdirectory in the current working directory</p>
 <h6 id="when-you-initialize-a-terraform-workspace-it-installs-all-the-provides-and-modules-referred-in-the-configuration-in-which-directory">When you initialize a Terraform workspace, it installs all the provides and modules referred in the configuration in which directory?</h6>
 <p>⬜ directly in the current working directory  <br>
@@ -2302,9 +2302,9 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ All of the above</p>
 <h6 id="which-one-of-the-following-file-extension-recognized-by-terraform-while-fetching-archived-module-over-http">Which one of the following file extension recognized by terraform while fetching archived module over HTTP?</h6>
 <p>⬜ zip<br>
-⬜ tar.bz2 and tbz2<br>
-⬜ tar.gz and tgz<br>
-⬜ tar.xz and txz<br>
+⬜ <code>tar.bz2</code> and tbz2<br>
+⬜ <code>tar.gz</code> and tgz<br>
+⬜ <code>tar.xz</code> and txz<br>
 ⬜ All of the above</p>
 <h6 id="how-do-you-download-a-module-configured-in-your-terraform-code">How do you download a module configured in your Terraform code?</h6>
 <div class="highlight"><pre tabindex="0" class="chroma"><code class="language-tf" data-lang="tf"><span class="line"><span class="cl"><span class="kr">module</span> <span class="s2">&#34;consul&#34;</span> <span class="p">{</span>
@@ -2326,20 +2326,20 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ <code>&lt;NAMESPACE&gt;/&lt;PROVIDER&gt;</code><br>
 ⬜ <code>&lt;HOSTNAME&gt;/&lt;NAMESPACE&gt;/&lt;NAME&gt;/&lt;PROVIDER&gt;</code></p>
 <h6 id="which-of-the-following-module-source-paths-does-not-specify-a-remote-module">*Which of the following module source paths does NOT specify a remote module?</h6>
-<p>⬜ Source = <code>'./module/consul'</code><br>
-⬜ Source = <code>'github.com/hasicorp/example'</code><br>
-⬜ Source = <code>'git@github.com:hasicorp/example.git'</code><br>
-⬜ Source = <code>'hasicorp/consul/aws'</code></p>
+<p>⬜ <code>Source = './module/consul'</code><br>
+⬜ <code>Source = 'github.com/hasicorp/example'</code><br>
+⬜ <code>Source = 'git@github.com:hasicorp/example.git'</code><br>
+⬜ <code>Source = 'hasicorp/consul/aws'</code></p>
 <h6 id="when-specifying-a-module-what-is-the-best-practice-for-the-implementation-of-the-meta-argument-version">When specifying a module, what is the best practice for the implementation of the meta-argument version?</h6>
 <p>⬜ The best practice is to explicitly set the <code>version</code> argument as a version constraint string from the Terraform registry.<br>
 ⬜ The best practice is to use no version and accept the latest version.<br>
 ⬜ The best practice is to download the module, place it in your working directory, then source that module, and specify the version that was downloaded.<br>
 ⬜ The best practice is to always ensure you append <code>beta</code> to the end of the version. This allows you and your team to always be working on the latest and greatest features for that module.</p>
 <h6 id="which-argument-can-you-use-to-prevent-unexpected-updates-to-a-modules-configuration-when-calling-terraform-registry-modules">*Which argument can you use to prevent unexpected updates to a module&rsquo;s configuration when calling Terraform Registry modules?</h6>
-<p>⬜ source<br>
-⬜ count<br>
-⬜ version<br>
-⬜ depends_on</p>
+<p>⬜ <code>source</code><br>
+⬜ <code>count</code><br>
+⬜ <code>version</code><br>
+⬜ <code>depends_on</code></p>
 <h6 id="when-you-include-a-module-block-in-your-configuration-that-references-a-module-from-the-terraform-registry-the-version-attribute-is-required">*When you include a module block in your configuration that references a module from the Terraform Registry, the version attribute is required.</h6>
 <p>⬜ True<br>
 ⬜ False</p>
@@ -2355,7 +2355,7 @@ div[autonumbering] p { font-size: 15px;}
 <p>⬜ Through the child module, by declaring an output value to selectively export certain values to be accessed by the calling module.<br>
 ⬜ Through the parent module, by declaring an output value to selectively export certain values to be accessed by the calling module.<br>
 ⬜ By specifying the outputs block.<br>
-⬜ When apply is ran, you must pass in -resource-output={ATTRIBUTE.NAME}.</p>
+⬜ When apply is ran, you must pass in <code>-resource-output={ATTRIBUTE.NAME}</code>.</p>
 <h6 id="who-can-publish-and-share-modules-on-the-terraform-registry">Who can publish and share modules on the Terraform Registry?</h6>
 <p>⬜ Anyone <br>
 ⬜ Only specific providers<br>
@@ -2375,10 +2375,10 @@ div[autonumbering] p { font-size: 15px;}
 <p>⬜ True<br>
 ⬜ False</p>
 <h6 id="which-one-of-the-following-is-the-required-argument-for-calling-a-child-module">Which one of the following is the required argument for calling a child module?</h6>
-<p>⬜ version<br>
-⬜ source<br>
-⬜ providers<br>
-⬜ depends_on</p>
+<p>⬜ <code>version</code><br>
+⬜ <code>source</code><br>
+⬜ <code>providers</code><br>
+⬜ <code>depends_on</code></p>
 <h6 id="you-have-written-the-below-code-snippet-in-maintf-file-which-of-the-following-statements-are-true-select-two">You have written the below code snippet in <code>main.tf</code> file. Which of the following statements are True? (select two)</h6>
 <div class="highlight"><pre tabindex="0" class="chroma"><code class="language-tf" data-lang="tf"><span class="line"><span class="cl"><span class="kr">module</span> <span class="s2">&#34;servers&#34;</span> <span class="p">{</span>
 </span></span><span class="line"><span class="cl">  <span class="nx">source</span> <span class="o">=</span> <span class="s2">&#34;./app-cluster&#34;</span>
@@ -2593,10 +2593,10 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ Having your state synced to a github repo for members to compare to.<br>
 ⬜ By using the daily standup you are a part of sot that you can share changes to the state file.</p>
 <h6 id="you-are-part-of-a-large-devops-team-using-the-current-version-of-terraform-and-there-can-be-multiple-changes-going-on-to-your-terraform-files-across-the-company-what-would-you-do-to-ensure-that-the-state-file-is-locked-when-you-run-terraform-apply">You are part of a large DevOps team using the current version of Terraform, and there can be multiple changes going on to your terraform files across the company. What would you do to ensure that the state file is locked when you run <code>terraform apply</code>?</h6>
-<p>⬜ Add the -lock=True flag to the command.<br>
+<p>⬜ Add the <code>-lock=True</code> flag to the command.<br>
 ⬜ Nothing, terraform will manage the locking by itself.<br>
-⬜ First run terraform plan to lock in your proposed changes. Then run terraform apply to commit them.<br>
-⬜ Add the -state-lock=True to the command.</p>
+⬜ First run <code>terraform plan</code> to lock in your proposed changes. Then run <code>terraform apply</code> to commit them.<br>
+⬜ Add the <code>-state-lock=True</code> to the command.</p>
 <h6 id="if-supported-by-your-backend-terraform-automatically-locks-the-state-for-all-operations-that-could-write-state-what-is-the-purpose-of-state-locking">If supported by your backend, Terraform automatically locks the state for all operations that could write state. What is the purpose of state locking?</h6>
 <p>⬜ Prevents others from committing Terraform code that could override your updates.<br>
 ⬜ Locks colleagues from making manual changes to the managed infrastructure<br>
@@ -2620,10 +2620,10 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ Automatic unlocking failed<br>
 ⬜ You apply failed due to a state lock</p>
 <h6 id="a-developer-on-your-team-is-going-to-tear-down-an-existing-deployment-managed-by-terraform-and-deploy-a-new-one-however-there-is-a-server-resource-named-aws_instanceubuntu1-you-would-like-to-keep-what-command-should-they-use-to-tell-terraform-to-stop-managing-that-specific-resource">*A developer on your team is going to tear down an existing deployment managed by Terraform and deploy a new one. However, there is a server resource named <code>aws_instance.ubuntu[1]</code> you would like to keep. What command should they use to tell Terraform to stop managing that specific resource?</h6>
-<p>⬜ terraform destroy aws_instance.ubuntu[1]<br>
-⬜ terraform apply rm aws_instance.ubuntu[1]<br>
-⬜ terraform plan rm aws_instance.ubuntu[1]<br>
-⬜ terraform state rm aws_instance.ubuntu[1]</p>
+<p>⬜ <code>terraform destroy aws_instance.ubuntu[1]</code><br>
+⬜ <code>terraform apply rm aws_instance.ubuntu[1]</code><br>
+⬜ <code>terraform plan rm aws_instance.ubuntu[1]</code><br>
+⬜ <code>terraform state rm aws_instance.ubuntu[1]</code></p>
 <h6 id="you-manage-the-aws-cloud-resources-using-terraform-and-want-to-destroy-all-dev-resources-to-save-cost-however-your-team-member-request-you-to-keep-the-amazon-aurora-dev-instance-running-how-can-you-destroy-all-cloud-resources-without-impacting-the-database-instance">You manage the AWS cloud resources using Terraform and want to destroy all dev resources to save cost. However, your team member request you to keep the Amazon Aurora dev instance running. How can you destroy all cloud resources without impacting the database instance?</h6>
 <p>⬜ run <code>terraform state rm</code> command to remove the database instance from terraform state before running <code>terraform destroy</code> command <br>
 ⬜ take a snapshot of database, run <code>terraform destroy</code>, and then recreate database by restoring the snapshot <br>
@@ -2796,10 +2796,10 @@ div[autonumbering] p { font-size: 15px;}
 <h2 id="area-7-maintain-infrastructure-with-terraform">Area 7: Maintain Infrastructure with Terraform</h2>
 <hr>
 <h6 id="which-commands-adds-existing-resources-in-a-public-cloud-into-terraform-state">*Which command(s) adds existing resources in a public cloud into Terraform state?</h6>
-<p>⬜ terraform init<br>
-⬜ terraform plan<br>
-⬜ terraform refresh<br>
-⬜ terraform import<br>
+<p>⬜ <code>terraform init</code><br>
+⬜ <code>terraform plan</code><br>
+⬜ <code>terraform refresh</code><br>
+⬜ <code>terraform import</code><br>
 ⬜ All of these</p>
 <h6 id="someone-created-few-resources-manually-using-the-azure-console-you-have-company-policy-to-manage-all-infrastructure-using-terraform-how-can-you-manage-manually-deployed-resource-using-terraform-without-impacting-other-resources">Someone created few resources manually using the Azure console. You have company policy to manage all infrastructure using Terraform. How can you manage manually deployed resource using Terraform without impacting other resources?</h6>
 <p>⬜ run a <code>terraform get</code> to get the manually deployed resources that are not under Terraform management<br>
@@ -2910,7 +2910,7 @@ div[autonumbering] p { font-size: 15px;}
 <h6 id="you-are-required-to-set-up-terraform-logs-your-boss-asks-you-to-make-sure-they-always-end-up-in-one-location-such-that-they-can-be-collected-and-that-they-be-set-to-the-informational-level-how-would-you-accomplish-this-choose-2-answers">You are required to set up Terraform logs. Your boss asks you to make sure they always end up in one location such that they can be collected, and that they be set to the informational level. How would you accomplish this? (Choose 2 answers)</h6>
 <p>⬜ Set and export the environment variable <code>TF_LOG=INFO</code> <br>
 ⬜ Set and export the environment variable <code>TF_LOG_PATH</code> to the requested path location.<br>
-⬜ Only invoke the terraform apply command in the location your boss wants the logs, because terraform automatically saves a <em>.log</em> file in the working directory. <br>
+⬜ Only invoke the <code>terraform apply</code> command in the location your boss wants the logs, because terraform automatically saves a <em>.log</em> file in the working directory. <br>
 ⬜ Set and export the environment variable <code>TF_PATH_LOG</code> to the requested path location.</p>
 <h6 id="a-colleague-asks-how-terraform-show-differs-from-terraform-state-show-which-explanations-are-correct-select-three">A colleague asks how <code>terraform show</code> differs from <code>terraform state show</code>. Which explanations are correct? (select three)</h6>
 <p>⬜ <code>terraform state show</code> can show several resources if you separate their addresses with commas.<br>
@@ -2994,7 +2994,7 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ False</p>
 <h6 id="how-is-hcp-terraform-connected-with-the-cloud-block-different-from-state-only-backends-such-as-s3-consul-etc">*How is HCP Terraform (connected with the <code>cloud</code> block) different from state-only backends such as S3, Consul, etc.?</h6>
 <p>⬜ It can execute Terraform runs remotely on HCP Terraform or Terraform Enterprise infrastructure<br>
-⬜ It doesn&rsquo;t show the output of a terraform apply locally<br>
+⬜ It doesn&rsquo;t show the output of a <code>terraform apply locally</code><br>
 ⬜ It is only available to Terraform Enterprise customers<br>
 ⬜ All of the above</p>
 <h6 id="which-is-not-true-about-hcp-terraform-and-terraform-cli-workspaces">Which is NOT True about HCP Terraform and Terraform CLI Workspaces?</h6>

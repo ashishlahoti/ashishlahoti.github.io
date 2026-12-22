@@ -874,10 +874,10 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ NOT first, then OR, then AND<br>
 ⬜ OR first, then AND, then NOT</p>
 <h6 id="which-search-returns-events-where-the-term-failure-appears-but-excludes-events-that-also-contain-the-term-test">Which search returns events where the term failure appears, but excludes events that also contain the term test?</h6>
-<p>⬜ failure NOT test<br>
-⬜ failure not test<br>
-⬜ failure -test<br>
-⬜ failure EXCEPT test</p>
+<p>⬜ <code>failure NOT test</code><br>
+⬜ <code>failure not test</code><br>
+⬜ <code>failure -test</code><br>
+⬜ <code>failure EXCEPT test</code></p>
 <h6 id="which-statement-about-wildcards-in-a-basic-search-is-correct">Which statement about wildcards in a basic search is correct?</h6>
 <p>⬜ Use the question mark to match one character<br>
 ⬜ Leading wildcards such as <em>ure are the fastest form<br>
@@ -963,26 +963,26 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ <code>#</code> marks numbered lists and <code>a</code> marks alerts<br>
 ⬜ <code>#</code> marks hidden fields and <code>a</code> marks selected fields</p>
 <h6 id="an-analyst-wants-every-event-from-the-web-logs-whose-http-status-is-500-or-503-which-search-is-correct">An analyst wants every event from the web logs whose HTTP status is 500 or 503. Which search is correct?</h6>
-<p>⬜ sourcetype=access_* status=500,503<br>
-⬜ sourcetype=access_* status IN (500, 503)<br>
-⬜ sourcetype=access_* status=500 AND status=503<br>
-⬜ sourcetype=access_* status=(500 503)</p>
+<p>⬜ <code>sourcetype=access_* status=500,503</code><br>
+⬜ <code>sourcetype=access_* status IN (500, 503)</code><br>
+⬜ <code>sourcetype=access_* status=500 AND status=503</code><br>
+⬜ <code>sourcetype=access_* status=(500 503)</code></p>
 <h6 id="a-user-wants-all-events-where-the-status-field-is-any-4xx-code-which-search-uses-a-field-value-wildcard-correctly">A user wants all events where the status field is any 4xx code. Which search uses a field value wildcard correctly?</h6>
-<p>⬜ status=4??<br>
-⬜ status=4*<br>
-⬜ status LIKE 4<br>
-⬜ status=[400-499]</p>
-<h6 id="which-search-returns-web-events-with-a-response-time-of-more-than-2-seconds-where-the-field-response_time-is-in-milliseconds">Which search returns web events with a response time of more than 2 seconds, where the field response_time is in milliseconds?</h6>
-<p>⬜ response_time=2000+<br>
-⬜ response_time=&gt;2000<br>
-⬜ response_time&gt;2000<br>
-⬜ response_time GT 2000</p>
+<p>⬜ <code>status=4??</code><br>
+⬜ <code>status=4*</code><br>
+⬜ <code>status LIKE 4</code><br>
+⬜ <code>status=[400-499]</code></p>
+<h6 id="which-search-returns-web-events-with-a-response-time-of-more-than-2-seconds-where-the-field-response_time-is-in-milliseconds">Which search returns web events with a response time of more than 2 seconds, where the field <code>response_time</code> is in milliseconds?</h6>
+<p>⬜ <code>response_time=2000+</code><br>
+⬜ <code>response_time=&gt;2000</code><br>
+⬜ <code>response_time&gt;2000</code><br>
+⬜ <code>response_time GT 2000</code></p>
 <h6 id="when-does-splunk-extract-most-fields-such-as-clientip-and-action-from-web-access-events">When does Splunk extract most fields, such as clientip and action, from web access events?</h6>
 <p>⬜ When the forwarder reads the file<br>
 ⬜ Only when an administrator runs a rebuild<br>
 ⬜ Once, when the data is first indexed<br>
 ⬜ At search time, when the search runs</p>
-<h6 id="a-user-wants-the-field-product_name-to-appear-under-every-event-in-the-event-list-what-should-they-do">A user wants the field product_name to appear under every event in the event list. What should they do?</h6>
+<h6 id="a-user-wants-the-field-product_name-to-appear-under-every-event-in-the-event-list-what-should-they-do">A user wants the field <code>product_name</code> to appear under every event in the event list. What should they do?</h6>
 <p>⬜ Add the field to Selected Fields<br>
 ⬜ Rename the field with the rename command<br>
 ⬜ Add the field to the time range picker<br>
@@ -1016,22 +1016,22 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ Later commands can still use clientip<br>
 ⬜ The field is renamed permanently in the index<br>
 ⬜ The quotes are optional even with a space</p>
-<h6 id="which-command-removes-the-field-date_mday-from-the-search-results">Which command removes the field date_mday from the search results?</h6>
-<p>⬜ | rename date_mday AS &quot;&quot;<br>
-⬜ | dedup date_mday<br>
-⬜ | fields - date_mday<br>
-⬜ | table - date_mday</p>
+<h6 id="which-command-removes-the-field-date_mday-from-the-search-results">Which command removes the field <code>date_mday</code> from the search results?</h6>
+<p>⬜ <code>| rename date_mday AS &quot;&quot;</code><br>
+⬜ <code>| dedup date_mday</code><br>
+⬜ <code>| fields - date_mday</code><br>
+⬜ <code>| table - date_mday</code></p>
 <h6 id="a-search-ends-with--fields-clientip-status-which-internal-fields-are-still-kept-by-default">A search ends with | fields clientip status. Which internal fields are still kept by default?</h6>
 <p>⬜ No other fields at all<br>
 ⬜ _raw and _time<br>
 ⬜ host, source and sourcetype<br>
-⬜ index and splunk_server</p>
+⬜ index and <code>splunk_server</code></p>
 <h6 id="a-search-returns-many-events-for-each-user-which-command-keeps-only-the-most-recent-event-for-each-user">A search returns many events for each user. Which command keeps only the most recent event for each user?</h6>
-<p>⬜ | top user<br>
-⬜ | sort user<br>
-⬜ | dedup user<br>
-⬜ | stats values(user)</p>
-<h6 id="a-user-runs--sort--bytes-on-a-search-with-50000-results-how-many-results-does-sort-return-and-in-what-order">A user runs | sort -bytes on a search with 50,000 results. How many results does sort return, and in what order?</h6>
+<p>⬜ <code>| top user</code><br>
+⬜ <code>| sort user</code><br>
+⬜ <code>| dedup user</code><br>
+⬜ <code>| stats values(user)</code></p>
+<h6 id="a-user-runs--sort--bytes-on-a-search-with-50000-results-how-many-results-does-sort-return-and-in-what-order">A user runs <code>| sort -bytes</code> on a search with 50,000 results. How many results does sort return, and in what order?</h6>
 <p>⬜ 10,000 results, largest bytes value first<br>
 ⬜ 50,000 results, smallest bytes value first<br>
 ⬜ 50,000 results, largest bytes value first<br>
@@ -1043,47 +1043,47 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ In the table command</p>
 <h3 id="topic-5-using-basic-transforming-commands-15">Topic 5: Using Basic Transforming Commands (15%)</h3>
 <hr>
-<h6 id="a-user-runs--top-product_name-by-default-how-many-rows-are-returned">A user runs | top product_name. By default, how many rows are returned?</h6>
+<h6 id="a-user-runs--top-product_name-by-default-how-many-rows-are-returned">A user runs | top <code>product_name</code>. By default, how many rows are returned?</h6>
 <p>⬜ 5<br>
 ⬜ 10<br>
 ⬜ 20<br>
 ⬜ 100</p>
 <h6 id="which-two-fields-does-the-top-command-add-to-its-results-by-default-select-two">Which TWO fields does the top command add to its results by default? (Select two)</h6>
-<p>⬜ count<br>
-⬜ avg<br>
-⬜ percent<br>
-⬜ total<br>
-⬜ rank</p>
+<p>⬜ <code>count</code><br>
+⬜ <code>avg</code><br>
+⬜ <code>percent</code><br>
+⬜ <code>total</code><br>
+⬜ <code>rank</code></p>
 <h6 id="which-search-finds-the-three-most-common-products-sold-on-each-host">Which search finds the three most common products sold on each host?</h6>
-<p>⬜ | top product_name host limit=3<br>
-⬜ | top 3 by host product_name<br>
-⬜ | top limit=3 product_name by host<br>
-⬜ | top product_name limit=3 over host</p>
+<p>⬜ <code>| top product_name host limit=3</code><br>
+⬜ <code>| top 3 by host product_name</code><br>
+⬜ <code>| top limit=3 product_name by host</code><br>
+⬜ <code>| top product_name limit=3 over host</code></p>
 <h6 id="a-security-analyst-wants-to-find-the-least-common-user-agents-in-web-traffic-which-command-fits-best">A security analyst wants to find the least common user agents in web traffic. Which command fits best?</h6>
-<p>⬜ rare<br>
-⬜ top<br>
-⬜ dedup<br>
-⬜ sort</p>
+<p>⬜ <code>rare</code><br>
+⬜ <code>top</code><br>
+⬜ <code>dedup</code><br>
+⬜ <code>sort</code></p>
 <h6 id="which-search-returns-the-number-of-events-for-each-status-code">Which search returns the number of events for each status code?</h6>
-<p>⬜ | stats status by count<br>
-⬜ | count status<br>
-⬜ | stats sum(status)<br>
-⬜ | stats count by status</p>
+<p>⬜ <code>| stats status by count</code><br>
+⬜ <code>| count status</code><br>
+⬜ <code>| stats sum(status)</code><br>
+⬜ <code>| stats count by status</code></p>
 <h6 id="how-many-different-client-ip-addresses-visited-the-site-which-stats-function-answers-this">How many different client IP addresses visited the site? Which stats function answers this?</h6>
-<p>⬜ count(clientip)<br>
-⬜ dc(clientip)<br>
-⬜ values(clientip)<br>
-⬜ sum(clientip)</p>
-<h6 id="what-is-the-difference-between-the-stats-functions-list-and-values">What is the difference between the stats functions list() and values()?</h6>
-<p>⬜ list() returns unique values; values() returns all values<br>
+<p>⬜ <code>count(clientip)</code><br>
+⬜ <code>dc(clientip)</code><br>
+⬜ <code>values(clientip)</code><br>
+⬜ <code>sum(clientip)</code></p>
+<h6 id="what-is-the-difference-between-the-stats-functions-list-and-values">What is the difference between the stats functions <code>list()</code> and <code>values()</code>?</h6>
+<p>⬜ <code>list()</code> returns unique values; <code>values()</code> returns all values<br>
 ⬜ There is no difference; one is an alias<br>
-⬜ values() returns unique values in lexical order; list() keeps duplicates<br>
-⬜ list() only works with numeric fields</p>
-<h6 id="a-user-wants-the-average-bytes-per-host-with-the-result-column-named-avg_bytes-which-search-is-correct">A user wants the average bytes per host, with the result column named avg_bytes. Which search is correct?</h6>
-<p>⬜ | stats avg_bytes=avg(bytes) by host<br>
-⬜ | stats avg(bytes) AS avg_bytes by host<br>
-⬜ | stats avg(bytes) by host RENAME avg_bytes<br>
-⬜ | avg bytes AS avg_bytes by host</p>
+⬜ <code>values()</code> returns unique values in lexical order; <code>list()</code> keeps duplicates<br>
+⬜ <code>list()</code> only works with numeric fields</p>
+<h6 id="a-user-wants-the-average-bytes-per-host-with-the-result-column-named-avg_bytes-which-search-is-correct">A user wants the average bytes per host, with the result column named <code>avg_bytes</code>. Which search is correct?</h6>
+<p>⬜ <code>| stats avg_bytes=avg(bytes) by host</code><br>
+⬜ | stats avg(bytes) AS <code>avg_bytes</code> by host<br>
+⬜ | stats avg(bytes) by host RENAME <code>avg_bytes</code><br>
+⬜ | avg bytes AS <code>avg_bytes</code> by host</p>
 <h6 id="a-search-ends-with--stats-count-by-host-in-smart-mode-which-tabs-show-the-results">A search ends with | stats count by host. In Smart mode, which tabs show the results?</h6>
 <p>⬜ Events only<br>
 ⬜ Patterns and Events<br>
@@ -1107,10 +1107,10 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ Open the report in Search, change it and save<br>
 ⬜ Change the report&rsquo;s schedule window</p>
 <h6 id="which-search-can-produce-a-line-chart-of-event-counts-over-time-on-the-visualization-tab">Which search can produce a line chart of event counts over time on the Visualization tab?</h6>
-<p>⬜ index=web status=500<br>
-⬜ index=web | timechart count<br>
-⬜ index=web | table _time status<br>
-⬜ index=web | dedup status</p>
+<p>⬜ <code>index=web status=500</code><br>
+⬜ <code>index=web | timechart count</code><br>
+⬜ <code>index=web | table _time status</code><br>
+⬜ <code>index=web | dedup status</code></p>
 <h6 id="what-is-a-dashboard-in-splunk">What is a dashboard in Splunk?</h6>
 <p>⬜ A list of saved searches with their schedules<br>
 ⬜ The home page of the Search &amp; Reporting app<br>
@@ -1133,17 +1133,17 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ Makes searches faster by caching earlier results in memory<br>
 ⬜ Adds fields to events from an external source<br>
 ⬜ Schedules a search to run repeatedly</p>
-<h6 id="before-a-user-can-run--lookup-product_info-product_id-with-a-csv-file-which-two-objects-must-exist-select-two">Before a user can run | lookup product_info product_id with a CSV file, which TWO objects must exist? (Select two)</h6>
+<h6 id="before-a-user-can-run--lookup-product_info-product_id-with-a-csv-file-which-two-objects-must-exist-select-two">Before a user can run | lookup <code>product_info product_id</code> with a CSV file, which TWO objects must exist? (Select two)</h6>
 <p>⬜ A lookup table file<br>
 ⬜ A scheduled report<br>
 ⬜ A lookup definition<br>
 ⬜ An alert action<br>
 ⬜ A dashboard panel</p>
-<h6 id="a-user-wants-to-check-the-contents-of-the-lookup-file-productscsv-without-searching-any-events-which-search-should-they-use">A user wants to check the contents of the lookup file products.csv without searching any events. Which search should they use?</h6>
-<p>⬜ | lookup products.csv<br>
-⬜ | inputlookup products.csv<br>
-⬜ index=main products.csv<br>
-⬜ | table products.csv</p>
+<h6 id="a-user-wants-to-check-the-contents-of-the-lookup-file-productscsv-without-searching-any-events-which-search-should-they-use">A user wants to check the contents of the lookup file <code>products.csv</code> without searching any events. Which search should they use?</h6>
+<p>⬜ <code>| lookup products.csv</code><br>
+⬜ <code>| inputlookup products.csv</code><br>
+⬜ <code>index=main products.csv</code><br>
+⬜ <code>| table products.csv</code></p>
 <h6 id="product-names-should-appear-in-every-search-on-the-sales-source-type-without-users-adding-the-lookup-command-what-should-be-configured">Product names should appear in every search on the sales source type, without users adding the lookup command. What should be configured?</h6>
 <p>⬜ A scheduled report that writes the names<br>
 ⬜ A field alias on the sales source type<br>

@@ -15,7 +15,7 @@
 <meta property="og:url" content="https://codingnconcepts.com/databricks/databricks-associate-developer-apache-spark-exam-questions/" />
 <meta property="og:image" content="https://codingnconcepts.com/img/badge/databricks-spark-developer-associate.png" />
 <meta property="article:published_time" content="2026-11-04T00:00:00+00:00" />
-<meta property="article:modified_time" content="2026-11-05T00:00:00+00:00" />
+<meta property="article:modified_time" content="2026-12-22T00:00:00+00:00" />
 <meta property="og:site_name" content="CodingNConcepts" />
 
 <meta property="article:author" content="https://www.facebook.com/codingnconcepts" />
@@ -84,7 +84,7 @@
     "copyrightYear": "2026",
     "dateCreated": "2026-11-04T00:00:00.00Z",
     "datePublished": "2026-11-04T00:00:00.00Z",
-    "dateModified": "2026-11-05T00:00:00.00Z",
+    "dateModified": "2026-12-22T00:00:00.00Z",
     "publisher":{
         "@type":"Organization",
         "name": "Coding N Concepts",
@@ -717,7 +717,7 @@
 </div>
 <div class="meta__item-datetime meta__item">
 	<svg class="meta__icon icon icon-time" width="16" height="14" viewBox="0 0 30 28"><path d="M15 0C7 0 1 6 1 14s6 14 14 14 14-6 14-14S23 0 15 0zm0 25C9 25 4 20 4 14S9 3 15 3s11 5 11 11-5 11-11 11zm1-18h-2v8.4l6.8 4.4L22 18l-6-3.8V7z"/></svg>
-	<time class="meta__text" datetime="2026-11-05T00:00:00Z">Last Modified: Nov 05, 2026</time>
+	<time class="meta__text" datetime="2026-12-22T00:00:00Z">Last Modified: Dec 22, 2026</time>
 </div>
 
 <div class="meta__item-categories meta__item">
@@ -865,11 +865,11 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ Data is always written to disk after every transformation<br>
 ⬜ It removes the need for a driver to schedule work</p>
 <h6 id="which-transformation-causes-a-shuffle">Which transformation causes a shuffle?</h6>
-<p>⬜ filter on one column<br>
-⬜ groupBy with an aggregation<br>
-⬜ select of two columns<br>
-⬜ withColumn adding a constant</p>
-<h6 id="a-dataframe-is-reused-in-several-actions-so-the-team-calls-dfcache-which-statement-about-cache-is-correct">A DataFrame is reused in several actions, so the team calls df.cache(). Which statement about cache() is correct?</h6>
+<p>⬜ <code>filter</code> on one column<br>
+⬜ <code>groupBy</code> with an aggregation<br>
+⬜ <code>select</code> of two columns<br>
+⬜ <code>withColumn</code> adding a constant</p>
+<h6 id="a-dataframe-is-reused-in-several-actions-so-the-team-calls-dfcache-which-statement-about-cache-is-correct">A DataFrame is reused in several actions, so the team calls <code>df.cache()</code>. Which statement about <code>cache()</code> is correct?</h6>
 <p>⬜ It stores data only in memory and recomputes what doesn&rsquo;t fit<br>
 ⬜ It persists the data in memory and spills to disk when needed<br>
 ⬜ It writes the DataFrame to disk only, never to memory<br>
@@ -881,8 +881,8 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ MLlib</p>
 <h6 id="which-two-statements-about-the-sparksession-are-correct-choose-two">Which TWO statements about the SparkSession are correct? (Choose two.)</h6>
 <p>⬜ Each executor creates its own SparkSession for every task<br>
-⬜ getOrCreate() returns an existing session if one exists<br>
-⬜ Calling spark.stop() caches all DataFrames for the next session<br>
+⬜ <code>getOrCreate()</code> returns an existing session if one exists<br>
+⬜ Calling <code>spark.stop()</code> caches all DataFrames for the next session<br>
 ⬜ It is the entry point for DataFrame and SQL functionality<br>
 ⬜ A SparkSession can be used only for RDD operations, not SQL</p>
 <hr>
@@ -908,26 +908,26 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ <code>df.write.sortWithinPartitions(&quot;id&quot;).save()</code><br>
 ⬜ <code>df.coalesce(1).write.saveAsTable(&quot;sales&quot;)</code><br>
 ⬜ <code>df.write.mode(&quot;ignore&quot;).saveAsTable(&quot;sales&quot;)</code></p>
-<h6 id="what-is-the-difference-between-dfwritesaveastablet-and-dfcreateorreplacetempviewt">What is the difference between df.write.saveAsTable(&ldquo;t&rdquo;) and df.createOrReplaceTempView(&ldquo;t&rdquo;)?</h6>
-<p>⬜ saveAsTable lasts only for the session; a temp view is permanent<br>
+<h6 id="what-is-the-difference-between-dfwritesaveastablet-and-dfcreateorreplacetempviewt">What is the difference between <code>df.write.saveAsTable(&quot;t&quot;)</code> and <code>df.createOrReplaceTempView(&quot;t&quot;)</code>?</h6>
+<p>⬜ <code>saveAsTable</code> lasts only for the session; a temp view is permanent<br>
 ⬜ Both store the data permanently in the metastore<br>
-⬜ A temp view copies the data to disk; saveAsTable keeps it in memory<br>
-⬜ saveAsTable persists a table; a temp view is session-scoped</p>
+⬜ A temp view copies the data to disk; <code>saveAsTable</code> keeps it in memory<br>
+⬜ <code>saveAsTable</code> persists a table; a temp view is session-scoped</p>
 <h6 id="a-dataframe-should-be-queryable-with-sql-from-other-sparksessions-in-the-same-application-what-should-be-created">A DataFrame should be queryable with SQL from other SparkSessions in the same application. What should be created?</h6>
-<p>⬜ A local temporary view with createOrReplaceTempView<br>
-⬜ A cached DataFrame with df.cache()<br>
+<p>⬜ A local temporary view with <code>createOrReplaceTempView</code><br>
+⬜ A cached DataFrame with <code>df.cache()</code><br>
 ⬜ A broadcast variable containing the DataFrame<br>
-⬜ A global temporary view in global_temp</p>
+⬜ A global temporary view in <code>global_temp</code></p>
 <h6 id="which-option-reads-a-table-from-a-relational-database-into-a-dataframe">Which option reads a table from a relational database into a DataFrame?</h6>
 <p>⬜ <code>spark.read.table(&quot;jdbc://orders&quot;)</code><br>
 ⬜ <code>spark.sql(&quot;IMPORT TABLE orders FROM JDBC&quot;)</code><br>
 ⬜ <code>spark.read.format(&quot;jdbc&quot;).option(&quot;url&quot;, url).option(&quot;dbtable&quot;, &quot;orders&quot;).load()</code><br>
 ⬜ <code>spark.read.csv(url, table=&quot;orders&quot;)</code></p>
 <h6 id="when-reading-a-large-jdbc-table-in-parallel-which-set-of-options-must-be-provided-together">When reading a large JDBC table in parallel, which set of options must be provided together?</h6>
-<p>⬜ header, inferSchema and delimiter<br>
-⬜ partitionColumn, lowerBound, upperBound and numPartitions<br>
-⬜ mergeSchema, compression and path<br>
-⬜ checkpointLocation, trigger and outputMode</p>
+<p>⬜ header, <code>inferSchema</code> and delimiter<br>
+⬜ <code>partitionColumn</code>, <code>lowerBound</code>, <code>upperBound</code> and <code>numPartitions</code><br>
+⬜ <code>mergeSchema</code>, compression and path<br>
+⬜ <code>checkpointLocation</code>, trigger and <code>outputMode</code></p>
 <h6 id="a-json-file-should-be-read-with-an-explicit-schema-rather-than-letting-spark-infer-it-what-is-the-benefit">A JSON file should be read with an explicit schema rather than letting Spark infer it. What is the benefit?</h6>
 <p>⬜ It makes Spark ignore all records that have nulls<br>
 ⬜ It skips inference and fixes column types<br>
@@ -937,31 +937,31 @@ div[autonumbering] p { font-size: 15px;}
 <h3 id="domain-3-developing-apache-spark-dataframedataset-api-applications-30">Domain 3: Developing Apache Spark DataFrame/DataSet API Applications (30%)</h3>
 <hr>
 <h6 id="a-dataframe-has-a-column-tags-that-contains-arrays-each-array-element-should-become-its-own-row-which-function-should-be-used">A DataFrame has a column tags that contains arrays. Each array element should become its own row. Which function should be used?</h6>
-<p>⬜ explode<br>
-⬜ split<br>
-⬜ flatten<br>
-⬜ collect_list</p>
-<h6 id="a-column-full_name-contains-values-like-ada-lovelace-which-expression-creates-an-array-of-the-first-and-last-names">A column full_name contains values like &lsquo;Ada Lovelace&rsquo;. Which expression creates an array of the first and last names?</h6>
+<p>⬜ <code>explode</code><br>
+⬜ <code>split</code><br>
+⬜ <code>flatten</code><br>
+⬜ <code>collect_list</code></p>
+<h6 id="a-column-full_name-contains-values-like-ada-lovelace-which-expression-creates-an-array-of-the-first-and-last-names">A column <code>full_name</code> contains values like &lsquo;Ada Lovelace&rsquo;. Which expression creates an array of the first and last names?</h6>
 <p>⬜ <code>explode(col(&quot;full_name&quot;), &quot; &quot;)</code><br>
 ⬜ <code>split(col(&quot;full_name&quot;), &quot; &quot;)</code><br>
 ⬜ <code>substring(col(&quot;full_name&quot;), &quot; &quot;)</code><br>
 ⬜ <code>concat_ws(&quot; &quot;, col(&quot;full_name&quot;))</code></p>
-<h6 id="which-method-removes-duplicate-rows-based-only-on-the-columns-customer_id-and-order_date">Which method removes duplicate rows based only on the columns customer_id and order_date?</h6>
+<h6 id="which-method-removes-duplicate-rows-based-only-on-the-columns-customer_id-and-order_date">Which method removes duplicate rows based only on the columns <code>customer_id</code> and <code>order_date</code>?</h6>
 <p>⬜ <code>df.distinct([&quot;customer_id&quot;, &quot;order_date&quot;])</code><br>
 ⬜ <code>df.dropDuplicates([&quot;customer_id&quot;, &quot;order_date&quot;])</code><br>
 ⬜ <code>df.dropna(subset=[&quot;customer_id&quot;, &quot;order_date&quot;])</code><br>
 ⬜ <code>df.drop(&quot;customer_id&quot;, &quot;order_date&quot;)</code></p>
 <h6 id="counting-exact-distinct-users-over-billions-of-rows-is-too-slow-an-estimate-within-a-small-error-is-acceptable-which-function-should-be-used">Counting exact distinct users over billions of rows is too slow. An estimate within a small error is acceptable. Which function should be used?</h6>
-<p>⬜ countDistinct<br>
-⬜ count<br>
-⬜ sum_distinct<br>
-⬜ approx_count_distinct</p>
+<p>⬜ <code>countDistinct</code><br>
+⬜ <code>count</code><br>
+⬜ <code>sum_distinct</code><br>
+⬜ <code>approx_count_distinct</code></p>
 <h6 id="which-method-returns-count-mean-standard-deviation-min-and-max-for-numeric-columns">Which method returns count, mean, standard deviation, min and max for numeric columns?</h6>
 <p>⬜ <code>df.describe()</code><br>
 ⬜ <code>df.printSchema()</code><br>
 ⬜ <code>df.explain()</code><br>
 ⬜ <code>df.columns</code></p>
-<h6 id="a-column-event_ts-holds-unix-epoch-seconds-which-expression-converts-it-to-a-yyyy-mm-dd-string">A column event_ts holds Unix epoch seconds. Which expression converts it to a &lsquo;yyyy-MM-dd&rsquo; string?</h6>
+<h6 id="a-column-event_ts-holds-unix-epoch-seconds-which-expression-converts-it-to-a-yyyy-mm-dd-string">A column <code>event_ts</code> holds Unix epoch seconds. Which expression converts it to a &lsquo;yyyy-MM-dd&rsquo; string?</h6>
 <p>⬜ <code>unix_timestamp(col(&quot;event_ts&quot;), &quot;yyyy-MM-dd&quot;)</code><br>
 ⬜ <code>to_date(col(&quot;event_ts&quot;))</code><br>
 ⬜ <code>from_unixtime(col(&quot;event_ts&quot;), &quot;yyyy-MM-dd&quot;)</code><br>
@@ -972,10 +972,10 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ Collect the large table to the driver and loop over it<br>
 ⬜ Use a broadcast join on the small table</p>
 <h6 id="two-dataframes-have-the-same-columns-but-in-a-different-order-which-method-combines-their-rows-by-matching-column-names-rather-than-positions">Two DataFrames have the same columns but in a different order. Which method combines their rows by matching column names rather than positions?</h6>
-<p>⬜ union<br>
-⬜ unionByName<br>
-⬜ join<br>
-⬜ crossJoin</p>
+<p>⬜ <code>union</code><br>
+⬜ <code>unionByName</code><br>
+⬜ <code>join</code><br>
+⬜ <code>crossJoin</code></p>
 <h6 id="which-join-returns-all-rows-from-the-left-dataframe-and-the-matching-rows-from-the-right-with-nulls-where-there-is-no-match">Which join returns all rows from the left DataFrame and the matching rows from the right, with nulls where there is no match?</h6>
 <p>⬜ An inner join<br>
 ⬜ A left anti join<br>
@@ -988,10 +988,10 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ Accumulators are variables that tasks can only add to<br>
 ⬜ Accumulators can be read reliably inside any task running on an executor</p>
 <h6 id="a-python-function-must-be-applied-to-each-value-of-a-column-which-approach-creates-a-udf-that-can-be-used-with-the-dataframe-api">A Python function must be applied to each value of a column. Which approach creates a UDF that can be used with the DataFrame API?</h6>
-<p>⬜ df.map(my_func) on the DataFrame directly<br>
-⬜ spark.register(my_func) without a return type<br>
-⬜ df.apply(my_func, axis=1) as in pandas<br>
-⬜ Wrap it with udf() and a return type</p>
+<p>⬜ <code>df.map(my_func)</code> on the DataFrame directly<br>
+⬜ <code>spark.register(my_func)</code> without a return type<br>
+⬜ <code>df.apply(my_func, axis=1)</code> as in pandas<br>
+⬜ Wrap it with <code>udf()</code> and a return type</p>
 <h6 id="why-should-built-in-spark-sql-functions-be-preferred-over-python-udfs-when-possible">Why should built-in Spark SQL functions be preferred over Python UDFs when possible?</h6>
 <p>⬜ Python UDFs cannot return any value to the DataFrame<br>
 ⬜ Built-in functions only run on the driver, which is faster<br>
@@ -1011,10 +1011,10 @@ div[autonumbering] p { font-size: 15px;}
 <h3 id="domain-4-troubleshooting-and-tuning-apache-spark-dataframe-api-applications-10">Domain 4: Troubleshooting and Tuning Apache Spark DataFrame API Applications (10%)</h3>
 <hr>
 <h6 id="a-dataframe-with-2000-partitions-is-filtered-down-to-a-small-result-before-writing-which-method-reduces-the-number-of-partitions-without-a-full-shuffle">A DataFrame with 2,000 partitions is filtered down to a small result before writing. Which method reduces the number of partitions without a full shuffle?</h6>
-<p>⬜ coalesce<br>
-⬜ repartition<br>
-⬜ sortWithinPartitions<br>
-⬜ crossJoin</p>
+<p>⬜ <code>coalesce</code><br>
+⬜ <code>repartition</code><br>
+⬜ <code>sortWithinPartitions</code><br>
+⬜ <code>crossJoin</code></p>
 <h6 id="which-two-benefits-does-adaptive-query-execution-aqe-provide-choose-two">Which TWO benefits does Adaptive Query Execution (AQE) provide? (Choose two.)</h6>
 <p>⬜ It coalesces small shuffle partitions after a shuffle<br>
 ⬜ It removes the need for any shuffles in a query<br>
@@ -1028,7 +1028,7 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ Driver overload; collecting the data balances it</p>
 <h6 id="an-executor-fails-with-an-outofmemoryerror-during-a-large-aggregation-where-should-the-team-look-first-to-diagnose-it">An executor fails with an OutOfMemoryError during a large aggregation. Where should the team look first to diagnose it?</h6>
 <p>⬜ The cluster&rsquo;s DNS configuration<br>
-⬜ The DataFrame&rsquo;s printSchema() output<br>
+⬜ The DataFrame&rsquo;s <code>printSchema()</code> output<br>
 ⬜ Executor logs and the Spark UI metrics<br>
 ⬜ The source code of the Spark SQL parser</p>
 <hr>
@@ -1050,13 +1050,13 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ A location to store the query&rsquo;s Python source code<br>
 ⬜ A folder for executor logs to be uploaded</p>
 <h6 id="a-query-counts-events-in-10-minute-windows-by-event-time-late-data-can-arrive-up-to-15-minutes-late-what-should-be-used-so-old-state-can-be-dropped">A query counts events in 10-minute windows by event time. Late data can arrive up to 15 minutes late. What should be used so old state can be dropped?</h6>
-<p>⬜ A trigger of 15 minutes on the writeStream<br>
+<p>⬜ A trigger of 15 minutes on the <code>writeStream</code><br>
 ⬜ A checkpoint location in a different folder<br>
-⬜ dropDuplicates() on the window column only<br>
-⬜ withWatermark(&ldquo;event_time&rdquo;, &ldquo;15 minutes&rdquo;) before the windowed aggregation</p>
+⬜ <code>dropDuplicates()</code> on the window column only<br>
+⬜ <code>withWatermark(&quot;event_time&quot;, &quot;15 minutes&quot;)</code> before the windowed aggregation</p>
 <h6 id="a-stream-may-deliver-the-same-event-twice-how-can-duplicates-be-removed-while-keeping-state-bounded">A stream may deliver the same event twice. How can duplicates be removed while keeping state bounded?</h6>
-<p>⬜ Combine withWatermark with dropDuplicates on ID and time<br>
-⬜ Use dropDuplicates on the event ID with no watermark at all<br>
+<p>⬜ Combine <code>withWatermark</code> with <code>dropDuplicates</code> on ID and time<br>
+⬜ Use <code>dropDuplicates</code> on the event ID with no watermark at all<br>
 ⬜ Use complete output mode so duplicates are overwritten<br>
 ⬜ Use coalesce(1) so all events go to one partition</p>
 <hr>
