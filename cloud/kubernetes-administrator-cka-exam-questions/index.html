@@ -15,7 +15,7 @@
 <meta property="og:url" content="https://codingnconcepts.com/cloud/kubernetes-administrator-cka-exam-questions/" />
 <meta property="og:image" content="https://codingnconcepts.com/img/badge/kubernetes-cka.png" />
 <meta property="article:published_time" content="2026-09-06T00:00:00+00:00" />
-<meta property="article:modified_time" content="2026-11-12T00:00:00+00:00" />
+<meta property="article:modified_time" content="2026-12-22T00:00:00+00:00" />
 <meta property="og:site_name" content="CodingNConcepts" />
 
 <meta property="article:author" content="https://www.facebook.com/codingnconcepts" />
@@ -85,7 +85,7 @@
     "copyrightYear": "2026",
     "dateCreated": "2026-09-06T00:00:00.00Z",
     "datePublished": "2026-09-06T00:00:00.00Z",
-    "dateModified": "2026-11-12T00:00:00.00Z",
+    "dateModified": "2026-12-22T00:00:00.00Z",
     "publisher":{
         "@type":"Organization",
         "name": "Coding N Concepts",
@@ -99,7 +99,7 @@
     },
     "image": ["https://codingnconcepts.com/img/badge/kubernetes-cka.png"],
     "url": "https://codingnconcepts.com/cloud/kubernetes-administrator-cka-exam-questions/",
-    "wordCount": 3400 ,
+    "wordCount": 3412 ,
     "genre": ["CNCF","Kubernetes","Certification","DevOps"],
     "keywords":  null 
 }
@@ -562,6 +562,14 @@
 					</a>
 					</li>
 				
+					<li class="menu__item">
+					<a class="menu__link" href="/us-driving/">
+						
+						<span class="menu__text">US Driving</span>
+						
+					</a>
+					</li>
+				
 			</ul>
 		</li>
 		<li class="menu__item menu__dropdown">
@@ -710,7 +718,7 @@
 </div>
 <div class="meta__item-datetime meta__item">
 	<svg class="meta__icon icon icon-time" width="16" height="14" viewBox="0 0 30 28"><path d="M15 0C7 0 1 6 1 14s6 14 14 14 14-6 14-14S23 0 15 0zm0 25C9 25 4 20 4 14S9 3 15 3s11 5 11 11-5 11-11 11zm1-18h-2v8.4l6.8 4.4L22 18l-6-3.8V7z"/></svg>
-	<time class="meta__text" datetime="2026-11-12T00:00:00Z">Last Modified: Nov 12, 2026</time>
+	<time class="meta__text" datetime="2026-12-22T00:00:00Z">Last Modified: Dec 22, 2026</time>
 </div>
 
 <div class="meta__item-categories meta__item">
@@ -855,10 +863,10 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ Certificates only need to be renewed once, at initial cluster creation, and never again.<br>
 ⬜ Worker nodes do not require any certificates to join a cluster.</p>
 <h6 id="an-administrator-needs-to-perform-maintenance-on-a-worker-node-and-wants-to-safely-evict-all-pods-from-it-while-preventing-new-pods-from-being-scheduled-there-which-command-sequence-is-correct">An administrator needs to perform maintenance on a worker node and wants to safely evict all Pods from it while preventing new Pods from being scheduled there. Which command sequence is correct?</h6>
-<p>⬜ kubectl delete node, then kubectl create node<br>
-⬜ kubectl cordon <node>, then kubectl drain <node><br>
-⬜ kubectl taint <node> only, with no cordon or drain<br>
-⬜ kubectl scale node <node> &ndash;replicas=0</p>
+<p>⬜ <code>kubectl delete node</code>, then <code>kubectl create node</code><br>
+⬜ <code>kubectl cordon &lt;node&gt;</code>, then <code>kubectl drain &lt;node&gt;</code><br>
+⬜ <code>kubectl taint &lt;node&gt;</code> only, with no cordon or drain<br>
+⬜ <code>kubectl scale node &lt;node&gt; --replicas=0</code></p>
 <h6 id="a-platform-team-wants-to-extend-the-kubernetes-api-with-their-own-custom-object-type-such-as-a-database-resource-that-can-be-managed-with-standard-kubectl-commands-which-kubernetes-feature-enables-this">A platform team wants to extend the Kubernetes API with their own custom object type, such as a <code>Database</code> resource, that can be managed with standard <code>kubectl</code> commands. Which Kubernetes feature enables this?</h6>
 <p>⬜ A ConfigMap<br>
 ⬜ A Custom Resource Definition (CRD)<br>
@@ -1003,15 +1011,15 @@ div[autonumbering] p { font-size: 15px;}
 <h3 id="domain-5-troubleshooting-30">Domain 5: Troubleshooting (30%)</h3>
 <hr>
 <h6 id="a-pod-is-stuck-in-pending-status-and-never-gets-scheduled-which-command-should-an-administrator-run-first-to-see-the-scheduling-related-events-explaining-why">A Pod is stuck in <code>Pending</code> status and never gets scheduled. Which command should an administrator run FIRST to see the scheduling-related events explaining why?</h6>
-<p>⬜ kubectl logs <pod-name><br>
-⬜ kubectl describe pod <pod-name><br>
-⬜ kubectl delete pod <pod-name><br>
-⬜ kubectl top pod <pod-name></p>
+<p>⬜ <code>kubectl logs &lt;pod-name&gt;</code><br>
+⬜ <code>kubectl describe pod &lt;pod-name&gt;</code><br>
+⬜ <code>kubectl delete pod &lt;pod-name&gt;</code><br>
+⬜ <code>kubectl top pod &lt;pod-name&gt;</code></p>
 <h6 id="a-pods-container-keeps-restarting-repeatedly-and-kubectl-get-pods-shows-its-status-as-crashloopbackoff-which-command-is-most-useful-to-see-why-the-container-is-crashing-including-logs-from-its-previous-run-before-the-restart">A Pod&rsquo;s container keeps restarting repeatedly and <code>kubectl get pods</code> shows its status as <code>CrashLoopBackOff</code>. Which command is MOST useful to see why the container is crashing, including logs from its previous run before the restart?</h6>
-<p>⬜ kubectl logs <pod-name> &ndash;previous<br>
-⬜ kubectl get nodes<br>
-⬜ kubectl cordon <node><br>
-⬜ kubectl scale deployment <name> &ndash;replicas=0</p>
+<p>⬜ <code>kubectl logs &lt;pod-name&gt; --previous</code><br>
+⬜ <code>kubectl get nodes</code><br>
+⬜ <code>kubectl cordon &lt;node&gt;</code><br>
+⬜ <code>kubectl scale deployment &lt;name&gt; --replicas=0</code></p>
 <h6 id="an-administrator-suspects-that-the-kube-scheduler-static-pod-on-the-control-plane-node-has-failed-to-start-where-should-they-look-to-find-the-relevant-static-pod-manifest-and-container-logs-on-that-node">An administrator suspects that the kube-scheduler static Pod on the control-plane node has failed to start. Where should they look to find the relevant static Pod manifest and container logs on that node?</h6>
 <p>⬜ Inside a ConfigMap named <code>kube-scheduler-config</code>.<br>
 ⬜ The static Pod manifests directory (commonly /etc/kubernetes/manifests) and the container runtime/kubelet logs on that node.<br>
@@ -1048,10 +1056,10 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ Restart the kube-scheduler only.<br>
 ⬜ Apply a new StorageClass.</p>
 <h6 id="which-command-shows-the-recent-lifecycle-events-for-a-specific-object-such-as-a-pod-deployment-or-node-which-is-often-the-fastest-way-to-understand-what-went-wrong">Which command shows the recent lifecycle events for a specific object (such as a Pod, Deployment, or Node), which is often the fastest way to understand what went wrong?</h6>
-<p>⬜ kubectl apply -f<br>
-⬜ kubectl describe <resource> <name><br>
-⬜ kubectl config view<br>
-⬜ kubectl api-resources</p>
+<p>⬜ <code>kubectl apply -f</code><br>
+⬜ <code>kubectl describe &lt;resource&gt; &lt;name&gt;</code><br>
+⬜ <code>kubectl config view</code><br>
+⬜ <code>kubectl api-resources</code></p>
 <h6 id="a-company-wants-application-container-logs-to-be-collected-and-made-durably-available-even-after-pods-are-deleted-or-rescheduled-across-the-whole-cluster-which-kubernetes-native-approach-directly-provides-this-out-of-the-box">A company wants application container logs to be collected and made durably available even after Pods are deleted or rescheduled, across the whole cluster. Which Kubernetes-native approach directly provides this out of the box?</h6>
 <p>⬜ Kubernetes provides this automatically with no additional setup required.<br>
 ⬜ Kubernetes itself does not provide durable, cluster-wide log aggregation out of the box; a cluster-level logging architecture (e.g., a node-level logging agent shipping logs to a backend) must be deployed.<br>
@@ -1399,6 +1407,7 @@ div[autonumbering] p { font-size: 15px;}
 				<li><a class="footer__link" href="/iiqe/">IIQE</a></li>
 				<li><a class="footer__link" href="/uae/">UAE Driving</a></li>
 				<li><a class="footer__link" href="/uk-driving/">UK Driving</a></li>
+				<li><a class="footer__link" href="/us-driving/">US Driving</a></li>
 			</ul>
 		</nav>
 		<nav class="footer__col" aria-label="Tutorials">

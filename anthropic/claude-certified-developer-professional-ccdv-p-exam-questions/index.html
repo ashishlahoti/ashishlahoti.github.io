@@ -15,7 +15,7 @@
 <meta property="og:url" content="https://codingnconcepts.com/anthropic/claude-certified-developer-professional-ccdv-p-exam-questions/" />
 <meta property="og:image" content="https://codingnconcepts.com/img/badge/anthropic-ccdv-p.png" />
 <meta property="article:published_time" content="2026-12-12T00:00:00+00:00" />
-<meta property="article:modified_time" content="2026-12-12T00:00:00+00:00" />
+<meta property="article:modified_time" content="2026-12-22T00:00:00+00:00" />
 <meta property="og:site_name" content="CodingNConcepts" />
 
 <meta property="article:author" content="https://www.facebook.com/codingnconcepts" />
@@ -85,7 +85,7 @@
     "copyrightYear": "2026",
     "dateCreated": "2026-12-12T00:00:00.00Z",
     "datePublished": "2026-12-12T00:00:00.00Z",
-    "dateModified": "2026-12-12T00:00:00.00Z",
+    "dateModified": "2026-12-22T00:00:00.00Z",
     "publisher":{
         "@type":"Organization",
         "name": "Coding N Concepts",
@@ -562,6 +562,14 @@
 					</a>
 					</li>
 				
+					<li class="menu__item">
+					<a class="menu__link" href="/us-driving/">
+						
+						<span class="menu__text">US Driving</span>
+						
+					</a>
+					</li>
+				
 			</ul>
 		</li>
 		<li class="menu__item menu__dropdown">
@@ -710,7 +718,7 @@
 </div>
 <div class="meta__item-datetime meta__item">
 	<svg class="meta__icon icon icon-time" width="16" height="14" viewBox="0 0 30 28"><path d="M15 0C7 0 1 6 1 14s6 14 14 14 14-6 14-14S23 0 15 0zm0 25C9 25 4 20 4 14S9 3 15 3s11 5 11 11-5 11-11 11zm1-18h-2v8.4l6.8 4.4L22 18l-6-3.8V7z"/></svg>
-	<time class="meta__text" datetime="2026-12-12T00:00:00Z">Last Modified: Dec 12, 2026</time>
+	<time class="meta__text" datetime="2026-12-22T00:00:00Z">Last Modified: Dec 22, 2026</time>
 </div>
 
 <div class="meta__item-categories meta__item">
@@ -897,23 +905,23 @@ div[autonumbering] p { font-size: 15px;}
 <h6 id="a-due-diligence-agent-runs-for-about-45-minutes-and-makes-several-hundred-tool-calls-per-job-when-its-container-is-recycled-mid-run-the-job-restarts-from-the-first-step-which-wastes-tokens-and-sometimes-produces-a-different-result-than-the-first-half-of-the-run-which-design-change-addresses-this-best">A due-diligence agent runs for about 45 minutes and makes several hundred tool calls per job. When its container is recycled mid-run, the job restarts from the first step, which wastes tokens and sometimes produces a different result than the first half of the run. Which design change addresses this best?</h6>
 <p>⬜ Retry the whole job automatically up to three times from the first step, because a full restart of the agent loop guarantees the same final result as the interrupted run would have produced<br>
 ⬜ Persist the agent&rsquo;s progress as it runs and resume the job from the point of failure, instead of restarting the whole run when an error or restart happens<br>
-⬜ Raise max_tokens on every request so that each step finishes faster and the run completes before the container scheduler is likely to recycle the instance<br>
+⬜ Raise <code>max_tokens</code> on every request so that each step finishes faster and the run completes before the container scheduler is likely to recycle the instance<br>
 ⬜ Move the agent to the Message Batches API so that the long run is processed asynchronously and cannot be interrupted by the container platform</p>
 <h6 id="an-agent-sdk-service-supports-research-projects-that-users-revisit-a-few-times-a-day-between-visits-a-session-can-sit-idle-for-hours-and-the-team-wants-containers-to-scale-to-zero-while-idle-without-losing-the-conversation-which-hosting-pattern-fits-best">An Agent SDK service supports research projects that users revisit a few times a day. Between visits a session can sit idle for hours, and the team wants containers to scale to zero while idle without losing the conversation. Which hosting pattern fits best?</h6>
 <p>⬜ A single shared container that runs every user&rsquo;s session in one subprocess, so that idle sessions consume no extra memory between visits<br>
 ⬜ Ephemeral sessions: create a container for each task and destroy it with its local disk when the task completes, starting a new session on the next visit<br>
-⬜ Hybrid sessions: ephemeral containers that load the session from a SessionStore when the user returns and resume it by session ID<br>
+⬜ Hybrid sessions: ephemeral containers that load the session from a <code>SessionStore</code> when the user returns and resume it by session ID<br>
 ⬜ Long-running sessions: keep one container per user running permanently so that the subprocess and its local transcript are always available when needed</p>
-<h6 id="after-moving-an-agent-sdk-service-to-hybrid-sessions-with-a-sessionstore-adapter-resumed-sessions-show-the-full-conversation-history-but-report-files-and-claudemd-notes-that-the-agent-wrote-during-earlier-visits-are-missing-what-explains-this-and-what-is-the-fix">After moving an Agent SDK service to hybrid sessions with a SessionStore adapter, resumed sessions show the full conversation history, but report files and CLAUDE.md notes that the agent wrote during earlier visits are missing. What explains this, and what is the fix?</h6>
-<p>⬜ SessionStore mirrors only session transcripts, so working-directory artifacts and memory files need their own durable storage such as a mounted volume or an object-store sync<br>
+<h6 id="after-moving-an-agent-sdk-service-to-hybrid-sessions-with-a-sessionstore-adapter-resumed-sessions-show-the-full-conversation-history-but-report-files-and-claudemd-notes-that-the-agent-wrote-during-earlier-visits-are-missing-what-explains-this-and-what-is-the-fix">After moving an Agent SDK service to hybrid sessions with a <code>SessionStore</code> adapter, resumed sessions show the full conversation history, but report files and <code>CLAUDE.md</code> notes that the agent wrote during earlier visits are missing. What explains this, and what is the fix?</h6>
+<p>⬜ <code>SessionStore</code> mirrors only session transcripts, so working-directory artifacts and memory files need their own durable storage such as a mounted volume or an object-store sync<br>
 ⬜ The agent must call compaction before each visit ends, because compaction writes every file the agent created into the stored session transcript<br>
 ⬜ Resumed sessions always start in a new empty directory by design, so the agent should regenerate every earlier report from the transcript on each visit<br>
-⬜ The SessionStore adapter is misconfigured, because a correctly configured store persists the transcript, the whole working directory and every CLAUDE.md memory file automatically on each turn</p>
+⬜ The <code>SessionStore</code> adapter is misconfigured, because a correctly configured store persists the transcript, the whole working directory and every <code>CLAUDE.md</code> memory file automatically on each turn</p>
 <h6 id="a-team-runs-an-agent-that-must-build-a-large-internal-web-application-over-dozens-of-sessions-each-in-a-fresh-context-window-later-sessions-often-redo-finished-work-or-declare-the-project-complete-too-early-which-harness-design-follows-anthropics-guidance-for-long-running-agents">A team runs an agent that must build a large internal web application over dozens of sessions, each in a fresh context window. Later sessions often redo finished work or declare the project complete too early. Which harness design follows Anthropic&rsquo;s guidance for long-running agents?</h6>
 <p>⬜ Turn off compaction and clear all tool results after each step so that every new session starts with a fully empty context and no assumptions<br>
 ⬜ Give each session the whole project specification and ask it to build as much of the application as it can before its context window fills up, then commit all of its work in one final pass<br>
 ⬜ Raise the context window to the largest size available so that a single session can finish the whole application, relying on automatic compaction instead of a feature list or progress file<br>
-⬜ Have a first session write a feature list and progress notes, then have each later session read them and the git log, work on one feature, test it and commit before ending</p>
+⬜ Have a first session write a feature list and progress notes, then have each later session read them and the <code>git log</code>, work on one feature, test it and commit before ending</p>
 <h6 id="a-support-research-agent-runs-for-hours-its-context-fills-with-large-stale-tool-results-yet-the-agent-must-still-remember-customer-facts-it-learned-early-in-the-run-which-combination-of-api-features-best-addresses-both-needs">A support-research agent runs for hours. Its context fills with large, stale tool results, yet the agent must still remember customer facts it learned early in the run. Which combination of API features best addresses both needs?</h6>
 <p>⬜ Structured outputs on every tool result, so that each result is forced into a compact JSON schema and takes up less room in the context window as the run continues for hours<br>
 ⬜ Context editing to clear old tool results automatically, together with the memory tool so the agent saves important facts outside the context window before they are cleared<br>
@@ -926,12 +934,12 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ An autonomous agent that decides its own steps for each update, since agents generally give higher quality than workflows on high-volume production tasks, including deciding when a check can be skipped</p>
 <h6 id="an-agent-sdk-orchestrator-delegates-research-to-subagents-and-during-one-incident-a-subagent-spawned-its-own-subagents-until-the-run-had-consumed-far-more-budget-than-expected-which-control-should-the-team-put-in-place">An Agent SDK orchestrator delegates research to subagents, and during one incident a subagent spawned its own subagents until the run had consumed far more budget than expected. Which control should the team put in place?</h6>
 <p>⬜ Remove the Agent tool from the orchestrator so that it can no longer delegate work, and run every research task in the main agent&rsquo;s context instead<br>
-⬜ Lower max_tokens on the orchestrator&rsquo;s requests so that it writes shorter delegation instructions, which in turn makes every subagent in the delegated tree consume fewer tokens overall<br>
+⬜ Lower <code>max_tokens</code> on the orchestrator&rsquo;s requests so that it writes shorter delegation instructions, which in turn makes every subagent in the delegated tree consume fewer tokens overall<br>
 ⬜ Cap subagent nesting depth, the number of subagents running at once and the total spend of a run, so delegation can&rsquo;t grow without limit<br>
 ⬜ Switch every subagent to the largest model, since stronger models make better delegation decisions and stop spawning subagents on their own</p>
 <h6 id="a-self-hosted-agent-sdk-service-launches-60-subagents-at-once-for-large-analysis-jobs-two-problems-appear-wide-fan-outs-trigger-rate-limit-errors-and-one-stalled-subagent-can-keep-a-job-open-indefinitely-which-two-changes-does-the-hosting-guide-recommend-select-two">A self-hosted Agent SDK service launches 60 subagents at once for large analysis jobs. Two problems appear: wide fan-outs trigger rate-limit errors, and one stalled subagent can keep a job open indefinitely. Which two changes does the hosting guide recommend? (select two)</h6>
 <p>⬜ Rely on the SDK&rsquo;s built-in top-level session timeout to stop any job that runs longer than the default limit<br>
-⬜ Raise the SDK client&rsquo;s max_retries to a very high value so that rate-limited subagents keep retrying until the burst passes<br>
+⬜ Raise the SDK client&rsquo;s <code>max_retries</code> to a very high value so that rate-limited subagents keep retrying until the burst passes<br>
 ⬜ Set a turn limit in each subagent&rsquo;s definition, because there is no per-subagent wall-clock deadline<br>
 ⬜ Break wide fan-outs into smaller batches of subagents instead of issuing one wide dispatch<br>
 ⬜ Run all 60 subagents in a single shared context window so that they count as one request against the rate limit</p>
@@ -962,7 +970,7 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ A regional outage, which the service should handle by switching every request to the Message Batches API until the outage is over<br>
 ⬜ The organization has reached its spend cap, which keeps failing until access resumes, so the service should detect this error code, stop retrying and alert someone to act<br>
 ⬜ A temporary burst over the requests-per-minute limit, which always clears within a minute, so the retry loop should simply continue with a shorter wait between attempts</p>
-<h6 id="a-team-launches-a-backfill-job-that-takes-its-claude-traffic-from-almost-nothing-to-near-its-itpm-limit-within-a-few-seconds-many-requests-fail-with-429-even-though-usage-is-below-the-published-per-minute-limits-and-the-error-code-is-ramp_limit_exceeded-what-should-the-team-do">A team launches a backfill job that takes its Claude traffic from almost nothing to near its ITPM limit within a few seconds. Many requests fail with 429 even though usage is below the published per-minute limits, and the error code is ramp_limit_exceeded. What should the team do?</h6>
+<h6 id="a-team-launches-a-backfill-job-that-takes-its-claude-traffic-from-almost-nothing-to-near-its-itpm-limit-within-a-few-seconds-many-requests-fail-with-429-even-though-usage-is-below-the-published-per-minute-limits-and-the-error-code-is-ramp_limit_exceeded-what-should-the-team-do">A team launches a backfill job that takes its Claude traffic from almost nothing to near its ITPM limit within a few seconds. Many requests fail with 429 even though usage is below the published per-minute limits, and the error code is <code>ramp_limit_exceeded</code>. What should the team do?</h6>
 <p>⬜ Split the job across several API keys in the same organization so that each key gets its own separate ramp allowance and per-minute limits<br>
 ⬜ Wait at least the retry-after time and then raise traffic gradually, one step per minute, instead of jumping straight to full load<br>
 ⬜ Retry each failed request immediately in a tight loop, since ramp limits reset at the start of every second rather than over minutes<br>
@@ -970,34 +978,34 @@ div[autonumbering] p { font-size: 15px;}
 <h6 id="a-document-analysis-service-sends-the-same-60000-token-policy-manual-with-every-request-followed-by-a-short-question-it-keeps-hitting-its-input-tokens-per-minute-itpm-limit-which-change-raises-its-effective-throughput-the-most-without-a-limit-increase">A document-analysis service sends the same 60,000-token policy manual with every request, followed by a short question. It keeps hitting its input-tokens-per-minute (ITPM) limit. Which change raises its effective throughput the most without a limit increase?</h6>
 <p>⬜ Cache the shared manual with prompt caching, because cache reads do not count toward the default ITPM limit, while only the uncached part of each request does<br>
 ⬜ Stream every response, because streamed requests are measured against a separate streaming quota for the organization that does not include any of the request&rsquo;s input tokens<br>
-⬜ Lower max_tokens on each request, because ITPM counts the max_tokens value of every request instead of the input tokens actually sent<br>
+⬜ Lower <code>max_tokens</code> on each request, because ITPM counts the <code>max_tokens</code> value of every request instead of the input tokens actually sent<br>
 ⬜ Send the manual in the user message instead of the system prompt, since input tokens in user messages are excluded from the ITPM calculation for every model class</p>
 <h6 id="an-organization-runs-a-customer-facing-chat-product-and-an-internal-bulk-summarization-pipeline-under-the-same-claude-organization-when-the-pipeline-runs-customers-see-rate-limit-errors-what-is-the-most-direct-way-to-protect-the-customer-facing-traffic">An organization runs a customer-facing chat product and an internal bulk-summarization pipeline under the same Claude organization. When the pipeline runs, customers see rate-limit errors. What is the most direct way to protect the customer-facing traffic?</h6>
-<p>⬜ Raise max_retries in the chat product&rsquo;s SDK client so that customer requests keep retrying until the pipeline&rsquo;s run has finished<br>
+<p>⬜ Raise <code>max_retries</code> in the chat product&rsquo;s SDK client so that customer requests keep retrying until the pipeline&rsquo;s run has finished<br>
 ⬜ Switch the chat product to a larger model, because larger models are served from a separate capacity pool and are never affected by other workloads in the same organization<br>
 ⬜ Put the pipeline in its own workspace and set lower rate limits for that workspace, so it can&rsquo;t use up the capacity the chat product depends on<br>
 ⬜ Give the pipeline a separate API key in the same workspace, because each API key receives its own independent rate limits on both the Messages API and the Message Batches API</p>
-<h6 id="a-report-generator-sends-non-streaming-requests-with-a-very-large-max_tokens-value-some-requests-run-for-many-minutes-and-a-few-fail-because-a-corporate-network-drops-the-idle-connection-before-the-response-arrives-what-does-the-documentation-recommend">A report generator sends non-streaming requests with a very large max_tokens value. Some requests run for many minutes, and a few fail because a corporate network drops the idle connection before the response arrives. What does the documentation recommend?</h6>
+<h6 id="a-report-generator-sends-non-streaming-requests-with-a-very-large-max_tokens-value-some-requests-run-for-many-minutes-and-a-few-fail-because-a-corporate-network-drops-the-idle-connection-before-the-response-arrives-what-does-the-documentation-recommend">A report generator sends non-streaming requests with a very large <code>max_tokens</code> value. Some requests run for many minutes, and a few fail because a corporate network drops the idle connection before the response arrives. What does the documentation recommend?</h6>
 <p>⬜ Split every report into one-sentence requests so that no single request takes longer than a few seconds, whatever the report structure<br>
 ⬜ Lower the request timeout on the client so that slow requests fail fast and are retried automatically before the corporate network has a chance to drop the idle connection<br>
 ⬜ Send the request twice in parallel and keep whichever response arrives first, so that one of the two connections is likely to stay open<br>
-⬜ Use streaming or the Message Batches API for long-running requests, and avoid large max_tokens values on non-streaming calls</p>
+⬜ Use streaming or the Message Batches API for long-running requests, and avoid large <code>max_tokens</code> values on non-streaming calls</p>
 <h6 id="a-chat-backend-uses-the-official-sdk-with-streaming-the-http-response-begins-with-status-200-but-partway-through-the-stream-an-overloaded-error-event-arrives-and-the-user-is-left-with-half-an-answer-the-team-assumed-the-sdk-would-retry-this-automatically-what-should-they-understand-and-do">A chat backend uses the official SDK with streaming. The HTTP response begins with status 200, but partway through the stream an overloaded error event arrives, and the user is left with half an answer. The team assumed the SDK would retry this automatically. What should they understand and do?</h6>
 <p>⬜ Errors can arrive as events inside a stream after a 200 status, and the SDK does not retry them, so the application must handle the error event and decide whether to retry the request<br>
 ⬜ A 200 status guarantees that the response will complete, so the error event can be ignored and the partial text treated as the full answer<br>
-⬜ The stream can be resumed from the last token by sending the same request again with a resume flag set to the index of the last content_block_delta event received<br>
+⬜ The stream can be resumed from the last token by sending the same request again with a resume flag set to the index of the last <code>content_block_delta</code> event received<br>
 ⬜ The SDK always retries errors inside a stream transparently, so the half answer must come from a network proxy that buffers the server-sent event stream before the client sees it</p>
-<h6 id="an-agents-issue_refund-tool-calls-a-payment-api-during-an-incident-the-tool-call-timed-out-on-the-client-side-the-agent-retried-it-and-the-customer-was-refunded-twice-because-the-first-call-had-actually-succeeded-how-should-the-tool-be-made-safe-to-retry">An agent&rsquo;s issue_refund tool calls a payment API. During an incident, the tool call timed out on the client side, the agent retried it, and the customer was refunded twice, because the first call had actually succeeded. How should the tool be made safe to retry?</h6>
+<h6 id="an-agents-issue_refund-tool-calls-a-payment-api-during-an-incident-the-tool-call-timed-out-on-the-client-side-the-agent-retried-it-and-the-customer-was-refunded-twice-because-the-first-call-had-actually-succeeded-how-should-the-tool-be-made-safe-to-retry">An agent&rsquo;s <code>issue_refund</code> tool calls a payment API. During an incident, the tool call timed out on the client side, the agent retried it, and the customer was refunded twice, because the first call had actually succeeded. How should the tool be made safe to retry?</h6>
 <p>⬜ Send an idempotency key with each refund request, so a retried request with the same key returns the original result instead of creating a second refund<br>
-⬜ Tell Claude in the system prompt never to call issue_refund twice for the same order ID in one conversation, so that the model itself prevents duplicate refunds<br>
+⬜ Tell Claude in the system prompt never to call <code>issue_refund</code> twice for the same order ID in one conversation, so that the model itself prevents duplicate refunds<br>
 ⬜ Remove all retries from the agent loop and the payment client, so a timed-out refund is reported to the customer as failed and is never sent again by any component<br>
 ⬜ Lengthen the client timeout to several minutes so that the payment API always replies before the agent decides to retry the call</p>
 <h6 id="a-remote-mcp-server-adds-new-tools-at-runtime-as-customers-enable-features-some-connected-clients-keep-using-the-old-tool-list-until-they-reconnect-according-to-the-mcp-specification-how-should-the-server-let-clients-know-the-tool-list-has-changed">A remote MCP server adds new tools at runtime as customers enable features. Some connected clients keep using the old tool list until they reconnect. According to the MCP specification, how should the server let clients know the tool list has changed?</h6>
-<p>⬜ Declare the listChanged capability for tools and send a tools list-changed notification to subscribed clients, which then request tools/list again<br>
+<p>⬜ Declare the <code>listChanged</code> capability for tools and send a tools list-changed notification to subscribed clients, which then request tools/list again<br>
 ⬜ Return a JSON-RPC error on every tools/call until the client reconnects over the Streamable HTTP transport, which forces a fresh session and a new tools/list request<br>
 ⬜ Give each client a different tool list per connection, so that only connections opened after the change receive the updated tools and existing sessions are left unaffected<br>
 ⬜ Change the server&rsquo;s version number in every tool description, so that clients notice the difference the next time the model calls any of the server&rsquo;s tools and refresh their cached list</p>
-<h6 id="a-production-mcp-server-exposes-a-search_tickets-tool-that-returns-every-matching-ticket-with-full-history-agents-often-receive-tens-of-thousands-of-tokens-per-call-fill-their-context-and-then-miss-the-relevant-ticket-what-change-follows-anthropics-tool-design-guidance">A production MCP server exposes a search_tickets tool that returns every matching ticket with full history. Agents often receive tens of thousands of tokens per call, fill their context and then miss the relevant ticket. What change follows Anthropic&rsquo;s tool-design guidance?</h6>
+<h6 id="a-production-mcp-server-exposes-a-search_tickets-tool-that-returns-every-matching-ticket-with-full-history-agents-often-receive-tens-of-thousands-of-tokens-per-call-fill-their-context-and-then-miss-the-relevant-ticket-what-change-follows-anthropics-tool-design-guidance">A production MCP server exposes a <code>search_tickets</code> tool that returns every matching ticket with full history. Agents often receive tens of thousands of tokens per call, fill their context and then miss the relevant ticket. What change follows Anthropic&rsquo;s tool-design guidance?</h6>
 <p>⬜ Compress the results with gzip and base64-encode them before returning them from the MCP server, so the agent receives the full ticket history in fewer tokens on each call<br>
 ⬜ Return concise, relevant results by default, with pagination, filtering or a response-format option so the agent can ask for more detail only when it needs it<br>
 ⬜ Keep returning every ticket in full with no pagination, but raise the model&rsquo;s context window, since a larger window lets the agent read through all of the results anyway<br>
@@ -1026,24 +1034,24 @@ div[autonumbering] p { font-size: 15px;}
 <h3 id="domain-3-observability-and-production-monitoring-12">Domain 3: Observability and Production Monitoring (12%)</h3>
 <h6 id="a-platform-team-rolls-out-claude-code-to-800-engineers-and-must-send-usage-metrics-and-events-to-the-companys-opentelemetry-collector-engineers-must-not-be-able-to-point-the-telemetry-somewhere-else-or-turn-it-off-how-should-this-be-configured">A platform team rolls out Claude Code to 800 engineers and must send usage metrics and events to the company&rsquo;s OpenTelemetry collector. Engineers must not be able to point the telemetry somewhere else or turn it off. How should this be configured?</h6>
 <p>⬜ Ask each engineer to add the telemetry variables to their own shell profile, and audit a sample of laptops every quarter to confirm they are set<br>
-⬜ Set CLAUDE_CODE_ENABLE_TELEMETRY and the OTLP exporter variables in managed settings, which take precedence over user settings and lock the OTLP destination<br>
+⬜ Set <code>CLAUDE_CODE_ENABLE_TELEMETRY</code> and the OTLP exporter variables in managed settings, which take precedence over user settings and lock the OTLP destination<br>
 ⬜ Commit the telemetry variables to each repository&rsquo;s project settings file, which engineers can&rsquo;t override from their own user or local settings<br>
-⬜ Enable the claude_code.session.count metric in the Claude Console, which turns on telemetry for every engineer in the organization without any client configuration</p>
+⬜ Enable the <code>claude_code.session.count</code> metric in the Claude Console, which turns on telemetry for every engineer in the organization without any client configuration</p>
 <h6 id="finance-wants-claude-code-cost-and-token-usage-broken-down-by-department-team-and-cost-center-in-the-companys-metrics-backend-which-configuration-supports-this-best">Finance wants Claude Code cost and token usage broken down by department, team and cost center in the company&rsquo;s metrics backend. Which configuration supports this best?</h6>
 <p>⬜ Give every team its own Anthropic organization so that the Console&rsquo;s monthly invoice can be split along team boundaries by the finance department<br>
-⬜ Turn on OTEL_LOG_USER_PROMPTS so that the backend can infer each user&rsquo;s team from the content of the prompts they send<br>
-⬜ Add department, team and cost-center keys through OTEL_RESOURCE_ATTRIBUTES, so every exported metric carries them for grouping in the backend<br>
+⬜ Turn on <code>OTEL_LOG_USER_PROMPTS</code> so that the backend can infer each user&rsquo;s team from the content of the prompts they send<br>
+⬜ Add department, team and cost-center keys through <code>OTEL_RESOURCE_ATTRIBUTES</code>, so every exported metric carries them for grouping in the backend<br>
 ⬜ Ask engineers to start each prompt with their team name so that the user prompt events can be grouped by team in the analytics backend</p>
 <h6 id="a-security-reviewer-asks-whether-turning-on-claude-code-telemetry-will-send-the-text-of-engineers-prompts-to-the-observability-platform-the-company-does-not-want-prompt-content-stored-there-what-is-accurate">A security reviewer asks whether turning on Claude Code telemetry will send the text of engineers&rsquo; prompts to the observability platform. The company does not want prompt content stored there. What is accurate?</h6>
 <p>⬜ Prompt content is always exported in full with every event, so telemetry should stay off for any team that handles confidential source code or regulated customer data<br>
-⬜ Prompt content is redacted in user prompt events by default, and it is included only if OTEL_LOG_USER_PROMPTS is explicitly enabled<br>
-⬜ Prompt content is exported only for sessions that run in headless mode with claude -p, while interactive terminal sessions never include the prompts<br>
+⬜ Prompt content is redacted in user prompt events by default, and it is included only if <code>OTEL_LOG_USER_PROMPTS</code> is explicitly enabled<br>
+⬜ Prompt content is exported only for sessions that run in headless mode with <code>claude -p</code>, while interactive terminal sessions never include the prompts<br>
 ⬜ Prompt content is replaced with a hash that the observability platform can reverse later using the organization&rsquo;s Admin API key or the OTLP collector&rsquo;s credentials</p>
-<h6 id="a-team-self-hosts-agent-sdk-agents-and-has-set-claude_code_enable_telemetry-together-with-otlp-exporters-for-metrics-and-logs-their-collector-receives-counters-and-log-events-but-no-spans-showing-which-tools-ran-and-how-long-each-one-took-what-is-missing">A team self-hosts Agent SDK agents and has set CLAUDE_CODE_ENABLE_TELEMETRY together with OTLP exporters for metrics and logs. Their collector receives counters and log events, but no spans showing which tools ran and how long each one took. What is missing?</h6>
-<p>⬜ The OTEL_LOG_USER_PROMPTS variable, because tool spans are attached only to events that include the full prompt text<br>
+<h6 id="a-team-self-hosts-agent-sdk-agents-and-has-set-claude_code_enable_telemetry-together-with-otlp-exporters-for-metrics-and-logs-their-collector-receives-counters-and-log-events-but-no-spans-showing-which-tools-ran-and-how-long-each-one-took-what-is-missing">A team self-hosts Agent SDK agents and has set <code>CLAUDE_CODE_ENABLE_TELEMETRY</code> together with OTLP exporters for metrics and logs. Their collector receives counters and log events, but no spans showing which tools ran and how long each one took. What is missing?</h6>
+<p>⬜ The <code>OTEL_LOG_USER_PROMPTS</code> variable, because tool spans are attached only to events that include the full prompt text<br>
 ⬜ A higher sampling rate for metrics, because spans are produced automatically once enough metric data points have been collected<br>
 ⬜ A per-tool wrapper that writes timing data to a log file, because the Agent SDK can&rsquo;t export traces and only produces metrics and log events<br>
-⬜ Traces: set OTEL_TRACES_EXPORTER and enable CLAUDE_CODE_ENHANCED_TELEMETRY_BETA, which is required for span export</p>
+⬜ Traces: set <code>OTEL_TRACES_EXPORTER</code> and enable <code>CLAUDE_CODE_ENHANCED_TELEMETRY_BETA</code>, which is required for span export</p>
 <h6 id="a-team-has-set-an-slo-that-995-of-chat-requests-succeed-within-10-seconds-today-they-page-the-on-call-engineer-on-every-single-failed-claude-request-which-causes-alert-fatigue-but-they-still-want-to-hear-quickly-about-real-problems-which-alerting-approach-fits-sre-practice">A team has set an SLO that 99.5% of chat requests succeed within 10 seconds. Today they page the on-call engineer on every single failed Claude request, which causes alert fatigue, but they still want to hear quickly about real problems. Which alerting approach fits SRE practice?</h6>
 <p>⬜ Alert on the error-budget burn rate, paging when budget is being used fast enough to threaten the SLO and opening tickets for slower burns<br>
 ⬜ Remove alerts entirely and review the SLO dashboard once a week, since an SLO only needs to be checked at the end of each reporting period<br>
@@ -1067,35 +1075,35 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ Sample one in ten conversations and store their full text for review, since a small sample keeps the amount of stored confidential customer data low enough to stay within policy</p>
 <hr>
 <h3 id="domain-4-advanced-debugging-and-incident-response-10">Domain 4: Advanced Debugging and Incident Response (10%)</h3>
-<h6 id="an-agent-calls-a-get_order-tool-with-a-date-in-the-wrong-format-the-tool-handler-throws-the-client-loop-catches-the-exception-and-silently-drops-the-tool-call-and-claude-keeps-calling-the-same-tool-with-the-same-bad-input-until-the-run-hits-its-turn-limit-what-is-the-best-fix">An agent calls a get_order tool with a date in the wrong format. The tool handler throws, the client loop catches the exception and silently drops the tool call, and Claude keeps calling the same tool with the same bad input until the run hits its turn limit. What is the best fix?</h6>
+<h6 id="an-agent-calls-a-get_order-tool-with-a-date-in-the-wrong-format-the-tool-handler-throws-the-client-loop-catches-the-exception-and-silently-drops-the-tool-call-and-claude-keeps-calling-the-same-tool-with-the-same-bad-input-until-the-run-hits-its-turn-limit-what-is-the-best-fix">An agent calls a <code>get_order</code> tool with a date in the wrong format. The tool handler throws, the client loop catches the exception and silently drops the tool call, and Claude keeps calling the same tool with the same bad input until the run hits its turn limit. What is the best fix?</h6>
 <p>⬜ Retry the same tool call automatically in the client loop until the handler stops throwing, without telling Claude that anything went wrong with the input it sent<br>
 ⬜ Raise the agent&rsquo;s turn limit so that it has enough turns to try every possible date format on its own<br>
-⬜ Return a tool_result with is_error set to true and a clear message describing what was wrong with the input, so Claude can correct the call<br>
-⬜ Remove the get_order tool from the tool list after its first failure, so Claude can no longer call it during the rest of the run</p>
+⬜ Return a <code>tool_result</code> with <code>is_error</code> set to true and a clear message describing what was wrong with the input, so Claude can correct the call<br>
+⬜ Remove the <code>get_order</code> tool from the tool list after its first failure, so Claude can no longer call it during the rest of the run</p>
 <h6 id="users-report-that-a-support-agent-sometimes-skips-the-account-verification-step-but-dashboards-show-normal-success-rates-and-latency-and-the-problem-cant-be-reproduced-on-demand-what-should-the-team-do-first-to-find-the-cause">Users report that a support agent sometimes skips the account-verification step, but dashboards show normal success rates and latency, and the problem can&rsquo;t be reproduced on demand. What should the team do first to find the cause?</h6>
 <p>⬜ Rewrite the whole system prompt from scratch, because a skipped step means the original prompt was fundamentally wrong<br>
 ⬜ Add more aggregate metrics, such as average tokens and tool calls per session, until one of the dashboards finally shows the missing verification step<br>
 ⬜ Raise the model&rsquo;s temperature in production so that the problem happens more often and becomes easier to reproduce in testing<br>
 ⬜ Pull and read the full transcripts of affected sessions to find where the agent&rsquo;s reasoning or tool use went wrong</p>
-<h6 id="after-moving-an-agent-sdk-service-to-a-sessionstore-some-resumed-sessions-are-missing-their-most-recent-turns-the-stores-provider-had-brief-availability-problems-during-the-same-period-what-should-the-team-check-and-monitor">After moving an Agent SDK service to a SessionStore, some resumed sessions are missing their most recent turns. The store&rsquo;s provider had brief availability problems during the same period. What should the team check and monitor?</h6>
+<h6 id="after-moving-an-agent-sdk-service-to-a-sessionstore-some-resumed-sessions-are-missing-their-most-recent-turns-the-stores-provider-had-brief-availability-problems-during-the-same-period-what-should-the-team-check-and-monitor">After moving an Agent SDK service to a <code>SessionStore</code>, some resumed sessions are missing their most recent turns. The store&rsquo;s provider had brief availability problems during the same period. What should the team check and monitor?</h6>
 <p>⬜ Assume the SDK retries every failed store write until it succeeds, so the missing turns must come from users who closed their browser<br>
 ⬜ Look for HTTP 529 errors from the Claude API, which are returned when the session store is unavailable and make the SDK pause the session automatically until the store recovers<br>
 ⬜ Check whether compaction removed the turns, because compaction deletes the most recent turns whenever the store is slow<br>
-⬜ Look for mirror_error system messages, which the SDK emits when it drops a batch it could not deliver to the store, and alert on them</p>
+⬜ Look for <code>mirror_error</code> system messages, which the SDK emits when it drops a batch it could not deliver to the store, and alert on them</p>
 <h6 id="an-incident-caused-a-support-agent-to-give-wrong-refund-amounts-for-three-hours-the-service-is-restored-which-two-follow-up-actions-best-reflect-good-incident-practice-for-ai-systems-select-two">An incident caused a support agent to give wrong refund amounts for three hours. The service is restored. Which two follow-up actions best reflect good incident practice for AI systems? (select two)</h6>
 <p>⬜ Close the incident once the service is restored and skip a review, because a fixed incident has nothing further to teach the team<br>
 ⬜ Switch every agent to the largest available model, since wrong answers always come from using a model that is too small<br>
 ⬜ Add the failing scenarios to the regression eval suite so the same failure is caught before any future release<br>
 ⬜ Identify the engineer who deployed the change and remove their production access, so that the same person can&rsquo;t cause another incident<br>
 ⬜ Write a blameless postmortem that records the root cause and assigns follow-up actions with owners</p>
-<h6 id="a-service-asks-claude-for-a-long-json-report-in-production-about-2-of-reports-fail-to-parse-and-all-of-the-failed-responses-end-abruptly-logs-show-stop_reason-values-for-every-response-what-is-the-most-likely-cause-and-the-fix">A service asks Claude for a long JSON report. In production, about 2% of reports fail to parse, and all of the failed responses end abruptly. Logs show stop_reason values for every response. What is the most likely cause, and the fix?</h6>
+<h6 id="a-service-asks-claude-for-a-long-json-report-in-production-about-2-of-reports-fail-to-parse-and-all-of-the-failed-responses-end-abruptly-logs-show-stop_reason-values-for-every-response-what-is-the-most-likely-cause-and-the-fix">A service asks Claude for a long JSON report. In production, about 2% of reports fail to parse, and all of the failed responses end abruptly. Logs show <code>stop_reason</code> values for every response. What is the most likely cause, and the fix?</h6>
 <p>⬜ The model is returning invalid JSON at random, so the service should retry each failed request until the JSON parses, sending repeated failures to the Message Batches API<br>
-⬜ The failed responses have stop_reason max_tokens, so the output was cut off, and the service should check stop_reason and raise the limit or continue the response<br>
-⬜ The responses ended with stop_reason end_turn, which means Claude chose to stop early on its own because the report was too long to finish within the allowed output<br>
+⬜ The failed responses have <code>stop_reason</code> <code>max_tokens</code>, so the output was cut off, and the service should check <code>stop_reason</code> and raise the limit or continue the response<br>
+⬜ The responses ended with <code>stop_reason</code> <code>end_turn</code>, which means Claude chose to stop early on its own because the report was too long to finish within the allowed output<br>
 ⬜ The service is hitting the ITPM rate limit, which truncates long responses instead of returning a 429 error to the client</p>
 <h6 id="after-a-release-a-high-volume-service-starts-hitting-its-itpm-limit-and-its-latency-rises-although-traffic-is-unchanged-the-release-added-the-current-timestamp-to-the-start-of-the-system-prompt-what-should-the-on-call-engineer-check-first">After a release, a high-volume service starts hitting its ITPM limit and its latency rises, although traffic is unchanged. The release added the current timestamp to the start of the system prompt. What should the on-call engineer check first?</h6>
-<p>⬜ The usage fields of recent responses: cache_read_input_tokens has probably dropped to near zero because the changing prefix broke the prompt cache<br>
-⬜ The stop_reason of recent responses, because a timestamp makes most requests end with stop_reason refusal<br>
+<p>⬜ The usage fields of recent responses: <code>cache_read_input_tokens</code> has probably dropped to near zero because the changing prefix broke the prompt cache<br>
+⬜ The <code>stop_reason</code> of recent responses, because a timestamp makes most requests end with <code>stop_reason</code> refusal<br>
 ⬜ The model version reported in each response, because adding a timestamp to the system prompt silently routes the request to an older model snapshot<br>
 ⬜ The output token count of recent responses, because a timestamp at the start of the system prompt makes Claude write much longer answers to the same questions</p>
 <h6 id="a-team-added-middleware-that-trims-the-assistants-previous-turns-to-save-tokens-before-each-request-in-a-tool-use-loop-with-extended-thinking-since-then-requests-fail-with-a-400-error-saying-thinking-blocks-cannot-be-modified-what-is-the-fix">A team added middleware that trims the assistant&rsquo;s previous turns to save tokens before each request in a tool-use loop with extended thinking. Since then, requests fail with a 400 error saying thinking blocks cannot be modified. What is the fix?</h6>
@@ -1154,14 +1162,14 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ Keep the default 5-minute TTL and have a scheduler send a dummy request every 4 minutes all day, so that the cache never expires between real requests<br>
 ⬜ Use the 1-hour cache TTL for the shared prefix, accepting a higher one-time write price so later requests within the hour read from the cache</p>
 <h6 id="each-night-a-company-re-scores-400000-archived-support-tickets-with-claude-and-the-results-are-needed-by-the-next-business-day-the-job-currently-runs-through-the-standard-messages-api-and-is-the-largest-item-on-the-bill-which-change-cuts-cost-the-most-with-no-loss-of-quality">Each night a company re-scores 400,000 archived support tickets with Claude, and the results are needed by the next business day. The job currently runs through the standard Messages API and is the largest item on the bill. Which change cuts cost the most with no loss of quality?</h6>
-<p>⬜ Lower max_tokens on every request to the smallest possible value, accepting that many scores will be cut off<br>
+<p>⬜ Lower <code>max_tokens</code> on every request to the smallest possible value, accepting that many scores will be cut off<br>
 ⬜ Split the job across more API keys and run it during business hours, when per-token prices are lower<br>
 ⬜ Run the job on the standard Messages API with streaming enabled, since streamed requests are billed at a lower per-token rate than non-streamed ones<br>
 ⬜ Submit the job through the Message Batches API, which processes requests asynchronously at a discount on standard prices</p>
 <h6 id="a-chat-assistants-answers-take-about-12-seconds-to-finish-users-complain-it-feels-unresponsive-but-the-answers-are-good-and-the-team-doesnt-want-to-change-their-length-or-the-model-what-should-the-team-do">A chat assistant&rsquo;s answers take about 12 seconds to finish. Users complain it feels unresponsive, but the answers are good and the team doesn&rsquo;t want to change their length or the model. What should the team do?</h6>
 <p>⬜ Use the Message Batches API for the chat assistant, which returns all responses more quickly because the requests are processed together<br>
 ⬜ Retry each request in parallel three times and show whichever response finishes first, to reduce the average wait<br>
-⬜ Raise max_tokens on every request, because a higher limit lets the model generate the same answer in less time<br>
+⬜ Raise <code>max_tokens</code> on every request, because a higher limit lets the model generate the same answer in less time<br>
 ⬜ Stream the responses so that text appears as it is generated, which greatly reduces the time before users see the first words</p>
 <h6 id="a-high-volume-pipeline-uses-a-large-model-for-every-step-one-step-only-tags-short-messages-with-one-of-five-labels-and-evals-show-tag-accuracy-is-the-same-at-lower-effort-which-setting-reduces-cost-and-latency-for-that-step-most-directly">A high-volume pipeline uses a large model for every step. One step only tags short messages with one of five labels, and evals show tag accuracy is the same at lower effort. Which setting reduces cost and latency for that step most directly?</h6>
 <p>⬜ Set a lower effort level for that step, so Claude spends fewer tokens thinking and responding on a simple task<br>
@@ -1201,11 +1209,11 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ The server must validate that tokens were issued for it as the intended audience and must not pass the client&rsquo;s token through to the downstream API<br>
 ⬜ Store every client token in the server&rsquo;s logs, so the CRM can later confirm which user made each request<br>
 ⬜ Pass the token through to the CRM API, because forwarding the client&rsquo;s token is the recommended way to keep the user&rsquo;s identity in downstream calls</p>
-<h6 id="a-saas-company-runs-agent-sdk-sessions-for-many-customers-inside-shared-containers-a-penetration-test-showed-that-one-tenants-claudemd-and-auto-memory-could-load-into-another-tenants-session-which-two-changes-does-the-hosting-guide-recommend-select-two">A SaaS company runs Agent SDK sessions for many customers inside shared containers. A penetration test showed that one tenant&rsquo;s CLAUDE.md and auto memory could load into another tenant&rsquo;s session. Which two changes does the hosting guide recommend? (select two)</h6>
-<p>⬜ Skip filesystem settings by passing an empty settingSources list and disable auto memory in each session&rsquo;s environment<br>
+<h6 id="a-saas-company-runs-agent-sdk-sessions-for-many-customers-inside-shared-containers-a-penetration-test-showed-that-one-tenants-claudemd-and-auto-memory-could-load-into-another-tenants-session-which-two-changes-does-the-hosting-guide-recommend-select-two">A SaaS company runs Agent SDK sessions for many customers inside shared containers. A penetration test showed that one tenant&rsquo;s <code>CLAUDE.md</code> and auto memory could load into another tenant&rsquo;s session. Which two changes does the hosting guide recommend? (select two)</h6>
+<p>⬜ Skip filesystem settings by passing an empty <code>settingSources</code> list and disable auto memory in each session&rsquo;s environment<br>
 ⬜ Run all tenants in one session and separate them with clear headings in the prompt so the model keeps their data apart<br>
 ⬜ Give each tenant its own config directory and working directory, passing cwd explicitly on every query<br>
-⬜ Ask each tenant to add a line to their CLAUDE.md saying it must not be shared with other tenants<br>
+⬜ Ask each tenant to add a line to their <code>CLAUDE.md</code> saying it must not be shared with other tenants<br>
 ⬜ Turn on prompt caching so that each tenant&rsquo;s memory files are stored in a separate cache entry</p>
 <h6 id="a-team-launched-an-agent-with-input-screening-and-output-checks-six-months-later-new-jailbreak-styles-appear-online-that-the-original-tests-didnt-cover-what-practice-keeps-the-guardrails-effective-over-time">A team launched an agent with input screening and output checks. Six months later, new jailbreak styles appear online that the original tests didn&rsquo;t cover. What practice keeps the guardrails effective over time?</h6>
 <p>⬜ Rely on model upgrades alone, because each new model release removes the need for application-level guardrails, monitoring and adversarial tests<br>
@@ -1219,7 +1227,7 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ Commit the key to each service&rsquo;s repository so that every team can see who is using it and when</p>
 <h6 id="a-team-runs-claude-code-unattended-in-ci-with-permission-to-run-shell-commands-they-worry-that-a-prompt-injection-in-a-dependencys-readme-could-make-the-agent-send-source-code-to-an-outside-server-which-control-most-directly-limits-that-risk">A team runs Claude Code unattended in CI with permission to run shell commands. They worry that a prompt injection in a dependency&rsquo;s README could make the agent send source code to an outside server. Which control most directly limits that risk?</h6>
 <p>⬜ Run Bash commands in the sandbox with network isolation that allows only approved domains<br>
-⬜ Tell the agent in CLAUDE.md never to send data to unknown servers, which on its own blocks outbound network requests from the CI runner<br>
+⬜ Tell the agent in <code>CLAUDE.md</code> never to send data to unknown servers, which on its own blocks outbound network requests from the CI runner<br>
 ⬜ Use the largest available model, because larger models are immune to prompt injection hidden in README files<br>
 ⬜ Turn off all logging in the CI job, so that any exfiltrated data at least isn&rsquo;t also stored in the build logs</p>
 <hr>
@@ -1229,36 +1237,36 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ Give each session its own git worktree, so every session has a separate working directory and branch that share the same repository history<br>
 ⬜ Clone the repository three times over the network for every task and delete each clone when its session ends<br>
 ⬜ Run the three sessions one after another, since Claude Code can&rsquo;t run more than one session at a time against the same repository on one machine</p>
-<h6 id="an-enterprise-wants-every-engineers-claude-code-to-deny-reading-env-files-and-block-certain-shell-commands-with-no-way-for-users-or-project-settings-to-override-these-rules-how-should-the-policy-be-delivered">An enterprise wants every engineer&rsquo;s Claude Code to deny reading .env files and block certain shell commands, with no way for users or project settings to override these rules. How should the policy be delivered?</h6>
+<h6 id="an-enterprise-wants-every-engineers-claude-code-to-deny-reading-env-files-and-block-certain-shell-commands-with-no-way-for-users-or-project-settings-to-override-these-rules-how-should-the-policy-be-delivered">An enterprise wants every engineer&rsquo;s Claude Code to deny reading <code>.env</code> files and block certain shell commands, with no way for users or project settings to override these rules. How should the policy be delivered?</h6>
 <p>⬜ Through managed settings, delivered either from the server or on endpoints, which take precedence over user, project and local settings<br>
 ⬜ Through each project&rsquo;s local settings file, which is ignored by git so that engineers can&rsquo;t change it<br>
-⬜ Through a shared CLAUDE.md in every repository, because CLAUDE.md instructions are enforced as hard permission rules for every engineer&rsquo;s sessions<br>
+⬜ Through a shared <code>CLAUDE.md</code> in every repository, because <code>CLAUDE.md</code> instructions are enforced as hard permission rules for every engineer&rsquo;s sessions<br>
 ⬜ Through each user&rsquo;s own settings file, which every engineer is asked to copy from an internal wiki page when they first install Claude Code</p>
 <h6 id="a-nightly-ci-job-runs-claude-code-headless-to-fix-failing-lint-rules-and-open-a-pull-request-with-no-one-there-to-approve-tool-calls-the-run-stalls-waiting-for-permission-how-should-the-job-be-configured">A nightly CI job runs Claude Code headless to fix failing lint rules and open a pull request. With no one there to approve tool calls, the run stalls waiting for permission. How should the job be configured?</h6>
 <p>⬜ Grant every tool without restrictions, since a CI runner is a trusted environment where permission checks only add delay to the nightly lint job<br>
 ⬜ Run in interactive mode and have the CI system type yes at every permission prompt, using a script that waits for the prompt text<br>
 ⬜ Lower the job&rsquo;s timeout so that stalled runs fail quickly and are retried by the scheduler until one completes<br>
-⬜ Run claude -p and pre-approve only the specific tools the job needs with allowedTools, rather than skipping permission checks entirely</p>
+⬜ Run <code>claude -p</code> and pre-approve only the specific tools the job needs with <code>allowedTools</code>, rather than skipping permission checks entirely</p>
 <h6 id="a-team-is-adding-claude-code-github-actions-to-its-repositories-one-engineer-suggests-pasting-the-anthropic-api-key-directly-into-the-workflow-yaml-to-save-time-what-should-they-do-instead">A team is adding Claude Code GitHub Actions to its repositories. One engineer suggests pasting the Anthropic API key directly into the workflow YAML to save time. What should they do instead?</h6>
 <p>⬜ Encode the key with base64 in the workflow file, so that secret scanners don&rsquo;t recognize it as a credential<br>
 ⬜ Store the key as a GitHub Actions secret and reference it from the workflow, never committing it to the repository<br>
 ⬜ Put the key in the pull request description so that only reviewers who open the pull request can see it<br>
 ⬜ Paste the key into the workflow YAML but make the repository private, since private repositories keep committed secrets safe from anyone outside the team</p>
-<h6 id="agents-running-in-ci-sometimes-report-a-task-as-finished-without-running-the-test-suite-even-though-claudemd-tells-them-to-run-the-tests-before-finishing-the-team-wants-a-guarantee-not-a-reminder-which-mechanism-fits">Agents running in CI sometimes report a task as finished without running the test suite, even though CLAUDE.md tells them to run the tests before finishing. The team wants a guarantee, not a reminder. Which mechanism fits?</h6>
+<h6 id="agents-running-in-ci-sometimes-report-a-task-as-finished-without-running-the-test-suite-even-though-claudemd-tells-them-to-run-the-tests-before-finishing-the-team-wants-a-guarantee-not-a-reminder-which-mechanism-fits">Agents running in CI sometimes report a task as finished without running the test suite, even though <code>CLAUDE.md</code> tells them to run the tests before finishing. The team wants a guarantee, not a reminder. Which mechanism fits?</h6>
 <p>⬜ A Stop hook that runs the tests and blocks the agent from stopping, returning the failures as feedback, until they pass<br>
 ⬜ Raise the agent&rsquo;s effort level so that it remembers to run the test suite on its own before finishing every task in CI<br>
 ⬜ Run the tests only in a nightly CI job, so the agent no longer needs to run them itself before it reports a task as finished<br>
-⬜ Repeat the instruction to run tests three times in CLAUDE.md, in capital letters, so the agent is less likely to overlook it</p>
+⬜ Repeat the instruction to run tests three times in <code>CLAUDE.md</code>, in capital letters, so the agent is less likely to overlook it</p>
 <h6 id="a-platform-team-wants-engineers-to-install-claude-code-plugins-only-from-an-approved-internal-marketplace-and-to-block-plugins-from-unknown-sources-across-the-company-what-should-they-use">A platform team wants engineers to install Claude Code plugins only from an approved internal marketplace, and to block plugins from unknown sources across the company. What should they use?</h6>
 <p>⬜ A wiki page that lists the approved plugins from the internal marketplace, which engineers are asked to check before installing anything new<br>
 ⬜ Organization-level plugin controls in managed settings that restrict which marketplaces and plugins are allowed<br>
 ⬜ Rely on each plugin&rsquo;s own description to say whether it is safe, since marketplaces review every plugin automatically<br>
 ⬜ Uninstall all plugins from every engineer&rsquo;s machine once a month, so that unapproved plugins never stay installed for very long</p>
 <h6 id="coding-agents-across-a-company-occasionally-edit-database-migration-files-and-committed-secrets-templates-that-only-senior-engineers-should-change-the-team-wants-these-edits-blocked-for-every-agent-run-whatever-the-prompt-says-what-should-they-configure">Coding agents across a company occasionally edit database migration files and committed secrets templates that only senior engineers should change. The team wants these edits blocked for every agent run, whatever the prompt says. What should they configure?</h6>
-<p>⬜ A PreToolUse hook that checks the file path of Edit and Write calls and blocks changes to the protected files<br>
-⬜ A PostToolUse hook that deletes the protected files after every edit, so that any unwanted change is thrown away from the working tree<br>
+<p>⬜ A <code>PreToolUse</code> hook that checks the file path of Edit and Write calls and blocks changes to the protected files<br>
+⬜ A <code>PostToolUse</code> hook that deletes the protected files after every edit, so that any unwanted change is thrown away from the working tree<br>
 ⬜ A lower turn limit for every agent run, so that agents have fewer chances to reach the protected files in the repository<br>
-⬜ A sentence in the project CLAUDE.md asking agents to avoid the protected files unless they are sure the change is needed</p>
+⬜ A sentence in the project <code>CLAUDE.md</code> asking agents to avoid the protected files unless they are sure the change is needed</p>
 </div>
 <hr>
 <br/>
@@ -1580,6 +1588,7 @@ div[autonumbering] p { font-size: 15px;}
 				<li><a class="footer__link" href="/iiqe/">IIQE</a></li>
 				<li><a class="footer__link" href="/uae/">UAE Driving</a></li>
 				<li><a class="footer__link" href="/uk-driving/">UK Driving</a></li>
+				<li><a class="footer__link" href="/us-driving/">US Driving</a></li>
 			</ul>
 		</nav>
 		<nav class="footer__col" aria-label="Tutorials">

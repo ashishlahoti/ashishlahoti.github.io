@@ -15,7 +15,7 @@
 <meta property="og:url" content="https://codingnconcepts.com/comptia/comptia-linux-plus-exam-questions/" />
 <meta property="og:image" content="https://codingnconcepts.com/img/logo/comptia.png" />
 <meta property="article:published_time" content="2026-10-27T00:00:00+00:00" />
-<meta property="article:modified_time" content="2026-11-26T00:00:00+00:00" />
+<meta property="article:modified_time" content="2026-12-22T00:00:00+00:00" />
 <meta property="og:site_name" content="CodingNConcepts" />
 
 <meta property="article:author" content="https://www.facebook.com/codingnconcepts" />
@@ -85,7 +85,7 @@
     "copyrightYear": "2026",
     "dateCreated": "2026-10-27T00:00:00.00Z",
     "datePublished": "2026-10-27T00:00:00.00Z",
-    "dateModified": "2026-11-26T00:00:00.00Z",
+    "dateModified": "2026-12-22T00:00:00.00Z",
     "publisher":{
         "@type":"Organization",
         "name": "Coding N Concepts",
@@ -99,7 +99,7 @@
     },
     "image": ["https://codingnconcepts.com/img/logo/comptia.png"],
     "url": "https://codingnconcepts.com/comptia/comptia-linux-plus-exam-questions/",
-    "wordCount": 3846 ,
+    "wordCount": 3849 ,
     "genre": ["CompTIA","Linux+","Linux","Certification"],
     "keywords":  null 
 }
@@ -562,6 +562,14 @@
 					</a>
 					</li>
 				
+					<li class="menu__item">
+					<a class="menu__link" href="/us-driving/">
+						
+						<span class="menu__text">US Driving</span>
+						
+					</a>
+					</li>
+				
 			</ul>
 		</li>
 		<li class="menu__item menu__dropdown">
@@ -710,7 +718,7 @@
 </div>
 <div class="meta__item-datetime meta__item">
 	<svg class="meta__icon icon icon-time" width="16" height="14" viewBox="0 0 30 28"><path d="M15 0C7 0 1 6 1 14s6 14 14 14 14-6 14-14S23 0 15 0zm0 25C9 25 4 20 4 14S9 3 15 3s11 5 11 11-5 11-11 11zm1-18h-2v8.4l6.8 4.4L22 18l-6-3.8V7z"/></svg>
-	<time class="meta__text" datetime="2026-11-26T00:00:00Z">Last Modified: Nov 26, 2026</time>
+	<time class="meta__text" datetime="2026-12-22T00:00:00Z">Last Modified: Dec 22, 2026</time>
 </div>
 
 <div class="meta__item-categories meta__item">
@@ -883,10 +891,10 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ tcpdump -i eth0 tcp:443 &gt; /tmp/capture.pcap<br>
 ⬜ tcpdump &ndash;port 443 &ndash;write /tmp/capture.pcap</p>
 <h6 id="a-debian-12-server-needs-a-third-party-repositorys-signing-key-what-is-the-recommended-modern-approach">A Debian 12 server needs a third-party repository&rsquo;s signing key. What is the recommended modern approach?</h6>
-<p>⬜ apt-key adv &ndash;recv-keys <id><br>
-⬜ gpg &ndash;recv-keys <id> into the user&rsquo;s keyring<br>
-⬜ dpkg &ndash;add-key <id><br>
-⬜ Store the key in /etc/apt/keyrings and reference it with Signed-By in the repository&rsquo;s sources entry</p>
+<p>⬜ <code>apt-key adv --recv-keys &lt;id&gt;</code><br>
+⬜ <code>gpg --recv-keys &lt;id&gt;</code> into the user&rsquo;s keyring<br>
+⬜ <code>dpkg --add-key &lt;id&gt;</code><br>
+⬜ Store the key in <code>/etc/apt/keyrings</code> and reference it with <code>Signed-By</code> in the repository&rsquo;s sources entry</p>
 <h6 id="which-command-shows-block-devices-their-partitions-and-mount-points-as-a-tree">Which command shows block devices, their partitions and mount points as a tree?</h6>
 <p>⬜ df -i<br>
 ⬜ lsblk<br>
@@ -955,11 +963,11 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ systemctl reset-failed myapp<br>
 ⬜ systemctl daemon-reload<br>
 ⬜ systemctl restart myapp only</p>
-<h6 id="optbackupsh-must-run-every-day-at-230-am-which-crontab-entry-is-correct">/opt/backup.sh must run every day at 2:30 AM. Which crontab entry is correct?</h6>
-<p>⬜ 0 2 30 * * /opt/backup.sh<br>
-⬜ 2 30 * * * /opt/backup.sh<br>
-⬜ * * 2 30 * /opt/backup.sh<br>
-⬜ 30 2 * * * /opt/backup.sh</p>
+<h6 id="optbackupsh-must-run-every-day-at-230-am-which-crontab-entry-is-correct"><code>/opt/backup.sh</code> must run every day at 2:30 AM. Which crontab entry is correct?</h6>
+<p>⬜ <code>0 2 30 * * /opt/backup.sh</code><br>
+⬜ <code>2 30 * * * /opt/backup.sh</code><br>
+⬜ <code>* * 2 30 * /opt/backup.sh</code><br>
+⬜ <code>30 2 * * * /opt/backup.sh</code></p>
 <h6 id="the-webapp-service-failed-which-command-shows-the-services-own-output-captured-by-systemd">The webapp service failed. Which command shows the service&rsquo;s own output captured by systemd?</h6>
 <p>⬜ systemctl show webapp<br>
 ⬜ dmesg | grep webapp<br>
@@ -1001,10 +1009,10 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ journalctl &ndash;disk-usage<br>
 ⬜ uptime -p</p>
 <h6 id="a-script-should-run-once-each-time-the-system-boots-using-cron-which-crontab-entry-does-this">A script should run once each time the system boots, using cron. Which crontab entry does this?</h6>
-<p>⬜ @reboot /opt/startup.sh<br>
-⬜ 0 0 * * * /opt/startup.sh<br>
-⬜ @daily /opt/startup.sh<br>
-⬜ * * * * * /opt/startup.sh</p>
+<p>⬜ <code>@reboot /opt/startup.sh</code><br>
+⬜ <code>0 0 * * * /opt/startup.sh</code><br>
+⬜ <code>@daily /opt/startup.sh</code><br>
+⬜ <code>* * * * * /opt/startup.sh</code></p>
 <h6 id="a-service-must-not-be-started-even-manually-or-as-a-dependency-which-command-ensures-this">A service must not be started, even manually or as a dependency. Which command ensures this?</h6>
 <p>⬜ systemctl disable app<br>
 ⬜ systemctl stop app<br>
@@ -1601,6 +1609,7 @@ div[autonumbering] p { font-size: 15px;}
 				<li><a class="footer__link" href="/iiqe/">IIQE</a></li>
 				<li><a class="footer__link" href="/uae/">UAE Driving</a></li>
 				<li><a class="footer__link" href="/uk-driving/">UK Driving</a></li>
+				<li><a class="footer__link" href="/us-driving/">US Driving</a></li>
 			</ul>
 		</nav>
 		<nav class="footer__col" aria-label="Tutorials">

@@ -15,7 +15,7 @@
 <meta property="og:url" content="https://codingnconcepts.com/cloud/certified-argo-project-associate-capa-exam-questions/" />
 <meta property="og:image" content="https://codingnconcepts.com/img/logo/argo-capa.png" />
 <meta property="article:published_time" content="2026-11-10T00:00:00+00:00" />
-<meta property="article:modified_time" content="2026-12-01T00:00:00+00:00" />
+<meta property="article:modified_time" content="2026-12-22T00:00:00+00:00" />
 <meta property="og:site_name" content="CodingNConcepts" />
 
 <meta property="article:author" content="https://www.facebook.com/codingnconcepts" />
@@ -86,7 +86,7 @@
     "copyrightYear": "2026",
     "dateCreated": "2026-11-10T00:00:00.00Z",
     "datePublished": "2026-11-10T00:00:00.00Z",
-    "dateModified": "2026-12-01T00:00:00.00Z",
+    "dateModified": "2026-12-22T00:00:00.00Z",
     "publisher":{
         "@type":"Organization",
         "name": "Coding N Concepts",
@@ -100,7 +100,7 @@
     },
     "image": ["https://codingnconcepts.com/img/logo/argo-capa.png"],
     "url": "https://codingnconcepts.com/cloud/certified-argo-project-associate-capa-exam-questions/",
-    "wordCount": 2992 ,
+    "wordCount": 2994 ,
     "genre": ["CNCF","Argo","Certification","Cloud Native","GitOps"],
     "keywords":  null 
 }
@@ -563,6 +563,14 @@
 					</a>
 					</li>
 				
+					<li class="menu__item">
+					<a class="menu__link" href="/us-driving/">
+						
+						<span class="menu__text">US Driving</span>
+						
+					</a>
+					</li>
+				
 			</ul>
 		</li>
 		<li class="menu__item menu__dropdown">
@@ -711,7 +719,7 @@
 </div>
 <div class="meta__item-datetime meta__item">
 	<svg class="meta__icon icon icon-time" width="16" height="14" viewBox="0 0 30 28"><path d="M15 0C7 0 1 6 1 14s6 14 14 14 14-6 14-14S23 0 15 0zm0 25C9 25 4 20 4 14S9 3 15 3s11 5 11 11-5 11-11 11zm1-18h-2v8.4l6.8 4.4L22 18l-6-3.8V7z"/></svg>
-	<time class="meta__text" datetime="2026-12-01T00:00:00Z">Last Modified: Dec 01, 2026</time>
+	<time class="meta__text" datetime="2026-12-22T00:00:00Z">Last Modified: Dec 22, 2026</time>
 </div>
 
 <div class="meta__item-categories meta__item">
@@ -859,17 +867,17 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ suspend: true<br>
 ⬜ startingDeadlineSeconds: 0</p>
 <h6 id="a-template-declares-an-input-parameter-named-message-how-does-the-containers-args-refer-to-it">A template declares an input parameter named message. How does the container&rsquo;s args refer to it?</h6>
-<p>⬜ $(message)<br>
-⬜ {{workflow.message}}<br>
-⬜ {{inputs.parameters.message}}<br>
-⬜ ${{ inputs.parameters.message }} in a run block</p>
+<p>⬜ <code>$(message)</code><br>
+⬜ <code>{{workflow.message}}</code><br>
+⬜ <code>{{inputs.parameters.message}}</code><br>
+⬜ <code>${{ inputs.parameters.message }}</code> in a run block</p>
 <h6 id="how-can-a-user-override-a-workflow-parameter-called-message-when-submitting-with-the-cli">How can a user override a workflow parameter called message when submitting with the CLI?</h6>
 <p>⬜ argo submit wf.yaml &ndash;set message=hello<br>
 ⬜ argo submit wf.yaml -p message=hello<br>
 ⬜ argo submit wf.yaml &ndash;env message=hello<br>
 ⬜ argo submit wf.yaml &ndash;values message=hello</p>
 <h6 id="a-step-writes-a-small-value-to-tmpcounttxt-and-the-next-step-needs-that-value-as-a-parameter-how-should-the-first-steps-template-expose-it">A step writes a small value to /tmp/count.txt, and the next step needs that value as a parameter. How should the first step&rsquo;s template expose it?</h6>
-<p>⬜ As an output parameter with valueFrom.path<br>
+<p>⬜ As an output parameter with <code>valueFrom.path</code><br>
 ⬜ As an environment variable set in the pod<br>
 ⬜ As a label that the next step reads from the pod object<br>
 ⬜ As an input artifact of its own step</p>
@@ -993,10 +1001,10 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ In spec.source.helm.valueFiles<br>
 ⬜ In the AppProject&rsquo;s sourceRepos</p>
 <h6 id="an-administrator-wants-argo-cd-to-deploy-to-a-second-kubernetes-cluster-which-command-registers-it">An administrator wants Argo CD to deploy to a second Kubernetes cluster. Which command registers it?</h6>
-<p>⬜ argocd repo add <cluster-url><br>
-⬜ argocd cluster add <kube-context><br>
-⬜ kubectl apply -f cluster.yaml in the target cluster<br>
-⬜ argocd app create &ndash;cluster-new</p>
+<p>⬜ <code>argocd repo add &lt;cluster-url&gt;</code><br>
+⬜ <code>argocd cluster add &lt;kube-context&gt;</code><br>
+⬜ <code>kubectl apply -f cluster.yaml</code> in the target cluster<br>
+⬜ <code>argocd app create --cluster-new</code></p>
 <h6 id="a-platform-team-wants-one-application-per-cluster-created-automatically-when-a-new-cluster-is-registered-what-should-they-use">A platform team wants one Application per cluster, created automatically when a new cluster is registered. What should they use?</h6>
 <p>⬜ An AppProject with a wildcard destination<br>
 ⬜ Sync waves<br>
@@ -1452,6 +1460,7 @@ div[autonumbering] p { font-size: 15px;}
 				<li><a class="footer__link" href="/iiqe/">IIQE</a></li>
 				<li><a class="footer__link" href="/uae/">UAE Driving</a></li>
 				<li><a class="footer__link" href="/uk-driving/">UK Driving</a></li>
+				<li><a class="footer__link" href="/us-driving/">US Driving</a></li>
 			</ul>
 		</nav>
 		<nav class="footer__col" aria-label="Tutorials">

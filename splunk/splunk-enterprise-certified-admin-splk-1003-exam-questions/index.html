@@ -15,7 +15,7 @@
 <meta property="og:url" content="https://codingnconcepts.com/splunk/splunk-enterprise-certified-admin-splk-1003-exam-questions/" />
 <meta property="og:image" content="https://codingnconcepts.com/img/logo/splunk.png" />
 <meta property="article:published_time" content="2026-11-26T00:00:00+00:00" />
-<meta property="article:modified_time" content="2026-11-26T00:00:00+00:00" />
+<meta property="article:modified_time" content="2026-12-22T00:00:00+00:00" />
 <meta property="og:site_name" content="CodingNConcepts" />
 
 <meta property="article:author" content="https://www.facebook.com/codingnconcepts" />
@@ -85,7 +85,7 @@
     "copyrightYear": "2026",
     "dateCreated": "2026-11-26T00:00:00.00Z",
     "datePublished": "2026-11-26T00:00:00.00Z",
-    "dateModified": "2026-11-26T00:00:00.00Z",
+    "dateModified": "2026-12-22T00:00:00.00Z",
     "publisher":{
         "@type":"Organization",
         "name": "Coding N Concepts",
@@ -99,7 +99,7 @@
     },
     "image": ["https://codingnconcepts.com/img/logo/splunk.png"],
     "url": "https://codingnconcepts.com/splunk/splunk-enterprise-certified-admin-splk-1003-exam-questions/",
-    "wordCount": 2630 ,
+    "wordCount": 2633 ,
     "genre": ["Splunk","SPLK-1003","Splunk Admin","Certification"],
     "keywords":  null 
 }
@@ -562,6 +562,14 @@
 					</a>
 					</li>
 				
+					<li class="menu__item">
+					<a class="menu__link" href="/us-driving/">
+						
+						<span class="menu__text">US Driving</span>
+						
+					</a>
+					</li>
+				
 			</ul>
 		</li>
 		<li class="menu__item menu__dropdown">
@@ -710,7 +718,7 @@
 </div>
 <div class="meta__item-datetime meta__item">
 	<svg class="meta__icon icon icon-time" width="16" height="14" viewBox="0 0 30 28"><path d="M15 0C7 0 1 6 1 14s6 14 14 14 14-6 14-14S23 0 15 0zm0 25C9 25 4 20 4 14S9 3 15 3s11 5 11 11-5 11-11 11zm1-18h-2v8.4l6.8 4.4L22 18l-6-3.8V7z"/></svg>
-	<time class="meta__text" datetime="2026-11-26T00:00:00Z">Last Modified: Nov 26, 2026</time>
+	<time class="meta__text" datetime="2026-12-22T00:00:00Z">Last Modified: Dec 22, 2026</time>
 </div>
 
 <div class="meta__item-categories meta__item">
@@ -933,10 +941,10 @@ div[autonumbering] p { font-size: 15px;}
 <h3 id="domain-3-splunk-configuration-files-5">Domain 3: Splunk Configuration Files (5%)</h3>
 <hr>
 <h6 id="an-admin-wants-a-custom-setting-in-inputsconf-to-survive-upgrades-where-should-it-go">An admin wants a custom setting in inputs.conf to survive upgrades. Where should it go?</h6>
-<p>⬜ $SPLUNK_HOME/var/lib/splunk<br>
-⬜ $SPLUNK_HOME/etc/system/default<br>
-⬜ A local directory, such as etc/system/local<br>
-⬜ $SPLUNK_HOME/etc/apps/<app>/default only</p>
+<p>⬜ <code>$SPLUNK_HOME/var/lib/splunk</code><br>
+⬜ <code>$SPLUNK_HOME/etc/system/default</code><br>
+⬜ A local directory, such as <code>etc/system/local</code><br>
+⬜ <code>$SPLUNK_HOME/etc/apps/&lt;app&gt;/default</code> only</p>
 <h6 id="in-the-global-context-for-example-inputsconf-which-directory-has-the-highest-priority">In the global context (for example inputs.conf), which directory has the highest priority?</h6>
 <p>⬜ App local directories<br>
 ⬜ App default directories<br>
@@ -971,10 +979,10 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ It is deleted<br>
 ⬜ It is copied to the search head</p>
 <h6 id="how-do-you-turn-on-sha-256-hashing-of-newly-indexed-data-so-it-can-be-verified-later">How do you turn on SHA-256 hashing of newly indexed data so it can be verified later?</h6>
-<p>⬜ Set useACK=true in outputs.conf<br>
-⬜ Set crcSalt=<SOURCE> on the input<br>
+<p>⬜ Set <code>useACK=true</code> in <code>outputs.conf</code><br>
+⬜ Set <code>crcSalt=&lt;SOURCE&gt;</code> on the input<br>
 ⬜ Run <code>splunk check-integrity -index &lt;name&gt;</code> before indexing the data<br>
-⬜ Set enableDataIntegrityControl=true for the index</p>
+⬜ Set <code>enableDataIntegrityControl=true</code> for the index</p>
 <h6 id="which-indexesconf-settings-set-where-hotwarm-cold-and-thawed-buckets-are-stored-choose-two">Which indexes.conf settings set where hot/warm, cold and thawed buckets are stored? (Choose two.)</h6>
 <p>⬜ homePath for hot and warm buckets<br>
 ⬜ frozenPath for frozen buckets<br>
@@ -989,10 +997,10 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ None, until the conflict is resolved<br>
 ⬜ The broader access of the two roles</p>
 <h6 id="a-custom-role-should-search-only-the-web-and-app-indexes-and-use-web-when-no-index-is-given-which-authorizeconf-settings-do-this">A custom role should search only the web and app indexes, and use web when no index is given. Which authorize.conf settings do this?</h6>
-<p>⬜ srchIndexesAllowed = web;app and srchIndexesDefault = web<br>
-⬜ indexes = web;app in inputs.conf<br>
-⬜ importRoles = web;app and defaultIndex = web in the role stanza<br>
-⬜ srchFilter = index=web OR index=app</p>
+<p>⬜ <code>srchIndexesAllowed = web;app</code> and <code>srchIndexesDefault = web</code><br>
+⬜ <code>indexes = web;app</code> in <code>inputs.conf</code><br>
+⬜ <code>importRoles = web;app</code> and <code>defaultIndex = web</code> in the role stanza<br>
+⬜ <code>srchFilter = index=web OR index=app</code></p>
 <h6 id="what-does-role-inheritance-give-a-new-role">What does role inheritance give a new role?</h6>
 <p>⬜ The inherited role&rsquo;s capabilities and indexes<br>
 ⬜ Read-only copies of the inherited role&rsquo;s searches<br>
@@ -1129,16 +1137,16 @@ div[autonumbering] p { font-size: 15px;}
 <hr>
 <h3 id="domain-12-monitor-inputs-5">Domain 12: Monitor Inputs (5%)</h3>
 <hr>
-<h6 id="a-monitor-stanza-for-varlogapp-must-index-only-files-ending-in-log-which-setting-does-this">A monitor stanza for /var/log/app/ must index only files ending in .log. Which setting does this?</h6>
-<p>⬜ whitelist = .log$<br>
-⬜ sourcetype = log<br>
-⬜ ignoreOlderThan = log<br>
-⬜ blacklist = .log$</p>
+<h6 id="a-monitor-stanza-for-varlogapp-must-index-only-files-ending-in-log-which-setting-does-this">A monitor stanza for <code>/var/log/app/</code> must index only files ending in <code>.log</code>. Which setting does this?</h6>
+<p>⬜ <code>whitelist = \.log$</code><br>
+⬜ <code>sourcetype = log</code><br>
+⬜ <code>ignoreOlderThan = log</code><br>
+⬜ <code>blacklist = \.log$</code></p>
 <h6 id="rotated-log-files-start-with-the-same-long-header-so-splunk-skips-them-as-already-read-which-setting-fixes-this">Rotated log files start with the same long header, so Splunk skips them as already read. Which setting fixes this?</h6>
-<p>⬜ recursive = false<br>
-⬜ ignoreOlderThan = 7d<br>
-⬜ followTail = 1<br>
-⬜ crcSalt = <SOURCE></p>
+<p>⬜ <code>recursive = false</code><br>
+⬜ <code>ignoreOlderThan = 7d</code><br>
+⬜ <code>followTail = 1</code><br>
+⬜ <code>crcSalt = &lt;SOURCE&gt;</code></p>
 <h6 id="how-does-splunk-recognize-a-monitored-file-it-has-already-read">How does Splunk recognize a monitored file it has already read?</h6>
 <p>⬜ It reads the modification time only<br>
 ⬜ It keeps a copy of each file under var/lib<br>
@@ -1154,14 +1162,14 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ dns</p>
 <h6 id="where-should-the-script-for-an-apps-scripted-input-be-placed">Where should the script for an app&rsquo;s scripted input be placed?</h6>
 <p>⬜ Any path set in the stanza<br>
-⬜ $SPLUNK_HOME/var/run/scripts<br>
-⬜ $SPLUNK_HOME/etc/apps/<app>/bin<br>
-⬜ $SPLUNK_HOME/etc/apps/<app>/local</p>
+⬜ <code>$SPLUNK_HOME/var/run/scripts</code><br>
+⬜ <code>$SPLUNK_HOME/etc/apps/&lt;app&gt;/bin</code><br>
+⬜ <code>$SPLUNK_HOME/etc/apps/&lt;app&gt;/local</code></p>
 <h6 id="which-inputsconf-stanza-listens-for-tcp-data-on-port-9514">Which inputs.conf stanza listens for TCP data on port 9514?</h6>
-<p>⬜ [splunktcp://9514]<br>
-⬜ [udp://9514]<br>
-⬜ [tcp://9514]<br>
-⬜ [monitor://9514]</p>
+<p>⬜ <code>[splunktcp://9514]</code><br>
+⬜ <code>[udp://9514]</code><br>
+⬜ <code>[tcp://9514]</code><br>
+⬜ <code>[monitor://9514]</code></p>
 <hr>
 <h3 id="domain-14-agentless-inputs-5">Domain 14: Agentless Inputs (5%)</h3>
 <hr>
@@ -1220,15 +1228,15 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ DEST_KEY = queue and FORMAT = nullQueue<br>
 ⬜ SEDCMD-drop = s/.*//g in transforms.conf</p>
 <h6 id="events-matching-a-pattern-must-go-to-index-applogindex-what-goes-in-the-transform">Events matching a pattern must go to index applogindex. What goes in the transform?</h6>
-<p>⬜ FORMAT = index::applogindex<br>
-⬜ index = applogindex in the transforms.conf stanza for that regex<br>
-⬜ DEST_KEY = queue with FORMAT = applogindex<br>
-⬜ DEST_KEY = _MetaData:Index, FORMAT = applogindex</p>
+<p>⬜ <code>FORMAT = index::applogindex</code><br>
+⬜ <code>index = applogindex</code> in the <code>transforms.conf</code> stanza for that regex<br>
+⬜ <code>DEST_KEY = queue</code> with <code>FORMAT = applogindex</code><br>
+⬜ <code>DEST_KEY = _MetaData:Index</code>, <code>FORMAT = applogindex</code></p>
 <h6 id="which-propsconf-setting-masks-credit-card-numbers-in-raw-data-at-index-time-with-a-sed-expression">Which props.conf setting masks credit card numbers in raw data at index time with a sed expression?</h6>
-<p>⬜ TRANSFORMS-mask = s/<regex>/xxxx/g<br>
-⬜ SEDCMD-<class> = s/<regex>/<replacement>/g<br>
-⬜ REPORT-mask = <regex><br>
-⬜ MASK = <regex></p>
+<p>⬜ <code>TRANSFORMS-mask = s/&lt;regex&gt;/xxxx/g</code><br>
+⬜ <code>SEDCMD-&lt;class&gt; = s/&lt;regex&gt;/&lt;replacement&gt;/g</code><br>
+⬜ <code>REPORT-mask = &lt;regex&gt;</code><br>
+⬜ <code>MASK = &lt;regex&gt;</code></p>
 </div>
 <hr>
 <br/>
@@ -1546,6 +1554,7 @@ div[autonumbering] p { font-size: 15px;}
 				<li><a class="footer__link" href="/iiqe/">IIQE</a></li>
 				<li><a class="footer__link" href="/uae/">UAE Driving</a></li>
 				<li><a class="footer__link" href="/uk-driving/">UK Driving</a></li>
+				<li><a class="footer__link" href="/us-driving/">US Driving</a></li>
 			</ul>
 		</nav>
 		<nav class="footer__col" aria-label="Tutorials">

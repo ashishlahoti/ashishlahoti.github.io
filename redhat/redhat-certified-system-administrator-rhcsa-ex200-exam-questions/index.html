@@ -15,7 +15,7 @@
 <meta property="og:url" content="https://codingnconcepts.com/redhat/redhat-certified-system-administrator-rhcsa-ex200-exam-questions/" />
 <meta property="og:image" content="https://codingnconcepts.com/img/badge/redhat-rhcsa.png" />
 <meta property="article:published_time" content="2026-10-27T00:00:00+00:00" />
-<meta property="article:modified_time" content="2026-11-26T00:00:00+00:00" />
+<meta property="article:modified_time" content="2026-12-22T00:00:00+00:00" />
 <meta property="og:site_name" content="CodingNConcepts" />
 
 <meta property="article:author" content="https://www.facebook.com/codingnconcepts" />
@@ -86,7 +86,7 @@
     "copyrightYear": "2026",
     "dateCreated": "2026-10-27T00:00:00.00Z",
     "datePublished": "2026-10-27T00:00:00.00Z",
-    "dateModified": "2026-11-26T00:00:00.00Z",
+    "dateModified": "2026-12-22T00:00:00.00Z",
     "publisher":{
         "@type":"Organization",
         "name": "Coding N Concepts",
@@ -100,7 +100,7 @@
     },
     "image": ["https://codingnconcepts.com/img/badge/redhat-rhcsa.png"],
     "url": "https://codingnconcepts.com/redhat/redhat-certified-system-administrator-rhcsa-ex200-exam-questions/",
-    "wordCount": 2901 ,
+    "wordCount": 2907 ,
     "genre": ["Red Hat","RHCSA","EX200","Linux","Certification"],
     "keywords":  null 
 }
@@ -563,6 +563,14 @@
 					</a>
 					</li>
 				
+					<li class="menu__item">
+					<a class="menu__link" href="/us-driving/">
+						
+						<span class="menu__text">US Driving</span>
+						
+					</a>
+					</li>
+				
 			</ul>
 		</li>
 		<li class="menu__item menu__dropdown">
@@ -711,7 +719,7 @@
 </div>
 <div class="meta__item-datetime meta__item">
 	<svg class="meta__icon icon icon-time" width="16" height="14" viewBox="0 0 30 28"><path d="M15 0C7 0 1 6 1 14s6 14 14 14 14-6 14-14S23 0 15 0zm0 25C9 25 4 20 4 14S9 3 15 3s11 5 11 11-5 11-11 11zm1-18h-2v8.4l6.8 4.4L22 18l-6-3.8V7z"/></svg>
-	<time class="meta__text" datetime="2026-11-26T00:00:00Z">Last Modified: Nov 26, 2026</time>
+	<time class="meta__text" datetime="2026-12-22T00:00:00Z">Last Modified: Dec 22, 2026</time>
 </div>
 
 <div class="meta__item-categories meta__item">
@@ -913,10 +921,10 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ flatpak remote-add &ndash;if-not-exists flathub <a href="https://dl.flathub.org/repo/flathub.flatpakrepo">https://dl.flathub.org/repo/flathub.flatpakrepo</a><br>
 ⬜ flatpak remotes &ndash;add flathub</p>
 <h6 id="how-does-an-administrator-install-an-application-from-a-configured-flatpak-remote-and-later-remove-it">How does an administrator install an application from a configured Flatpak remote and later remove it?</h6>
-<p>⬜ flatpak install <remote> <app-id>, then flatpak uninstall <app-id><br>
-⬜ dnf install <app-id>, then dnf remove <app-id><br>
-⬜ rpm -i <app-id>, then rpm -e <app-id><br>
-⬜ flatpak run <app-id>, then flatpak kill <app-id></p>
+<p>⬜ <code>flatpak install &lt;remote&gt; &lt;app-id&gt;</code>, then <code>flatpak uninstall &lt;app-id&gt;</code><br>
+⬜ <code>dnf install &lt;app-id&gt;</code>, then <code>dnf remove &lt;app-id&gt;</code><br>
+⬜ <code>rpm -i &lt;app-id&gt;</code>, then <code>rpm -e &lt;app-id&gt;</code><br>
+⬜ <code>flatpak run &lt;app-id&gt;</code>, then <code>flatpak kill &lt;app-id&gt;</code></p>
 <hr>
 <h3 id="domain-3-create-simple-shell-scripts">Domain 3: Create simple shell scripts</h3>
 <hr>
@@ -992,15 +1000,15 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ pvcreate -L 5G -n data vg0<br>
 ⬜ lvcreate -L 5G -n data vg0</p>
 <h6 id="an-xfs-file-system-on-devvg0data-must-mount-at-mntdata-at-every-boot-what-should-be-added">An XFS file system on /dev/vg0/data must mount at /mnt/data at every boot. What should be added?</h6>
-<p>⬜ A mount command in /etc/rc.local<br>
-⬜ Run mount /dev/vg0/data /mnt/data once<br>
-⬜ A line in /etc/fstab, ideally using the file system&rsquo;s UUID: UUID=<uuid> /mnt/data xfs defaults 0 0<br>
-⬜ A line in /etc/mtab</p>
+<p>⬜ A mount command in <code>/etc/rc.local</code><br>
+⬜ Run <code>mount /dev/vg0/data /mnt/data</code> once<br>
+⬜ A line in <code>/etc/fstab</code>, ideally using the file system&rsquo;s UUID: <code>UUID=&lt;uuid&gt; /mnt/data xfs defaults 0 0</code><br>
+⬜ A line in <code>/etc/mtab</code></p>
 <h6 id="a-new-partition-devsdb2-should-be-added-as-swap-now-and-at-every-boot-which-steps-are-needed">A new partition /dev/sdb2 should be added as swap now and at every boot. Which steps are needed?</h6>
-<p>⬜ mkfs.xfs /dev/sdb2 and swapon /dev/sdb2<br>
-⬜ mkswap /dev/sdb2, swapon /dev/sdb2, and an /etc/fstab entry with type swap<br>
-⬜ mkswap /dev/sdb2 only<br>
-⬜ swapon -a only</p>
+<p>⬜ <code>mkfs.xfs /dev/sdb2</code> and <code>swapon /dev/sdb2</code><br>
+⬜ <code>mkswap /dev/sdb2</code>, <code>swapon /dev/sdb2</code>, and an <code>/etc/fstab</code> entry with type <code>swap</code><br>
+⬜ <code>mkswap /dev/sdb2</code> only<br>
+⬜ <code>swapon -a</code> only</p>
 <h6 id="a-new-xfs-file-system-on-devsdb1-must-be-mounted-at-data-automatically-after-every-reboot-which-two-steps-are-required-select-two">A new XFS file system on /dev/sdb1 must be mounted at /data automatically after every reboot. Which two steps are required? (select two)</h6>
 <p>⬜ Add an entry for the file system (ideally by UUID) to /etc/fstab<br>
 ⬜ Reboot the system to create the mount<br>
@@ -1019,10 +1027,10 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ nfsserver:/share /mnt/nfs nfs defaults,_netdev 0 0<br>
 ⬜ nfsserver:/share /mnt/nfs xfs defaults 0 0<br>
 ⬜ //nfsserver/share /mnt/nfs cifs defaults 0 0</p>
-<h6 id="nfs-shares-should-mount-automatically-when-mntauto-is-accessed-and-unmount-when-idle-what-should-be-configured">NFS shares should mount automatically when /mnt/auto/<name> is accessed and unmount when idle. What should be configured?</h6>
-<p>⬜ autofs, with a master map entry for /mnt/auto pointing to a map file of NFS shares<br>
-⬜ An /etc/fstab entry with the auto option<br>
-⬜ A cron job that runs mount -a every minute<br>
+<h6 id="nfs-shares-should-mount-automatically-when-mntautoname-is-accessed-and-unmount-when-idle-what-should-be-configured">NFS shares should mount automatically when <code>/mnt/auto/&lt;name&gt;</code> is accessed and unmount when idle. What should be configured?</h6>
+<p>⬜ autofs, with a master map entry for <code>/mnt/auto</code> pointing to a map file of NFS shares<br>
+⬜ An <code>/etc/fstab</code> entry with the <code>auto</code> option<br>
+⬜ A cron job that runs <code>mount -a</code> every minute<br>
 ⬜ A systemd timer that mounts all shares at boot</p>
 <h6 id="an-ext4-file-system-on-devsdb1-needs-repair-after-a-power-loss-what-should-be-done">An ext4 file system on /dev/sdb1 needs repair after a power loss. What should be done?</h6>
 <p>⬜ Run fsck while it is mounted<br>
@@ -1053,10 +1061,10 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ 30 2 * * 0 /path/to/backup.sh<br>
 ⬜ @reboot /path/to/backup.sh</p>
 <h6 id="a-script-must-run-once-at-1500-today-and-never-again-which-tool-fits">A script must run once at 15:00 today and never again. Which tool fits?</h6>
-<p>⬜ crontab -e with 0 15 * * *<br>
-⬜ systemctl enable<br>
-⬜ nice -n 15<br>
-⬜ at 15:00</p>
+<p>⬜ <code>crontab -e</code> with <code>0 15 * * *</code><br>
+⬜ <code>systemctl enable</code><br>
+⬜ <code>nice -n 15</code><br>
+⬜ <code>at 15:00</code></p>
 <h6 id="the-server-should-boot-to-a-text-console-instead-of-the-graphical-desktop-every-time-which-command">The server should boot to a text console instead of the graphical desktop, every time. Which command?</h6>
 <p>⬜ systemctl isolate multi-user.target<br>
 ⬜ init 3<br>
@@ -1078,10 +1086,10 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ A line in /etc/crontab pointing to the service<br>
 ⬜ A .timer unit with OnCalendar=daily, enabled with systemctl enable &ndash;now cleanup.timer</p>
 <h6 id="a-kernel-parameter-must-be-added-to-every-installed-kernels-boot-entry-which-command-does-this">A kernel parameter must be added to every installed kernel&rsquo;s boot entry. Which command does this?</h6>
-<p>⬜ grub2-install &ndash;args=&quot;<parameter>&quot;<br>
-⬜ sysctl -w <parameter><br>
-⬜ grubby &ndash;update-kernel=ALL &ndash;args=&quot;<parameter>&quot;<br>
-⬜ dnf reinstall kernel</p>
+<p>⬜ <code>grub2-install --args=&quot;&lt;parameter&gt;&quot;</code><br>
+⬜ <code>sysctl -w &lt;parameter&gt;</code><br>
+⬜ <code>grubby --update-kernel=ALL --args=&quot;&lt;parameter&gt;&quot;</code><br>
+⬜ <code>dnf reinstall kernel</code></p>
 <hr>
 <h3 id="domain-8-manage-basic-networking">Domain 8: Manage basic networking</h3>
 <hr>
@@ -1500,6 +1508,7 @@ div[autonumbering] p { font-size: 15px;}
 				<li><a class="footer__link" href="/iiqe/">IIQE</a></li>
 				<li><a class="footer__link" href="/uae/">UAE Driving</a></li>
 				<li><a class="footer__link" href="/uk-driving/">UK Driving</a></li>
+				<li><a class="footer__link" href="/us-driving/">US Driving</a></li>
 			</ul>
 		</nav>
 		<nav class="footer__col" aria-label="Tutorials">

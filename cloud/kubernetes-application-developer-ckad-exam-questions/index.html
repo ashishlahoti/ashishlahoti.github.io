@@ -15,7 +15,7 @@
 <meta property="og:url" content="https://codingnconcepts.com/cloud/kubernetes-application-developer-ckad-exam-questions/" />
 <meta property="og:image" content="https://codingnconcepts.com/img/badge/kubernetes-ckad.png" />
 <meta property="article:published_time" content="2026-09-06T00:00:00+00:00" />
-<meta property="article:modified_time" content="2026-11-12T00:00:00+00:00" />
+<meta property="article:modified_time" content="2026-12-22T00:00:00+00:00" />
 <meta property="og:site_name" content="CodingNConcepts" />
 
 <meta property="article:author" content="https://www.facebook.com/codingnconcepts" />
@@ -85,7 +85,7 @@
     "copyrightYear": "2026",
     "dateCreated": "2026-09-06T00:00:00.00Z",
     "datePublished": "2026-09-06T00:00:00.00Z",
-    "dateModified": "2026-11-12T00:00:00.00Z",
+    "dateModified": "2026-12-22T00:00:00.00Z",
     "publisher":{
         "@type":"Organization",
         "name": "Coding N Concepts",
@@ -99,7 +99,7 @@
     },
     "image": ["https://codingnconcepts.com/img/badge/kubernetes-ckad.png"],
     "url": "https://codingnconcepts.com/cloud/kubernetes-application-developer-ckad-exam-questions/",
-    "wordCount": 3412 ,
+    "wordCount": 3424 ,
     "genre": ["CNCF","Kubernetes","Certification","DevOps"],
     "keywords":  null 
 }
@@ -562,6 +562,14 @@
 					</a>
 					</li>
 				
+					<li class="menu__item">
+					<a class="menu__link" href="/us-driving/">
+						
+						<span class="menu__text">US Driving</span>
+						
+					</a>
+					</li>
+				
 			</ul>
 		</li>
 		<li class="menu__item menu__dropdown">
@@ -710,7 +718,7 @@
 </div>
 <div class="meta__item-datetime meta__item">
 	<svg class="meta__icon icon icon-time" width="16" height="14" viewBox="0 0 30 28"><path d="M15 0C7 0 1 6 1 14s6 14 14 14 14-6 14-14S23 0 15 0zm0 25C9 25 4 20 4 14S9 3 15 3s11 5 11 11-5 11-11 11zm1-18h-2v8.4l6.8 4.4L22 18l-6-3.8V7z"/></svg>
-	<time class="meta__text" datetime="2026-11-12T00:00:00Z">Last Modified: Nov 12, 2026</time>
+	<time class="meta__text" datetime="2026-12-22T00:00:00Z">Last Modified: Dec 22, 2026</time>
 </div>
 
 <div class="meta__item-categories meta__item">
@@ -888,10 +896,10 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ Blue-green deployment, natively built into Deployment objects<br>
 ⬜ Canary deployment, natively built into Deployment objects</p>
 <h6 id="after-rolling-out-a-new-deployment-revision-the-application-starts-failing-which-command-lets-the-developer-revert-the-deployment-to-its-previous-working-revision">After rolling out a new Deployment revision, the application starts failing. Which command lets the developer revert the Deployment to its previous working revision?</h6>
-<p>⬜ kubectl rollout undo deployment/<name><br>
-⬜ kubectl delete deployment/<name><br>
-⬜ kubectl scale deployment/<name> &ndash;replicas=0<br>
-⬜ kubectl cordon deployment/<name></p>
+<p>⬜ <code>kubectl rollout undo deployment/&lt;name&gt;</code><br>
+⬜ <code>kubectl delete deployment/&lt;name&gt;</code><br>
+⬜ <code>kubectl scale deployment/&lt;name&gt; --replicas=0</code><br>
+⬜ <code>kubectl cordon deployment/&lt;name&gt;</code></p>
 <h6 id="a-developer-wants-to-control-how-many-pods-can-be-unavailable-at-once-during-a-deployments-rolling-update-to-balance-rollout-speed-against-maintaining-capacity-which-deployment-fields-control-this">A developer wants to control how many Pods can be unavailable at once during a Deployment&rsquo;s rolling update, to balance rollout speed against maintaining capacity. Which Deployment fields control this?</h6>
 <p>⬜ replicas and selector<br>
 ⬜ maxUnavailable and maxSurge under the RollingUpdate strategy<br>
@@ -903,10 +911,10 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ kubectl label deployment web app=web<br>
 ⬜ kubectl top deployment web</p>
 <h6 id="a-developer-wants-to-temporarily-pause-an-in-progress-deployment-rollout-to-make-several-changes-without-triggering-multiple-separate-rollouts-then-resume-it-as-a-single-rollout-which-commands-support-this-workflow">A developer wants to temporarily pause an in-progress Deployment rollout to make several changes without triggering multiple separate rollouts, then resume it as a single rollout. Which commands support this workflow?</h6>
-<p>⬜ kubectl rollout pause deployment/<name> &hellip; kubectl rollout resume deployment/<name><br>
-⬜ kubectl delete deployment/<name> then kubectl apply -f<br>
-⬜ kubectl cordon deployment/<name><br>
-⬜ kubectl drain deployment/<name></p>
+<p>⬜ <code>kubectl rollout pause deployment/&lt;name&gt;</code> &hellip; <code>kubectl rollout resume deployment/&lt;name&gt;</code><br>
+⬜ <code>kubectl delete deployment/&lt;name&gt;</code> then <code>kubectl apply -f</code><br>
+⬜ <code>kubectl cordon deployment/&lt;name&gt;</code><br>
+⬜ <code>kubectl drain deployment/&lt;name&gt;</code></p>
 <h6 id="a-statefulset-named-db-with-3-replicas-is-being-scaled-down-in-which-order-does-kubernetes-terminate-the-pods-by-default">A StatefulSet named <code>db</code> with 3 replicas is being scaled down. In which order does Kubernetes terminate the Pods by default?</h6>
 <p>⬜ In random order, to maximize speed.<br>
 ⬜ In reverse ordinal order — the highest-numbered Pod (e.g., db-2) is terminated first.<br>
@@ -930,15 +938,15 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ Startup probe<br>
 ⬜ Exec probe (as a category, unrelated to readiness)</p>
 <h6 id="a-developer-needs-to-see-the-last-50-lines-of-a-currently-running-containers-logs-and-then-continue-streaming-new-log-lines-as-theyre-generated-which-kubectl-command-accomplishes-this">A developer needs to see the last 50 lines of a currently running container&rsquo;s logs, and then continue streaming new log lines as they&rsquo;re generated. Which <code>kubectl</code> command accomplishes this?</h6>
-<p>⬜ kubectl logs <pod-name> &ndash;tail=50 -f<br>
-⬜ kubectl describe pod <pod-name><br>
-⬜ kubectl top pod <pod-name><br>
-⬜ kubectl get pod <pod-name> -o wide</p>
+<p>⬜ <code>kubectl logs &lt;pod-name&gt; --tail=50 -f</code><br>
+⬜ <code>kubectl describe pod &lt;pod-name&gt;</code><br>
+⬜ <code>kubectl top pod &lt;pod-name&gt;</code><br>
+⬜ <code>kubectl get pod &lt;pod-name&gt; -o wide</code></p>
 <h6 id="a-pod-has-two-containers-app-and-sidecar-which-command-retrieves-the-logs-specifically-from-the-sidecar-container">A Pod has two containers, <code>app</code> and <code>sidecar</code>. Which command retrieves the logs specifically from the <code>sidecar</code> container?</h6>
-<p>⬜ kubectl logs <pod-name> -c sidecar<br>
-⬜ kubectl logs <pod-name><br>
-⬜ kubectl exec <pod-name> &ndash; logs sidecar<br>
-⬜ kubectl describe pod <pod-name> -c sidecar</p>
+<p>⬜ <code>kubectl logs &lt;pod-name&gt; -c sidecar</code><br>
+⬜ <code>kubectl logs &lt;pod-name&gt;</code><br>
+⬜ <code>kubectl exec &lt;pod-name&gt; -- logs sidecar</code><br>
+⬜ <code>kubectl describe pod &lt;pod-name&gt; -c sidecar</code></p>
 <h6 id="which-command-displays-real-time-cpu-and-memory-usage-for-all-pods-in-the-current-namespace-assuming-the-metrics-server-is-installed">Which command displays real-time CPU and memory usage for all Pods in the current namespace, assuming the Metrics Server is installed?</h6>
 <p>⬜ kubectl get events<br>
 ⬜ kubectl top pods<br>
@@ -950,10 +958,10 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ Metrics must be emailed to the monitoring team manually.<br>
 ⬜ Use a NetworkPolicy to broadcast metrics to all Pods.</p>
 <h6 id="a-pod-keeps-restarting-and-kubectl-get-pods-shows-crashloopbackoff-which-command-shows-the-logs-from-the-previous-already-terminated-instance-of-the-container-which-is-often-essential-for-diagnosing-the-crash">A Pod keeps restarting and <code>kubectl get pods</code> shows <code>CrashLoopBackOff</code>. Which command shows the logs from the PREVIOUS (already-terminated) instance of the container, which is often essential for diagnosing the crash?</h6>
-<p>⬜ kubectl logs <pod-name> &ndash;previous<br>
-⬜ kubectl logs <pod-name> &ndash;since=1h<br>
-⬜ kubectl get pod <pod-name> -o yaml<br>
-⬜ kubectl rollout status deployment/<name></p>
+<p>⬜ <code>kubectl logs &lt;pod-name&gt; --previous</code><br>
+⬜ <code>kubectl logs &lt;pod-name&gt; --since=1h</code><br>
+⬜ <code>kubectl get pod &lt;pod-name&gt; -o yaml</code><br>
+⬜ <code>kubectl rollout status deployment/&lt;name&gt;</code></p>
 <h3 id="domain-4-application-environment-configuration-and-security-25">Domain 4: Application Environment, Configuration and Security (25%)</h3>
 <hr>
 <h6 id="a-developer-building-a-container-image-wants-to-follow-best-practice-by-not-running-the-application-process-as-the-root-user-inside-the-container-where-is-this-enforced-at-the-kubernetes-podcontainer-level">A developer building a container image wants to follow best practice by NOT running the application process as the root user inside the container. Where is this enforced at the Kubernetes Pod/container level?</h6>
@@ -1044,10 +1052,10 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ The Pod must have a hard-coded IP address for every Service it calls.<br>
 ⬜ Short names only work if NetworkPolicy explicitly allows DNS.</p>
 <h6 id="a-developer-wants-to-test-connectivity-to-a-service-directly-from-their-local-machine-during-development-without-modifying-the-service-type-or-deploying-an-ingress-which-kubectl-command-temporarily-forwards-a-local-port-to-a-service-or-pod">A developer wants to test connectivity to a Service directly from their local machine during development, without modifying the Service type or deploying an Ingress. Which <code>kubectl</code> command temporarily forwards a local port to a Service or Pod?</h6>
-<p>⬜ kubectl port-forward svc/<service-name> 8080:80<br>
-⬜ kubectl expose service <service-name><br>
-⬜ kubectl cordon svc/<service-name><br>
-⬜ kubectl taint svc/<service-name></p>
+<p>⬜ <code>kubectl port-forward svc/&lt;service-name&gt; 8080:80</code><br>
+⬜ <code>kubectl expose service &lt;service-name&gt;</code><br>
+⬜ <code>kubectl cordon svc/&lt;service-name&gt;</code><br>
+⬜ <code>kubectl taint svc/&lt;service-name&gt;</code></p>
 <h6 id="which-statement-about-kubernetes-networkpolicy-behavior-is-correct-when-no-networkpolicy-selects-a-given-pod">Which statement about Kubernetes NetworkPolicy behavior is correct when NO NetworkPolicy selects a given Pod?</h6>
 <p>⬜ All traffic to and from that Pod is denied by default.<br>
 ⬜ All traffic to and from that Pod is allowed by default (Kubernetes networking is permissive unless a NetworkPolicy restricts it).<br>
@@ -1396,6 +1404,7 @@ div[autonumbering] p { font-size: 15px;}
 				<li><a class="footer__link" href="/iiqe/">IIQE</a></li>
 				<li><a class="footer__link" href="/uae/">UAE Driving</a></li>
 				<li><a class="footer__link" href="/uk-driving/">UK Driving</a></li>
+				<li><a class="footer__link" href="/us-driving/">US Driving</a></li>
 			</ul>
 		</nav>
 		<nav class="footer__col" aria-label="Tutorials">

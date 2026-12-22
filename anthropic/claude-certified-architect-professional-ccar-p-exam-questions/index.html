@@ -15,7 +15,7 @@
 <meta property="og:url" content="https://codingnconcepts.com/anthropic/claude-certified-architect-professional-ccar-p-exam-questions/" />
 <meta property="og:image" content="https://codingnconcepts.com/img/badge/anthropic-ccar-p.png" />
 <meta property="article:published_time" content="2026-10-18T00:00:00+00:00" />
-<meta property="article:modified_time" content="2026-12-12T00:00:00+00:00" />
+<meta property="article:modified_time" content="2026-12-22T00:00:00+00:00" />
 <meta property="og:site_name" content="CodingNConcepts" />
 
 <meta property="article:author" content="https://www.facebook.com/codingnconcepts" />
@@ -85,7 +85,7 @@
     "copyrightYear": "2026",
     "dateCreated": "2026-10-18T00:00:00.00Z",
     "datePublished": "2026-10-18T00:00:00.00Z",
-    "dateModified": "2026-12-12T00:00:00.00Z",
+    "dateModified": "2026-12-22T00:00:00.00Z",
     "publisher":{
         "@type":"Organization",
         "name": "Coding N Concepts",
@@ -562,6 +562,14 @@
 					</a>
 					</li>
 				
+					<li class="menu__item">
+					<a class="menu__link" href="/us-driving/">
+						
+						<span class="menu__text">US Driving</span>
+						
+					</a>
+					</li>
+				
 			</ul>
 		</li>
 		<li class="menu__item menu__dropdown">
@@ -710,7 +718,7 @@
 </div>
 <div class="meta__item-datetime meta__item">
 	<svg class="meta__icon icon icon-time" width="16" height="14" viewBox="0 0 30 28"><path d="M15 0C7 0 1 6 1 14s6 14 14 14 14-6 14-14S23 0 15 0zm0 25C9 25 4 20 4 14S9 3 15 3s11 5 11 11-5 11-11 11zm1-18h-2v8.4l6.8 4.4L22 18l-6-3.8V7z"/></svg>
-	<time class="meta__text" datetime="2026-12-12T00:00:00Z">Last Modified: Dec 12, 2026</time>
+	<time class="meta__text" datetime="2026-12-22T00:00:00Z">Last Modified: Dec 22, 2026</time>
 </div>
 
 <div class="meta__item-categories meta__item">
@@ -1236,7 +1244,7 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ Shorten the system prompt so uncached requests finish faster.</p>
 <h6 id="a-document-processing-pipeline-sends-variable-length-bundles-to-claude-and-some-requests-fail-with-a-prompt-too-long-error-the-team-wants-to-catch-oversized-inputs-before-sending-so-they-can-go-to-chunked-processing-instead-which-approach-is-most-reliable">A document-processing pipeline sends variable-length bundles to Claude, and some requests fail with a prompt-too-long error. The team wants to catch oversized inputs before sending so they can go to chunked processing instead. Which approach is most reliable?</h6>
 <p>⬜ Estimate size with a fixed four-characters-per-token rule on the input text.<br>
-⬜ Lower max_tokens so input plus output stays within the window.<br>
+⬜ Lower <code>max_tokens</code> so input plus output stays within the window.<br>
 ⬜ Call the token counting API on each request before sending it.<br>
 ⬜ Let the API trim the oldest content when the input is too long.</p>
 <h6 id="an-assistants-system-prompt-gets-reworded-every-time-a-stakeholder-reports-a-bad-answer-some-edits-fix-one-complaint-while-quietly-breaking-something-else-and-nobody-can-tell-which-version-performs-best-what-should-the-architect-put-in-place-before-any-more-prompt-changes">An assistant&rsquo;s system prompt gets reworded every time a stakeholder reports a bad answer. Some edits fix one complaint while quietly breaking something else, and nobody can tell which version performs best. What should the architect put in place before any more prompt changes?</h6>
@@ -1343,7 +1351,7 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ A public REST endpoint for each local command, with workstation credentials sent on every model request.<br>
 ⬜ Command documentation pasted into the prompt, with Claude free to emit any shell command.<br>
 ⬜ An agent-to-agent protocol so the build system negotiates tasks as an autonomous peer.</p>
-<h6 id="a-finance-assistant-has-separate-tools-called-create_payment-submit_payment-initiate_transfer-and-schedule_disbursement-their-descriptions-overlap-the-schemas-differ-slightly-and-selection-errors-have-grown-as-operations-were-added-most-users-need-only-two-approved-actions-for-their-role-which-change-best-reduces-the-bloat-and-ambiguity">A finance assistant has separate tools called create_payment, submit_payment, initiate_transfer, and schedule_disbursement. Their descriptions overlap, the schemas differ slightly, and selection errors have grown as operations were added. Most users need only two approved actions for their role. Which change best reduces the bloat and ambiguity?</h6>
+<h6 id="a-finance-assistant-has-separate-tools-called-create_payment-submit_payment-initiate_transfer-and-schedule_disbursement-their-descriptions-overlap-the-schemas-differ-slightly-and-selection-errors-have-grown-as-operations-were-added-most-users-need-only-two-approved-actions-for-their-role-which-change-best-reduces-the-bloat-and-ambiguity">A finance assistant has separate tools called <code>create_payment</code>, <code>submit_payment</code>, <code>initiate_transfer</code>, and <code>schedule_disbursement</code>. Their descriptions overlap, the schemas differ slightly, and selection errors have grown as operations were added. Most users need only two approved actions for their role. Which change best reduces the bloat and ambiguity?</h6>
 <p>⬜ Keep every tool and add to each description examples of the other tools that might apply.<br>
 ⬜ Consolidate the overlapping operations into distinct, governed capabilities and expose only the role-relevant ones in each session.<br>
 ⬜ Replace them with one universal finance command that accepts any natural-language instruction.<br>
@@ -2065,12 +2073,12 @@ div[autonumbering] p { font-size: 15px;}
 <p>⬜ Each developer keeps the review instructions in a personal prompt and maintains their own version.<br>
 ⬜ Package the review procedure as a project skill, run the deterministic checks in CI, and require a maintainer&rsquo;s approval to merge.<br>
 ⬜ Merge automatically once Claude has commented, using the number of comments as the quality bar.<br>
-⬜ Put the whole procedure in CLAUDE.md without automated tests, since project guidance can enforce the checks.</p>
+⬜ Put the whole procedure in <code>CLAUDE.md</code> without automated tests, since project guidance can enforce the checks.</p>
 <h6 id="a-global-company-is-rolling-claude-code-out-to-hundreds-of-repositories-security-needs-non-bypassable-restrictions-on-certain-tools-and-sensitive-paths-while-teams-need-repository-specific-build-commands-and-review-conventions-developers-may-adjust-harmless-preferences-but-must-not-weaken-enterprise-controls-which-configuration-approach-fits-best">A global company is rolling Claude Code out to hundreds of repositories. Security needs non-bypassable restrictions on certain tools and sensitive paths, while teams need repository-specific build commands and review conventions. Developers may adjust harmless preferences but must not weaken enterprise controls. Which configuration approach fits best?</h6>
 <p>⬜ Enforce organization-wide restrictions through managed settings and use project scope only for repository-specific workflow guidance.<br>
 ⬜ Put the mandatory restrictions in each developer&rsquo;s user settings so they can change them when a repository needs an exception.<br>
 ⬜ Commit one unrestricted settings file to each repository and rely on source control to enforce policy.<br>
-⬜ Use CLAUDE.md instructions for mandatory restrictions, since Claude reads project guidance at session start.</p>
+⬜ Use <code>CLAUDE.md</code> instructions for mandatory restrictions, since Claude reads project guidance at session start.</p>
 <h6 id="a-team-has-configured-an-mcp-server-for-claude-code-some-developers-cant-see-its-tools-others-see-them-but-get-permission-denials-the-server-works-from-a-standalone-client-and-the-model-supports-tool-use-configuration-exists-at-several-scopes-because-teams-experimented-during-rollout-what-should-the-team-inspect-first">A team has configured an MCP server for Claude Code. Some developers can&rsquo;t see its tools; others see them but get permission denials. The server works from a standalone client, and the model supports tool use. Configuration exists at several scopes because teams experimented during rollout. What should the team inspect first?</h6>
 <p>⬜ Change the model, since missing MCP tools usually mean the model can&rsquo;t discover them.<br>
 ⬜ Reinstall Claude Code before checking anything else.<br>
@@ -2106,44 +2114,44 @@ div[autonumbering] p { font-size: 15px;}
 <h6 id="a-teams-project-instructions-tell-claude-code-to-run-the-formatter-after-every-file-edit-claude-usually-does-but-sometimes-skips-it-and-unformatted-code-keeps-reaching-review-whats-the-most-reliable-fix">A team&rsquo;s project instructions tell Claude Code to run the formatter after every file edit. Claude usually does, but sometimes skips it, and unformatted code keeps reaching review. What&rsquo;s the most reliable fix?</h6>
 <p>⬜ Have developers re-prompt Claude to run the formatter whenever it&rsquo;s skipped.<br>
 ⬜ Add stronger emphasis, such as IMPORTANT, to the formatting instruction.<br>
-⬜ Configure a PostToolUse hook that runs the formatter automatically after each file edit.<br>
+⬜ Configure a <code>PostToolUse</code> hook that runs the formatter automatically after each file edit.<br>
 ⬜ Repeat the formatting instruction in several places in the instructions file.</p>
 <h6 id="a-team-streams-responses-to-users-to-keep-perceived-latency-low-its-dashboard-based-on-http-status-codes-shows-a-near-perfect-success-rate-yet-users-report-answers-that-stop-mid-response-with-nothing-logged-what-should-the-team-change-first">A team streams responses to users to keep perceived latency low. Its dashboard, based on HTTP status codes, shows a near-perfect success rate, yet users report answers that stop mid-response with nothing logged. What should the team change first?</h6>
 <p>⬜ Handle and log the error events that arrive inside the stream after the connection has succeeded.<br>
 ⬜ Raise the SDK retry limit so transient errors are retried more often.<br>
 ⬜ Increase the response timeout so long generations can finish.<br>
 ⬜ Turn off streaming so every failure shows up as a non-success HTTP status.</p>
-<h6 id="a-teams-shared-claudemd-tells-claude-code-never-to-read-files-in-the-repositorys-credentials-directory-but-those-files-still-get-read-now-and-then-the-team-wants-the-restriction-guaranteed-in-every-members-sessions-for-this-repository-what-should-they-do">A team&rsquo;s shared CLAUDE.md tells Claude Code never to read files in the repository&rsquo;s credentials directory, but those files still get read now and then. The team wants the restriction guaranteed in every member&rsquo;s sessions for this repository. What should they do?</h6>
+<h6 id="a-teams-shared-claudemd-tells-claude-code-never-to-read-files-in-the-repositorys-credentials-directory-but-those-files-still-get-read-now-and-then-the-team-wants-the-restriction-guaranteed-in-every-members-sessions-for-this-repository-what-should-they-do">A team&rsquo;s shared <code>CLAUDE.md</code> tells Claude Code never to read files in the repository&rsquo;s credentials directory, but those files still get read now and then. The team wants the restriction guaranteed in every member&rsquo;s sessions for this repository. What should they do?</h6>
 <p>⬜ Restate the restriction in every custom subagent&rsquo;s system prompt.<br>
-⬜ Move the instruction to the top of CLAUDE.md and mark it IMPORTANT.<br>
+⬜ Move the instruction to the top of <code>CLAUDE.md</code> and mark it IMPORTANT.<br>
 ⬜ Add a deny permission rule for that path in the checked-in project settings.<br>
-⬜ Copy the instruction into each developer&rsquo;s user-level CLAUDE.md.</p>
+⬜ Copy the instruction into each developer&rsquo;s user-level <code>CLAUDE.md</code>.</p>
 <h6 id="a-developer-uses-claude-code-for-multi-file-changes-claude-often-says-the-work-is-done-when-it-later-fails-testing-so-the-developer-now-checks-every-change-by-hand-and-has-lost-most-of-the-time-savings-which-adjustment-does-the-most-to-reduce-manual-supervision">A developer uses Claude Code for multi-file changes. Claude often says the work is done when it later fails testing, so the developer now checks every change by hand and has lost most of the time savings. Which adjustment does the most to reduce manual supervision?</h6>
 <p>⬜ Give Claude a runnable check, such as the test suite, and have it iterate until the check passes.<br>
 ⬜ Require manual approval before every file edit to catch mistakes earlier.<br>
 ⬜ Move to the most capable model so output needs less checking.<br>
 ⬜ Write more detailed prompts listing every edge case before each task.</p>
 <h6 id="a-platform-team-must-make-sure-organization-wide-coding-standards-load-into-every-claude-code-session-on-every-developer-machine-and-in-every-repository-and-that-developers-cant-opt-out-which-deployment-approach-meets-these-requirements">A platform team must make sure organization-wide coding standards load into every Claude Code session on every developer machine and in every repository, and that developers can&rsquo;t opt out. Which deployment approach meets these requirements?</h6>
-<p>⬜ Commit a CLAUDE.md to the root of every repository.<br>
-⬜ Ask each developer to add the standards to their personal CLAUDE.md.<br>
-⬜ Deploy a managed CLAUDE.md to the system policy location through configuration management.<br>
+<p>⬜ Commit a <code>CLAUDE.md</code> to the root of every repository.<br>
+⬜ Ask each developer to add the standards to their personal <code>CLAUDE.md</code>.<br>
+⬜ Deploy a managed <code>CLAUDE.md</code> to the system policy location through configuration management.<br>
 ⬜ Express the standards as deny permission rules in a shared project settings file.</p>
 <h6 id="a-summarization-service-sometimes-returns-output-that-stops-mid-sentence-every-call-returns-http-200-and-nothing-shows-in-the-error-logs-an-engineer-wants-to-raise-the-output-token-limit-right-away-what-should-the-team-do-first">A summarization service sometimes returns output that stops mid-sentence. Every call returns HTTP 200 and nothing shows in the error logs. An engineer wants to raise the output-token limit right away. What should the team do first?</h6>
 <p>⬜ Move to the most capable tier, since mid-sentence cutoffs mean insufficient capability.<br>
-⬜ Raise max_tokens on every request on the assumption that the cap was hit.<br>
+⬜ Raise <code>max_tokens</code> on every request on the assumption that the cap was hit.<br>
 ⬜ Add automatic retries with exponential backoff so truncated responses are regenerated.<br>
 ⬜ Inspect the affected requests and responses, including the stop reason, to see what&rsquo;s ending generation before changing anything.</p>
 <h6 id="a-teams-claude-code-workflows-depend-on-three-mcp-servers-an-issue-tracker-a-database-and-a-monitoring-service-new-members-set-each-one-up-by-hand-and-configurations-drift-over-time-what-standardizes-these-connections-most-effectively">A team&rsquo;s Claude Code workflows depend on three MCP servers: an issue tracker, a database, and a monitoring service. New members set each one up by hand, and configurations drift over time. What standardizes these connections most effectively?</h6>
-<p>⬜ Document the server setup commands in the project&rsquo;s CLAUDE.md.<br>
+<p>⬜ Document the server setup commands in the project&rsquo;s <code>CLAUDE.md</code>.<br>
 ⬜ Hand new members a one-time shell script that registers the servers.<br>
-⬜ Commit a project-scoped .mcp.json file to the repository so every clone loads the same servers.<br>
+⬜ Commit a project-scoped <code>.mcp.json</code> file to the repository so every clone loads the same servers.<br>
 ⬜ Have each developer add the servers to their user-level configuration.</p>
 <h6 id="a-team-has-built-several-specialized-claude-code-subagents-for-code-review-and-debugging-which-two-practices-organize-them-best-for-team-and-personal-use-select-two">A team has built several specialized Claude Code subagents for code review and debugging. Which two practices organize them best for team and personal use? (select two)</h6>
-<p>⬜ Paste each subagent&rsquo;s full instructions into the shared CLAUDE.md so every session loads them.<br>
+<p>⬜ Paste each subagent&rsquo;s full instructions into the shared <code>CLAUDE.md</code> so every session loads them.<br>
 ⬜ Keep personal cross-project subagents at user scope on each developer&rsquo;s machine.<br>
 ⬜ Check project-specific subagent definitions into version control so the whole team shares them.<br>
 ⬜ Ask each developer to install the team&rsquo;s subagents manually at their own user scope.</p>
-<h6 id="a-projects-claudemd-has-grown-to-thousands-of-lines-including-full-api-documentation-file-by-file-codebase-descriptions-and-workflow-guides-that-are-used-only-occasionally-claude-now-routinely-ignores-the-coding-standards-it-contains-whats-the-most-effective-fix">A project&rsquo;s CLAUDE.md has grown to thousands of lines, including full API documentation, file-by-file codebase descriptions, and workflow guides that are used only occasionally. Claude now routinely ignores the coding standards it contains. What&rsquo;s the most effective fix?</h6>
+<h6 id="a-projects-claudemd-has-grown-to-thousands-of-lines-including-full-api-documentation-file-by-file-codebase-descriptions-and-workflow-guides-that-are-used-only-occasionally-claude-now-routinely-ignores-the-coding-standards-it-contains-whats-the-most-effective-fix">A project&rsquo;s <code>CLAUDE.md</code> has grown to thousands of lines, including full API documentation, file-by-file codebase descriptions, and workflow guides that are used only occasionally. Claude now routinely ignores the coding standards it contains. What&rsquo;s the most effective fix?</h6>
 <p>⬜ Add IMPORTANT and YOU MUST to every instruction in the file.<br>
 ⬜ Start each session by asking Claude to reread the whole file carefully.<br>
 ⬜ Repeat the coding standards at the start and end of the file.<br>
@@ -2483,6 +2491,7 @@ div[autonumbering] p { font-size: 15px;}
 				<li><a class="footer__link" href="/iiqe/">IIQE</a></li>
 				<li><a class="footer__link" href="/uae/">UAE Driving</a></li>
 				<li><a class="footer__link" href="/uk-driving/">UK Driving</a></li>
+				<li><a class="footer__link" href="/us-driving/">US Driving</a></li>
 			</ul>
 		</nav>
 		<nav class="footer__col" aria-label="Tutorials">
