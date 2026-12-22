@@ -381,6 +381,7 @@ a:hover { color: var(--link-hover); text-decoration: underline; }
 .menu__dropdown:hover > .menu__link .drop-icon { transform: rotate(180deg); }
 
 .submenu__list .menu__item { width: 100%; }
+.menu__item:not(.menu__item--all) + .menu__item--all { border-top: 1px solid var(--border); }
 .submenu__list .menu__link {
 	width: 100%;
 	border-radius: var(--radius-sm);
@@ -1244,7 +1245,7 @@ kbd {
 	cursor: pointer;
 }
 .home-hero__submit:hover { background: #ffc24d; }
-.home-section { margin-bottom: 44px; }
+.home-section { margin-bottom: 44px; scroll-margin-top: 164px; } /* clear of the sticky header */
 .home-section__header { margin-bottom: 18px; }
 .home-section__header--posts { margin-bottom: 16px; }
 .home-section__title {
