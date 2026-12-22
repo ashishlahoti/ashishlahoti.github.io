@@ -487,7 +487,7 @@
 		<header class="home-section__header">
 			<h2 class="home-section__title" id="homeProvidersTitle">Browse by provider</h2>
 		</header>
-		<div class="provider-chips" id="providerChips">
+		<div class="provider-chips">
 			<a class="provider-chip" href="/anthropic"><img class="provider-chip__logo" src="/img/logo/claude-certified-associate-foundations.png" alt="" width="24" height="24" loading="lazy" decoding="async">Anthropic (Claude) <span class="provider-chip__count">5</span></a>
 			<a class="provider-chip" href="/azure"><img class="provider-chip__logo" src="/img/logo/azure.png" alt="" width="24" height="24" loading="lazy" decoding="async">Microsoft (Azure) <span class="provider-chip__count">37</span></a>
 			<a class="provider-chip" href="/oracle/"><img class="provider-chip__logo" src="/img/logo/oracle.png" alt="" width="24" height="24" loading="lazy" decoding="async">Oracle <span class="provider-chip__count">23</span></a>
@@ -500,126 +500,41 @@
 			<a class="provider-chip" href="/salesforce/"><img class="provider-chip__logo" src="/img/logo/salesforce.png" alt="" width="24" height="24" loading="lazy" decoding="async">Salesforce <span class="provider-chip__count">12</span></a>
 			<a class="provider-chip" href="/aws"><img class="provider-chip__logo" src="/img/logo/aws.png" alt="" width="24" height="24" loading="lazy" decoding="async">Amazon (AWS) <span class="provider-chip__count">11</span></a>
 			<a class="provider-chip" href="/nvidia/"><img class="provider-chip__logo" src="/img/logo/nvidia.png" alt="" width="24" height="24" loading="lazy" decoding="async">NVIDIA <span class="provider-chip__count">11</span></a>
-			<a class="provider-chip provider-chip--extra" href="/certifications/australia/"><img class="provider-chip__logo provider-chip__logo--flag" src="/img/flag/australia.png" alt="" width="24" height="24" loading="lazy" decoding="async">Australia <span class="provider-chip__count">1</span></a>
-			<a class="provider-chip provider-chip--extra" href="/certifications/canada/"><img class="provider-chip__logo provider-chip__logo--flag" src="/img/flag/canada.png" alt="" width="24" height="24" loading="lazy" decoding="async">Canada <span class="provider-chip__count">1</span></a>
-			<a class="provider-chip provider-chip--extra" href="/cisco/"><img class="provider-chip__logo" src="/img/logo/cisco.png" alt="" width="24" height="24" loading="lazy" decoding="async">Cisco <span class="provider-chip__count">9</span></a>
-			<a class="provider-chip provider-chip--extra" href="/confluent/"><img class="provider-chip__logo" src="/img/logo/kafka.png" alt="" width="24" height="24" loading="lazy" decoding="async">Confluent (Apache Kafka) <span class="provider-chip__count">2</span></a>
-			<a class="provider-chip provider-chip--extra" href="/databricks/"><img class="provider-chip__logo" src="/img/logo/databricks.png" alt="" width="24" height="24" loading="lazy" decoding="async">Databricks <span class="provider-chip__count">8</span></a>
-			<a class="provider-chip provider-chip--extra" href="/ec-council/"><img class="provider-chip__logo" src="/img/logo/ec-council.png" alt="" width="24" height="24" loading="lazy" decoding="async">EC-Council <span class="provider-chip__count">1</span></a>
-			<a class="provider-chip provider-chip--extra" href="/fortinet/"><img class="provider-chip__logo" src="/img/logo/fortinet.png" alt="" width="24" height="24" loading="lazy" decoding="async">Fortinet <span class="provider-chip__count">1</span></a>
-			<a class="provider-chip provider-chip--extra" href="/giac/"><img class="provider-chip__logo" src="/img/logo/giac.png" alt="" width="24" height="24" loading="lazy" decoding="async">GIAC (SANS) <span class="provider-chip__count">2</span></a>
-			<a class="provider-chip provider-chip--extra" href="/tags/hashicorp"><img class="provider-chip__logo" src="/img/logo/terraform.png" alt="" width="24" height="24" loading="lazy" decoding="async">HashiCorp <span class="provider-chip__count">3</span></a>
-			<a class="provider-chip provider-chip--extra" href="/certifications/hong-kong/"><img class="provider-chip__logo provider-chip__logo--flag" src="/img/flag/hong-kong.png" alt="" width="24" height="24" loading="lazy" decoding="async">Hong Kong <span class="provider-chip__count">1</span></a>
-			<a class="provider-chip provider-chip--extra" href="/iapp/"><img class="provider-chip__logo" src="/img/logo/iapp.png" alt="" width="24" height="24" loading="lazy" decoding="async">IAPP <span class="provider-chip__count">5</span></a>
-			<a class="provider-chip provider-chip--extra" href="/certifications/india/"><img class="provider-chip__logo provider-chip__logo--flag" src="/img/flag/india.png" alt="" width="24" height="24" loading="lazy" decoding="async">India <span class="provider-chip__count">1</span></a>
-			<a class="provider-chip provider-chip--extra" href="/isaca/"><img class="provider-chip__logo" src="/img/logo/isaca.png" alt="" width="24" height="24" loading="lazy" decoding="async">ISACA <span class="provider-chip__count">9</span></a>
-			<a class="provider-chip provider-chip--extra" href="/isc2/"><img class="provider-chip__logo" src="/img/logo/isc2.png" alt="" width="24" height="24" loading="lazy" decoding="async">ISC2 <span class="provider-chip__count">7</span></a>
-			<a class="provider-chip provider-chip--extra" href="/istqb/"><img class="provider-chip__logo" src="/img/logo/istqb.png" alt="" width="24" height="24" loading="lazy" decoding="async">ISTQB <span class="provider-chip__count">6</span></a>
-			<a class="provider-chip provider-chip--extra" href="/juniper/"><img class="provider-chip__logo" src="/img/logo/juniper.png" alt="" width="24" height="24" loading="lazy" decoding="async">Juniper Networks <span class="provider-chip__count">1</span></a>
-			<a class="provider-chip provider-chip--extra" href="/lpi/"><img class="provider-chip__logo" src="/img/logo/lpi.png" alt="" width="24" height="24" loading="lazy" decoding="async">Linux Professional Institute <span class="provider-chip__count">1</span></a>
-			<a class="provider-chip provider-chip--extra" href="/github"><img class="provider-chip__logo" src="/img/logo/github-foundations.png" alt="" width="24" height="24" loading="lazy" decoding="async">Microsoft (GitHub) <span class="provider-chip__count">6</span></a>
-			<a class="provider-chip provider-chip--extra" href="/mongodb"><img class="provider-chip__logo" src="/img/logo/mongodb.jpg" alt="" width="24" height="24" loading="lazy" decoding="async">MongoDB <span class="provider-chip__count">2</span></a>
-			<a class="provider-chip provider-chip--extra" href="/palo-alto-networks/"><img class="provider-chip__logo" src="/img/logo/palo-alto-networks.png" alt="" width="24" height="24" loading="lazy" decoding="async">Palo Alto Networks <span class="provider-chip__count">3</span></a>
-			<a class="provider-chip provider-chip--extra" href="/pecb/"><img class="provider-chip__logo" src="/img/logo/pecb.png" alt="" width="24" height="24" loading="lazy" decoding="async">PECB <span class="provider-chip__count">4</span></a>
-			<a class="provider-chip provider-chip--extra" href="/peoplecert/"><img class="provider-chip__logo" src="/img/logo/itil.png" alt="" width="24" height="24" loading="lazy" decoding="async">PeopleCert (ITIL) <span class="provider-chip__count">1</span></a>
-			<a class="provider-chip provider-chip--extra" href="/prince2/"><img class="provider-chip__logo" src="/img/logo/peoplecert.png" alt="" width="24" height="24" loading="lazy" decoding="async">PeopleCert (PRINCE2) <span class="provider-chip__count">1</span></a>
-			<a class="provider-chip provider-chip--extra" href="/pmi/"><img class="provider-chip__logo" src="/img/logo/pmi.png" alt="" width="24" height="24" loading="lazy" decoding="async">Project Management Institute (PMI) <span class="provider-chip__count">5</span></a>
-			<a class="provider-chip provider-chip--extra" href="/redhat/"><img class="provider-chip__logo" src="/img/logo/redhat.png" alt="" width="24" height="24" loading="lazy" decoding="async">Red Hat <span class="provider-chip__count">2</span></a>
-			<a class="provider-chip provider-chip--extra" href="/tags/scrum-alliance"><img class="provider-chip__logo" src="/img/logo/scrum-alliance.png" alt="" width="24" height="24" loading="lazy" decoding="async">Scrum Alliance <span class="provider-chip__count">1</span></a>
-			<a class="provider-chip provider-chip--extra" href="/servicenow/"><img class="provider-chip__logo" src="/img/logo/servicenow.png" alt="" width="24" height="24" loading="lazy" decoding="async">ServiceNow <span class="provider-chip__count">3</span></a>
-			<a class="provider-chip provider-chip--extra" href="/snowflake/"><img class="provider-chip__logo" src="/img/logo/snowflake.png" alt="" width="24" height="24" loading="lazy" decoding="async">Snowflake <span class="provider-chip__count">3</span></a>
-			<a class="provider-chip provider-chip--extra" href="/splunk/"><img class="provider-chip__logo" src="/img/logo/splunk.png" alt="" width="24" height="24" loading="lazy" decoding="async">Splunk <span class="provider-chip__count">3</span></a>
-			<a class="provider-chip provider-chip--extra" href="/linux-foundation/"><img class="provider-chip__logo" src="/img/logo/linux-foundation.png" alt="" width="24" height="24" loading="lazy" decoding="async">The Linux Foundation <span class="provider-chip__count">1</span></a>
-			<a class="provider-chip provider-chip--extra" href="/opengroup/"><img class="provider-chip__logo" src="/img/logo/opengroup.png" alt="" width="24" height="24" loading="lazy" decoding="async">The Open Group <span class="provider-chip__count">1</span></a>
-			<a class="provider-chip provider-chip--extra" href="/uipath/"><img class="provider-chip__logo" src="/img/logo/uipath.png" alt="" width="24" height="24" loading="lazy" decoding="async">UiPath <span class="provider-chip__count">1</span></a>
-			<a class="provider-chip provider-chip--extra" href="/certifications/united-arab-emirates/"><img class="provider-chip__logo provider-chip__logo--flag" src="/img/flag/united-arab-emirates.png" alt="" width="24" height="24" loading="lazy" decoding="async">United Arab Emirates <span class="provider-chip__count">1</span></a>
-			<a class="provider-chip provider-chip--extra" href="/certifications/united-kingdom/"><img class="provider-chip__logo provider-chip__logo--flag" src="/img/flag/united-kingdom.png" alt="" width="24" height="24" loading="lazy" decoding="async">United Kingdom <span class="provider-chip__count">2</span></a>
-			<a class="provider-chip provider-chip--extra" href="/certifications/united-states/"><img class="provider-chip__logo provider-chip__logo--flag" src="/img/flag/united-states.png" alt="" width="24" height="24" loading="lazy" decoding="async">United States <span class="provider-chip__count">6</span></a>
-			<button type="button" class="provider-toggle" aria-expanded="true" aria-controls="providerChips" data-more="Show all 47 providers" data-less="Show fewer" hidden>Show fewer</button>
-		</div>
-		<script>
-		(function () {
-			var chips = document.getElementById('providerChips'), button = chips.querySelector('.provider-toggle');
-			if (!button) return;
-			function show(all) {
-				chips.classList.toggle('provider-chips--short', !all);
-				button.setAttribute('aria-expanded', String(all));
-				button.textContent = all ? button.dataset.less : button.dataset.more;
-			}
-			button.hidden = false;
-			show(location.hash === '#providers');
-			button.addEventListener('click', function () {
-				var all = button.getAttribute('aria-expanded') !== 'true';
-				show(all);
-				if (!all) document.getElementById('providers').scrollIntoView({ block: 'nearest' });
-			});
-			
-			window.addEventListener('hashchange', function () { if (location.hash === '#providers') show(true); });
-		})();
-		</script>
-	</section>
-
-	<section class="home-section" aria-labelledby="homeRecentTitle">
-		<header class="home-section__header">
-			<h2 class="home-section__title" id="homeRecentTitle">Recently updated exam questions</h2>
-		</header>
-		<div class="recent-grid">
-			<a class="recent-card" href="/nism/nism-series-v-a-mutual-fund-distributors-exam-questions/">
-				<img class="recent-card__logo" src="/img/logo/nism.png" alt="" width="40" height="40" loading="lazy" decoding="async">
-				<span class="recent-card__body">
-					<span class="recent-card__date">Updated Dec 23, 2026</span>
-					<span class="recent-card__title">NISM Series V-A Mutual Fund Distributors</span>
-				</span>
-			</a>
-			<a class="recent-card" href="/servicenow/servicenow-certified-implementation-specialist-itsm-cis-itsm-exam-questions/">
-				<img class="recent-card__logo" src="/img/logo/servicenow.png" alt="" width="40" height="40" loading="lazy" decoding="async">
-				<span class="recent-card__body">
-					<span class="recent-card__date">Updated Dec 23, 2026</span>
-					<span class="recent-card__title">ServiceNow Certified Implementation Specialist - IT Service Management (CIS-ITSM)</span>
-				</span>
-			</a>
-			<a class="recent-card" href="/us-driving/california-dmv-permit-test-questions-and-answers/">
-				<img class="recent-card__logo" src="/img/logo/us-driving.png" alt="" width="40" height="40" loading="lazy" decoding="async">
-				<span class="recent-card__body">
-					<span class="recent-card__date">Updated Dec 22, 2026</span>
-					<span class="recent-card__title">California DMV Permit Test</span>
-				</span>
-			</a>
-			<a class="recent-card" href="/ca-citizenship/canadian-citizenship-test-questions-and-answers/">
-				<img class="recent-card__logo" src="/img/logo/ca-citizenship.png" alt="" width="40" height="40" loading="lazy" decoding="async">
-				<span class="recent-card__body">
-					<span class="recent-card__date">Updated Dec 22, 2026</span>
-					<span class="recent-card__title">Canadian Citizenship Test</span>
-				</span>
-			</a>
-			<a class="recent-card" href="/us-driving/florida-dmv-permit-test-questions-and-answers/">
-				<img class="recent-card__logo" src="/img/logo/fl-driving.png" alt="" width="40" height="40" loading="lazy" decoding="async">
-				<span class="recent-card__body">
-					<span class="recent-card__date">Updated Dec 22, 2026</span>
-					<span class="recent-card__title">Florida DMV Permit Test</span>
-				</span>
-			</a>
-			<a class="recent-card" href="/us-driving/new-york-dmv-permit-test-questions-and-answers/">
-				<img class="recent-card__logo" src="/img/logo/ny-driving.png" alt="" width="40" height="40" loading="lazy" decoding="async">
-				<span class="recent-card__body">
-					<span class="recent-card__date">Updated Dec 22, 2026</span>
-					<span class="recent-card__title">New York DMV Permit Test</span>
-				</span>
-			</a>
-			<a class="recent-card" href="/finra/finra-sie-exam-questions/">
-				<img class="recent-card__logo" src="/img/logo/finra-sie.png" alt="" width="40" height="40" loading="lazy" decoding="async">
-				<span class="recent-card__body">
-					<span class="recent-card__date">Updated Dec 22, 2026</span>
-					<span class="recent-card__title">SIE Exam Practice</span>
-				</span>
-			</a>
-			<a class="recent-card" href="/us-driving/texas-dps-permit-test-questions-and-answers/">
-				<img class="recent-card__logo" src="/img/logo/tx-driving.png" alt="" width="40" height="40" loading="lazy" decoding="async">
-				<span class="recent-card__body">
-					<span class="recent-card__date">Updated Dec 22, 2026</span>
-					<span class="recent-card__title">Texas DPS Permit Test</span>
-				</span>
-			</a>
+			<a class="provider-chip" href="/certifications/australia/"><img class="provider-chip__logo provider-chip__logo--flag" src="/img/flag/australia.png" alt="" width="24" height="24" loading="lazy" decoding="async">Australia <span class="provider-chip__count">1</span></a>
+			<a class="provider-chip" href="/certifications/canada/"><img class="provider-chip__logo provider-chip__logo--flag" src="/img/flag/canada.png" alt="" width="24" height="24" loading="lazy" decoding="async">Canada <span class="provider-chip__count">1</span></a>
+			<a class="provider-chip" href="/cisco/"><img class="provider-chip__logo" src="/img/logo/cisco.png" alt="" width="24" height="24" loading="lazy" decoding="async">Cisco <span class="provider-chip__count">9</span></a>
+			<a class="provider-chip" href="/confluent/"><img class="provider-chip__logo" src="/img/logo/kafka.png" alt="" width="24" height="24" loading="lazy" decoding="async">Confluent (Apache Kafka) <span class="provider-chip__count">2</span></a>
+			<a class="provider-chip" href="/databricks/"><img class="provider-chip__logo" src="/img/logo/databricks.png" alt="" width="24" height="24" loading="lazy" decoding="async">Databricks <span class="provider-chip__count">8</span></a>
+			<a class="provider-chip" href="/ec-council/"><img class="provider-chip__logo" src="/img/logo/ec-council.png" alt="" width="24" height="24" loading="lazy" decoding="async">EC-Council <span class="provider-chip__count">1</span></a>
+			<a class="provider-chip" href="/fortinet/"><img class="provider-chip__logo" src="/img/logo/fortinet.png" alt="" width="24" height="24" loading="lazy" decoding="async">Fortinet <span class="provider-chip__count">1</span></a>
+			<a class="provider-chip" href="/giac/"><img class="provider-chip__logo" src="/img/logo/giac.png" alt="" width="24" height="24" loading="lazy" decoding="async">GIAC (SANS) <span class="provider-chip__count">2</span></a>
+			<a class="provider-chip" href="/tags/hashicorp"><img class="provider-chip__logo" src="/img/logo/terraform.png" alt="" width="24" height="24" loading="lazy" decoding="async">HashiCorp <span class="provider-chip__count">3</span></a>
+			<a class="provider-chip" href="/certifications/hong-kong/"><img class="provider-chip__logo provider-chip__logo--flag" src="/img/flag/hong-kong.png" alt="" width="24" height="24" loading="lazy" decoding="async">Hong Kong <span class="provider-chip__count">1</span></a>
+			<a class="provider-chip" href="/iapp/"><img class="provider-chip__logo" src="/img/logo/iapp.png" alt="" width="24" height="24" loading="lazy" decoding="async">IAPP <span class="provider-chip__count">5</span></a>
+			<a class="provider-chip" href="/certifications/india/"><img class="provider-chip__logo provider-chip__logo--flag" src="/img/flag/india.png" alt="" width="24" height="24" loading="lazy" decoding="async">India <span class="provider-chip__count">1</span></a>
+			<a class="provider-chip" href="/isaca/"><img class="provider-chip__logo" src="/img/logo/isaca.png" alt="" width="24" height="24" loading="lazy" decoding="async">ISACA <span class="provider-chip__count">9</span></a>
+			<a class="provider-chip" href="/isc2/"><img class="provider-chip__logo" src="/img/logo/isc2.png" alt="" width="24" height="24" loading="lazy" decoding="async">ISC2 <span class="provider-chip__count">7</span></a>
+			<a class="provider-chip" href="/istqb/"><img class="provider-chip__logo" src="/img/logo/istqb.png" alt="" width="24" height="24" loading="lazy" decoding="async">ISTQB <span class="provider-chip__count">6</span></a>
+			<a class="provider-chip" href="/juniper/"><img class="provider-chip__logo" src="/img/logo/juniper.png" alt="" width="24" height="24" loading="lazy" decoding="async">Juniper Networks <span class="provider-chip__count">1</span></a>
+			<a class="provider-chip" href="/lpi/"><img class="provider-chip__logo" src="/img/logo/lpi.png" alt="" width="24" height="24" loading="lazy" decoding="async">Linux Professional Institute <span class="provider-chip__count">1</span></a>
+			<a class="provider-chip" href="/github"><img class="provider-chip__logo" src="/img/logo/github-foundations.png" alt="" width="24" height="24" loading="lazy" decoding="async">Microsoft (GitHub) <span class="provider-chip__count">6</span></a>
+			<a class="provider-chip" href="/mongodb"><img class="provider-chip__logo" src="/img/logo/mongodb.jpg" alt="" width="24" height="24" loading="lazy" decoding="async">MongoDB <span class="provider-chip__count">2</span></a>
+			<a class="provider-chip" href="/palo-alto-networks/"><img class="provider-chip__logo" src="/img/logo/palo-alto-networks.png" alt="" width="24" height="24" loading="lazy" decoding="async">Palo Alto Networks <span class="provider-chip__count">3</span></a>
+			<a class="provider-chip" href="/pecb/"><img class="provider-chip__logo" src="/img/logo/pecb.png" alt="" width="24" height="24" loading="lazy" decoding="async">PECB <span class="provider-chip__count">4</span></a>
+			<a class="provider-chip" href="/peoplecert/"><img class="provider-chip__logo" src="/img/logo/itil.png" alt="" width="24" height="24" loading="lazy" decoding="async">PeopleCert (ITIL) <span class="provider-chip__count">1</span></a>
+			<a class="provider-chip" href="/prince2/"><img class="provider-chip__logo" src="/img/logo/peoplecert.png" alt="" width="24" height="24" loading="lazy" decoding="async">PeopleCert (PRINCE2) <span class="provider-chip__count">1</span></a>
+			<a class="provider-chip" href="/pmi/"><img class="provider-chip__logo" src="/img/logo/pmi.png" alt="" width="24" height="24" loading="lazy" decoding="async">Project Management Institute (PMI) <span class="provider-chip__count">5</span></a>
+			<a class="provider-chip" href="/redhat/"><img class="provider-chip__logo" src="/img/logo/redhat.png" alt="" width="24" height="24" loading="lazy" decoding="async">Red Hat <span class="provider-chip__count">2</span></a>
+			<a class="provider-chip" href="/tags/scrum-alliance"><img class="provider-chip__logo" src="/img/logo/scrum-alliance.png" alt="" width="24" height="24" loading="lazy" decoding="async">Scrum Alliance <span class="provider-chip__count">1</span></a>
+			<a class="provider-chip" href="/servicenow/"><img class="provider-chip__logo" src="/img/logo/servicenow.png" alt="" width="24" height="24" loading="lazy" decoding="async">ServiceNow <span class="provider-chip__count">3</span></a>
+			<a class="provider-chip" href="/snowflake/"><img class="provider-chip__logo" src="/img/logo/snowflake.png" alt="" width="24" height="24" loading="lazy" decoding="async">Snowflake <span class="provider-chip__count">3</span></a>
+			<a class="provider-chip" href="/splunk/"><img class="provider-chip__logo" src="/img/logo/splunk.png" alt="" width="24" height="24" loading="lazy" decoding="async">Splunk <span class="provider-chip__count">3</span></a>
+			<a class="provider-chip" href="/linux-foundation/"><img class="provider-chip__logo" src="/img/logo/linux-foundation.png" alt="" width="24" height="24" loading="lazy" decoding="async">The Linux Foundation <span class="provider-chip__count">1</span></a>
+			<a class="provider-chip" href="/opengroup/"><img class="provider-chip__logo" src="/img/logo/opengroup.png" alt="" width="24" height="24" loading="lazy" decoding="async">The Open Group <span class="provider-chip__count">1</span></a>
+			<a class="provider-chip" href="/uipath/"><img class="provider-chip__logo" src="/img/logo/uipath.png" alt="" width="24" height="24" loading="lazy" decoding="async">UiPath <span class="provider-chip__count">1</span></a>
+			<a class="provider-chip" href="/certifications/united-arab-emirates/"><img class="provider-chip__logo provider-chip__logo--flag" src="/img/flag/united-arab-emirates.png" alt="" width="24" height="24" loading="lazy" decoding="async">United Arab Emirates <span class="provider-chip__count">1</span></a>
+			<a class="provider-chip" href="/certifications/united-kingdom/"><img class="provider-chip__logo provider-chip__logo--flag" src="/img/flag/united-kingdom.png" alt="" width="24" height="24" loading="lazy" decoding="async">United Kingdom <span class="provider-chip__count">2</span></a>
+			<a class="provider-chip" href="/certifications/united-states/"><img class="provider-chip__logo provider-chip__logo--flag" src="/img/flag/united-states.png" alt="" width="24" height="24" loading="lazy" decoding="async">United States <span class="provider-chip__count">6</span></a>
 		</div>
 	</section>
 
