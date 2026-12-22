@@ -1256,43 +1256,151 @@ kbd {
 }
 .home-section__lead { margin: 4px 0 0; color: var(--text-muted); }
 
-.provider-grid {
+/* Exam categories */
+.category-grid {
 	display: grid;
-	grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+	grid-template-columns: repeat(auto-fill, minmax(min(100%, 262px), 1fr));
 	gap: 16px;
 }
-.provider-card {
+.category-card {
 	display: flex;
 	flex-direction: column;
-	gap: 12px;
-	padding: 18px 20px;
+	min-width: 0;
+	padding: 16px 18px 10px;
 	background: var(--bg-card);
 	border: 1px solid var(--border);
 	border-radius: var(--radius-md);
 	box-shadow: var(--shadow-sm);
 	transition: border-color .15s ease, box-shadow .15s ease;
 }
-.provider-card:hover { border-color: var(--border-strong); box-shadow: var(--shadow-md); }
-.provider-card__header { display: flex; align-items: center; gap: 12px; }
-.provider-card__logo { width: 44px; height: 44px; object-fit: contain; border-radius: 8px; background: #ffffff; flex-shrink: 0; }
-.provider-card__name { margin: 0; font-size: 1.05rem; font-weight: 700; }
-.provider-card__name a { color: var(--text); }
-.provider-card__name a:hover { color: var(--link); text-decoration: none; }
-.provider-card__count { margin: 2px 0 0; font-size: 0.82rem; color: var(--text-muted); }
-.provider-card__list {
+.category-card:hover { border-color: var(--border-strong); box-shadow: var(--shadow-md); }
+.category-card__header { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; }
+.category-card__name { margin: 0; font-size: 1.1rem; font-weight: 700; color: var(--text); }
+.category-card__name a { color: var(--text); }
+.category-card__name a:hover { color: var(--link); text-decoration: none; }
+.category-card__count {
+	padding: 1px 10px;
+	border-radius: 999px;
+	background: var(--bg-inset);
+	color: var(--text-muted);
+	font-size: 0.8rem;
+	font-weight: 600;
+}
+.category-card__list {
 	list-style: none;
-	margin: 0;
-	padding: 10px 0 0;
-	border-top: 1px solid var(--border);
+	margin: 10px 0 4px;
+	padding: 0;
 	display: flex;
 	flex-direction: column;
-	gap: 6px;
+	gap: 7px;
 	font-size: 0.9rem;
+	line-height: 1.4;
 	flex: 1 1 auto;
 }
-.provider-card__list a { color: var(--text-muted); }
-.provider-card__list a:hover { color: var(--link); }
-.provider-card__more { font-size: 0.85rem; font-weight: 700; color: var(--accent); }
+.category-card__list a { color: var(--text-muted); }
+.category-card__list a:hover { color: var(--link); }
+.category-card__text { margin: 4px 0; font-size: 0.9rem; color: var(--text-muted); }
+.category-card__more { padding: 8px 0; font-size: 0.88rem; font-weight: 700; color: var(--accent); }
+.category-card--accent { justify-content: center; background: var(--gold-soft); border-color: var(--gold-border); }
+
+/* Certification providers */
+.provider-chips { display: flex; flex-wrap: wrap; gap: 10px; }
+.provider-chip {
+	display: inline-flex;
+	align-items: center;
+	gap: 9px;
+	min-height: 44px;
+	padding: 0 14px 0 10px;
+	background: var(--bg-card);
+	border: 1px solid var(--border);
+	border-radius: var(--radius-md);
+	color: var(--text);
+	font-size: 0.9rem;
+	font-weight: 600;
+}
+.provider-chip:hover { border-color: var(--border-strong); box-shadow: var(--shadow-md); text-decoration: none; }
+.provider-chip__logo { width: 24px; height: 24px; object-fit: contain; border-radius: 4px; background: #ffffff; flex-shrink: 0; }
+.provider-chip__count { font-weight: 400; color: var(--text-muted); }
+.provider-more { margin-top: 10px; }
+.provider-more__toggle {
+	display: inline-flex;
+	align-items: center;
+	min-height: 44px;
+	padding: 0 16px;
+	border: 1px solid var(--accent);
+	border-radius: var(--radius-md);
+	color: var(--accent);
+	font-size: 0.9rem;
+	font-weight: 700;
+	list-style: none;
+	cursor: pointer;
+}
+.provider-more__toggle::-webkit-details-marker { display: none; }
+.provider-more__close, .provider-more[open] .provider-more__open { display: none; }
+.provider-more[open] .provider-more__close { display: inline; }
+.provider-more[open] .provider-more__toggle { margin-bottom: 10px; }
+
+/* Exam lists: /certifications/ and /certifications/<category>/ */
+.page-header--exams { padding-left: 0; padding-right: 0; }
+.page-header--exams .main__header, .page-header--exams .main__content { padding-left: 0; padding-right: 0; }
+@media (max-width: 480px) { .page-header--exams { padding-left: 16px; padding-right: 16px; } }
+.exam-crumbs { margin-bottom: 8px; font-size: 0.9rem; color: var(--text-muted); }
+.exam-levels { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 8px; }
+.exam-levels[hidden], .exam-group[hidden], .exam-item[hidden] { display: none; }
+.exam-levels__btn {
+	min-height: 44px;
+	padding: 0 16px;
+	border: 1px solid var(--border-strong);
+	border-radius: 999px;
+	background: var(--bg-card);
+	color: var(--text);
+	font: inherit;
+	font-size: 0.9rem;
+	font-weight: 600;
+	cursor: pointer;
+}
+.exam-levels__btn:hover { border-color: var(--accent); }
+.exam-levels__btn[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--accent-contrast); }
+.exam-group { margin-top: 28px; }
+.exam-group__title { margin: 0 0 12px; font-size: 1.25rem; font-weight: 700; color: var(--text); }
+.exam-group__title a { color: var(--text); }
+.exam-group__title a:hover { color: var(--link); text-decoration: none; }
+.exam-group__count { font-size: 0.95rem; font-weight: 400; color: var(--text-muted); }
+.exam-group__list {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr));
+	gap: 10px;
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+.exam-item { margin: 0; }
+.exam-item__link {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 12px;
+	height: 100%;
+	min-height: 44px;
+	padding: 10px 14px;
+	background: var(--bg-card);
+	border: 1px solid var(--border);
+	border-radius: var(--radius-md);
+	color: var(--text);
+	font-size: 0.94rem;
+	font-weight: 600;
+	line-height: 1.35;
+}
+.exam-item__link:hover { border-color: var(--border-strong); box-shadow: var(--shadow-md); text-decoration: none; }
+.exam-item__level {
+	flex: none;
+	padding: 2px 9px;
+	border-radius: 999px;
+	background: var(--bg-inset);
+	color: var(--text-muted);
+	font-size: 0.76rem;
+	font-weight: 600;
+}
 
 .recent-grid {
 	display: grid;
