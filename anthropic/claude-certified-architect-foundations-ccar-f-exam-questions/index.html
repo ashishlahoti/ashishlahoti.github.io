@@ -1718,10 +1718,10 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ Add the ID format to <code>CLAUDE.md</code> so Claude validates IDs before invoking skills.<br>
 ⬜ Describe the valid format in the skill&rsquo;s description so Claude refuses other input.<br>
 ⬜ Validate the argument in the skill&rsquo;s own steps or a script it runs, stopping before any lookup if it fails.</p>
-<h6 id="a-project-claudemd-contains-the-line-see-docsreleasemd-before-a-release-the-team-expects-the-release-checklist-to-load-as-an-import-but-it-never-does-although-the-file-exists-which-two-statements-are-correct-select-two">A project <code>CLAUDE.md</code> contains the line: See <code>@docs/release.md</code> before a release. The team expects the release checklist to load as an import, but it never does, although the file exists. Which two statements are correct? (select two)</h6>
-<p>⬜ Writing <code>@docs/release.md</code> outside backticks makes Claude Code import the file.<br>
+<h6 id="a-project-claudemd-contains-the-line-see-docsreleasemd-before-a-release-the-team-expects-the-release-checklist-to-load-as-an-import-but-it-never-does-although-the-file-exists-which-two-statements-are-correct-select-two">A project <code>CLAUDE.md</code> contains the line: See `@docs/release.md` before a release. The team expects the release checklist to load as an import, but it never does, although the file exists. Which two statements are correct? (select two)</h6>
+<p>⬜ Writing @docs/release.md outside backticks makes Claude Code import the file.<br>
 ⬜ Claude Code imports a backtick-formatted path only when it sits on its own line.<br>
-⬜ Writing <code>@./docs/release.md</code> inside the backticks makes it a relative import.<br>
+⬜ Writing @./docs/release.md inside the backticks makes it a relative import.<br>
 ⬜ Text inside backticks is treated as a literal mention, not as an import.</p>
 <h6 id="claudes-plan-to-rename-the-order_ref-field-updates-the-api-and-the-web-client-but-never-mentions-the-nightly-export-job-which-reads-that-field-what-should-the-engineer-do-before-approving">Claude&rsquo;s plan to rename the <code>order_ref</code> field updates the API and the web client, but never mentions the nightly export job, which reads that field. What should the engineer do before approving?</h6>
 <p>⬜ Approve now and ask Claude to update the export job after the other edits.<br>
