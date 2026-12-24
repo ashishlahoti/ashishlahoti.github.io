@@ -15,7 +15,7 @@
 <meta property="og:url" content="https://codingnconcepts.com/nvidia/nvidia-generative-ai-llms-nca-genl-exam-questions/" />
 <meta property="og:image" content="https://codingnconcepts.com/img/badge/nvidia-nca-genl.png" />
 <meta property="article:published_time" content="2026-10-25T00:00:00+00:00" />
-<meta property="article:modified_time" content="2026-12-22T00:00:00+00:00" />
+<meta property="article:modified_time" content="2026-12-24T00:00:00+00:00" />
 <meta property="og:site_name" content="CodingNConcepts" />
 
 <meta property="article:author" content="https://www.facebook.com/codingnconcepts" />
@@ -85,7 +85,7 @@
     "copyrightYear": "2026",
     "dateCreated": "2026-10-25T00:00:00.00Z",
     "datePublished": "2026-10-25T00:00:00.00Z",
-    "dateModified": "2026-12-22T00:00:00.00Z",
+    "dateModified": "2026-12-24T00:00:00.00Z",
     "publisher":{
         "@type":"Organization",
         "name": "Coding N Concepts",
@@ -99,7 +99,7 @@
     },
     "image": ["https://codingnconcepts.com/img/badge/nvidia-nca-genl.png"],
     "url": "https://codingnconcepts.com/nvidia/nvidia-generative-ai-llms-nca-genl-exam-questions/",
-    "wordCount": 3168 ,
+    "wordCount": 3534 ,
     "genre": ["NVIDIA","LLM","Certification","AI"],
     "keywords":  null 
 }
@@ -365,7 +365,7 @@
 </div>
 <div class="meta__item-datetime meta__item">
 	<svg class="meta__icon icon icon-time" width="16" height="14" viewBox="0 0 30 28"><path d="M15 0C7 0 1 6 1 14s6 14 14 14 14-6 14-14S23 0 15 0zm0 25C9 25 4 20 4 14S9 3 15 3s11 5 11 11-5 11-11 11zm1-18h-2v8.4l6.8 4.4L22 18l-6-3.8V7z"/></svg>
-	<time class="meta__text" datetime="2026-12-22T00:00:00Z">Last Modified: Dec 22, 2026</time>
+	<time class="meta__text" datetime="2026-12-24T00:00:00Z">Last Modified: Dec 24, 2026</time>
 </div>
 
 <div class="meta__item-categories meta__item">
@@ -404,7 +404,7 @@
 <p><strong>Disclaimer:</strong> <em><a href="https://www.nvidia.com/">NVIDIA</a> is a protected Brand. These exam questions are neither endorsed by nor affiliated with NVIDIA. These are <strong>not the official NVIDIA exam questions/dumps.</strong> These questions are created from the <a href="https://www.nvidia.com/en-us/learn/certification/generative-ai-llm-associate/">NCA-GENL exam topics</a> and the reading list NVIDIA recommends for them (NVIDIA technical blogs and docs, the Transformer, BERT and LoRA papers, Hugging Face and scikit-learn documentation). Once you go through these questions and their concepts, you are more than ready to crack the exam in first attempt.</em></p>
 <h2 id="online-practice-exams">Online Practice Exams</h2>
 <hr>
-<p><strong>Take all 50 questions as a timed online practice exam in the real exam format:-</strong></p>
+<p><strong>Take these 50 questions, plus 100 more questions in 2 more practice tests, as timed online practice exams in the real exam format:-</strong></p>
 
 <div class="notices free" ><p>Free <a href="https://exams.codingnconcepts.com/c/nvidia-nca-genl">NVIDIA Generative AI LLMs (NCA-GENL) Online Practice Exam</a></p>
 </div>
@@ -415,8 +415,8 @@
 <li>It covers machine learning and LLM fundamentals (Transformers, embeddings, RAG, prompt engineering, fine-tuning), data analysis and model metrics, experimentation (training, RLHF, data preparation, benchmarking), software development (inference optimization, Triton, TensorRT-LLM, LLM apps) and trustworthy AI.</li>
 <li>Prerequisite: a basic understanding of generative AI and large language models. The exam fee is <strong>US$125</strong>, delivered online through Certiverse, in English.</li>
 <li>Exam duration is <strong>1 hour</strong> with <strong>50 to 60 multiple choice</strong> questions.</li>
-<li>NVIDIA doesn&rsquo;t publish a pass mark; this practice test uses <strong>70%</strong> as the target.</li>
-<li>The exam topics are weighted 30%, 14%, 22%, 24% and 10%, so this test has 50 questions split in the same proportion.</li>
+<li>NVIDIA doesn&rsquo;t publish a pass mark; these practice tests use <strong>70%</strong> as the target.</li>
+<li>The exam topics are weighted 30%, 14%, 22%, 24% and 10%, so each practice test has 50 questions split in the same proportion.</li>
 <li>The certification is valid for <strong>2 years</strong>; recertify by retaking the exam.</li>
 <li><a href="https://www.nvidia.com/en-us/learn/certification/generative-ai-llm-associate/">Exam page with topics and reading list</a> for more details.</li>
 </ol>
@@ -475,80 +475,80 @@ div[autonumbering] p { font-size: 15px;}
 <h3 id="domain-1-core-machine-learning-and-ai-knowledge-30">Domain 1: Core Machine Learning and AI Knowledge (30%)</h3>
 <hr>
 <h6 id="what-key-design-choice-in-the-original-transformer-architecture-made-it-much-more-parallelizable-to-train-than-earlier-recurrent-sequence-models">What key design choice in the original Transformer architecture made it much more parallelizable to train than earlier recurrent sequence models?</h6>
-<p>⬜ It uses a fixed-size bag-of-words input with no word order<br>
+<p>⬜ It replaces the recurrent layers with convolutions that read fixed windows of text<br>
 ⬜ It relies entirely on attention mechanisms, with no recurrence or convolutions<br>
-⬜ It processes tokens strictly one at a time from left to right during training<br>
-⬜ It replaces attention with long short-term memory (LSTM) cells</p>
+⬜ It keeps the recurrent encoder and adds attention only to the decoder<br>
+⬜ It shortens each sequence with pooling, so that fewer steps are needed</p>
 <h6 id="a-team-needs-a-model-that-builds-a-representation-of-each-word-using-context-from-both-the-left-and-right-side-of-the-sentence-and-that-can-be-fine-tuned-for-classification-by-adding-one-output-layer-which-model-family-fits-this-description">A team needs a model that builds a representation of each word using context from both the left and right side of the sentence, and that can be fine-tuned for classification by adding one output layer. Which model family fits this description?</h6>
-<p>⬜ A diffusion model for images<br>
-⬜ A unidirectional decoder-only model such as GPT<br>
-⬜ A recurrent neural network that reads only left to right<br>
+<p>⬜ GPT, a unidirectional Transformer decoder<br>
+⬜ Word2vec, a model with one fixed vector for each word<br>
+⬜ A left-to-right LSTM language model<br>
 ⬜ BERT, a bidirectional Transformer encoder</p>
 <h6 id="which-description-best-fits-a-foundation-model">Which description best fits a foundation model?</h6>
 <p>⬜ A large neural network trained on huge amounts of raw, largely unlabeled data that can be adapted to many different tasks<br>
-⬜ A database that stores the embeddings of company documents<br>
-⬜ A rules-based expert system written by domain specialists<br>
-⬜ A small model trained from scratch for exactly one labeled task</p>
+⬜ A model trained from scratch on labeled data for one specific task<br>
+⬜ A model that retrieves documents from a knowledge base before it answers<br>
+⬜ A small model that was distilled from a larger one to run on mobile devices</p>
 <h6 id="a-support-team-wants-its-llm-assistant-to-answer-from-product-manuals-that-change-every-month-which-two-are-benefits-of-using-retrieval-augmented-generation-rag-instead-of-retraining-the-model-select-two">A support team wants its LLM assistant to answer from product manuals that change every month. Which two are benefits of using retrieval-augmented generation (RAG) instead of retraining the model? (select two)</h6>
-<p>⬜ It removes the need for any embeddings or index<br>
+<p>⬜ The model learns the content of the manuals permanently in its weights<br>
 ⬜ Answers can draw on current, private documents and cite their sources<br>
-⬜ The model&rsquo;s weights are permanently updated with each manual<br>
+⬜ The model needs no context window, because the manuals are stored in an index<br>
 ⬜ Knowledge sources can be updated without the time and cost of retraining the model<br>
-⬜ It guarantees the model can never produce an incorrect answer</p>
+⬜ The model&rsquo;s answers are always correct, because every answer comes from a manual</p>
 <h6 id="in-a-rag-application-what-happens-to-the-users-question-before-relevant-passages-can-be-found-in-the-knowledge-base">In a RAG application, what happens to the user&rsquo;s question before relevant passages can be found in the knowledge base?</h6>
-<p>⬜ It is split into characters and matched by exact spelling only<br>
-⬜ It is used to fine-tune the model for one epoch<br>
+<p>⬜ It is compared word by word with the documents, and only exact matches are returned<br>
+⬜ It is answered by the LLM first, and the answer is then checked against the index<br>
 ⬜ It is converted into an embedding vector and compared with the vectors in the knowledge base index<br>
-⬜ It is translated into SQL and run against the model weights</p>
+⬜ It is added to the knowledge base, so that similar questions can be answered later</p>
 <h6 id="a-rag-prototype-stores-50-million-document-embeddings-and-exact-nearest-neighbor-search-over-all-of-them-is-too-slow-what-should-the-team-use">A RAG prototype stores 50 million document embeddings, and exact nearest-neighbor search over all of them is too slow. What should the team use?</h6>
-<p>⬜ A spreadsheet sorted by document title<br>
+<p>⬜ A flat index that compares the query with every vector<br>
 ⬜ A vector database with approximate nearest neighbor (ANN) indexes such as HNSW or IVF<br>
-⬜ A larger temperature setting on the LLM<br>
-⬜ A relational table scanned row by row for every query</p>
+⬜ A relational database with a B-tree index on each vector dimension<br>
+⬜ A larger embedding dimension, so that fewer vectors have to be compared</p>
 <h6 id="a-developer-wants-an-llm-to-classify-support-tickets-into-categories-without-any-training-she-adds-three-labeled-example-tickets-to-the-prompt-before-the-new-ticket-which-prompting-technique-is-this">A developer wants an LLM to classify support tickets into categories. Without any training, she adds three labeled example tickets to the prompt before the new ticket. Which prompting technique is this?</h6>
-<p>⬜ Reinforcement learning from human feedback<br>
+<p>⬜ Zero-shot prompting<br>
+⬜ Chain-of-thought prompting<br>
 ⬜ P-tuning<br>
-⬜ Zero-shot prompting<br>
 ⬜ Few-shot prompting</p>
 <h6 id="an-llm-often-gets-multi-step-arithmetic-word-problems-wrong-adding-lets-think-about-this-logically-step-by-step-to-the-prompt-improves-its-answers-what-technique-is-being-used">An LLM often gets multi-step arithmetic word problems wrong. Adding &ldquo;Let&rsquo;s think about this logically, step by step&rdquo; to the prompt improves its answers. What technique is being used?</h6>
 <p>⬜ Chain-of-thought prompting<br>
-⬜ Low-rank adaptation<br>
-⬜ Few-shot classification<br>
-⬜ Retrieval-augmented generation</p>
+⬜ Few-shot prompting<br>
+⬜ Retrieval-augmented generation<br>
+⬜ Self-consistency</p>
 <h6 id="a-company-wants-to-customize-a-very-large-llm-for-several-tasks-with-little-compute-keeping-the-llms-weights-unchanged-with-p-tuning-what-is-actually-trained">A company wants to customize a very large LLM for several tasks with little compute, keeping the LLM&rsquo;s weights unchanged. With p-tuning, what is actually trained?</h6>
-<p>⬜ All of the LLM&rsquo;s weights, layer by layer<br>
-⬜ A new tokenizer vocabulary<br>
+<p>⬜ Low-rank matrices that are added to the attention weights<br>
+⬜ The last layers of the LLM, while the first layers stay frozen<br>
 ⬜ A small model that produces task-specific virtual tokens prepended to the prompt<br>
-⬜ A reward model from human rankings</p>
+⬜ A reward model that scores the answers to each prompt</p>
 <h6 id="how-does-lora-low-rank-adaptation-adapt-a-pretrained-llm-to-a-new-task">How does LoRA (Low-Rank Adaptation) adapt a pretrained LLM to a new task?</h6>
-<p>⬜ It removes half of the model&rsquo;s layers<br>
+<p>⬜ It inserts virtual tokens before the prompt and leaves all layers as they are<br>
 ⬜ It freezes the pretrained weights and trains small low-rank matrices added to the Transformer layers<br>
-⬜ It only changes the decoding temperature<br>
-⬜ It retrains every weight in the model with a higher learning rate</p>
+⬜ It updates every weight, but with a very low learning rate<br>
+⬜ It trains a smaller model on the outputs of the pretrained LLM</p>
 <h6 id="a-data-scientist-has-a-small-labeled-dataset-and-wants-a-reliable-estimate-of-how-a-classifier-will-perform-on-unseen-data-which-approach-makes-the-best-use-of-the-data">A data scientist has a small labeled dataset and wants a reliable estimate of how a classifier will perform on unseen data. Which approach makes the best use of the data?</h6>
-<p>⬜ Training and testing on the same data<br>
-⬜ Tuning hyperparameters directly on the final test set<br>
-⬜ Using a single random train/validation split and reporting that score only<br>
+<p>⬜ A single random train/validation split, with the validation score as the result<br>
+⬜ Training on all samples and reporting the score on the same samples<br>
+⬜ Choosing the hyperparameters on the test set and reporting the best score<br>
 ⬜ k-fold cross-validation, training on k−1 folds and validating on the remaining fold, then averaging the scores</p>
 <h6 id="a-fraud-dataset-has-95-legitimate-and-5-fraudulent-transactions-with-plain-k-fold-some-validation-folds-contain-no-fraud-cases-at-all-which-cross-validation-strategy-fixes-this">A fraud dataset has 95% legitimate and 5% fraudulent transactions. With plain k-fold, some validation folds contain no fraud cases at all. Which cross-validation strategy fixes this?</h6>
 <p>⬜ Stratified k-fold, which keeps about the same class proportions in every fold<br>
-⬜ Removing all fraudulent transactions<br>
-⬜ Using only the first fold<br>
-⬜ Leave-one-out without shuffling</p>
+⬜ Shuffled k-fold, which mixes the rows before they are split<br>
+⬜ Group k-fold, which keeps all rows of one customer in the same fold<br>
+⬜ Leave-one-out, which uses a single row for each validation set</p>
 <h6 id="a-model-scores-almost-100-on-its-training-data-but-performs-poorly-on-new-data-what-is-this-problem-called">A model scores almost 100% on its training data but performs poorly on new data. What is this problem called?</h6>
 <p>⬜ Underfitting<br>
-⬜ Quantization<br>
+⬜ Vanishing gradients<br>
 ⬜ Overfitting<br>
-⬜ Tokenization</p>
+⬜ Data drift</p>
 <h6 id="a-legal-summary-application-must-give-consistent-conservative-wording-each-time-the-same-document-is-summarized-which-generation-setting-change-helps-most">A legal-summary application must give consistent, conservative wording each time the same document is summarized. Which generation setting change helps most?</h6>
-<p>⬜ Raise the temperature to increase creativity<br>
+<p>⬜ Raise top-p so that more tokens are considered<br>
 ⬜ Lower the temperature so the model favors higher-probability tokens<br>
-⬜ Increase the repetition penalty to 5<br>
-⬜ Disable the tokenizer</p>
+⬜ Raise the repetition penalty above 1<br>
+⬜ Raise the maximum number of output tokens</p>
 <h6 id="instead-of-always-keeping-a-fixed-number-of-candidate-tokens-a-developer-wants-the-model-to-sample-from-the-smallest-set-of-most-likely-tokens-whose-probabilities-add-up-to-09-which-parameter-controls-this">Instead of always keeping a fixed number of candidate tokens, a developer wants the model to sample from the smallest set of most likely tokens whose probabilities add up to 0.9. Which parameter controls this?</h6>
 <p>⬜ Top-k<br>
-⬜ Repetition penalty<br>
-⬜ Beam width<br>
+⬜ Temperature<br>
+⬜ Beam search width<br>
 ⬜ Top-p (nucleus sampling)</p>
 <hr>
 <h3 id="domain-2-data-analysis-14">Domain 2: Data Analysis (14%)</h3>
@@ -557,187 +557,187 @@ div[autonumbering] p { font-size: 15px;}
 <p>⬜ Recall<br>
 ⬜ Precision<br>
 ⬜ Accuracy<br>
-⬜ Training loss</p>
+⬜ Specificity</p>
 <h6 id="a-classifier-reaches-98-accuracy-on-a-test-set-where-98-of-samples-belong-to-the-majority-class-but-it-never-predicts-the-minority-class-which-metric-would-expose-this-problem">A classifier reaches 98% accuracy on a test set where 98% of samples belong to the majority class, but it never predicts the minority class. Which metric would expose this problem?</h6>
-<p>⬜ Model parameter count<br>
-⬜ Plain accuracy<br>
+<p>⬜ Accuracy<br>
+⬜ Recall of the majority class<br>
 ⬜ Balanced accuracy, the average of recall across classes<br>
-⬜ Number of training epochs</p>
+⬜ Specificity with the minority class as the positive class</p>
 <h6 id="for-a-binary-classifier-a-confusion-matrix-has-true-labels-on-the-rows-and-predicted-labels-on-the-columns-what-does-the-cell-in-row-actual-positive-column-predicted-negative-count">For a binary classifier, a confusion matrix has true labels on the rows and predicted labels on the columns. What does the cell in row &ldquo;actual positive&rdquo;, column &ldquo;predicted negative&rdquo; count?</h6>
-<p>⬜ True positives<br>
+<p>⬜ False positives<br>
 ⬜ False negatives<br>
-⬜ False positives<br>
+⬜ True positives<br>
 ⬜ True negatives</p>
 <h6 id="two-classifiers-have-different-precision-and-recall-the-team-wants-one-number-that-weighs-precision-and-recall-equally-which-metric-should-it-report">Two classifiers have different precision and recall. The team wants one number that weighs precision and recall equally. Which metric should it report?</h6>
-<p>⬜ The arithmetic sum of true positives and false positives<br>
-⬜ Mean squared error<br>
-⬜ Perplexity<br>
+<p>⬜ Accuracy<br>
+⬜ F2 score<br>
+⬜ ROC AUC<br>
 ⬜ F1 score, the harmonic mean of precision and recall</p>
 <h6 id="two-causal-language-models-that-use-the-same-tokenizer-are-evaluated-on-the-same-held-out-text-model-a-has-a-perplexity-of-12-and-model-b-has-18-how-should-this-be-interpreted">Two causal language models that use the same tokenizer are evaluated on the same held-out text. Model A has a perplexity of 12 and Model B has 18. How should this be interpreted?</h6>
 <p>⬜ Model A predicts the text better, because lower perplexity is better<br>
-⬜ The models can&rsquo;t be compared because perplexity only applies to images<br>
-⬜ Model B predicts the text better, because higher perplexity is better<br>
-⬜ Model A has more parameters than Model B</p>
+⬜ Model B predicts the text better, because a higher perplexity means more confidence<br>
+⬜ Model A gives correct facts more often, because perplexity measures factual accuracy<br>
+⬜ The two values can&rsquo;t be compared, because the models have different weights</p>
 <h6 id="a-data-scientist-has-a-large-pandas-based-analysis-script-that-is-slow-on-a-40-gb-csv-she-wants-to-run-it-on-an-nvidia-gpu-with-as-few-code-changes-as-possible-what-should-she-use">A data scientist has a large pandas-based analysis script that is slow on a 40 GB CSV. She wants to run it on an NVIDIA GPU with as few code changes as possible. What should she use?</h6>
-<p>⬜ NeMo Guardrails<br>
-⬜ Triton Inference Server<br>
+<p>⬜ RAPIDS cuML<br>
+⬜ Dask on the CPU cores of the same machine<br>
 ⬜ RAPIDS cuDF, using the <code>cudf.pandas</code> accelerator mode<br>
-⬜ TensorRT</p>
+⬜ CuPy</p>
 <h6 id="while-fine-tuning-a-team-plots-training-loss-and-validation-loss-per-epoch-on-a-line-chart-training-loss-keeps-falling-but-validation-loss-starts-rising-after-epoch-4-what-does-this-most-likely-show">While fine-tuning, a team plots training loss and validation loss per epoch on a line chart. Training loss keeps falling, but validation loss starts rising after epoch 4. What does this most likely show?</h6>
-<p>⬜ The learning rate is exactly right<br>
+<p>⬜ The model is underfitting from epoch 4 on and needs a larger learning rate<br>
 ⬜ The model is starting to overfit the training data after epoch 4<br>
-⬜ The validation set is larger than the training set<br>
-⬜ The model is underfitting and needs fewer epochs of data</p>
+⬜ The validation data was used for training after epoch 4<br>
+⬜ The learning rate became too high at epoch 4</p>
 <hr>
 <h3 id="domain-3-experimentation-22">Domain 3: Experimentation (22%)</h3>
 <hr>
 <h6 id="in-reinforcement-learning-from-human-feedback-rlhf-what-is-the-role-of-the-reward-model">In reinforcement learning from human feedback (RLHF), what is the role of the reward model?</h6>
-<p>⬜ It tokenizes the training data<br>
-⬜ It compresses the model to INT8<br>
-⬜ It stores retrieved documents for RAG<br>
+<p>⬜ It generates the candidate answers that the annotators rank<br>
+⬜ It keeps the updated policy close to the original model<br>
+⬜ It filters toxic examples out of the pretraining data<br>
 ⬜ It is trained on human rankings of model outputs and returns a score reflecting human preference</p>
 <h6 id="in-the-reinforcement-learning-stage-of-rlhf-which-algorithm-is-typically-used-to-fine-tune-the-language-model-against-the-reward-model">In the reinforcement learning stage of RLHF, which algorithm is typically used to fine-tune the language model against the reward model?</h6>
 <p>⬜ Proximal Policy Optimization (PPO)<br>
-⬜ Stochastic gradient descent on the reward model only<br>
-⬜ Principal component analysis<br>
-⬜ k-means clustering</p>
+⬜ Direct preference optimization (DPO)<br>
+⬜ Q-learning<br>
+⬜ Supervised learning on the highest-ranked answers only</p>
 <h6 id="during-rlhf-the-policy-model-starts-producing-strange-text-that-scores-highly-with-the-reward-model-but-is-barely-readable-what-part-of-the-rlhf-objective-is-meant-to-prevent-this">During RLHF, the policy model starts producing strange text that scores highly with the reward model but is barely readable. What part of the RLHF objective is meant to prevent this?</h6>
-<p>⬜ The learning-rate warm-up schedule alone<br>
-⬜ The tokenizer&rsquo;s vocabulary size<br>
+<p>⬜ The clipping of the gradients at a fixed maximum value<br>
+⬜ The use of a larger reward model with more parameters<br>
 ⬜ The KL-divergence penalty that keeps the policy close to the initial pretrained model<br>
-⬜ Removing the reward model</p>
+⬜ The normalization of the rewards within each batch</p>
 <h6 id="a-team-is-preparing-a-web-scraped-corpus-for-llm-pretraining-and-finds-many-duplicated-and-near-duplicated-pages-plus-low-quality-spam-which-nvidia-tool-helps-curate-this-data-at-scale-on-gpus">A team is preparing a web-scraped corpus for LLM pretraining and finds many duplicated and near-duplicated pages, plus low-quality spam. Which NVIDIA tool helps curate this data at scale on GPUs?</h6>
-<p>⬜ NeMo Guardrails<br>
+<p>⬜ NeMo Retriever, with embedding and reranking microservices<br>
 ⬜ NeMo Curator, with exact, fuzzy and semantic deduplication and quality filtering<br>
-⬜ Triton Inference Server<br>
-⬜ TensorRT</p>
+⬜ RAPIDS cuGraph, with community detection on web links<br>
+⬜ NeMo Guardrails, with input rails that block spam</p>
 <h6 id="a-team-is-pretraining-a-model-for-a-language-whose-text-is-split-into-far-too-many-tokens-by-an-existing-english-tokenizer-what-should-they-do">A team is pretraining a model for a language whose text is split into far too many tokens by an existing English tokenizer. What should they do?</h6>
-<p>⬜ Use the English tokenizer and lower the temperature<br>
-⬜ Increase the beam width<br>
-⬜ Skip tokenization and feed raw bytes to the model&rsquo;s vocabulary table<br>
+<p>⬜ Keep the English tokenizer and extend the context window<br>
+⬜ Translate the corpus into English before training<br>
+⬜ Use a vocabulary with one token for each whole word of the language<br>
 ⬜ Train a new subword tokenizer (for example BPE, WordPiece or Unigram) on a corpus in the target language</p>
 <h6 id="a-team-switches-training-from-fp32-to-mixed-precision-on-nvidia-gpus-with-tensor-cores-which-two-benefits-should-they-expect-select-two">A team switches training from FP32 to mixed precision on NVIDIA GPUs with Tensor Cores. Which two benefits should they expect? (select two)</h6>
-<p>⬜ Guaranteed higher final accuracy on every task<br>
+<p>⬜ Higher final accuracy than with FP32<br>
 ⬜ Lower memory use, allowing larger models or batches<br>
-⬜ No need to keep any FP32 values<br>
+⬜ No more need for FP32, because all values are kept in FP16<br>
 ⬜ Faster math operations on Tensor Cores<br>
-⬜ Smaller tokenizer vocabulary</p>
+⬜ A smaller model file, because half of the parameters are removed</p>
 <h6 id="when-training-in-fp16-many-small-gradient-values-become-zero-and-the-model-stops-learning-which-mixed-precision-technique-addresses-this">When training in FP16, many small gradient values become zero and the model stops learning. Which mixed-precision technique addresses this?</h6>
 <p>⬜ Loss scaling, which multiplies the loss so gradients stay within FP16&rsquo;s range<br>
-⬜ Using a larger tokenizer<br>
-⬜ Increasing dropout<br>
-⬜ Lowering the sampling temperature</p>
+⬜ Gradient clipping, which limits gradients to a maximum norm<br>
+⬜ Gradient accumulation, which adds up gradients over several batches<br>
+⬜ Weight decay, which shrinks the weights after each step</p>
 <h6 id="a-team-wants-to-compare-several-open-llms-on-many-standard-benchmarks-with-the-same-few-shot-settings-the-way-public-leaderboards-do-which-tool-fits">A team wants to compare several open LLMs on many standard benchmarks with the same few-shot settings, the way public leaderboards do. Which tool fits?</h6>
-<p>⬜ spaCy<br>
-⬜ RAPIDS cuDF<br>
+<p>⬜ Weights &amp; Biases<br>
+⬜ Ragas<br>
 ⬜ EleutherAI&rsquo;s LM Evaluation Harness<br>
-⬜ Matplotlib</p>
+⬜ Triton Model Analyzer</p>
 <h6 id="a-team-tuned-its-hyperparameters-with-cross-validation-on-the-training-data-how-should-the-held-out-test-set-be-used">A team tuned its hyperparameters with cross-validation on the training data. How should the held-out test set be used?</h6>
-<p>⬜ Never, because cross-validation replaces it<br>
+<p>⬜ After each fold, to correct the hyperparameters<br>
 ⬜ Only once at the end, for the final evaluation of the chosen model<br>
-⬜ Merged into the training data before cross-validation<br>
-⬜ After every epoch, to pick the best hyperparameters</p>
+⬜ Together with the training data, as one more fold in the cross-validation<br>
+⬜ Not at all, because the cross-validation score is already unbiased</p>
 <h6 id="in-an-experiment-comparing-decoding-strategies-which-method-keeps-several-candidate-sequences-at-each-step-and-finally-returns-the-one-with-the-highest-overall-probability">In an experiment comparing decoding strategies, which method keeps several candidate sequences at each step and finally returns the one with the highest overall probability?</h6>
-<p>⬜ Multinomial sampling<br>
-⬜ Top-k sampling with k = 1<br>
-⬜ Greedy search<br>
+<p>⬜ Greedy search<br>
+⬜ Top-k sampling<br>
+⬜ Nucleus sampling<br>
 ⬜ Beam search</p>
 <h6 id="a-team-must-adapt-a-70-billion-parameter-model-to-its-domain-but-has-only-a-few-gpus-and-wants-to-store-a-small-adapter-per-task-rather-than-a-full-copy-of-the-model-which-approach-fits-best">A team must adapt a 70-billion-parameter model to its domain, but has only a few GPUs and wants to store a small adapter per task rather than a full copy of the model. Which approach fits best?</h6>
 <p>⬜ Parameter-efficient fine-tuning such as LoRA<br>
-⬜ Full fine-tuning of every parameter for each task<br>
-⬜ Pretraining a new 70B model from scratch<br>
-⬜ Raising the temperature during inference</p>
+⬜ Full fine-tuning with a smaller batch size<br>
+⬜ Knowledge distillation into one small model for each task<br>
+⬜ Prompt engineering with more examples</p>
 <hr>
 <h3 id="domain-4-software-development-24">Domain 4: Software Development (24%)</h3>
 <hr>
 <h6 id="a-company-needs-one-inference-server-to-host-models-from-pytorch-onnx-runtime-and-tensorrt-llm-exposing-standard-http-and-grpc-endpoints-which-nvidia-software-fits">A company needs one inference server to host models from PyTorch, ONNX Runtime and TensorRT-LLM, exposing standard HTTP and gRPC endpoints. Which NVIDIA software fits?</h6>
-<p>⬜ Matplotlib<br>
-⬜ RAPIDS cuDF<br>
+<p>⬜ TensorRT-LLM<br>
+⬜ NVIDIA Container Toolkit<br>
 ⬜ NVIDIA Triton Inference Server<br>
-⬜ NeMo Curator</p>
+⬜ ONNX Runtime</p>
 <h6 id="a-team-wants-the-lowest-latency-and-highest-throughput-for-an-llm-on-nvidia-gpus-with-llm-specific-optimizations-such-as-in-flight-batching-what-should-they-use">A team wants the lowest latency and highest throughput for an LLM on NVIDIA GPUs, with LLM-specific optimizations such as in-flight batching. What should they use?</h6>
-<p>⬜ scikit-learn<br>
+<p>⬜ cuML<br>
 ⬜ TensorRT-LLM, which builds on TensorRT<br>
-⬜ spaCy<br>
-⬜ NeMo Guardrails</p>
+⬜ NeMo Curator<br>
+⬜ PyTorch in eager mode</p>
 <h6 id="during-llm-generation-why-do-inference-engines-keep-a-key-value-kv-cache">During LLM generation, why do inference engines keep a key-value (KV) cache?</h6>
-<p>⬜ To hold the tokenizer vocabulary<br>
-⬜ To store the training dataset on the GPU<br>
-⬜ To cache user passwords between sessions<br>
+<p>⬜ To store the most frequent prompts together with their answers<br>
+⬜ To keep the model weights in memory between two requests<br>
+⬜ To hold the embeddings of the retrieved documents<br>
 ⬜ To avoid recomputing the attention keys and values for earlier tokens at every decoding step</p>
 <h6 id="profiling-shows-that-processing-the-prompt-is-fast-and-highly-parallel-while-generating-each-new-token-is-slower-and-limited-by-data-transfer-rather-than-arithmetic-which-phases-are-these">Profiling shows that processing the prompt is fast and highly parallel, while generating each new token is slower and limited by data transfer rather than arithmetic. Which phases are these?</h6>
 <p>⬜ The prefill phase (compute-bound) and the decode phase (memory-bound)<br>
-⬜ The tokenization phase and the detokenization phase<br>
-⬜ The retrieval phase and the reranking phase<br>
-⬜ The training phase and the evaluation phase</p>
+⬜ The decode phase (compute-bound) and the prefill phase (memory-bound)<br>
+⬜ The retrieval phase (compute-bound) and the reranking phase (memory-bound)<br>
+⬜ The forward pass (compute-bound) and the backward pass (memory-bound)</p>
 <h6 id="with-static-batching-short-requests-wait-until-the-longest-request-in-the-batch-finishes-leaving-the-gpu-underused-which-technique-fixes-this">With static batching, short requests wait until the longest request in the batch finishes, leaving the GPU underused. Which technique fixes this?</h6>
-<p>⬜ Increasing the maximum output length for all requests<br>
-⬜ Lowering the temperature<br>
+<p>⬜ A larger static batch with more padding<br>
+⬜ Speculative decoding<br>
 ⬜ In-flight (continuous) batching, which removes finished sequences and adds new requests immediately<br>
-⬜ Processing one request at a time</p>
+⬜ A longer queue delay in the dynamic batcher</p>
 <h6 id="a-team-quantizes-an-llm-to-8-bit-integers-for-deployment-which-statement-about-this-is-correct">A team quantizes an LLM to 8-bit integers for deployment. Which statement about this is correct?</h6>
-<p>⬜ It requires retraining the model from scratch<br>
+<p>⬜ It halves the number of parameters while the precision stays the same<br>
 ⬜ It reduces memory and bandwidth needs, and weights are usually easier to quantize than activations, which often contain outliers<br>
-⬜ Activations are easier to quantize than weights because they never contain outliers<br>
-⬜ It always increases accuracy because fewer bits are used</p>
+⬜ Activations are easier to quantize than weights, because their values are fixed after training<br>
+⬜ It speeds up inference but needs more memory for the scaling factors than it saves</p>
 <h6 id="a-model-is-too-large-for-one-gpu-engineer-a-proposes-splitting-each-layers-weight-matrices-across-gpus-engineer-b-proposes-putting-different-groups-of-layers-on-different-gpus-what-are-these-approaches-called">A model is too large for one GPU. Engineer A proposes splitting each layer&rsquo;s weight matrices across GPUs; Engineer B proposes putting different groups of layers on different GPUs. What are these approaches called?</h6>
 <p>⬜ A is pipeline parallelism; B is tensor parallelism<br>
-⬜ Both are data parallelism<br>
-⬜ Both are quantization<br>
+⬜ A is data parallelism; B is pipeline parallelism<br>
+⬜ A is tensor parallelism; B is sequence parallelism<br>
 ⬜ A is tensor parallelism; B is pipeline parallelism</p>
 <h6 id="an-llm-server-reserves-a-large-contiguous-block-of-memory-for-each-requests-kv-cache-wasting-memory-and-limiting-batch-size-which-technique-inspired-by-operating-system-paging-reduces-this-waste">An LLM server reserves a large contiguous block of memory for each request&rsquo;s KV cache, wasting memory and limiting batch size. Which technique, inspired by operating-system paging, reduces this waste?</h6>
 <p>⬜ PagedAttention<br>
-⬜ Few-shot prompting<br>
-⬜ Loss scaling<br>
-⬜ Beam search</p>
-<h6 id="to-cut-generation-latency-a-team-lets-a-small-cheap-model-propose-several-next-tokens-which-the-large-model-then-verifies-in-parallel-keeping-only-the-tokens-it-agrees-with-what-is-this-technique">To cut generation latency, a team lets a small, cheap model propose several next tokens, which the large model then verifies in parallel, keeping only the tokens it agrees with. What is this technique?</h6>
-<p>⬜ Data deduplication<br>
-⬜ RLHF<br>
-⬜ Speculative decoding<br>
+⬜ Gradient checkpointing<br>
+⬜ Multi-query attention<br>
 ⬜ Pipeline parallelism</p>
+<h6 id="to-cut-generation-latency-a-team-lets-a-small-cheap-model-propose-several-next-tokens-which-the-large-model-then-verifies-in-parallel-keeping-only-the-tokens-it-agrees-with-what-is-this-technique">To cut generation latency, a team lets a small, cheap model propose several next tokens, which the large model then verifies in parallel, keeping only the tokens it agrees with. What is this technique?</h6>
+<p>⬜ In-flight batching<br>
+⬜ Knowledge distillation<br>
+⬜ Speculative decoding<br>
+⬜ Beam search</p>
 <h6 id="which-statement-best-describes-flashattention">Which statement best describes FlashAttention?</h6>
-<p>⬜ A vector database index type<br>
+<p>⬜ An approximate attention method that skips distant tokens to save time<br>
 ⬜ An I/O-aware, exact attention algorithm that reduces GPU memory reads and writes through tiling and fusion<br>
-⬜ A tokenizer for long documents<br>
-⬜ An approximate attention method that changes model outputs to save time</p>
+⬜ An attention variant in which all heads share one set of keys and values<br>
+⬜ A cache that stores the keys and values of earlier tokens in pages</p>
 <h6 id="a-developer-is-building-a-rag-chatbot-over-company-policies-in-what-order-should-the-main-runtime-steps-happen-when-a-user-asks-a-question">A developer is building a RAG chatbot over company policies. In what order should the main runtime steps happen when a user asks a question?</h6>
-<p>⬜ Fine-tune the LLM on the question, then generate the answer<br>
-⬜ Generate the answer, then embed it, then search the index<br>
-⬜ Retrieve random passages, then embed the question, then discard the passages<br>
+<p>⬜ Generate a draft answer, embed the draft, retrieve similar passages, then return the draft unchanged<br>
+⬜ Retrieve the passages, embed the question, generate the answer, then add the passages to the prompt<br>
+⬜ Embed the question, fine-tune the LLM on the most similar passages, then generate the answer<br>
 ⬜ Embed the question, retrieve the most similar passages from the vector index, add them to the prompt, then generate the answer</p>
 <h6 id="before-indexing-support-tickets-for-a-rag-system-a-developer-wants-to-extract-the-names-of-people-companies-and-locations-from-each-ticket-with-a-ready-made-python-pipeline-which-library-feature-fits">Before indexing support tickets for a RAG system, a developer wants to extract the names of people, companies and locations from each ticket with a ready-made Python pipeline. Which library feature fits?</h6>
 <p>⬜ spaCy&rsquo;s named entity recognition, read from a Doc&rsquo;s ents property<br>
-⬜ Matplotlib&rsquo;s line plots<br>
-⬜ scikit-learn&rsquo;s StratifiedKFold<br>
-⬜ Triton&rsquo;s metrics endpoint</p>
+⬜ spaCy&rsquo;s part-of-speech tags, read from each token&rsquo;s <code>pos_</code> attribute<br>
+⬜ spaCy&rsquo;s lemmas, read from each token&rsquo;s <code>lemma_</code> attribute<br>
+⬜ spaCy&rsquo;s word vectors, compared with the <code>similarity</code> method</p>
 <hr>
 <h3 id="domain-5-trustworthy-ai-10">Domain 5: Trustworthy AI (10%)</h3>
 <hr>
 <h6 id="which-nvidia-trustworthy-ai-principle-focuses-on-reducing-unwanted-bias-so-all-groups-have-an-equal-chance-to-benefit-from-ai">Which NVIDIA trustworthy AI principle focuses on reducing unwanted bias so all groups have an equal chance to benefit from AI?</h6>
-<p>⬜ Safety and security<br>
+<p>⬜ Privacy<br>
 ⬜ Transparency<br>
 ⬜ Nondiscrimination<br>
-⬜ Privacy</p>
+⬜ Safety and security</p>
 <h6 id="several-hospitals-want-to-train-a-shared-model-but-patient-records-must-not-leave-each-hospitals-own-servers-which-approach-supports-this">Several hospitals want to train a shared model, but patient records must not leave each hospital&rsquo;s own servers. Which approach supports this?</h6>
-<p>⬜ Copying all records into one public dataset<br>
+<p>⬜ Confidential computing on one central GPU server<br>
 ⬜ Federated learning<br>
-⬜ Raising the model temperature<br>
-⬜ Speculative decoding</p>
+⬜ Encrypted transfer of the records to one shared data center<br>
+⬜ Synthetic images that one hospital publishes for the others</p>
 <h6 id="a-banks-customer-chatbot-must-refuse-to-discuss-topics-outside-banking-and-must-not-call-unapproved-third-party-tools-which-nvidia-open-source-toolkit-is-designed-for-this">A bank&rsquo;s customer chatbot must refuse to discuss topics outside banking and must not call unapproved third-party tools. Which NVIDIA open-source toolkit is designed for this?</h6>
-<p>⬜ TensorRT<br>
-⬜ RAPIDS cuML<br>
-⬜ NeMo Curator<br>
+<p>⬜ NeMo Curator, using filters for domain and quality<br>
+⬜ NVIDIA FLARE, using federated clients<br>
+⬜ Triton Inference Server, using a model ensemble<br>
 ⬜ NeMo Guardrails, using programmable rails such as dialog rails written in Colang</p>
 <h6 id="a-team-publishing-a-model-wants-to-document-its-training-datasets-training-method-performance-measures-license-and-ethical-considerations-for-users-what-should-they-publish">A team publishing a model wants to document its training datasets, training method, performance measures, license and ethical considerations for users. What should they publish?</h6>
 <p>⬜ A model card<br>
-⬜ A KV cache dump<br>
-⬜ A tokenizer file<br>
-⬜ A Triton metrics report</p>
+⬜ An experiment log with the settings of every training run<br>
+⬜ A Triton model configuration<br>
+⬜ A data sheet with the GPU requirements only</p>
 <h6 id="a-self-driving-dataset-has-very-few-examples-of-extreme-weather-and-traffic-accidents-so-the-model-performs-poorly-in-those-conditions-which-approach-helps-reduce-this-bias">A self-driving dataset has very few examples of extreme weather and traffic accidents, so the model performs poorly in those conditions. Which approach helps reduce this bias?</h6>
-<p>⬜ Remove all extreme-weather examples<br>
-⬜ Train only on sunny-day data<br>
+<p>⬜ Train for more epochs on the existing data<br>
+⬜ Remove the few rare examples, so that the data becomes more uniform<br>
 ⬜ Add synthetic data that covers the rare scenarios<br>
-⬜ Lower the learning rate</p>
+⬜ Report only the average accuracy over all conditions</p>
 </div>
 <hr>
 <br/>
