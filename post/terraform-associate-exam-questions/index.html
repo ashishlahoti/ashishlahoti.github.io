@@ -356,10 +356,10 @@
 			<div class="primary">
 			
 <main class="main" role="main">
-	<article class="post post--protected" data-pagefind-body>
+	<article class="post post--protected">
 		<header class="post__header">
 			<h1 class="post__title"><img class="post__thumbnail" src="/img/badge/terraform-associate.png" alt="HashiCorp Terraform Associate (004) Exam Questions"> HashiCorp Terraform Associate (004) Exam Questions</h1>
-			<div class="post__meta meta" data-pagefind-ignore><div class="meta__item-author meta__item">
+			<div class="post__meta meta"><div class="meta__item-author meta__item">
 	<svg class="meta__icon icon icon-author" width="16" height="16" viewBox="0 0 12 16"><path d="M6 1c2.2 0 3.5 2 3.5 4.5C9.5 7 8.9 8.2 8 9c2.9.8 4 2.5 4 5v1H0v-1c0-2.5 1.1-4.2 4-5-.9-.8-1.5-2-1.5-3.5C2.5 3 3.8 1 6 1z"/></svg> <span class="meta__text">Ashish Lahoti</span>
 </div>
 <div class="meta__item-datetime meta__item">
@@ -371,13 +371,9 @@
 	<svg class="meta__icon icon icon-category" width="16" height="16" viewBox="0 0 16 16"><path d="m7 2l1 2h8v11h-16v-13z"/></svg>
 	<span class="meta__text"><a class="meta__link" href="/categories/cloud/" rel="category">Cloud</a>
 	</span>
-</div></div><span hidden data-pagefind-filter="Type:Exam questions"></span>
-<span hidden data-pagefind-filter="Provider:HashiCorp"></span>
-<span hidden data-pagefind-meta="image:/img/badge/terraform-associate.png"></span>
-<span hidden data-pagefind-meta="image_alt:"></span>
-
+</div></div>
 		</header>
-<details class="post__toc toc" open data-pagefind-ignore="all">
+<details class="post__toc toc" open>
 	<summary class="toc__title">Page content</summary>
 	<div class="toc__menu">
 		<nav id="TableOfContents">
@@ -622,7 +618,7 @@ div[autonumbering] p { font-size: 15px;}
 </span></span><span class="line"><span class="cl"><span class="p">}</span>
 </span></span></code></pre></div><p>⬜</p>
 <div class="highlight"><pre tabindex="0" class="chroma"><code class="language-tf" data-lang="tf"><span class="line"><span class="cl"><span class="kr">resource</span> <span class="s2">&#34;aws_instance&#34;</span> <span class="s2">&#34;foo&#34;</span> <span class="p">{</span>
-</span></span><span class="line"><span class="cl">  <span class="nx">provider</span> <span class="o">=</span> <span class="nx">aws</span><span class="p">.</span><span class="nx">us</span><span class="o">-</span><span class="nx">west</span><span class="m">-2</span>
+</span></span><span class="line"><span class="cl">  <span class="nx">provider</span> <span class="o">=</span> <span class="nx">aws</span><span class="p">.</span><span class="nx">us-west-2</span>
 </span></span><span class="line"><span class="cl"><span class="p">}</span>
 </span></span></code></pre></div><p>⬜</p>
 <div class="highlight"><pre tabindex="0" class="chroma"><code class="language-tf" data-lang="tf"><span class="line"><span class="cl"><span class="kr">resource</span> <span class="s2">&#34;aws_instance&#34;</span> <span class="s2">&#34;foo&#34;</span> <span class="p">{</span>
@@ -841,7 +837,7 @@ div[autonumbering] p { font-size: 15px;}
 <h6 id="your-aws-provider-is-configured-as-below-so-the-provider-block-sets-the-region-to-us-west-2-while-the-aws_region-environment-variable-is-set-to-eu-west-1-which-region-does-the-provider-use-during-terraform-plan">Your AWS provider is configured as below, so the provider block sets the region to <code>us-west-2</code>, while the <code>AWS_REGION</code> environment variable is set to <code>eu-west-1</code>. Which region does the provider use during <code>terraform plan</code>?</h6>
 <div class="highlight"><pre tabindex="0" class="chroma"><code class="language-tf" data-lang="tf"><span class="line"><span class="cl"><span class="kr">provider</span> <span class="s2">&#34;aws&#34;</span> <span class="p">{</span>
 </span></span><span class="line"><span class="cl">  <span class="nx">region</span> <span class="o">=</span> <span class="s2">&#34;us-west-2&#34;</span>
-</span></span><span class="line"><span class="cl">  <span class="nx">default_tags</span> <span class="p">{</span>
+</span></span><span class="line"><span class="cl">  <span class="na">default_tags</span> <span class="p">{</span>
 </span></span><span class="line"><span class="cl">    <span class="nx">tags</span> <span class="o">=</span> <span class="p">{</span>
 </span></span><span class="line"><span class="cl">      <span class="nx">Project</span> <span class="o">=</span> <span class="s2">&#34;Project-502&#34;</span>
 </span></span><span class="line"><span class="cl">    <span class="p">}</span>
@@ -1161,19 +1157,19 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ The vSphere credentials are invalid, so Terraform can&rsquo;t reach the third VM.</p>
 <h6 id="a-workspace-manages-the-azure-resources-below-and-you-run-terraform-destroy-in-which-order-does-terraform-destroy-them">A workspace manages the Azure resources below, and you run <code>terraform destroy</code>. In which order does Terraform destroy them?</h6>
 <div class="highlight"><pre tabindex="0" class="chroma"><code class="language-tf" data-lang="tf"><span class="line"><span class="cl"><span class="kr">resource</span> <span class="s2">&#34;azurerm_resource_group&#34;</span> <span class="s2">&#34;main&#34;</span> <span class="p">{</span>
-</span></span><span class="line"><span class="cl">  <span class="nx">name</span>     <span class="o">=</span> <span class="s2">&#34;production-bk&#34;</span>
+</span></span><span class="line"><span class="cl">  <span class="na">name</span>     <span class="o">=</span> <span class="s2">&#34;production-bk&#34;</span>
 </span></span><span class="line"><span class="cl">  <span class="nx">location</span> <span class="o">=</span> <span class="s2">&#34;East US&#34;</span>
 </span></span><span class="line"><span class="cl"><span class="p">}</span>
 </span></span><span class="line"><span class="cl">
 </span></span><span class="line"><span class="cl"><span class="kr">resource</span> <span class="s2">&#34;azurerm_virtual_network&#34;</span> <span class="s2">&#34;main&#34;</span> <span class="p">{</span>
-</span></span><span class="line"><span class="cl">  <span class="nx">name</span>                <span class="o">=</span> <span class="s2">&#34;prod-bk-vnet&#34;</span>
+</span></span><span class="line"><span class="cl">  <span class="na">name</span>                <span class="o">=</span> <span class="s2">&#34;prod-bk-vnet&#34;</span>
 </span></span><span class="line"><span class="cl">  <span class="nx">resource_group_name</span> <span class="o">=</span> <span class="nx">azurerm_resource_group</span><span class="p">.</span><span class="nx">main</span><span class="p">.</span><span class="nx">name</span>
 </span></span><span class="line"><span class="cl">  <span class="nx">location</span>            <span class="o">=</span> <span class="nx">azurerm_resource_group</span><span class="p">.</span><span class="nx">main</span><span class="p">.</span><span class="nx">location</span>
 </span></span><span class="line"><span class="cl">  <span class="nx">address_space</span>       <span class="o">=</span> <span class="p">[</span><span class="s2">&#34;172.16.0.0/16&#34;</span><span class="p">]</span>
 </span></span><span class="line"><span class="cl"><span class="p">}</span>
 </span></span><span class="line"><span class="cl">
 </span></span><span class="line"><span class="cl"><span class="kr">resource</span> <span class="s2">&#34;azurerm_subnet&#34;</span> <span class="s2">&#34;main&#34;</span> <span class="p">{</span>
-</span></span><span class="line"><span class="cl">  <span class="nx">name</span>                 <span class="o">=</span> <span class="s2">&#34;prod-bk-subnet&#34;</span>
+</span></span><span class="line"><span class="cl">  <span class="na">name</span>                 <span class="o">=</span> <span class="s2">&#34;prod-bk-subnet&#34;</span>
 </span></span><span class="line"><span class="cl">  <span class="nx">resource_group_name</span>  <span class="o">=</span> <span class="nx">azurerm_resource_group</span><span class="p">.</span><span class="nx">main</span><span class="p">.</span><span class="nx">name</span>
 </span></span><span class="line"><span class="cl">  <span class="nx">virtual_network_name</span> <span class="o">=</span> <span class="nx">azurerm_virtual_network</span><span class="p">.</span><span class="nx">main</span><span class="p">.</span><span class="nx">name</span>
 </span></span><span class="line"><span class="cl">  <span class="nx">address_prefixes</span>     <span class="o">=</span> <span class="p">[</span><span class="s2">&#34;172.16.67.0/24&#34;</span><span class="p">]</span>
@@ -1281,7 +1277,7 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ The order that resources appear in Terraform configuration indicates dependencies</p>
 <h6 id="what-is-the-provider-for-the-resource-shown-in-the-exhibit">*What is the provider for the resource shown in the Exhibit?</h6>
 <div class="highlight"><pre tabindex="0" class="chroma"><code class="language-tf" data-lang="tf"><span class="line"><span class="cl"><span class="kr">resource</span> <span class="s2">&#34;aws_vpc&#34;</span> <span class="s2">&#34;main&#34;</span> <span class="p">{</span>
-</span></span><span class="line"><span class="cl">    <span class="nx">name</span> <span class="o">=</span> <span class="s2">&#34;test&#34;</span>
+</span></span><span class="line"><span class="cl">    <span class="na">name</span> <span class="o">=</span> <span class="s2">&#34;test&#34;</span>
 </span></span><span class="line"><span class="cl"><span class="p">}</span>
 </span></span></code></pre></div><p>⬜ VPC <br>
 ⬜ main<br>
@@ -1289,7 +1285,7 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ test</p>
 <h6 id="a-resource-block-is-shown-in-the-exhibit-space-what-is-the-terraform-resource-name-of-that-resource-block">*A resource block is shown in the Exhibit space. What is the Terraform resource name of that resource block?</h6>
 <div class="highlight"><pre tabindex="0" class="chroma"><code class="language-tf" data-lang="tf"><span class="line"><span class="cl"><span class="kr">resource</span> <span class="s2">&#34;azurerm_resource_group&#34;</span> <span class="s2">&#34;dev&#34;</span> <span class="p">{</span>
-</span></span><span class="line"><span class="cl">  <span class="nx">name</span>     <span class="o">=</span> <span class="s2">&#34;test&#34;</span>
+</span></span><span class="line"><span class="cl">  <span class="na">name</span>     <span class="o">=</span> <span class="s2">&#34;test&#34;</span>
 </span></span><span class="line"><span class="cl">  <span class="nx">location</span> <span class="o">=</span> <span class="s2">&#34;westus&#34;</span>
 </span></span><span class="line"><span class="cl"><span class="p">}</span>
 </span></span></code></pre></div><p>⬜ <code>azurerm_resource_group</code><br>
@@ -1298,7 +1294,7 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ <code>azurerm</code></p>
 <h6 id="a-resource-block-is-shown-in-the-exhibit-space-what-is-the-terraform-resource-name-of-the-resource-block">*A resource block is shown in the Exhibit space. What is the Terraform resource name of the resource block?</h6>
 <div class="highlight"><pre tabindex="0" class="chroma"><code class="language-tf" data-lang="tf"><span class="line"><span class="cl"><span class="kr">resource</span> <span class="s2">&#34;google_compute_instance&#34;</span> <span class="s2">&#34;main&#34;</span> <span class="p">{</span>
-</span></span><span class="line"><span class="cl">  <span class="nx">name</span> <span class="o">=</span> <span class="s2">&#34;test&#34;</span>
+</span></span><span class="line"><span class="cl">  <span class="na">name</span> <span class="o">=</span> <span class="s2">&#34;test&#34;</span>
 </span></span><span class="line"><span class="cl"><span class="p">}</span>
 </span></span></code></pre></div><p>⬜ <code>test</code><br>
 ⬜ <code>main</code><br>
@@ -1345,7 +1341,7 @@ div[autonumbering] p { font-size: 15px;}
 </span></span><span class="line"><span class="cl"><span class="p">}</span>
 </span></span><span class="line"><span class="cl">
 </span></span><span class="line"><span class="cl"><span class="kr">resource</span> <span class="s2">&#34;aws_instance&#34;</span> <span class="s2">&#34;web&#34;</span> <span class="p">{</span>
-</span></span><span class="line"><span class="cl">  <span class="nx">ami</span>           <span class="o">=</span> <span class="err">_____________</span>
+</span></span><span class="line"><span class="cl">  <span class="nx">ami</span>           <span class="o">=</span> <span class="nx">_____________</span>
 </span></span><span class="line"><span class="cl">  <span class="nx">instance_type</span> <span class="o">=</span> <span class="s2">&#34;t3.micro&#34;</span>
 </span></span><span class="line"><span class="cl"><span class="p">}</span>
 </span></span></code></pre></div><p>⬜ <code>aws_ami.ubuntu</code><br>
@@ -1357,8 +1353,8 @@ div[autonumbering] p { font-size: 15px;}
 </span></span><span class="line"><span class="cl">
 </span></span><span class="line"><span class="cl"><span class="kr">resource</span> <span class="s2">&#34;vsphere_folder&#34;</span> <span class="s2">&#34;parent&#34;</span> <span class="p">{</span>
 </span></span><span class="line"><span class="cl">  <span class="nx">path</span>          <span class="o">=</span> <span class="s2">&#34;Production&#34;</span>
-</span></span><span class="line"><span class="cl">  <span class="nx">type</span>          <span class="o">=</span> <span class="s2">&#34;vm&#34;</span>
-</span></span><span class="line"><span class="cl">  <span class="nx">datacenter_id</span> <span class="o">=</span> <span class="err">____________</span>
+</span></span><span class="line"><span class="cl">  <span class="na">type</span>          <span class="o">=</span> <span class="s2">&#34;vm&#34;</span>
+</span></span><span class="line"><span class="cl">  <span class="nx">datacenter_id</span> <span class="o">=</span> <span class="nx">____________</span>
 </span></span><span class="line"><span class="cl"><span class="p">}</span>
 </span></span></code></pre></div><p>⬜ <code>data.vsphere_datacenter.dc.id</code>  <br>
 ⬜ <code>vsphere_datacenter.dc.id</code><br>
@@ -1371,7 +1367,7 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ <code>&lt;LOCAL/REMOTE STATE&gt;.&lt;RESOURCE TYPE&gt;</code></p>
 <h6 id="a-resource-block-is-shown-in-the-exhibit-how-would-you-reference-the-attribute-name-of-this-resource-in-hcl">*A resource block is shown in the Exhibit. How would you reference the attribute name of this resource in HCL?</h6>
 <div class="highlight"><pre tabindex="0" class="chroma"><code class="language-tf" data-lang="tf"><span class="line"><span class="cl"><span class="kr">resource</span> <span class="s2">&#34;kubernetes_namespace&#34;</span> <span class="s2">&#34;example&#34;</span> <span class="p">{</span>
-</span></span><span class="line"><span class="cl">  <span class="nx">name</span> <span class="o">=</span> <span class="s2">&#34;test&#34;</span>
+</span></span><span class="line"><span class="cl">  <span class="na">name</span> <span class="o">=</span> <span class="s2">&#34;test&#34;</span>
 </span></span><span class="line"><span class="cl"><span class="p">}</span>
 </span></span></code></pre></div><p>⬜ <code>resource.kubernetes_namespace.example.name</code> <br>
 ⬜ <code>kubernetes_namespace.test.name</code><br>
@@ -1442,17 +1438,17 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ <code>&lt;RESOURCE_NAME&gt;.var.&lt;VARIABLE_NAME&gt;</code></p>
 <h6 id="consider-the-following-configuration-snippet-how-would-you-define-the-cidr_block-for-us-east-1-in-the-aws_vpc-resource-using-a-variable">Consider the following configuration snippet: How would you define the <code>cidr_block</code> for us-east-1 in the <code>aws_vpc</code> resource using a variable?</h6>
 <div class="highlight"><pre tabindex="0" class="chroma"><code class="language-tf" data-lang="tf"><span class="line"><span class="cl"><span class="kr">variable</span> <span class="s2">&#34;vpc_cidrs&#34;</span> <span class="p">{</span>
-</span></span><span class="line"><span class="cl">  <span class="nx">type</span> <span class="o">=</span><span class="nb"> map</span>
-</span></span><span class="line"><span class="cl">  <span class="nx">default</span> <span class="o">=</span> <span class="p">{</span>
-</span></span><span class="line"><span class="cl">    <span class="nx">us</span><span class="o">-</span><span class="nx">east</span><span class="m">-1</span> <span class="o">=</span> <span class="s2">&#34;10.0.0.0/16&#34;</span>
-</span></span><span class="line"><span class="cl">    <span class="nx">us</span><span class="o">-</span><span class="nx">east</span><span class="m">-2</span> <span class="o">=</span> <span class="s2">&#34;10.1.0.0/16&#34;</span>
-</span></span><span class="line"><span class="cl">    <span class="nx">us</span><span class="o">-</span><span class="nx">west</span><span class="m">-1</span> <span class="o">=</span> <span class="s2">&#34;10.2.0.0/16&#34;</span>
-</span></span><span class="line"><span class="cl">    <span class="nx">us</span><span class="o">-</span><span class="nx">west</span><span class="m">-2</span> <span class="o">=</span> <span class="s2">&#34;10.3.0.0/16&#34;</span>
+</span></span><span class="line"><span class="cl">  <span class="na">type</span> <span class="o">=</span> <span class="nb">map</span>
+</span></span><span class="line"><span class="cl">  <span class="na">default</span> <span class="o">=</span> <span class="p">{</span>
+</span></span><span class="line"><span class="cl">    <span class="nx">us-east-1</span> <span class="o">=</span> <span class="s2">&#34;10.0.0.0/16&#34;</span>
+</span></span><span class="line"><span class="cl">    <span class="nx">us-east-2</span> <span class="o">=</span> <span class="s2">&#34;10.1.0.0/16&#34;</span>
+</span></span><span class="line"><span class="cl">    <span class="nx">us-west-1</span> <span class="o">=</span> <span class="s2">&#34;10.2.0.0/16&#34;</span>
+</span></span><span class="line"><span class="cl">    <span class="nx">us-west-2</span> <span class="o">=</span> <span class="s2">&#34;10.3.0.0/16&#34;</span>
 </span></span><span class="line"><span class="cl">  <span class="p">}</span>
 </span></span><span class="line"><span class="cl"><span class="p">}</span>
 </span></span><span class="line"><span class="cl">
 </span></span><span class="line"><span class="cl"><span class="kr">resource</span> <span class="s2">&#34;aws_vpc&#34;</span> <span class="s2">&#34;shared&#34;</span> <span class="p">{</span>
-</span></span><span class="line"><span class="cl">  <span class="nx">cidr_block</span> <span class="o">=</span> <span class="err">_____________</span>
+</span></span><span class="line"><span class="cl">  <span class="nx">cidr_block</span> <span class="o">=</span> <span class="nx">_____________</span>
 </span></span><span class="line"><span class="cl"><span class="p">}</span>
 </span></span></code></pre></div><p>⬜ <code>var.vpc_cidrs[&quot;us-east-1&quot;]</code><br>
 ⬜ <code>var.vpc_cidrs.0</code><br>
@@ -1460,8 +1456,8 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ <code>var.vpc_cidrs[0]</code></p>
 <h6 id="a-new-variable-fruits-has-been-created-of-type-list-as-shown-below-how-would-you-reference-banana-in-your-configuration">A new variable <code>fruits</code> has been created of type <code>list</code> as shown below. How would you reference <code>banana</code> in your configuration?</h6>
 <div class="highlight"><pre tabindex="0" class="chroma"><code class="language-tf" data-lang="tf"><span class="line"><span class="cl"><span class="kr">variable</span> <span class="s2">&#34;fruits&#34;</span> <span class="p">{</span>
-</span></span><span class="line"><span class="cl">    <span class="nx">type</span> <span class="o">=</span><span class="nb"> list</span><span class="p">(</span><span class="nx">string</span><span class="p">)</span>
-</span></span><span class="line"><span class="cl">    <span class="nx">default</span> <span class="o">=</span> <span class="p">[</span>
+</span></span><span class="line"><span class="cl">    <span class="na">type</span> <span class="o">=</span> <span class="nb">list</span><span class="p">(</span><span class="nx">string</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl">    <span class="na">default</span> <span class="o">=</span> <span class="p">[</span>
 </span></span><span class="line"><span class="cl">        <span class="s2">&#34;mango&#34;</span><span class="p">,</span>
 </span></span><span class="line"><span class="cl">        <span class="s2">&#34;apple&#34;</span><span class="p">,</span>
 </span></span><span class="line"><span class="cl">        <span class="s2">&#34;banana&#34;</span><span class="p">,</span>
@@ -1518,22 +1514,22 @@ div[autonumbering] p { font-size: 15px;}
 <h6 id="in-terraform-hcl-an-object-type-of-object-name--string-age--number--would-match-which-of-these-values">*In Terraform HCL, an object type of <code>object({ name = string, age = number })</code> would match which of these values?</h6>
 <p>⬜</p>
 <div class="highlight"><pre tabindex="0" class="chroma"><code class="language-tf" data-lang="tf"><span class="line"><span class="cl"><span class="p">{</span>
-</span></span><span class="line"><span class="cl">  <span class="nx">name</span> <span class="o">=</span> <span class="s2">&#34;John&#34;</span>
+</span></span><span class="line"><span class="cl">  <span class="na">name</span> <span class="o">=</span> <span class="s2">&#34;John&#34;</span>
 </span></span><span class="line"><span class="cl">  <span class="nx">age</span>  <span class="o">=</span> <span class="m">52</span>
 </span></span><span class="line"><span class="cl"><span class="p">}</span>
 </span></span></code></pre></div><p>⬜</p>
 <div class="highlight"><pre tabindex="0" class="chroma"><code class="language-tf" data-lang="tf"><span class="line"><span class="cl"><span class="p">{</span>
-</span></span><span class="line"><span class="cl">  <span class="nx">name</span> <span class="o">=</span> <span class="nx">John</span>
+</span></span><span class="line"><span class="cl">  <span class="na">name</span> <span class="o">=</span> <span class="nx">John</span>
 </span></span><span class="line"><span class="cl">  <span class="nx">age</span>  <span class="o">=</span> <span class="s2">&#34;52&#34;</span>
 </span></span><span class="line"><span class="cl"><span class="p">}</span>
 </span></span></code></pre></div><p>⬜</p>
 <div class="highlight"><pre tabindex="0" class="chroma"><code class="language-tf" data-lang="tf"><span class="line"><span class="cl"><span class="p">{</span>
-</span></span><span class="line"><span class="cl">  <span class="nx">name</span> <span class="o">=</span> <span class="s2">&#34;John&#34;</span>
+</span></span><span class="line"><span class="cl">  <span class="na">name</span> <span class="o">=</span> <span class="s2">&#34;John&#34;</span>
 </span></span><span class="line"><span class="cl">  <span class="nx">age</span>  <span class="o">=</span> <span class="nx">fifty</span> <span class="nx">two</span>
 </span></span><span class="line"><span class="cl"><span class="p">}</span>
 </span></span></code></pre></div><p>⬜</p>
 <div class="highlight"><pre tabindex="0" class="chroma"><code class="language-tf" data-lang="tf"><span class="line"><span class="cl"><span class="p">{</span>
-</span></span><span class="line"><span class="cl">  <span class="nx">name</span> <span class="o">=</span> <span class="nx">John</span>
+</span></span><span class="line"><span class="cl">  <span class="na">name</span> <span class="o">=</span> <span class="nx">John</span>
 </span></span><span class="line"><span class="cl">  <span class="nx">age</span>  <span class="o">=</span> <span class="nx">fifty</span> <span class="nx">two</span>
 </span></span><span class="line"><span class="cl"><span class="p">}</span>
 </span></span></code></pre></div><h6 id="you-are-adding-input-variables-in-the-terraform-module-for-customization-which-of-the-following-is-not-a-valid-primitive-variable-type-in-terraform">You are adding input variables in the Terraform module for customization. Which of the following is NOT a valid primitive variable type in Terraform?</h6>
@@ -1711,7 +1707,7 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ <code>contains(var.subnet_cidrs)</code></p>
 <h6 id="a-variable-has-the-validation-block-below-and-a-user-sets-instance_count--15-when-does-terraform-report-the-validation-error">A variable has the validation block below, and a user sets <code>instance_count = 15</code>. When does Terraform report the validation error?</h6>
 <div class="highlight"><pre tabindex="0" class="chroma"><code class="language-tf" data-lang="tf"><span class="line"><span class="cl"><span class="kr">variable</span> <span class="s2">&#34;instance_count&#34;</span> <span class="p">{</span>
-</span></span><span class="line"><span class="cl">  <span class="nx">type</span> <span class="o">=</span> <span class="nx">number</span>
+</span></span><span class="line"><span class="cl">  <span class="na">type</span> <span class="o">=</span> <span class="nx">number</span>
 </span></span><span class="line"><span class="cl">
 </span></span><span class="line"><span class="cl">  <span class="nx">validation</span> <span class="p">{</span>
 </span></span><span class="line"><span class="cl">    <span class="nx">condition</span>     <span class="o">=</span> <span class="nb">var</span><span class="p">.</span><span class="nx">instance_count</span> <span class="o">&gt;</span> <span class="m">0</span> <span class="o">&amp;&amp;</span> <span class="nb">var</span><span class="p">.</span><span class="nx">instance_count</span> <span class="o">&lt;=</span> <span class="m">10</span>
@@ -1755,10 +1751,10 @@ div[autonumbering] p { font-size: 15px;}
 </span></span><span class="line"><span class="cl"><span class="p">]</span>
 </span></span></code></pre></div><h6 id="how-do-you-reference-the-build-tag-value-of-the-variable-below-in-an-expression">How do you reference the <code>build-tag</code> value of the variable below in an expression?</h6>
 <div class="highlight"><pre tabindex="0" class="chroma"><code class="language-tf" data-lang="tf"><span class="line"><span class="cl"><span class="kr">variable</span> <span class="s2">&#34;metadata&#34;</span> <span class="p">{</span>
-</span></span><span class="line"><span class="cl">  <span class="nx">type</span> <span class="o">=</span><span class="nb"> map</span><span class="p">(</span><span class="nx">string</span><span class="p">)</span>
-</span></span><span class="line"><span class="cl">  <span class="nx">default</span> <span class="o">=</span> <span class="p">{</span>
+</span></span><span class="line"><span class="cl">  <span class="na">type</span> <span class="o">=</span> <span class="nb">map</span><span class="p">(</span><span class="nx">string</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl">  <span class="na">default</span> <span class="o">=</span> <span class="p">{</span>
 </span></span><span class="line"><span class="cl">    <span class="nx">owner</span>     <span class="o">=</span> <span class="s2">&#34;platform&#34;</span>
-</span></span><span class="line"><span class="cl">    <span class="nx">build</span><span class="o">-</span><span class="nx">tag</span> <span class="o">=</span> <span class="s2">&#34;v5.0.2&#34;</span>
+</span></span><span class="line"><span class="cl">    <span class="nx">build-tag</span> <span class="o">=</span> <span class="s2">&#34;v5.0.2&#34;</span>
 </span></span><span class="line"><span class="cl">    <span class="nx">service</span>   <span class="o">=</span> <span class="s2">&#34;billing&#34;</span>
 </span></span><span class="line"><span class="cl">  <span class="p">}</span>
 </span></span><span class="line"><span class="cl"><span class="p">}</span>
@@ -1803,8 +1799,8 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ Use a data source to query Azure for all connection strings and pick the right one.</p>
 <h6 id="the-cluster-team-provides-the-list-of-kubernetes-namespaces-below-and-you-must-create-one-kubernetes_namespace-per-entry-with-for_each-which-configuration-is-correct">The cluster team provides the list of Kubernetes namespaces below, and you must create one <code>kubernetes_namespace</code> per entry with <code>for_each</code>. Which configuration is correct?</h6>
 <div class="highlight"><pre tabindex="0" class="chroma"><code class="language-tf" data-lang="tf"><span class="line"><span class="cl"><span class="kr">variable</span> <span class="s2">&#34;namespaces&#34;</span> <span class="p">{</span>
-</span></span><span class="line"><span class="cl">  <span class="nx">type</span>    <span class="o">=</span><span class="nb"> list</span><span class="p">(</span><span class="nx">string</span><span class="p">)</span>
-</span></span><span class="line"><span class="cl">  <span class="nx">default</span> <span class="o">=</span> <span class="p">[</span><span class="s2">&#34;platform&#34;</span><span class="p">,</span> <span class="s2">&#34;apps&#34;</span><span class="p">,</span> <span class="s2">&#34;observability&#34;</span><span class="p">]</span>
+</span></span><span class="line"><span class="cl">  <span class="na">type</span>    <span class="o">=</span> <span class="nb">list</span><span class="p">(</span><span class="nx">string</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl">  <span class="na">default</span> <span class="o">=</span> <span class="p">[</span><span class="s2">&#34;platform&#34;</span><span class="p">,</span> <span class="s2">&#34;apps&#34;</span><span class="p">,</span> <span class="s2">&#34;observability&#34;</span><span class="p">]</span>
 </span></span><span class="line"><span class="cl"><span class="p">}</span>
 </span></span></code></pre></div><p>⬜ <code>for_each = var.namespaces</code> with <code>name = each.key</code><br>
 ⬜ <code>for_each = toset(var.namespaces)</code> with <code>name = each.value</code><br>
@@ -1850,8 +1846,8 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ Numbers and booleans</p>
 <h6 id="you-have-a-set-of-city-names-but-a-module-input-expects-a-list-of-strings-which-expression-converts-the-set-to-a-list">You have a set of city names, but a module input expects a list of strings. Which expression converts the set to a list?</h6>
 <div class="highlight"><pre tabindex="0" class="chroma"><code class="language-tf" data-lang="tf"><span class="line"><span class="cl"><span class="kr">variable</span> <span class="s2">&#34;cities&#34;</span> <span class="p">{</span>
-</span></span><span class="line"><span class="cl">  <span class="nx">type</span>    <span class="o">=</span> <span class="nx">set</span><span class="p">(</span><span class="nx">string</span><span class="p">)</span>
-</span></span><span class="line"><span class="cl">  <span class="nx">default</span> <span class="o">=</span> <span class="p">[</span><span class="s2">&#34;pune&#34;</span><span class="p">,</span> <span class="s2">&#34;goa&#34;</span><span class="p">,</span> <span class="s2">&#34;austin&#34;</span><span class="p">,</span> <span class="s2">&#34;agra&#34;</span><span class="p">]</span>
+</span></span><span class="line"><span class="cl">  <span class="na">type</span>    <span class="o">=</span> <span class="nx">set</span><span class="p">(</span><span class="nx">string</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl">  <span class="na">default</span> <span class="o">=</span> <span class="p">[</span><span class="s2">&#34;pune&#34;</span><span class="p">,</span> <span class="s2">&#34;goa&#34;</span><span class="p">,</span> <span class="s2">&#34;austin&#34;</span><span class="p">,</span> <span class="s2">&#34;agra&#34;</span><span class="p">]</span>
 </span></span><span class="line"><span class="cl"><span class="p">}</span>
 </span></span></code></pre></div><p>⬜ <code>city_list = values(var.cities)</code><br>
 ⬜ <code>city_list = flatten(var.cities)</code><br>
@@ -1928,7 +1924,7 @@ div[autonumbering] p { font-size: 15px;}
 <div class="highlight"><pre tabindex="0" class="chroma"><code class="language-tf" data-lang="tf"><span class="line"><span class="cl"><span class="kr">module</span> <span class="s2">&#34;vpc&#34;</span> <span class="p">{</span>
 </span></span><span class="line"><span class="cl">  <span class="nx">source</span> <span class="o">=</span> <span class="s2">&#34;terraform-aws-modules/vpc/aws&#34;</span>
 </span></span><span class="line"><span class="cl">
-</span></span><span class="line"><span class="cl">  <span class="nx">name</span> <span class="o">=</span> <span class="s2">&#34;my-vpc&#34;</span>
+</span></span><span class="line"><span class="cl">  <span class="na">name</span> <span class="o">=</span> <span class="s2">&#34;my-vpc&#34;</span>
 </span></span><span class="line"><span class="cl">  <span class="nx">cidr</span> <span class="o">=</span> <span class="s2">&#34;10.0.0.0/16&#34;</span>
 </span></span><span class="line"><span class="cl">
 </span></span><span class="line"><span class="cl">  <span class="nx">azs</span>             <span class="o">=</span> <span class="p">[</span><span class="s2">&#34;eu-west-1a&#34;</span><span class="p">,</span> <span class="s2">&#34;eu-west-1b&#34;</span><span class="p">,</span> <span class="s2">&#34;eu-west-1c&#34;</span><span class="p">]</span>
@@ -2053,11 +2049,11 @@ div[autonumbering] p { font-size: 15px;}
 <h6 id="you-are-writing-a-child-terraform-module-that-provisions-an-aws-instance-you-want-to-reference-the-ip-address-returned-by-the-child-module-in-the-root-configuration-you-name-the-instance-resource-main-which-of-these-is-the-correct-way-to-define-the-output-value">You are writing a child Terraform module that provisions an AWS instance. You want to reference the IP address returned by the child module in the root configuration. You name the instance resource &ldquo;main&rdquo;. Which of these is the correct way to define the output value?</h6>
 <p>⬜</p>
 <div class="highlight"><pre tabindex="0" class="chroma"><code class="language-tf" data-lang="tf"><span class="line"><span class="cl"><span class="kr">output</span> <span class="s2">&#34;instance_ip_addr&#34;</span> <span class="p">{</span>
-</span></span><span class="line"><span class="cl">  <span class="nx">value</span> <span class="o">=</span> <span class="nx">aws_instance</span><span class="p">.</span><span class="nx">main</span><span class="p">.</span><span class="nx">private_ip</span>
+</span></span><span class="line"><span class="cl">  <span class="na">value</span> <span class="o">=</span> <span class="nx">aws_instance</span><span class="p">.</span><span class="nx">main</span><span class="p">.</span><span class="nx">private_ip</span>
 </span></span><span class="line"><span class="cl"><span class="p">}</span>
 </span></span></code></pre></div><p>⬜</p>
 <div class="highlight"><pre tabindex="0" class="chroma"><code class="language-tf" data-lang="tf"><span class="line"><span class="cl"><span class="kr">output</span> <span class="s2">&#34;aws_instance.instance_ip_addr&#34;</span> <span class="p">{</span>
-</span></span><span class="line"><span class="cl">  <span class="nx">value</span> <span class="o">=</span> <span class="err">$</span><span class="p">{</span><span class="nx">main</span><span class="p">.</span><span class="nx">private_ip</span><span class="p">}</span>
+</span></span><span class="line"><span class="cl">  <span class="na">value</span> <span class="o">=</span> <span class="err">$</span><span class="p">{</span><span class="nx">main</span><span class="p">.</span><span class="nx">private_ip</span><span class="p">}</span>
 </span></span><span class="line"><span class="cl"><span class="p">}</span>
 </span></span></code></pre></div><p>⬜</p>
 <div class="highlight"><pre tabindex="0" class="chroma"><code class="language-tf" data-lang="tf"><span class="line"><span class="cl"><span class="kr">output</span> <span class="s2">&#34;instance_ip_addr&#34;</span> <span class="p">{</span>
@@ -2072,10 +2068,10 @@ div[autonumbering] p { font-size: 15px;}
 </span></span><span class="line"><span class="cl">  <span class="nx">source</span>  <span class="o">=</span> <span class="s2">&#34;terraform-aws-modules/vpc/aws&#34;</span>
 </span></span><span class="line"><span class="cl">  <span class="nx">version</span> <span class="o">=</span> <span class="s2">&#34;5.0.2&#34;</span>
 </span></span><span class="line"><span class="cl">
-</span></span><span class="line"><span class="cl">  <span class="nx">name</span> <span class="o">=</span> <span class="nb">var</span><span class="p">.</span><span class="nx">vpc_name</span>
+</span></span><span class="line"><span class="cl">  <span class="na">name</span> <span class="o">=</span> <span class="nb">var</span><span class="p">.</span><span class="nx">vpc_name</span>
 </span></span><span class="line"><span class="cl">  <span class="nx">cidr</span> <span class="o">=</span> <span class="nb">var</span><span class="p">.</span><span class="nx">vpc_cidr_block</span>
 </span></span><span class="line"><span class="cl">  <span class="nx">azs</span>  <span class="o">=</span> <span class="nb">var</span><span class="p">.</span><span class="nx">vpc_azs</span>
-</span></span><span class="line"><span class="cl">  <span class="nx">tags</span> <span class="o">=</span><span class="nb"> merge</span><span class="p">(</span><span class="nb">var</span><span class="p">.</span><span class="nx">vpc_tags</span><span class="p">,</span> <span class="p">{</span>
+</span></span><span class="line"><span class="cl">  <span class="nx">tags</span> <span class="o">=</span> <span class="nb">merge</span><span class="p">(</span><span class="nb">var</span><span class="p">.</span><span class="nx">vpc_tags</span><span class="p">,</span> <span class="p">{</span>
 </span></span><span class="line"><span class="cl">    <span class="nx">Owner</span>       <span class="o">=</span> <span class="s2">&#34;btk-platform&#34;</span>
 </span></span><span class="line"><span class="cl">    <span class="nx">Environment</span> <span class="o">=</span> <span class="s2">&#34;pr0d-east&#34;</span>
 </span></span><span class="line"><span class="cl">  <span class="p">})</span>
@@ -2840,7 +2836,7 @@ div[autonumbering] p { font-size: 15px;}
 <li><a href="/hashicorp/hashicorp-vault-associate-exam-questions/">HashiCorp Certified: Vault Associate (003) HCVA0-003 Exam Questions</a> — HashiCorp&rsquo;s secrets management exam</li>
 </ul>
 		</div>
-		<footer class="post__footer" data-pagefind-ignore="all">
+		<footer class="post__footer">
 			
 <div class="post__tags tags clearfix">
 	<svg class="tags__badge icon icon-tag" width="16" height="16" viewBox="0 0 32 32"><path d="M32 19c0 1-1 2-1 2L21 31s-1 1-2 1-2-1-2-1L2 16c-1-1-1.4-2-1.4-2S0 12.5 0 11V3C0 1.5.8.8.8.8S1.5 0 3 0h8c1.5 0 3 .6 3 .6S15 1 16 2l15 15s1 1 1 2zM7 10a3 3 0 1 0 0-6 3 3 0 0 0 0 6z"/></svg>

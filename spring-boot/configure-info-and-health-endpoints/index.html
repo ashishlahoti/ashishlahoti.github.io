@@ -354,10 +354,10 @@
 			<div class="primary">
 			
 <main class="main" role="main">
-	<article class="post" data-pagefind-body>
+	<article class="post">
 		<header class="post__header">
 			<h1 class="post__title"><img class="post__thumbnail" src="/img/logo/springboot.png" alt="info and health endpoints in spring boot"> info and health endpoints in spring boot</h1>
-			<div class="post__meta meta" data-pagefind-ignore><div class="meta__item-author meta__item">
+			<div class="post__meta meta"><div class="meta__item-author meta__item">
 	<svg class="meta__icon icon icon-author" width="16" height="16" viewBox="0 0 12 16"><path d="M6 1c2.2 0 3.5 2 3.5 4.5C9.5 7 8.9 8.2 8 9c2.9.8 4 2.5 4 5v1H0v-1c0-2.5 1.1-4.2 4-5-.9-.8-1.5-2-1.5-3.5C2.5 3 3.8 1 6 1z"/></svg> <span class="meta__text">Ashish Lahoti</span>
 </div>
 <div class="meta__item-datetime meta__item">
@@ -369,10 +369,7 @@
 	<svg class="meta__icon icon icon-category" width="16" height="16" viewBox="0 0 16 16"><path d="m7 2l1 2h8v11h-16v-13z"/></svg>
 	<span class="meta__text"><a class="meta__link" href="/categories/spring-boot/" rel="category">Spring Boot</a>
 	</span>
-</div></div><span hidden data-pagefind-filter="Type:Articles"></span>
-<span hidden data-pagefind-meta="image:/img/logo/springboot.png"></span>
-<span hidden data-pagefind-meta="image_alt:"></span>
-
+</div></div>
 		</header><div class="content post__content clearfix">
 			<p>In spring boot microservices based application, where microservices talks to each other using RESTFul APIs. We can expose some important information about microservice such as name, version, description over some endpoints say <em>/info</em> and also realtime status or health over some endpoint say <em>/health</em> to create application dashboards, realtime alerts, track microservice updates and so on&hellip;</p>
 <h3 id="actuator">Actuator</h3>
@@ -400,16 +397,16 @@ When you start your application after adding actuator dependency, You will see f
 <div class="highlight"><pre tabindex="0" class="chroma"><code class="language-application.yml" data-lang="application.yml"><span class="line"><span class="cl"><span class="nt">info</span><span class="p">:</span><span class="w">
 </span></span></span><span class="line"><span class="cl"><span class="w">  </span><span class="nt">app</span><span class="p">:</span><span class="w">
 </span></span></span><span class="line"><span class="cl"><span class="w">    </span><span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l">spring boot microservice</span><span class="w">
-</span></span></span><span class="line"><span class="cl"><span class="w">    </span><span class="nt">version</span><span class="p">:</span><span class="w"> </span><span class="m">1.0</span><span class="l">.0_RELEASE</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">    </span><span class="nt">version</span><span class="p">:</span><span class="w"> </span><span class="l">1.0.0_RELEASE</span><span class="w">
 </span></span></span><span class="line"><span class="cl"><span class="w">    </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l">more details about sprint boot microservice</span><span class="w">
 </span></span></span><span class="line"><span class="cl"><span class="w">    </span><span class="nt">contact-support</span><span class="p">:</span><span class="w"> </span><span class="l">apisupportgroup@abc.com</span><span class="w">
 </span></span></span><span class="line"><span class="cl"><span class="w">  </span><span class="nt">copyright</span><span class="p">:</span><span class="w"> </span><span class="l">copyright (c) abc.com</span><span class="w">
 </span></span></span><span class="line"><span class="cl"><span class="w">  </span><span class="nt">license</span><span class="p">:</span><span class="w"> </span><span class="l">MIT</span><span class="w">
 </span></span></span><span class="line"><span class="cl"><span class="w">  </span><span class="nt">tech-used</span><span class="p">:</span><span class="w">
 </span></span></span><span class="line"><span class="cl"><span class="w">    </span>- <span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l">java</span><span class="w">
-</span></span></span><span class="line"><span class="cl"><span class="w">      </span><span class="nt">version</span><span class="p">:</span><span class="w"> </span><span class="m">11.</span><span class="l">x</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">      </span><span class="nt">version</span><span class="p">:</span><span class="w"> </span><span class="l">11.x</span><span class="w">
 </span></span></span><span class="line"><span class="cl"><span class="w">    </span>- <span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l">spring-boot</span><span class="w">
-</span></span></span><span class="line"><span class="cl"><span class="w">      </span><span class="nt">version</span><span class="p">:</span><span class="w"> </span><span class="m">2.</span><span class="l">x</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">      </span><span class="nt">version</span><span class="p">:</span><span class="w"> </span><span class="l">2.x</span><span class="w">
 </span></span></span></code></pre></div><br />
 That's all we need to do to make this data available on the ***/actuator/info*** endpoint. Spring will automatically add all the properties prefixed with **info** to the endpoint.
 <figure class="center"><img src="/img/spring-boot/actuator-info-endpoint-2.png"
@@ -438,7 +435,7 @@ That's all we need to do to make this data available on the ***/actuator/info***
 <li>check the heartbeat of microservice and so and so forth&hellip;</li>
 </ul>
 		</div>
-		<footer class="post__footer" data-pagefind-ignore="all">
+		<footer class="post__footer">
 			
 <div class="post__tags tags clearfix">
 	<svg class="tags__badge icon icon-tag" width="16" height="16" viewBox="0 0 32 32"><path d="M32 19c0 1-1 2-1 2L21 31s-1 1-2 1-2-1-2-1L2 16c-1-1-1.4-2-1.4-2S0 12.5 0 11V3C0 1.5.8.8.8.8S1.5 0 3 0h8c1.5 0 3 .6 3 .6S15 1 16 2l15 15s1 1 1 2zM7 10a3 3 0 1 0 0-6 3 3 0 0 0 0 6z"/></svg>

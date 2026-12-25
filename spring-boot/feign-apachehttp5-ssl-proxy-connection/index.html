@@ -356,10 +356,10 @@
 			<div class="primary">
 			
 <main class="main" role="main">
-	<article class="post" data-pagefind-body autonumbering>
+	<article class="post" autonumbering>
 		<header class="post__header">
 			<h1 class="post__title"><img class="post__thumbnail" src="/img/logo/springboot.png" alt="ApacheHttp5 FeignClient SSL and Proxy Connection in Spring Boot"> ApacheHttp5 FeignClient SSL and Proxy Connection in Spring Boot</h1>
-			<div class="post__meta meta" data-pagefind-ignore><div class="meta__item-author meta__item">
+			<div class="post__meta meta"><div class="meta__item-author meta__item">
 	<svg class="meta__icon icon icon-author" width="16" height="16" viewBox="0 0 12 16"><path d="M6 1c2.2 0 3.5 2 3.5 4.5C9.5 7 8.9 8.2 8 9c2.9.8 4 2.5 4 5v1H0v-1c0-2.5 1.1-4.2 4-5-.9-.8-1.5-2-1.5-3.5C2.5 3 3.8 1 6 1z"/></svg> <span class="meta__text">Ashish Lahoti</span>
 </div>
 <div class="meta__item-datetime meta__item">
@@ -371,12 +371,9 @@
 	<svg class="meta__icon icon icon-category" width="16" height="16" viewBox="0 0 16 16"><path d="m7 2l1 2h8v11h-16v-13z"/></svg>
 	<span class="meta__text"><a class="meta__link" href="/categories/spring-boot/" rel="category">Spring Boot</a>
 	</span>
-</div></div><span hidden data-pagefind-filter="Type:Articles"></span>
-<span hidden data-pagefind-meta="image:/img/logo/springboot.png"></span>
-<span hidden data-pagefind-meta="image_alt:"></span>
-
+</div></div>
 		</header>
-<details class="post__toc toc" open data-pagefind-ignore="all">
+<details class="post__toc toc" open>
 	<summary class="toc__title">Page content</summary>
 	<div class="toc__menu">
 		<nav id="TableOfContents">
@@ -404,7 +401,7 @@
 <p>For initial setup of your Spring Boot project, you should use <a href="https://codingnconcepts.com/spring-boot/setup-project-using-spring-initializr/">Spring Initializr</a>. Choose the <em>OpenFeign</em> and <em>Spring Web</em> as dependencies and <em>Contract Stub Runner</em> as test dependency.</p>
 <h3 id="maven-project">Maven Project</h3>
 <p>You can click the below link to generate a Maven project with pre-selected dependencies:-</p>
-<p><small><a href="https://start.spring.io/#!type=maven-project&amp;language=java&amp;platformVersion=3.5.16&amp;packaging=jar&amp;jvmVersion=25&amp;groupId=com.example&amp;artifactId=api&amp;name=api&amp;description=Create%20Feign%20Client%20to%20consume%20RESTFul%20APIs&amp;packageName=com.example.api&amp;dependencies=cloud-feign,web,cloud-contract-stub-runner">https://start.spring.io/#!type=maven-project&amp;language=java&amp;platformVersion=3.5.16&amp;packaging=jar&amp;jvmVersion=25&amp;groupId=com.example&amp;artifactId=api&amp;name=api&amp;description=Create%20Feign%20Client%20to%20consume%20RESTFul%20APIs&amp;packageName=com.example.api&amp;dependencies=cloud-feign,web,cloud-contract-stub-runner</a></small></p>
+<p><small><a href="https://start.spring.io/#!type=maven-project&amp;language=java&amp;platformVersion=3.5.16&amp;packaging=jar&amp;jvmVersion=25&amp;groupId=com.example&amp;artifactId=api&amp;name=api&amp;description=Create%20Feign%20Client%20to%20consume%20RESTFul%20APIs&amp;packageName=com.example.api&amp;dependencies=cloud-feign,web,cloud-contract-stub-runner">https://start.spring.io/#!type=maven-project&language=java&platformVersion=3.5.16&packaging=jar&jvmVersion=25&groupId=com.example&artifactId=api&name=api&description=Create%20Feign%20Client%20to%20consume%20RESTFul%20APIs&packageName=com.example.api&dependencies=cloud-feign,web,cloud-contract-stub-runner</a></small></p>
 <p>and then add <code>io.github.openfeign:feign-hc5</code> dependency.</p>
 <div class="highlight"><pre tabindex="0" class="chroma"><code class="language-pom.xml" data-lang="pom.xml"><span class="line"><span class="cl"><span class="c">&lt;!-- to write web layer --&gt;</span>
 </span></span><span class="line"><span class="cl"><span class="nt">&lt;dependency&gt;</span>
@@ -440,7 +437,7 @@
 </span></span></code></pre></div><br/>
 <h3 id="gradle-project">Gradle Project</h3>
 <p>Similarly, You can click the below link to generate a Gradle project with pre-selected dependencies:-</p>
-<p><small><a href="https://start.spring.io/#!type=gradle-project&amp;language=java&amp;platformVersion=3.5.16&amp;packaging=jar&amp;jvmVersion=25&amp;groupId=com.example&amp;artifactId=api&amp;name=api&amp;description=Create%20Feign%20Client%20to%20consume%20RESTFul%20APIs&amp;packageName=com.example.api&amp;dependencies=cloud-feign,web,cloud-contract-stub-runner">https://start.spring.io/#!type=gradle-project&amp;language=java&amp;platformVersion=3.5.16&amp;packaging=jar&amp;jvmVersion=25&amp;groupId=com.example&amp;artifactId=api&amp;name=api&amp;description=Create%20Feign%20Client%20to%20consume%20RESTFul%20APIs&amp;packageName=com.example.api&amp;dependencies=cloud-feign,web,cloud-contract-stub-runner</a></small></p>
+<p><small><a href="https://start.spring.io/#!type=gradle-project&amp;language=java&amp;platformVersion=3.5.16&amp;packaging=jar&amp;jvmVersion=25&amp;groupId=com.example&amp;artifactId=api&amp;name=api&amp;description=Create%20Feign%20Client%20to%20consume%20RESTFul%20APIs&amp;packageName=com.example.api&amp;dependencies=cloud-feign,web,cloud-contract-stub-runner">https://start.spring.io/#!type=gradle-project&language=java&platformVersion=3.5.16&packaging=jar&jvmVersion=25&groupId=com.example&artifactId=api&name=api&description=Create%20Feign%20Client%20to%20consume%20RESTFul%20APIs&packageName=com.example.api&dependencies=cloud-feign,web,cloud-contract-stub-runner</a></small></p>
 <p>and then add <code>io.github.openfeign:feign-hc5</code> dependency.</p>
 <div class="highlight"><pre tabindex="0" class="chroma"><code class="language-gradle" data-lang="gradle"><span class="line"><span class="cl"><span class="n">dependencies</span> <span class="o">{</span>
 </span></span><span class="line"><span class="cl">  <span class="c1">// to write web layer
@@ -500,7 +497,7 @@
 </span></span></span><span class="line"><span class="cl"><span class="w">      </span><span class="nt">key-password</span><span class="p">:</span><span class="w"> </span><span class="l">changeit</span><span class="w">
 </span></span></span><span class="line"><span class="cl"><span class="w">      </span><span class="nt">trust-store</span><span class="p">:</span><span class="w"> </span><span class="l">classpath:TrustStore.jks</span><span class="w">
 </span></span></span><span class="line"><span class="cl"><span class="w">      </span><span class="nt">trust-store-password</span><span class="p">:</span><span class="w"> </span><span class="l">changeit</span><span class="w">
-</span></span></span><span class="line"><span class="cl"><span class="w">      </span><span class="nt">proxy-host</span><span class="p">:</span><span class="w"> </span><span class="m">10.20.30.40</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">      </span><span class="nt">proxy-host</span><span class="p">:</span><span class="w"> </span><span class="l">10.20.30.40</span><span class="w">
 </span></span></span><span class="line"><span class="cl"><span class="w">      </span><span class="nt">proxy-port</span><span class="p">:</span><span class="w"> </span><span class="m">443</span><span class="w">
 </span></span></span></code></pre></div><h6 id="feign-client">Feign Client</h6>
 <div class="highlight"><pre tabindex="0" class="chroma"><code class="language-java" data-lang="java"><span class="line"><span class="cl"><span class="nd">@FeignClient</span><span class="p">(</span><span class="n">name</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">&#34;userFeignClient&#34;</span><span class="p">,</span><span class="w">
@@ -630,7 +627,7 @@
 }
 </script>
 		</div>
-		<footer class="post__footer" data-pagefind-ignore="all">
+		<footer class="post__footer">
 			
 <div class="post__tags tags clearfix">
 	<svg class="tags__badge icon icon-tag" width="16" height="16" viewBox="0 0 32 32"><path d="M32 19c0 1-1 2-1 2L21 31s-1 1-2 1-2-1-2-1L2 16c-1-1-1.4-2-1.4-2S0 12.5 0 11V3C0 1.5.8.8.8.8S1.5 0 3 0h8c1.5 0 3 .6 3 .6S15 1 16 2l15 15s1 1 1 2zM7 10a3 3 0 1 0 0-6 3 3 0 0 0 0 6z"/></svg>

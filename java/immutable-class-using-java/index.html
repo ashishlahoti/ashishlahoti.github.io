@@ -354,10 +354,10 @@
 			<div class="primary">
 			
 <main class="main" role="main">
-	<article class="post" data-pagefind-body>
+	<article class="post">
 		<header class="post__header">
 			<h1 class="post__title"><img class="post__thumbnail" src="/img/logo/java.png" alt="Immutable Class in Java"> Immutable Class in Java</h1>
-			<div class="post__meta meta" data-pagefind-ignore><div class="meta__item-author meta__item">
+			<div class="post__meta meta"><div class="meta__item-author meta__item">
 	<svg class="meta__icon icon icon-author" width="16" height="16" viewBox="0 0 12 16"><path d="M6 1c2.2 0 3.5 2 3.5 4.5C9.5 7 8.9 8.2 8 9c2.9.8 4 2.5 4 5v1H0v-1c0-2.5 1.1-4.2 4-5-.9-.8-1.5-2-1.5-3.5C2.5 3 3.8 1 6 1z"/></svg> <span class="meta__text">Ashish Lahoti</span>
 </div>
 <div class="meta__item-datetime meta__item">
@@ -369,12 +369,9 @@
 	<svg class="meta__icon icon icon-category" width="16" height="16" viewBox="0 0 16 16"><path d="m7 2l1 2h8v11h-16v-13z"/></svg>
 	<span class="meta__text"><a class="meta__link" href="/categories/java/" rel="category">Java</a>
 	</span>
-</div></div><span hidden data-pagefind-filter="Type:Articles"></span>
-<span hidden data-pagefind-meta="image:/img/logo/java.png"></span>
-<span hidden data-pagefind-meta="image_alt:"></span>
-
+</div></div>
 		</header>
-<details class="post__toc toc" open data-pagefind-ignore="all">
+<details class="post__toc toc" open>
 	<summary class="toc__title">Page content</summary>
 	<div class="toc__menu">
 		<nav id="TableOfContents">
@@ -431,13 +428,13 @@
 <p>Some examples of this being applied are as follows:-</p>
 <p><strong>Primitive wrapper classes</strong><br>
 Creating primitive wrapper objects (Integer, Float, Double etc) using static factory method valueOf does not always return new wrapper instances. In case of Integer, they cache Integer values from <em>-128 to 127</em> by default.</p>
-<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-java" data-lang="java"><span class="line"><span class="cl"><span class="n">Integer</span><span class="w"> </span><span class="n">oneV1</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">new</span><span class="w"> </span><span class="n">Integer</span><span class="p">(</span><span class="n">1</span><span class="p">);</span><span class="w">
-</span></span></span><span class="line"><span class="cl"><span class="n">Integer</span><span class="w"> </span><span class="n">oneV2</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">new</span><span class="w"> </span><span class="n">Integer</span><span class="p">(</span><span class="n">1</span><span class="p">);</span><span class="w">
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-java" data-lang="java"><span class="line"><span class="cl"><span class="n">Integer</span><span class="w"> </span><span class="n">oneV1</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">new</span><span class="w"> </span><span class="n">Integer</span><span class="p">(</span><span class="mi">1</span><span class="p">);</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="n">Integer</span><span class="w"> </span><span class="n">oneV2</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">new</span><span class="w"> </span><span class="n">Integer</span><span class="p">(</span><span class="mi">1</span><span class="p">);</span><span class="w">
 </span></span></span><span class="line"><span class="cl"><span class="n">System</span><span class="p">.</span><span class="na">out</span><span class="p">.</span><span class="na">println</span><span class="p">(</span><span class="n">oneV1</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="n">oneV2</span><span class="p">);</span><span class="w">       </span><span class="c1">//false</span><span class="w">
 </span></span></span><span class="line"><span class="cl"><span class="n">System</span><span class="p">.</span><span class="na">out</span><span class="p">.</span><span class="na">println</span><span class="p">(</span><span class="n">oneV1</span><span class="p">.</span><span class="na">equals</span><span class="p">(</span><span class="n">oneV2</span><span class="p">));</span><span class="w">  </span><span class="c1">//true</span><span class="w">
 </span></span></span><span class="line"><span class="cl"><span class="w">
-</span></span></span><span class="line"><span class="cl"><span class="n">oneV1</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">Integer</span><span class="p">.</span><span class="na">valueOf</span><span class="p">(</span><span class="n">1</span><span class="p">);</span><span class="w">               </span><span class="c1">//returns cached instance</span><span class="w">
-</span></span></span><span class="line"><span class="cl"><span class="n">oneV2</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">Integer</span><span class="p">.</span><span class="na">valueOf</span><span class="p">(</span><span class="n">1</span><span class="p">);</span><span class="w">               </span><span class="c1">//returns cached instance</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="n">oneV1</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">Integer</span><span class="p">.</span><span class="na">valueOf</span><span class="p">(</span><span class="mi">1</span><span class="p">);</span><span class="w">               </span><span class="c1">//returns cached instance</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="n">oneV2</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">Integer</span><span class="p">.</span><span class="na">valueOf</span><span class="p">(</span><span class="mi">1</span><span class="p">);</span><span class="w">               </span><span class="c1">//returns cached instance</span><span class="w">
 </span></span></span><span class="line"><span class="cl"><span class="n">System</span><span class="p">.</span><span class="na">out</span><span class="p">.</span><span class="na">println</span><span class="p">(</span><span class="n">oneV1</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="n">oneV2</span><span class="p">);</span><span class="w">       </span><span class="c1">//true</span><span class="w">
 </span></span></span><span class="line"><span class="cl"><span class="n">System</span><span class="p">.</span><span class="na">out</span><span class="p">.</span><span class="na">println</span><span class="p">(</span><span class="n">oneV1</span><span class="p">.</span><span class="na">equals</span><span class="p">(</span><span class="n">oneV2</span><span class="p">));</span><span class="w">  </span><span class="c1">//true</span><span class="w">
 </span></span></span></code></pre></div><p><strong>BigInteger</strong><br>
@@ -445,7 +442,7 @@ BigInteger stores some common BigInteger values as instance variables.</p>
 <div class="highlight"><pre tabindex="0" class="chroma"><code class="language-java" data-lang="java"><span class="line"><span class="cl"><span class="w"> </span><span class="cm">/**
 </span></span></span><span class="line"><span class="cl"><span class="cm"> * The BigInteger constant zero.
 </span></span></span><span class="line"><span class="cl"><span class="cm"> */</span><span class="w">
-</span></span></span><span class="line"><span class="cl"><span class="kd">public</span><span class="w"> </span><span class="kd">static</span><span class="w"> </span><span class="kd">final</span><span class="w"> </span><span class="n">BigInteger</span><span class="w"> </span><span class="n">ZERO</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">new</span><span class="w"> </span><span class="n">BigInteger</span><span class="p">(</span><span class="k">new</span><span class="w"> </span><span class="kt">int</span><span class="o">[</span><span class="n">0</span><span class="o">]</span><span class="p">,</span><span class="w"> </span><span class="n">0</span><span class="p">);</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="kd">public</span><span class="w"> </span><span class="kd">static</span><span class="w"> </span><span class="kd">final</span><span class="w"> </span><span class="n">BigInteger</span><span class="w"> </span><span class="n">ZERO</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">new</span><span class="w"> </span><span class="n">BigInteger</span><span class="p">(</span><span class="k">new</span><span class="w"> </span><span class="kt">int</span><span class="o">[</span><span class="mi">0</span><span class="o">]</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">);</span><span class="w">
 </span></span></span></code></pre></div><p>This reduces the memory footprint and the garbage collection costs.<br>
 <br /></p>
 <h4 id="4-building-blocks-for-collections">4. Building blocks for Collections</h4>
@@ -561,9 +558,9 @@ BigInteger stores some common BigInteger values as instance variables.</p>
 </span></span></span><span class="line"><span class="cl"><span class="w">    </span><span class="p">}</span><span class="w">
 </span></span></span><span class="line"><span class="cl"><span class="p">}</span><span class="w">
 </span></span></span></code></pre></div><p>Now, Let&rsquo;s create immutable person objects to create <strong>Set</strong> of persons:-</p>
-<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-java" data-lang="java"><span class="line"><span class="cl"><span class="n">ImmutablePerson</span><span class="w"> </span><span class="n">person1</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">new</span><span class="w"> </span><span class="n">ImmutablePerson</span><span class="p">(</span><span class="s">&#34;Adam&#34;</span><span class="p">,</span><span class="w"> </span><span class="n">55</span><span class="p">,</span><span class="w"> </span><span class="k">new</span><span class="w"> </span><span class="n">SimpleDateFormat</span><span class="p">(</span><span class="s">&#34;dd-MM-yyyy&#34;</span><span class="p">).</span><span class="na">parse</span><span class="p">(</span><span class="s">&#34;01-01-2001&#34;</span><span class="p">));</span><span class="w">
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-java" data-lang="java"><span class="line"><span class="cl"><span class="n">ImmutablePerson</span><span class="w"> </span><span class="n">person1</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">new</span><span class="w"> </span><span class="n">ImmutablePerson</span><span class="p">(</span><span class="s">&#34;Adam&#34;</span><span class="p">,</span><span class="w"> </span><span class="mi">55</span><span class="p">,</span><span class="w"> </span><span class="k">new</span><span class="w"> </span><span class="n">SimpleDateFormat</span><span class="p">(</span><span class="s">&#34;dd-MM-yyyy&#34;</span><span class="p">).</span><span class="na">parse</span><span class="p">(</span><span class="s">&#34;01-01-2001&#34;</span><span class="p">));</span><span class="w">
 </span></span></span><span class="line"><span class="cl"><span class="w">
-</span></span></span><span class="line"><span class="cl"><span class="n">ImmutablePerson</span><span class="w"> </span><span class="n">person2</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">new</span><span class="w"> </span><span class="n">ImmutablePerson</span><span class="p">(</span><span class="s">&#34;Ben&#34;</span><span class="p">,</span><span class="w"> </span><span class="n">50</span><span class="p">,</span><span class="w"> </span><span class="k">new</span><span class="w"> </span><span class="n">SimpleDateFormat</span><span class="p">(</span><span class="s">&#34;dd-MM-yyyy&#34;</span><span class="p">).</span><span class="na">parse</span><span class="p">(</span><span class="s">&#34;02-02-2002&#34;</span><span class="p">));</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="n">ImmutablePerson</span><span class="w"> </span><span class="n">person2</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">new</span><span class="w"> </span><span class="n">ImmutablePerson</span><span class="p">(</span><span class="s">&#34;Ben&#34;</span><span class="p">,</span><span class="w"> </span><span class="mi">50</span><span class="p">,</span><span class="w"> </span><span class="k">new</span><span class="w"> </span><span class="n">SimpleDateFormat</span><span class="p">(</span><span class="s">&#34;dd-MM-yyyy&#34;</span><span class="p">).</span><span class="na">parse</span><span class="p">(</span><span class="s">&#34;02-02-2002&#34;</span><span class="p">));</span><span class="w">
 </span></span></span><span class="line"><span class="cl"><span class="w">
 </span></span></span><span class="line"><span class="cl"><span class="n">Set</span><span class="o">&lt;</span><span class="n">ImmutablePerson</span><span class="o">&gt;</span><span class="w"> </span><span class="n">setOfPerson</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">new</span><span class="w"> </span><span class="n">HashSet</span><span class="o">&lt;&gt;</span><span class="p">(</span><span class="n">Arrays</span><span class="p">.</span><span class="na">asList</span><span class="p">(</span><span class="n">person1</span><span class="p">,</span><span class="w"> </span><span class="n">person2</span><span class="p">));</span><span class="w">
 </span></span></span><span class="line"><span class="cl"><span class="n">System</span><span class="p">.</span><span class="na">out</span><span class="p">.</span><span class="na">println</span><span class="p">(</span><span class="n">setOfPerson</span><span class="p">);</span><span class="w">
@@ -580,7 +577,7 @@ BigInteger stores some common BigInteger values as instance variables.</p>
 </span></span></span><span class="line"><span class="cl"><span class="cm">* setYear() will not change value of person1&#39;s date field.
 </span></span></span><span class="line"><span class="cl"><span class="cm">*/</span><span class="w">
 </span></span></span><span class="line"><span class="cl"><span class="n">Date</span><span class="w"> </span><span class="n">person1Date</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">person1</span><span class="p">.</span><span class="na">getDateOfBirth</span><span class="p">();</span><span class="w">
-</span></span></span><span class="line"><span class="cl"><span class="n">person1Date</span><span class="p">.</span><span class="na">setYear</span><span class="p">(</span><span class="n">2020</span><span class="p">);</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="n">person1Date</span><span class="p">.</span><span class="na">setYear</span><span class="p">(</span><span class="mi">2020</span><span class="p">);</span><span class="w">
 </span></span></span><span class="line"><span class="cl"><span class="n">System</span><span class="p">.</span><span class="na">out</span><span class="p">.</span><span class="na">println</span><span class="p">(</span><span class="n">setOfPerson</span><span class="p">);</span><span class="w">
 </span></span></span></code></pre></div><pre tabindex="0"><code><div class="code_output">Output</div>
 [Person { name: Adam, weight: 55, dateOfBirth: 01-01-2001}, Person { name: Ben, weight: 50, dateOfBirth: 02-02-2002}]
@@ -600,7 +597,7 @@ BigInteger stores some common BigInteger values as instance variables.</p>
 <li><a href="https://javadevcentral.com/benefits-of-immutable-class-in-java">Java Developer Central</a></li>
 </ul>
 		</div>
-		<footer class="post__footer" data-pagefind-ignore="all">
+		<footer class="post__footer">
 			
 <div class="post__tags tags clearfix">
 	<svg class="tags__badge icon icon-tag" width="16" height="16" viewBox="0 0 32 32"><path d="M32 19c0 1-1 2-1 2L21 31s-1 1-2 1-2-1-2-1L2 16c-1-1-1.4-2-1.4-2S0 12.5 0 11V3C0 1.5.8.8.8.8S1.5 0 3 0h8c1.5 0 3 .6 3 .6S15 1 16 2l15 15s1 1 1 2zM7 10a3 3 0 1 0 0-6 3 3 0 0 0 0 6z"/></svg>

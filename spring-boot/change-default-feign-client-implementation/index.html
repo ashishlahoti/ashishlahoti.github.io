@@ -354,10 +354,10 @@
 			<div class="primary">
 			
 <main class="main" role="main">
-	<article class="post" data-pagefind-body>
+	<article class="post">
 		<header class="post__header">
 			<h1 class="post__title"><img class="post__thumbnail" src="/img/logo/springboot.png" alt="Change Default Feign Client implementation in Spring Boot"> Change Default Feign Client implementation in Spring Boot</h1>
-			<div class="post__meta meta" data-pagefind-ignore><div class="meta__item-author meta__item">
+			<div class="post__meta meta"><div class="meta__item-author meta__item">
 	<svg class="meta__icon icon icon-author" width="16" height="16" viewBox="0 0 12 16"><path d="M6 1c2.2 0 3.5 2 3.5 4.5C9.5 7 8.9 8.2 8 9c2.9.8 4 2.5 4 5v1H0v-1c0-2.5 1.1-4.2 4-5-.9-.8-1.5-2-1.5-3.5C2.5 3 3.8 1 6 1z"/></svg> <span class="meta__text">Ashish Lahoti</span>
 </div>
 <div class="meta__item-datetime meta__item">
@@ -369,12 +369,9 @@
 	<svg class="meta__icon icon icon-category" width="16" height="16" viewBox="0 0 16 16"><path d="m7 2l1 2h8v11h-16v-13z"/></svg>
 	<span class="meta__text"><a class="meta__link" href="/categories/spring-boot/" rel="category">Spring Boot</a>
 	</span>
-</div></div><span hidden data-pagefind-filter="Type:Articles"></span>
-<span hidden data-pagefind-meta="image:/img/logo/springboot.png"></span>
-<span hidden data-pagefind-meta="image_alt:"></span>
-
+</div></div>
 		</header>
-<details class="post__toc toc" open data-pagefind-ignore="all">
+<details class="post__toc toc" open>
 	<summary class="toc__title">Page content</summary>
 	<div class="toc__menu">
 		<nav id="TableOfContents">
@@ -413,7 +410,7 @@
 <pre tabindex="0"><code>feign.httpclient.enabled: true
 </code></pre><h6 id="maven-pomxml">Maven pom.xml</h6>
 <p>Click on the below link to get initial <code>pom.xml</code> which includes <code>web</code> and <code>cloud-feign</code> dependencies:-</p>
-<p><small><a href="https://start.spring.io/#!type=maven-project&amp;language=java&amp;platformVersion=2.5.1.RELEASE&amp;packaging=jar&amp;jvmVersion=1.8&amp;groupId=com.example&amp;artifactId=api&amp;name=api&amp;description=Create%20Feign%20Client%20to%20consume%20RESTFul%20APIs&amp;packageName=com.example.api&amp;dependencies=cloud-feign,web">https://start.spring.io/#!type=maven-project&amp;language=java&amp;platformVersion=2.5.1.RELEASE&amp;packaging=jar&amp;jvmVersion=1.8&amp;groupId=com.example&amp;artifactId=api&amp;name=api&amp;description=Create%20Feign%20Client%20to%20consume%20RESTFul%20APIs&amp;packageName=com.example.api&amp;dependencies=cloud-feign,web</a></small></p>
+<p><small><a href="https://start.spring.io/#!type=maven-project&amp;language=java&amp;platformVersion=2.5.1.RELEASE&amp;packaging=jar&amp;jvmVersion=1.8&amp;groupId=com.example&amp;artifactId=api&amp;name=api&amp;description=Create%20Feign%20Client%20to%20consume%20RESTFul%20APIs&amp;packageName=com.example.api&amp;dependencies=cloud-feign,web">https://start.spring.io/#!type=maven-project&language=java&platformVersion=2.5.1.RELEASE&packaging=jar&jvmVersion=1.8&groupId=com.example&artifactId=api&name=api&description=Create%20Feign%20Client%20to%20consume%20RESTFul%20APIs&packageName=com.example.api&dependencies=cloud-feign,web</a></small></p>
 <p>and then add the <code>feign-httpclient</code> dependency:-</p>
 <pre tabindex="0"><code>&lt;dependency&gt;
   &lt;groupId&gt;io.github.openfeign&lt;/groupId&gt;
@@ -487,7 +484,7 @@ test {
 <pre tabindex="0"><code>feign.httpclient.enabled: true
 </code></pre><h6 id="maven-pomxml-1">Maven pom.xml</h6>
 <p>Click on the below link to get initial <code>pom.xml</code> which includes <code>web</code> and <code>cloud-feign</code> dependencies:-</p>
-<p><small><a href="https://start.spring.io/#!type=maven-project&amp;language=java&amp;platformVersion=2.5.1.RELEASE&amp;packaging=jar&amp;jvmVersion=1.8&amp;groupId=com.example&amp;artifactId=api&amp;name=api&amp;description=Create%20Feign%20Client%20to%20consume%20RESTFul%20APIs&amp;packageName=com.example.api&amp;dependencies=cloud-feign,web">https://start.spring.io/#!type=maven-project&amp;language=java&amp;platformVersion=2.5.1.RELEASE&amp;packaging=jar&amp;jvmVersion=1.8&amp;groupId=com.example&amp;artifactId=api&amp;name=api&amp;description=Create%20Feign%20Client%20to%20consume%20RESTFul%20APIs&amp;packageName=com.example.api&amp;dependencies=cloud-feign,web</a></small></p>
+<p><small><a href="https://start.spring.io/#!type=maven-project&amp;language=java&amp;platformVersion=2.5.1.RELEASE&amp;packaging=jar&amp;jvmVersion=1.8&amp;groupId=com.example&amp;artifactId=api&amp;name=api&amp;description=Create%20Feign%20Client%20to%20consume%20RESTFul%20APIs&amp;packageName=com.example.api&amp;dependencies=cloud-feign,web">https://start.spring.io/#!type=maven-project&language=java&platformVersion=2.5.1.RELEASE&packaging=jar&jvmVersion=1.8&groupId=com.example&artifactId=api&name=api&description=Create%20Feign%20Client%20to%20consume%20RESTFul%20APIs&packageName=com.example.api&dependencies=cloud-feign,web</a></small></p>
 <p>and then add the <code>feign-hc5</code> dependency:-</p>
 <pre tabindex="0"><code>&lt;dependency&gt;
   &lt;groupId&gt;io.github.openfeign&lt;/groupId&gt;
@@ -561,7 +558,7 @@ test {
 <pre tabindex="0"><code>feign.okhttp.enabled: true
 </code></pre><h6 id="maven-pomxml-2">Maven pom.xml</h6>
 <p>Click on the below link to get initial <code>pom.xml</code> which includes <code>web</code> and <code>cloud-feign</code> dependencies:-</p>
-<p><small><a href="https://start.spring.io/#!type=maven-project&amp;language=java&amp;platformVersion=2.5.1.RELEASE&amp;packaging=jar&amp;jvmVersion=1.8&amp;groupId=com.example&amp;artifactId=api&amp;name=api&amp;description=Create%20Feign%20Client%20to%20consume%20RESTFul%20APIs&amp;packageName=com.example.api&amp;dependencies=cloud-feign,web">https://start.spring.io/#!type=maven-project&amp;language=java&amp;platformVersion=2.5.1.RELEASE&amp;packaging=jar&amp;jvmVersion=1.8&amp;groupId=com.example&amp;artifactId=api&amp;name=api&amp;description=Create%20Feign%20Client%20to%20consume%20RESTFul%20APIs&amp;packageName=com.example.api&amp;dependencies=cloud-feign,web</a></small></p>
+<p><small><a href="https://start.spring.io/#!type=maven-project&amp;language=java&amp;platformVersion=2.5.1.RELEASE&amp;packaging=jar&amp;jvmVersion=1.8&amp;groupId=com.example&amp;artifactId=api&amp;name=api&amp;description=Create%20Feign%20Client%20to%20consume%20RESTFul%20APIs&amp;packageName=com.example.api&amp;dependencies=cloud-feign,web">https://start.spring.io/#!type=maven-project&language=java&platformVersion=2.5.1.RELEASE&packaging=jar&jvmVersion=1.8&groupId=com.example&artifactId=api&name=api&description=Create%20Feign%20Client%20to%20consume%20RESTFul%20APIs&packageName=com.example.api&dependencies=cloud-feign,web</a></small></p>
 <p>and then add the <code>feign-okhttp</code> dependency:-</p>
 <pre tabindex="0"><code>&lt;dependency&gt;
   &lt;groupId&gt;io.github.openfeign&lt;/groupId&gt;
@@ -617,7 +614,7 @@ test {
 <p>If we create both <code>@Configuration</code> bean and configuration properties, configuration properties will win. It will override <code>@Configuration</code> values. But if you want to change the priority to @Configuration, you can change <code>feign.client.default-to-properties</code> to <code>false</code>.</p>
 <p>Please refer to Spring Cloud OpenFeign official <a href="https://cloud.spring.io/spring-cloud-openfeign/reference/html/">documentation</a> for more details.</p>
 		</div>
-		<footer class="post__footer" data-pagefind-ignore="all">
+		<footer class="post__footer">
 			
 <div class="post__tags tags clearfix">
 	<svg class="tags__badge icon icon-tag" width="16" height="16" viewBox="0 0 32 32"><path d="M32 19c0 1-1 2-1 2L21 31s-1 1-2 1-2-1-2-1L2 16c-1-1-1.4-2-1.4-2S0 12.5 0 11V3C0 1.5.8.8.8.8S1.5 0 3 0h8c1.5 0 3 .6 3 .6S15 1 16 2l15 15s1 1 1 2zM7 10a3 3 0 1 0 0-6 3 3 0 0 0 0 6z"/></svg>

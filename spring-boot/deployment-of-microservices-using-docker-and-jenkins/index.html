@@ -356,10 +356,10 @@
 			<div class="primary">
 			
 <main class="main" role="main">
-	<article class="post" data-pagefind-body autonumbering>
+	<article class="post" autonumbering>
 		<header class="post__header">
 			<h1 class="post__title"><img class="post__thumbnail" src="/img/logo/springboot.png" alt="Deployment of Spring Boot Microservices using Docker and Jenkins"> Deployment of Spring Boot Microservices using Docker and Jenkins</h1>
-			<div class="post__meta meta" data-pagefind-ignore><div class="meta__item-author meta__item">
+			<div class="post__meta meta"><div class="meta__item-author meta__item">
 	<svg class="meta__icon icon icon-author" width="16" height="16" viewBox="0 0 12 16"><path d="M6 1c2.2 0 3.5 2 3.5 4.5C9.5 7 8.9 8.2 8 9c2.9.8 4 2.5 4 5v1H0v-1c0-2.5 1.1-4.2 4-5-.9-.8-1.5-2-1.5-3.5C2.5 3 3.8 1 6 1z"/></svg> <span class="meta__text">Ashish Lahoti</span>
 </div>
 <div class="meta__item-datetime meta__item">
@@ -371,12 +371,9 @@
 	<svg class="meta__icon icon icon-category" width="16" height="16" viewBox="0 0 16 16"><path d="m7 2l1 2h8v11h-16v-13z"/></svg>
 	<span class="meta__text"><a class="meta__link" href="/categories/spring-boot/" rel="category">Spring Boot</a>
 	</span>
-</div></div><span hidden data-pagefind-filter="Type:Articles"></span>
-<span hidden data-pagefind-meta="image:/img/logo/springboot.png"></span>
-<span hidden data-pagefind-meta="image_alt:"></span>
-
+</div></div>
 		</header>
-<details class="post__toc toc" open data-pagefind-ignore="all">
+<details class="post__toc toc" open>
 	<summary class="toc__title">Page content</summary>
 	<div class="toc__menu">
 		<nav id="TableOfContents">
@@ -459,14 +456,14 @@
 <p>Dockerfile is essentially a set of instruction describing how to build a Docker image.</p>
 <p>We&rsquo;ve created a <strong>Dockerfile</strong> in our <code>product-service</code> project to dockerize our microservice:-</p>
 <span  style="color:blue">$springboot-microservices/product-service/Dockerfile</span>
-<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-dockerfile" data-lang="dockerfile"><span class="line"><span class="cl"><span class="k">FROM</span><span class="w"> </span><span class="s">adoptopenjdk/openjdk11:alpine-jre</span><span class="err">
-</span></span></span><span class="line"><span class="cl"><span class="err">
-</span></span></span><span class="line"><span class="cl"><span class="k">ARG</span> <span class="nv">APP_NAME</span><span class="o">=</span><span class="s2">&#34;product-service&#34;</span><span class="err">
-</span></span></span><span class="line"><span class="cl"><span class="k">ARG</span> <span class="nv">APP_VERSION</span><span class="o">=</span><span class="s2">&#34;0.0.1&#34;</span><span class="err">
-</span></span></span><span class="line"><span class="cl"><span class="k">ARG</span> <span class="nv">JAR_FILE</span><span class="o">=</span><span class="s2">&#34;/build/libs/</span><span class="si">${</span><span class="nv">APP_NAME</span><span class="si">}</span><span class="s2">-</span><span class="si">${</span><span class="nv">APP_VERSION</span><span class="si">}</span><span class="s2">.jar&#34;</span><span class="err">
-</span></span></span><span class="line"><span class="cl"><span class="err">
-</span></span></span><span class="line"><span class="cl"><span class="k">COPY</span> <span class="si">${</span><span class="nv">JAR_FILE</span><span class="si">}</span> app.jar<span class="err">
-</span></span></span><span class="line"><span class="cl"><span class="k">ENTRYPOINT</span> <span class="p">[</span><span class="s2">&#34;java&#34;</span><span class="p">,</span><span class="s2">&#34;-jar&#34;</span><span class="p">,</span> <span class="s2">&#34;app.jar&#34;</span><span class="p">]</span><span class="err">
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-dockerfile" data-lang="dockerfile"><span class="line"><span class="cl"><span class="k">FROM</span><span class="w"> </span><span class="s">adoptopenjdk/openjdk11:alpine-jre</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="k">ARG</span><span class="w"> </span><span class="nv">APP_NAME</span><span class="o">=</span><span class="s2">&#34;product-service&#34;</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="k">ARG</span><span class="w"> </span><span class="nv">APP_VERSION</span><span class="o">=</span><span class="s2">&#34;0.0.1&#34;</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="k">ARG</span><span class="w"> </span><span class="nv">JAR_FILE</span><span class="o">=</span><span class="s2">&#34;/build/libs/</span><span class="si">${</span><span class="nv">APP_NAME</span><span class="si">}</span><span class="s2">-</span><span class="si">${</span><span class="nv">APP_VERSION</span><span class="si">}</span><span class="s2">.jar&#34;</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="k">COPY</span><span class="w"> </span><span class="si">${</span><span class="nv">JAR_FILE</span><span class="si">}</span> app.jar<span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="k">ENTRYPOINT</span> <span class="p">[</span><span class="s2">&#34;java&#34;</span><span class="p">,</span><span class="s2">&#34;-jar&#34;</span><span class="p">,</span> <span class="s2">&#34;app.jar&#34;</span><span class="p">]</span><span class="w">
 </span></span></span></code></pre></div><br/>
 <p>Let&rsquo;s understand the meaning of each instruction:-</p>
 <ul>
@@ -563,7 +560,7 @@ e2eb06d8af82: Layer already exists
 </span></span></span><span class="line"><span class="cl"><span class="w">    </span><span class="nt">expose</span><span class="p">:</span><span class="w">
 </span></span></span><span class="line"><span class="cl"><span class="w">      </span>- <span class="m">8081</span><span class="w">
 </span></span></span><span class="line"><span class="cl"><span class="w">    </span><span class="nt">ports</span><span class="p">:</span><span class="w">
-</span></span></span><span class="line"><span class="cl"><span class="w">      </span>- <span class="m">8081</span><span class="p">:</span><span class="m">8081</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">      </span>- <span class="l">8081:8081</span><span class="w">
 </span></span></span><span class="line"><span class="cl"><span class="w">  </span><span class="nt">review-service</span><span class="p">:</span><span class="w">
 </span></span></span><span class="line"><span class="cl"><span class="w">    </span><span class="nt">image</span><span class="p">:</span><span class="w"> </span><span class="l">com.example/review-service:latest</span><span class="w">
 </span></span></span><span class="line"><span class="cl"><span class="w">    </span><span class="nt">container_name</span><span class="p">:</span><span class="w"> </span><span class="l">review-service</span><span class="w">
@@ -577,7 +574,7 @@ e2eb06d8af82: Layer already exists
 </span></span></span><span class="line"><span class="cl"><span class="w">    </span><span class="nt">expose</span><span class="p">:</span><span class="w">
 </span></span></span><span class="line"><span class="cl"><span class="w">      </span>- <span class="m">8082</span><span class="w">
 </span></span></span><span class="line"><span class="cl"><span class="w">    </span><span class="nt">ports</span><span class="p">:</span><span class="w">
-</span></span></span><span class="line"><span class="cl"><span class="w">      </span>- <span class="m">8082</span><span class="p">:</span><span class="m">8082</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">      </span>- <span class="l">8082:8082</span><span class="w">
 </span></span></span></code></pre></div><p>You can use remote image <code>aklahoti/product-service/0.0.1</code> instead of local image <code>com.example/product-service:latest</code> in docker-compose.yaml as well.</p>
 <br/>
 <p>Once Docker Compose configuration is in place, You can build and run the docker images of both the microservices using single command:-</p>
@@ -815,7 +812,7 @@ reload
 <p>Download the complete source code for this example from <a href="https://github.com/ashishlahoti/springboot-microservices">github/springboot-microservices</a></p>
 </blockquote>
 		</div>
-		<footer class="post__footer" data-pagefind-ignore="all">
+		<footer class="post__footer">
 			
 <div class="post__tags tags clearfix">
 	<svg class="tags__badge icon icon-tag" width="16" height="16" viewBox="0 0 32 32"><path d="M32 19c0 1-1 2-1 2L21 31s-1 1-2 1-2-1-2-1L2 16c-1-1-1.4-2-1.4-2S0 12.5 0 11V3C0 1.5.8.8.8.8S1.5 0 3 0h8c1.5 0 3 .6 3 .6S15 1 16 2l15 15s1 1 1 2zM7 10a3 3 0 1 0 0-6 3 3 0 0 0 0 6z"/></svg>

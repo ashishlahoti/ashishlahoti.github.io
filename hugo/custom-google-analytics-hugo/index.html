@@ -353,11 +353,11 @@
 			<div class="primary">
 			
 <main class="main" role="main">
-	<article class="post" data-pagefind-body autonumbering>
+	<article class="post" autonumbering>
 		<header class="post__header">
 			<h1 class="post__title"><img class="post__thumbnail" src="/img/logo/gohugo.png" alt="Customize Google Analytics in Hugo Website"> Customize Google Analytics in Hugo Website</h1>
 			<p class="post__lead">Guide to replace google analytics.js with gtag.js in Hugo</p>
-			<div class="post__meta meta" data-pagefind-ignore><div class="meta__item-author meta__item">
+			<div class="post__meta meta"><div class="meta__item-author meta__item">
 	<svg class="meta__icon icon icon-author" width="16" height="16" viewBox="0 0 12 16"><path d="M6 1c2.2 0 3.5 2 3.5 4.5C9.5 7 8.9 8.2 8 9c2.9.8 4 2.5 4 5v1H0v-1c0-2.5 1.1-4.2 4-5-.9-.8-1.5-2-1.5-3.5C2.5 3 3.8 1 6 1z"/></svg> <span class="meta__text">Ashish Lahoti</span>
 </div>
 <div class="meta__item-datetime meta__item">
@@ -369,12 +369,9 @@
 	<svg class="meta__icon icon icon-category" width="16" height="16" viewBox="0 0 16 16"><path d="m7 2l1 2h8v11h-16v-13z"/></svg>
 	<span class="meta__text"><a class="meta__link" href="/categories/hugo/" rel="category">Hugo</a>
 	</span>
-</div></div><span hidden data-pagefind-filter="Type:Articles"></span>
-<span hidden data-pagefind-meta="image:/img/logo/gohugo.png"></span>
-<span hidden data-pagefind-meta="image_alt:"></span>
-
+</div></div>
 		</header>
-<details class="post__toc toc" open data-pagefind-ignore="all">
+<details class="post__toc toc" open>
 	<summary class="toc__title">Page content</summary>
 	<div class="toc__menu">
 		<nav id="TableOfContents">
@@ -384,12 +381,12 @@
         <li></li>
       </ul>
     </li>
-    <li><a href="#create-google_-partial">Create <em>google_analytics.html</em> Partial</a>
+    <li><a href="#create-google_analyticshtml-partial">Create <em>google_analytics.html</em> Partial</a>
       <ul>
         <li></li>
       </ul>
     </li>
-    <li><a href="#add-google_-partial-to-baseofhtml">Add <em>google_analytics.html</em> partial to <em>baseof.html</em></a>
+    <li><a href="#add-google_analyticshtml-partial-to-baseofhtml">Add <em>google_analytics.html</em> partial to <em>baseof.html</em></a>
       <ul>
         <li></li>
       </ul>
@@ -406,7 +403,7 @@
 <h6 id="configtoml">config.toml</h6>
 <div class="highlight"><pre tabindex="0" class="chroma"><code class="language-toml" data-lang="toml"><span class="line"><span class="cl"><span class="nx">googleAnalytics</span> <span class="p">=</span> <span class="s2">&#34;UA-123456789-1&#34;</span>  <span class="c"># Get this Tracking-ID from your google analytics account</span>
 </span></span></code></pre></div><p>You can create an account to register your website with <a href="https://analytics.google.com/">Google Analytics</a> if you don&rsquo;t have one and get this Tracking-ID.</p>
-<h2 id="create-google_-partial">Create <em>google_analytics.html</em> Partial</h2>
+<h2 id="create-google_analyticshtml-partial">Create <em>google_analytics.html</em> Partial</h2>
 <p>Next, We are going to create a partial called <code>google_analytics.html</code> which is responsible for injecting google analytics script in your hugo blog pages. All you need to do is copy the below code snippet and save it under <code>$hugo/layouts/partials/google_analytics.html</code>.</p>
 <h6 id="google_analyticshtml">google_analytics.html</h6>
 <div class="highlight"><pre tabindex="0" class="chroma"><code class="language-html" data-lang="html"><span class="line"><span class="cl">{{- with .Site.GoogleAnalytics -}}
@@ -419,7 +416,7 @@
 </span></span><span class="line"><span class="cl"><span class="p">&lt;/</span><span class="nt">script</span><span class="p">&gt;</span>
 </span></span><span class="line"><span class="cl"><span class="p">&lt;</span><span class="nt">script</span> <span class="na">async</span> <span class="na">src</span><span class="o">=</span><span class="s">&#34;https://www.googletagmanager.com/gtag/js?id={{ . }}&#34;</span><span class="p">&gt;&lt;/</span><span class="nt">script</span><span class="p">&gt;</span>
 </span></span><span class="line"><span class="cl">{{- end -}}
-</span></span></code></pre></div><h2 id="add-google_-partial-to-baseofhtml">Add <em>google_analytics.html</em> partial to <em>baseof.html</em></h2>
+</span></span></code></pre></div><h2 id="add-google_analyticshtml-partial-to-baseofhtml">Add <em>google_analytics.html</em> partial to <em>baseof.html</em></h2>
 <p>Next, You need to add <code>google_analytics.html</code> partial to <code>baseof.html</code> file (or any other file which is responsible to generate <code>&lt;head&gt;&lt;/head&gt;</code> section of Hugo pages) as below:-</p>
 <h6 id="baseofhtml">baseof.html</h6>
 <div class="highlight"><pre tabindex="0" class="chroma"><code class="language-html" data-lang="html"><span class="line"><span class="cl"><span class="cp">&lt;!DOCTYPE html&gt;</span>

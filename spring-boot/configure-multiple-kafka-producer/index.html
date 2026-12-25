@@ -354,10 +354,10 @@
 			<div class="primary">
 			
 <main class="main" role="main">
-	<article class="post" data-pagefind-body autonumbering>
+	<article class="post" autonumbering>
 		<header class="post__header">
 			<h1 class="post__title"><img class="post__thumbnail" src="/img/logo/springboot.png" alt="Configure Multiple Kafka Producer in Spring Boot"> Configure Multiple Kafka Producer in Spring Boot</h1>
-			<div class="post__meta meta" data-pagefind-ignore><div class="meta__item-author meta__item">
+			<div class="post__meta meta"><div class="meta__item-author meta__item">
 	<svg class="meta__icon icon icon-author" width="16" height="16" viewBox="0 0 12 16"><path d="M6 1c2.2 0 3.5 2 3.5 4.5C9.5 7 8.9 8.2 8 9c2.9.8 4 2.5 4 5v1H0v-1c0-2.5 1.1-4.2 4-5-.9-.8-1.5-2-1.5-3.5C2.5 3 3.8 1 6 1z"/></svg> <span class="meta__text">Ashish Lahoti</span>
 </div>
 <div class="meta__item-datetime meta__item">
@@ -369,12 +369,9 @@
 	<svg class="meta__icon icon icon-category" width="16" height="16" viewBox="0 0 16 16"><path d="m7 2l1 2h8v11h-16v-13z"/></svg>
 	<span class="meta__text"><a class="meta__link" href="/categories/spring-boot/" rel="category">Spring Boot</a>, <a class="meta__link" href="/categories/kafka/" rel="category">Kafka</a>
 	</span>
-</div></div><span hidden data-pagefind-filter="Type:Articles"></span>
-<span hidden data-pagefind-meta="image:/img/logo/springboot.png"></span>
-<span hidden data-pagefind-meta="image_alt:"></span>
-
+</div></div>
 		</header>
-<details class="post__toc toc" open data-pagefind-ignore="all">
+<details class="post__toc toc" open>
 	<summary class="toc__title">Page content</summary>
 	<div class="toc__menu">
 		<nav id="TableOfContents">
@@ -406,7 +403,7 @@
 <p>It is recommended to use <a href="https://codingnconcepts.com/spring-boot/setup-project-using-spring-initializr/">Spring Initializr</a> to generate the initial project. Our project should have Web and Kafka dependencies.</p>
 <h6 id="maven-project">Maven Project</h6>
 <p>Click on the below link to generate <strong>maven project</strong> with pre-defined configuration:-</p>
-<p><small><a href="https://start.spring.io/#!type=maven-project&amp;language=java&amp;platformVersion=4.1.1&amp;packaging=jar&amp;jvmVersion=25&amp;groupId=com.example&amp;artifactId=springboot-kafka&amp;name=springboot-kafka&amp;description=Kafka%20producer%20and%20consumer%20configuration&amp;packageName=com.example.kafka&amp;dependencies=web,kafka,lombok">https://start.spring.io/#!type=maven-project&amp;language=java&amp;platformVersion=4.1.1&amp;packaging=jar&amp;jvmVersion=25&amp;groupId=com.example&amp;artifactId=springboot-kafka&amp;name=springboot-kafka&amp;description=Kafka%20producer%20and%20consumer%20configuration&amp;packageName=com.example.kafka&amp;dependencies=web,kafka,lombok</a></small></p>
+<p><small><a href="https://start.spring.io/#!type=maven-project&amp;language=java&amp;platformVersion=4.1.1&amp;packaging=jar&amp;jvmVersion=25&amp;groupId=com.example&amp;artifactId=springboot-kafka&amp;name=springboot-kafka&amp;description=Kafka%20producer%20and%20consumer%20configuration&amp;packageName=com.example.kafka&amp;dependencies=web,kafka,lombok">https://start.spring.io/#!type=maven-project&language=java&platformVersion=4.1.1&packaging=jar&jvmVersion=25&groupId=com.example&artifactId=springboot-kafka&name=springboot-kafka&description=Kafka%20producer%20and%20consumer%20configuration&packageName=com.example.kafka&dependencies=web,kafka,lombok</a></small></p>
 <p>A typical <em>pom.xml</em> file for a kafka project look like this:-</p>
 <div class="highlight"><pre tabindex="0" class="chroma"><code class="language-xml" data-lang="xml"><span class="line"><span class="cl"><span class="nt">&lt;dependency&gt;</span>
 </span></span><span class="line"><span class="cl">	<span class="nt">&lt;groupId&gt;</span>org.springframework.boot<span class="nt">&lt;/groupId&gt;</span>
@@ -435,7 +432,7 @@
 </span></span></code></pre></div><br/>
 <h6 id="gradle-project">Gradle Project</h6>
 <p>Click on the below link to generate <strong>gradle project</strong> with pre-defined configuration:-</p>
-<p><small><a href="https://start.spring.io/#!type=gradle-project&amp;language=java&amp;platformVersion=4.1.1&amp;packaging=jar&amp;jvmVersion=25&amp;groupId=com.example&amp;artifactId=springboot-kafka&amp;name=springboot-kafka&amp;description=Kafka%20producer%20and%20consumer%20configuration&amp;packageName=com.example.kafka&amp;dependencies=web,kafka,lombok">https://start.spring.io/#!type=gradle-project&amp;language=java&amp;platformVersion=4.1.1&amp;packaging=jar&amp;jvmVersion=25&amp;groupId=com.example&amp;artifactId=springboot-kafka&amp;name=springboot-kafka&amp;description=Kafka%20producer%20and%20consumer%20configuration&amp;packageName=com.example.kafka&amp;dependencies=web,kafka,lombok</a></small></p>
+<p><small><a href="https://start.spring.io/#!type=gradle-project&amp;language=java&amp;platformVersion=4.1.1&amp;packaging=jar&amp;jvmVersion=25&amp;groupId=com.example&amp;artifactId=springboot-kafka&amp;name=springboot-kafka&amp;description=Kafka%20producer%20and%20consumer%20configuration&amp;packageName=com.example.kafka&amp;dependencies=web,kafka,lombok">https://start.spring.io/#!type=gradle-project&language=java&platformVersion=4.1.1&packaging=jar&jvmVersion=25&groupId=com.example&artifactId=springboot-kafka&name=springboot-kafka&description=Kafka%20producer%20and%20consumer%20configuration&packageName=com.example.kafka&dependencies=web,kafka,lombok</a></small></p>
 <p>A typical <em>build.gradle</em> file for a kafka project look like this:-</p>
 <div class="highlight"><pre tabindex="0" class="chroma"><code class="language-gradle" data-lang="gradle"><span class="line"><span class="cl"><span class="n">dependencies</span> <span class="o">{</span>
 </span></span><span class="line"><span class="cl">  <span class="n">implementation</span> <span class="s1">&#39;org.springframework.boot:spring-boot-starter-web&#39;</span>
@@ -667,7 +664,7 @@
 }
 </script>
 		</div>
-		<footer class="post__footer" data-pagefind-ignore="all">
+		<footer class="post__footer">
 			
 <div class="post__tags tags clearfix">
 	<svg class="tags__badge icon icon-tag" width="16" height="16" viewBox="0 0 32 32"><path d="M32 19c0 1-1 2-1 2L21 31s-1 1-2 1-2-1-2-1L2 16c-1-1-1.4-2-1.4-2S0 12.5 0 11V3C0 1.5.8.8.8.8S1.5 0 3 0h8c1.5 0 3 .6 3 .6S15 1 16 2l15 15s1 1 1 2zM7 10a3 3 0 1 0 0-6 3 3 0 0 0 0 6z"/></svg>

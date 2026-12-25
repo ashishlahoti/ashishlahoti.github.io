@@ -97,7 +97,7 @@
     },
     "image": "https://codingnconcepts.com/favicon-32x32.png",
     "url": "https://codingnconcepts.com/post/terraform-associate-exam-guide/",
-    "wordCount": 3139 ,
+    "wordCount": 3263 ,
     "genre": ["Terraform","Certification"],
     "keywords":  null 
 }
@@ -355,10 +355,10 @@
 			<div class="primary">
 			
 <main class="main" role="main">
-	<article class="post" data-pagefind-body>
+	<article class="post">
 		<header class="post__header">
 			<h1 class="post__title"><img class="post__thumbnail" src="/img/logo/terraform.png" alt="Hashicorp Terraform Associate (003) Exam Guide"> Hashicorp Terraform Associate (003) Exam Guide</h1>
-			<div class="post__meta meta" data-pagefind-ignore><div class="meta__item-author meta__item">
+			<div class="post__meta meta"><div class="meta__item-author meta__item">
 	<svg class="meta__icon icon icon-author" width="16" height="16" viewBox="0 0 12 16"><path d="M6 1c2.2 0 3.5 2 3.5 4.5C9.5 7 8.9 8.2 8 9c2.9.8 4 2.5 4 5v1H0v-1c0-2.5 1.1-4.2 4-5-.9-.8-1.5-2-1.5-3.5C2.5 3 3.8 1 6 1z"/></svg> <span class="meta__text">Ashish Lahoti</span>
 </div>
 <div class="meta__item-datetime meta__item">
@@ -370,12 +370,9 @@
 	<svg class="meta__icon icon icon-category" width="16" height="16" viewBox="0 0 16 16"><path d="m7 2l1 2h8v11h-16v-13z"/></svg>
 	<span class="meta__text"><a class="meta__link" href="/categories/cloud/" rel="category">Cloud</a>
 	</span>
-</div></div><span hidden data-pagefind-filter="Type:Articles"></span>
-<span hidden data-pagefind-meta="image:/img/logo/terraform.png"></span>
-<span hidden data-pagefind-meta="image_alt:"></span>
-
+</div></div>
 		</header>
-<details class="post__toc toc" open data-pagefind-ignore="all">
+<details class="post__toc toc" open>
 	<summary class="toc__title">Page content</summary>
 	<div class="toc__menu">
 		<nav id="TableOfContents">
@@ -515,15 +512,15 @@
 <li>The <code>sensitive</code> argument in variable block can be set to true to prevent from showing its value in the <code>plan</code> and <code>apply</code> output</li>
 </ol>
 <div class="highlight"><pre tabindex="0" class="chroma"><code class="language-tf" data-lang="tf"><span class="line"><span class="cl"><span class="kr">variable</span> <span class="s2">&#34;image_id&#34;</span> <span class="p">{</span>
-</span></span><span class="line"><span class="cl">  <span class="nx">type</span>        <span class="o">=</span> <span class="nx">string</span>
-</span></span><span class="line"><span class="cl">  <span class="nx">description</span> <span class="o">=</span> <span class="s2">&#34;The id of the machine image (AMI) to use for the server.&#34;</span>
-</span></span><span class="line"><span class="cl">  <span class="nx">default</span>     <span class="o">=</span> <span class="nx">ami</span><span class="o">-</span><span class="nx">abc123</span>
+</span></span><span class="line"><span class="cl">  <span class="na">type</span>        <span class="o">=</span> <span class="nx">string</span>
+</span></span><span class="line"><span class="cl">  <span class="na">description</span> <span class="o">=</span> <span class="s2">&#34;The id of the machine image (AMI) to use for the server.&#34;</span>
+</span></span><span class="line"><span class="cl">  <span class="na">default</span>     <span class="o">=</span> <span class="nx">ami-abc123</span>
 </span></span><span class="line"><span class="cl">  <span class="nx">nullable</span>    <span class="o">=</span> <span class="kc">false</span>
 </span></span><span class="line"><span class="cl">  <span class="nx">sensitive</span>   <span class="o">=</span> <span class="kc">false</span>
 </span></span><span class="line"><span class="cl">
 </span></span><span class="line"><span class="cl">  <span class="nx">validation</span> <span class="p">{</span>
-</span></span><span class="line"><span class="cl">    <span class="nx">condition</span>     <span class="o">=</span><span class="nb"> length</span><span class="p">(</span><span class="nb">var</span><span class="p">.</span><span class="nx">image_id</span><span class="p">)</span> <span class="o">&gt;</span> <span class="m">4</span> <span class="o">&amp;&amp;</span> <span class="nb">substr</span><span class="p">(</span><span class="nb">var</span><span class="p">.</span><span class="nx">image_id</span><span class="p">,</span> <span class="m">0</span><span class="p">,</span> <span class="m">4</span><span class="p">)</span> <span class="o">==</span> <span class="s2">&#34;ami-&#34;</span>
-</span></span><span class="line"><span class="cl">    <span class="nx">error_message</span> <span class="o">=</span> <span class="s2">&#34;The image_id value must be a valid AMI id, starting with </span><span class="err">\</span><span class="s2">&#34;</span><span class="nx">ami</span><span class="o">-</span><span class="err">\</span><span class="s2">&#34;.&#34;</span>
+</span></span><span class="line"><span class="cl">    <span class="nx">condition</span>     <span class="o">=</span> <span class="nb">length</span><span class="p">(</span><span class="nb">var</span><span class="p">.</span><span class="nx">image_id</span><span class="p">)</span> <span class="o">&gt;</span> <span class="m">4</span> <span class="o">&amp;&amp;</span> <span class="nb">substr</span><span class="p">(</span><span class="nb">var</span><span class="p">.</span><span class="nx">image_id</span><span class="p">,</span> <span class="m">0</span><span class="p">,</span> <span class="m">4</span><span class="p">)</span> <span class="o">==</span> <span class="s2">&#34;ami-&#34;</span>
+</span></span><span class="line"><span class="cl">    <span class="nx">error_message</span> <span class="o">=</span> <span class="s2">&#34;The image_id value must be a valid AMI id, starting with </span><span class="se">\&#34;</span><span class="s2">ami-</span><span class="se">\&#34;</span><span class="s2">.&#34;</span>
 </span></span><span class="line"><span class="cl">  <span class="p">}</span>
 </span></span><span class="line"><span class="cl"><span class="p">}</span>
 </span></span></code></pre></div><p>The loading of a variable goes from highest precedence (1) to lowest (5):-</p>
@@ -580,7 +577,7 @@
 </span></span><span class="line"><span class="cl">    <span class="nx">organization</span> <span class="o">=</span> <span class="s2">&#34;example_corp&#34;</span>
 </span></span><span class="line"><span class="cl">
 </span></span><span class="line"><span class="cl">    <span class="nx">workspaces</span> <span class="p">{</span>
-</span></span><span class="line"><span class="cl">      <span class="nx">name</span> <span class="o">=</span> <span class="s2">&#34;my-app-prod&#34;</span>
+</span></span><span class="line"><span class="cl">      <span class="na">name</span> <span class="o">=</span> <span class="s2">&#34;my-app-prod&#34;</span>
 </span></span><span class="line"><span class="cl">    <span class="p">}</span>
 </span></span><span class="line"><span class="cl">  <span class="p">}</span>
 </span></span><span class="line"><span class="cl"><span class="p">}</span>
@@ -858,7 +855,7 @@
 </span></span></span><span class="line"><span class="cl"><span class="p">}</span><span class="c1">
 </span></span></span><span class="line"><span class="cl"><span class="c1">
 </span></span></span><span class="line"><span class="cl"><span class="c1">//2. then run command to import existing remote aws instance with id i-abcd1234 to state *.tfstate* file
-</span></span></span><span class="line"><span class="cl"><span class="err">$</span> <span class="nx">terraform</span> <span class="nx">import</span> <span class="nx">aws_instance</span><span class="p">.</span><span class="nx">example</span> <span class="nx">i</span><span class="o">-</span><span class="nx">abcd1234</span><span class="c1">
+</span></span></span><span class="line"><span class="cl"><span class="err">$</span> <span class="nx">terraform</span> <span class="nx">import</span> <span class="nx">aws_instance</span><span class="p">.</span><span class="nx">example</span> <span class="nx">i-abcd1234</span><span class="c1">
 </span></span></span><span class="line"><span class="cl"><span class="c1">
 </span></span></span><span class="line"><span class="cl"><span class="c1">//3. copy the required configuration manually from state .tfstate file to config *.tf* file
 </span></span></span></code></pre></div><p><small>Source: <a href="https://developer.hashicorp.com/terraform/cli">https://developer.hashicorp.com/terraform/cli</a></small></p>
@@ -1245,7 +1242,7 @@
 </div>
 <p><small>Source: <a href="https://www.hashicorp.com/products/terraform/pricing">https://www.hashicorp.com/products/terraform/pricing</a></small></p>
 		</div>
-		<footer class="post__footer" data-pagefind-ignore="all">
+		<footer class="post__footer">
 			
 <div class="post__tags tags clearfix">
 	<svg class="tags__badge icon icon-tag" width="16" height="16" viewBox="0 0 32 32"><path d="M32 19c0 1-1 2-1 2L21 31s-1 1-2 1-2-1-2-1L2 16c-1-1-1.4-2-1.4-2S0 12.5 0 11V3C0 1.5.8.8.8.8S1.5 0 3 0h8c1.5 0 3 .6 3 .6S15 1 16 2l15 15s1 1 1 2zM7 10a3 3 0 1 0 0-6 3 3 0 0 0 0 6z"/></svg>

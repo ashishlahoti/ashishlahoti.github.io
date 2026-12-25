@@ -344,31 +344,21 @@
 	<header class="main__header">
 		<h1 class="main__title">Search</h1>
 	</header>
-	<link rel="stylesheet" href="/pagefind/pagefind-ui.css">
-	<div id="search" class="search-page__ui"></div>
-	<p class="search-page__missing" id="searchMissing" hidden>
-		The search index isn't available. It is created after the Hugo build by
-		<code>npx pagefind</code> &mdash; see the build steps in README.md.
-	</p>
-	<script src="/pagefind/pagefind-ui.js"></script>
-	<script>
-	(function () {
-		if (typeof PagefindUI === "undefined") {
-			document.getElementById("searchMissing").hidden = false;
-			return;
-		}
-		var ui = new PagefindUI({
-			element: "#search",
-			showSubResults: true,
-			showImages: true,
-			excerptLength: 24,
-			autofocus: true,
-			translations: { placeholder: "Search certifications, exam topics or posts" }
-		});
-		var q = new URLSearchParams(window.location.search).get("s");
-		if (q) { ui.triggerSearch(q); }
-	})();
-	</script>
+	<div class="site-search" id="siteSearch" data-client="/_search/client.min.3421be42318753e7b022040406c223857f6e783bdd253d648962f1861ab3b2dd.js">
+		<form class="site-search__form" role="search" method="get">
+			<label class="menu__text--sr" for="siteSearchInput">Search certifications, exam topics or posts</label>
+			<input class="site-search__input" id="siteSearchInput" type="search" name="s" placeholder="Search certifications, exam topics or posts" autocomplete="off">
+		</form>
+		<div class="site-search__filters" id="siteSearchFilters" hidden>
+			<div class="site-search__types" id="siteSearchTypes" role="group" aria-label="Type"></div>
+			<label class="site-search__provider">Provider <select id="siteSearchProvider"></select></label>
+		</div>
+		<p class="site-search__status" id="siteSearchStatus" role="status"></p>
+		<ol class="site-search__results" id="siteSearchResults"></ol>
+		<button class="site-search__more" id="siteSearchMore" type="button" hidden>Show more results</button>
+		<noscript>Search needs JavaScript.</noscript>
+	</div>
+	<script type="module" src="/js/search.js"></script>
 </main>
 
 			</div>

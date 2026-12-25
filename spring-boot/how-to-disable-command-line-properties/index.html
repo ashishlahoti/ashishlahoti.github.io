@@ -354,10 +354,10 @@
 			<div class="primary">
 			
 <main class="main" role="main">
-	<article class="post" data-pagefind-body>
+	<article class="post">
 		<header class="post__header">
 			<h1 class="post__title"><img class="post__thumbnail" src="/img/logo/springboot.png" alt="How to disable command line properties in spring boot"> How to disable command line properties in spring boot</h1>
-			<div class="post__meta meta" data-pagefind-ignore><div class="meta__item-author meta__item">
+			<div class="post__meta meta"><div class="meta__item-author meta__item">
 	<svg class="meta__icon icon icon-author" width="16" height="16" viewBox="0 0 12 16"><path d="M6 1c2.2 0 3.5 2 3.5 4.5C9.5 7 8.9 8.2 8 9c2.9.8 4 2.5 4 5v1H0v-1c0-2.5 1.1-4.2 4-5-.9-.8-1.5-2-1.5-3.5C2.5 3 3.8 1 6 1z"/></svg> <span class="meta__text">Ashish Lahoti</span>
 </div>
 <div class="meta__item-datetime meta__item">
@@ -369,10 +369,7 @@
 	<svg class="meta__icon icon icon-category" width="16" height="16" viewBox="0 0 16 16"><path d="m7 2l1 2h8v11h-16v-13z"/></svg>
 	<span class="meta__text"><a class="meta__link" href="/categories/spring-boot/" rel="category">Spring Boot</a>
 	</span>
-</div></div><span hidden data-pagefind-filter="Type:Articles"></span>
-<span hidden data-pagefind-meta="image:/img/logo/springboot.png"></span>
-<span hidden data-pagefind-meta="image_alt:"></span>
-
+</div></div>
 		</header><div class="content post__content clearfix">
 			<p>Spring Boot Application converts any command line arguments starting with --, such as <strong>--spring.profiles.active=dev</strong> to a property by default and adds them to the Spring Environment. Command line properties always take precedence over other property sources.</p>
 <p>If you do not want command line properties to be added to the Environment, you can disable them from SpringBootApplication main method as follows:-</p>
@@ -398,7 +395,7 @@
 <h2 id="the-gotcha">The Gotcha</h2>
 <p>This setting is all-or-nothing — it disables <em>every</em> <code>--</code> argument as a property, not selected ones. That includes properties you&rsquo;d normally rely on, like <code>--spring.profiles.active=prod</code>. If you disable command-line properties and then deploy with a script that activates profiles via <code>--spring.profiles.active</code>, that flag is now silently ignored rather than raising an error — the application just starts with the wrong (or default) profile. If you still need profile selection or other overrides at launch time after disabling this, use an environment variable (<code>SPRING_PROFILES_ACTIVE=prod</code>) or a JVM system property (<code>-Dspring.profiles.active=prod</code>) instead — both are separate property sources unaffected by this setting.</p>
 		</div>
-		<footer class="post__footer" data-pagefind-ignore="all">
+		<footer class="post__footer">
 			
 <div class="post__tags tags clearfix">
 	<svg class="tags__badge icon icon-tag" width="16" height="16" viewBox="0 0 32 32"><path d="M32 19c0 1-1 2-1 2L21 31s-1 1-2 1-2-1-2-1L2 16c-1-1-1.4-2-1.4-2S0 12.5 0 11V3C0 1.5.8.8.8.8S1.5 0 3 0h8c1.5 0 3 .6 3 .6S15 1 16 2l15 15s1 1 1 2zM7 10a3 3 0 1 0 0-6 3 3 0 0 0 0 6z"/></svg>

@@ -356,10 +356,10 @@
 			<div class="primary">
 			
 <main class="main" role="main">
-	<article class="post post--protected" data-pagefind-body>
+	<article class="post post--protected">
 		<header class="post__header">
 			<h1 class="post__title"><img class="post__thumbnail" src="/img/badge/hashicorp-vault-associate.png" alt="HashiCorp Certified: Vault Associate (003) HCVA0-003 Exam Questions"> HashiCorp Certified: Vault Associate (003) HCVA0-003 Exam Questions</h1>
-			<div class="post__meta meta" data-pagefind-ignore><div class="meta__item-author meta__item">
+			<div class="post__meta meta"><div class="meta__item-author meta__item">
 	<svg class="meta__icon icon icon-author" width="16" height="16" viewBox="0 0 12 16"><path d="M6 1c2.2 0 3.5 2 3.5 4.5C9.5 7 8.9 8.2 8 9c2.9.8 4 2.5 4 5v1H0v-1c0-2.5 1.1-4.2 4-5-.9-.8-1.5-2-1.5-3.5C2.5 3 3.8 1 6 1z"/></svg> <span class="meta__text">Ashish Lahoti</span>
 </div>
 <div class="meta__item-datetime meta__item">
@@ -371,13 +371,9 @@
 	<svg class="meta__icon icon icon-category" width="16" height="16" viewBox="0 0 16 16"><path d="m7 2l1 2h8v11h-16v-13z"/></svg>
 	<span class="meta__text"><a class="meta__link" href="/categories/cloud/" rel="category">Cloud</a>
 	</span>
-</div></div><span hidden data-pagefind-filter="Type:Exam questions"></span>
-<span hidden data-pagefind-filter="Provider:HashiCorp"></span>
-<span hidden data-pagefind-meta="image:/img/badge/hashicorp-vault-associate.png"></span>
-<span hidden data-pagefind-meta="image_alt:"></span>
-
+</div></div>
 		</header>
-<details class="post__toc toc" open data-pagefind-ignore="all">
+<details class="post__toc toc" open>
 	<summary class="toc__title">Page content</summary>
 	<div class="toc__menu">
 		<nav id="TableOfContents">
@@ -705,18 +701,18 @@ TTL:            768h
 ⬜ <code>vault policy apply teamb-policy.hcl --name=teamb</code><br>
 ⬜ <code>vault auth enable -policy=teamb teamb-policy.hcl</code></p>
 <h6 id="a-kv-version-1-secrets-engine-is-mounted-at-secret-and-your-token-has-only-the-policy-below-which-commands-succeed-without-a-permission-denied-error-select-two">A KV version 1 secrets engine is mounted at <code>secret/</code>, and your token has only the policy below. Which commands succeed without a permission-denied error? (select two)</h6>
-<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-hcl" data-lang="hcl"><span class="line"><span class="cl"><span class="k">path</span> <span class="s2">&#34;secret/*&#34;</span> {
-</span></span><span class="line"><span class="cl"><span class="n">  capabilities</span> <span class="o">=</span> <span class="p">[</span><span class="s2">&#34;create&#34;, &#34;update&#34;</span><span class="p">]</span>
-</span></span><span class="line"><span class="cl"><span class="n">  allowed_parameters</span> <span class="o">=</span> {
-</span></span><span class="line"><span class="cl"><span class="n">    &#34;student&#34;</span> <span class="o">=</span> <span class="p">[</span><span class="s2">&#34;steve&#34;, &#34;frank&#34;, &#34;jamie&#34;, &#34;susan&#34;, &#34;gerry&#34;, &#34;damien&#34;</span><span class="p">]</span>
-</span></span><span class="line"><span class="cl">  }
-</span></span><span class="line"><span class="cl">}
-</span></span><span class="line"><span class="cl"><span class="k">path</span> <span class="s2">&#34;secret/apps/*&#34;</span> {
-</span></span><span class="line"><span class="cl"><span class="n">  capabilities</span> <span class="o">=</span> <span class="p">[</span><span class="s2">&#34;read&#34;</span><span class="p">]</span>
-</span></span><span class="line"><span class="cl">}
-</span></span><span class="line"><span class="cl"><span class="k">path</span> <span class="s2">&#34;secret/apps/results&#34;</span> {
-</span></span><span class="line"><span class="cl"><span class="n">  capabilities</span> <span class="o">=</span> <span class="p">[</span><span class="s2">&#34;deny&#34;</span><span class="p">]</span>
-</span></span><span class="line"><span class="cl">}
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-hcl" data-lang="hcl"><span class="line"><span class="cl"><span class="nx">path</span> <span class="s2">&#34;secret/*&#34;</span> <span class="p">{</span>
+</span></span><span class="line"><span class="cl">  <span class="nx">capabilities</span> <span class="o">=</span> <span class="p">[</span><span class="s2">&#34;create&#34;</span><span class="p">,</span> <span class="s2">&#34;update&#34;</span><span class="p">]</span>
+</span></span><span class="line"><span class="cl">  <span class="nx">allowed_parameters</span> <span class="o">=</span> <span class="p">{</span>
+</span></span><span class="line"><span class="cl">    <span class="s2">&#34;student&#34;</span> <span class="o">=</span> <span class="p">[</span><span class="s2">&#34;steve&#34;</span><span class="p">,</span> <span class="s2">&#34;frank&#34;</span><span class="p">,</span> <span class="s2">&#34;jamie&#34;</span><span class="p">,</span> <span class="s2">&#34;susan&#34;</span><span class="p">,</span> <span class="s2">&#34;gerry&#34;</span><span class="p">,</span> <span class="s2">&#34;damien&#34;</span><span class="p">]</span>
+</span></span><span class="line"><span class="cl">  <span class="p">}</span>
+</span></span><span class="line"><span class="cl"><span class="p">}</span>
+</span></span><span class="line"><span class="cl"><span class="nx">path</span> <span class="s2">&#34;secret/apps/*&#34;</span> <span class="p">{</span>
+</span></span><span class="line"><span class="cl">  <span class="nx">capabilities</span> <span class="o">=</span> <span class="p">[</span><span class="s2">&#34;read&#34;</span><span class="p">]</span>
+</span></span><span class="line"><span class="cl"><span class="p">}</span>
+</span></span><span class="line"><span class="cl"><span class="nx">path</span> <span class="s2">&#34;secret/apps/results&#34;</span> <span class="p">{</span>
+</span></span><span class="line"><span class="cl">  <span class="nx">capabilities</span> <span class="o">=</span> <span class="p">[</span><span class="s2">&#34;deny&#34;</span><span class="p">]</span>
+</span></span><span class="line"><span class="cl"><span class="p">}</span>
 </span></span></code></pre></div><p>⬜ <code>vault kv put secret/apps/app01 student=bryan</code><br>
 ⬜ <code>vault kv get secret/apps/api_key</code><br>
 ⬜ <code>vault kv put secret/apps/certificate key=AFIAKL8K6NEO3ID7NLW7EI4CN</code><br>
@@ -725,68 +721,68 @@ TTL:            768h
 ⬜ <code>vault kv put secret/apps/results student03=practice</code></p>
 <h6 id="which-policy-lets-a-user-generate-dynamic-database-credentials-from-the-readonly-role-of-the-database-secrets-engine">Which policy lets a user generate dynamic database credentials from the <code>readonly</code> role of the database secrets engine?</h6>
 <p>⬜</p>
-<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-hcl" data-lang="hcl"><span class="line"><span class="cl"><span class="k">path</span> <span class="s2">&#34;database/creds/readonly&#34;</span> {
-</span></span><span class="line"><span class="cl"><span class="n">  capabilities</span> <span class="o">=</span> <span class="p">[</span><span class="s2">&#34;read&#34;</span><span class="p">]</span>
-</span></span><span class="line"><span class="cl">}
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-hcl" data-lang="hcl"><span class="line"><span class="cl"><span class="nx">path</span> <span class="s2">&#34;database/creds/readonly&#34;</span> <span class="p">{</span>
+</span></span><span class="line"><span class="cl">  <span class="nx">capabilities</span> <span class="o">=</span> <span class="p">[</span><span class="s2">&#34;read&#34;</span><span class="p">]</span>
+</span></span><span class="line"><span class="cl"><span class="p">}</span>
 </span></span></code></pre></div><p>⬜</p>
-<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-hcl" data-lang="hcl"><span class="line"><span class="cl"><span class="k">path</span> <span class="s2">&#34;database/creds/readonly&#34;</span> {
-</span></span><span class="line"><span class="cl"><span class="n">  capabilities</span> <span class="o">=</span> <span class="p">[</span><span class="s2">&#34;generate&#34;</span><span class="p">]</span>
-</span></span><span class="line"><span class="cl">}
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-hcl" data-lang="hcl"><span class="line"><span class="cl"><span class="nx">path</span> <span class="s2">&#34;database/creds/readonly&#34;</span> <span class="p">{</span>
+</span></span><span class="line"><span class="cl">  <span class="nx">capabilities</span> <span class="o">=</span> <span class="p">[</span><span class="s2">&#34;generate&#34;</span><span class="p">]</span>
+</span></span><span class="line"><span class="cl"><span class="p">}</span>
 </span></span></code></pre></div><p>⬜</p>
-<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-hcl" data-lang="hcl"><span class="line"><span class="cl"><span class="k">path</span> <span class="s2">&#34;database/creds/readonly&#34;</span> {
-</span></span><span class="line"><span class="cl"><span class="n">  capabilities</span> <span class="o">=</span> <span class="p">[</span><span class="s2">&#34;list&#34;</span><span class="p">]</span>
-</span></span><span class="line"><span class="cl">}
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-hcl" data-lang="hcl"><span class="line"><span class="cl"><span class="nx">path</span> <span class="s2">&#34;database/creds/readonly&#34;</span> <span class="p">{</span>
+</span></span><span class="line"><span class="cl">  <span class="nx">capabilities</span> <span class="o">=</span> <span class="p">[</span><span class="s2">&#34;list&#34;</span><span class="p">]</span>
+</span></span><span class="line"><span class="cl"><span class="p">}</span>
 </span></span></code></pre></div><p>⬜</p>
-<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-hcl" data-lang="hcl"><span class="line"><span class="cl"><span class="k">path</span> <span class="s2">&#34;database/creds/readonly&#34;</span> {
-</span></span><span class="line"><span class="cl"><span class="n">  capabilities</span> <span class="o">=</span> <span class="p">[</span><span class="s2">&#34;update&#34;</span><span class="p">]</span>
-</span></span><span class="line"><span class="cl">}
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-hcl" data-lang="hcl"><span class="line"><span class="cl"><span class="nx">path</span> <span class="s2">&#34;database/creds/readonly&#34;</span> <span class="p">{</span>
+</span></span><span class="line"><span class="cl">  <span class="nx">capabilities</span> <span class="o">=</span> <span class="p">[</span><span class="s2">&#34;update&#34;</span><span class="p">]</span>
+</span></span><span class="line"><span class="cl"><span class="p">}</span>
 </span></span></code></pre></div><h6 id="a-secret-is-stored-at-secretsapplicationsapp01api_key-in-a-kv-version-1-secrets-engine-mounted-at-secrets-which-policy-allows-a-client-to-read-it">A secret is stored at <code>secrets/applications/app01/api_key</code> in a KV version 1 secrets engine mounted at <code>secrets/</code>. Which policy allows a client to read it?</h6>
 <p>⬜</p>
-<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-hcl" data-lang="hcl"><span class="line"><span class="cl"><span class="k">path</span> <span class="s2">&#34;secrets/applications/app01/api_key/*&#34;</span> {
-</span></span><span class="line"><span class="cl"><span class="n">  capabilities</span> <span class="o">=</span> <span class="p">[</span><span class="s2">&#34;update&#34;, &#34;list&#34;, &#34;read&#34;</span><span class="p">]</span>
-</span></span><span class="line"><span class="cl">}
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-hcl" data-lang="hcl"><span class="line"><span class="cl"><span class="nx">path</span> <span class="s2">&#34;secrets/applications/app01/api_key/*&#34;</span> <span class="p">{</span>
+</span></span><span class="line"><span class="cl">  <span class="nx">capabilities</span> <span class="o">=</span> <span class="p">[</span><span class="s2">&#34;update&#34;</span><span class="p">,</span> <span class="s2">&#34;list&#34;</span><span class="p">,</span> <span class="s2">&#34;read&#34;</span><span class="p">]</span>
+</span></span><span class="line"><span class="cl"><span class="p">}</span>
 </span></span></code></pre></div><p>⬜</p>
-<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-hcl" data-lang="hcl"><span class="line"><span class="cl"><span class="k">path</span> <span class="s2">&#34;secrets/applications/+/api_*&#34;</span> {
-</span></span><span class="line"><span class="cl"><span class="n">  capabilities</span> <span class="o">=</span> <span class="p">[</span><span class="s2">&#34;read&#34;</span><span class="p">]</span>
-</span></span><span class="line"><span class="cl">}
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-hcl" data-lang="hcl"><span class="line"><span class="cl"><span class="nx">path</span> <span class="s2">&#34;secrets/applications/+/api_*&#34;</span> <span class="p">{</span>
+</span></span><span class="line"><span class="cl">  <span class="nx">capabilities</span> <span class="o">=</span> <span class="p">[</span><span class="s2">&#34;read&#34;</span><span class="p">]</span>
+</span></span><span class="line"><span class="cl"><span class="p">}</span>
 </span></span></code></pre></div><p>⬜</p>
-<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-hcl" data-lang="hcl"><span class="line"><span class="cl"><span class="k">path</span> <span class="s2">&#34;secrets/applications/&#34;</span> {
-</span></span><span class="line"><span class="cl"><span class="n">  capabilities</span> <span class="o">=</span> <span class="p">[</span><span class="s2">&#34;read&#34;</span><span class="p">]</span>
-</span></span><span class="line"><span class="cl">}
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-hcl" data-lang="hcl"><span class="line"><span class="cl"><span class="nx">path</span> <span class="s2">&#34;secrets/applications/&#34;</span> <span class="p">{</span>
+</span></span><span class="line"><span class="cl">  <span class="nx">capabilities</span> <span class="o">=</span> <span class="p">[</span><span class="s2">&#34;read&#34;</span><span class="p">]</span>
+</span></span><span class="line"><span class="cl"><span class="p">}</span>
 </span></span></code></pre></div><p>⬜</p>
-<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-hcl" data-lang="hcl"><span class="line"><span class="cl"><span class="k">path</span> <span class="s2">&#34;secrets/*&#34;</span> {
-</span></span><span class="line"><span class="cl"><span class="n">  capabilities</span> <span class="o">=</span> <span class="p">[</span><span class="s2">&#34;list&#34;</span><span class="p">]</span>
-</span></span><span class="line"><span class="cl">}
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-hcl" data-lang="hcl"><span class="line"><span class="cl"><span class="nx">path</span> <span class="s2">&#34;secrets/*&#34;</span> <span class="p">{</span>
+</span></span><span class="line"><span class="cl">  <span class="nx">capabilities</span> <span class="o">=</span> <span class="p">[</span><span class="s2">&#34;list&#34;</span><span class="p">]</span>
+</span></span><span class="line"><span class="cl"><span class="p">}</span>
 </span></span></code></pre></div><h6 id="which-policies-let-you-create-a-new-secret-with-environmentprod-at-secretsappsmy_secret-select-three">Which policies let you create a new secret with <code>environment=prod</code> at <code>secrets/apps/my_secret</code>? (select three)</h6>
 <p>⬜</p>
-<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-hcl" data-lang="hcl"><span class="line"><span class="cl"><span class="k">path</span> <span class="s2">&#34;secrets/apps/my_secret&#34;</span> {
-</span></span><span class="line"><span class="cl"><span class="n">  capabilities</span> <span class="o">=</span> <span class="p">[</span><span class="s2">&#34;create&#34;</span><span class="p">]</span>
-</span></span><span class="line"><span class="cl"><span class="n">  allowed_parameters</span> <span class="o">=</span> {
-</span></span><span class="line"><span class="cl"><span class="n">    &#34;environment&#34;</span> <span class="o">=</span> <span class="p">[]</span>
-</span></span><span class="line"><span class="cl">  }
-</span></span><span class="line"><span class="cl">}
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-hcl" data-lang="hcl"><span class="line"><span class="cl"><span class="nx">path</span> <span class="s2">&#34;secrets/apps/my_secret&#34;</span> <span class="p">{</span>
+</span></span><span class="line"><span class="cl">  <span class="nx">capabilities</span> <span class="o">=</span> <span class="p">[</span><span class="s2">&#34;create&#34;</span><span class="p">]</span>
+</span></span><span class="line"><span class="cl">  <span class="nx">allowed_parameters</span> <span class="o">=</span> <span class="p">{</span>
+</span></span><span class="line"><span class="cl">    <span class="s2">&#34;environment&#34;</span> <span class="o">=</span> <span class="p">[]</span>
+</span></span><span class="line"><span class="cl">  <span class="p">}</span>
+</span></span><span class="line"><span class="cl"><span class="p">}</span>
 </span></span></code></pre></div><p>⬜</p>
-<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-hcl" data-lang="hcl"><span class="line"><span class="cl"><span class="k">path</span> <span class="s2">&#34;secrets/apps/*&#34;</span> {
-</span></span><span class="line"><span class="cl"><span class="n">  capabilities</span> <span class="o">=</span> <span class="p">[</span><span class="s2">&#34;create&#34;</span><span class="p">]</span>
-</span></span><span class="line"><span class="cl"><span class="n">  allowed_parameters</span> <span class="o">=</span> {
-</span></span><span class="line"><span class="cl"><span class="n">    &#34;environment&#34;</span> <span class="o">=</span> <span class="p">[</span><span class="s2">&#34;dev&#34;, &#34;test&#34;, &#34;qa&#34;, &#34;prod&#34;</span><span class="p">]</span>
-</span></span><span class="line"><span class="cl">  }
-</span></span><span class="line"><span class="cl">}
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-hcl" data-lang="hcl"><span class="line"><span class="cl"><span class="nx">path</span> <span class="s2">&#34;secrets/apps/*&#34;</span> <span class="p">{</span>
+</span></span><span class="line"><span class="cl">  <span class="nx">capabilities</span> <span class="o">=</span> <span class="p">[</span><span class="s2">&#34;create&#34;</span><span class="p">]</span>
+</span></span><span class="line"><span class="cl">  <span class="nx">allowed_parameters</span> <span class="o">=</span> <span class="p">{</span>
+</span></span><span class="line"><span class="cl">    <span class="s2">&#34;environment&#34;</span> <span class="o">=</span> <span class="p">[</span><span class="s2">&#34;dev&#34;</span><span class="p">,</span> <span class="s2">&#34;test&#34;</span><span class="p">,</span> <span class="s2">&#34;qa&#34;</span><span class="p">,</span> <span class="s2">&#34;prod&#34;</span><span class="p">]</span>
+</span></span><span class="line"><span class="cl">  <span class="p">}</span>
+</span></span><span class="line"><span class="cl"><span class="p">}</span>
 </span></span></code></pre></div><p>⬜</p>
-<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-hcl" data-lang="hcl"><span class="line"><span class="cl"><span class="k">path</span> <span class="s2">&#34;secrets/apps/my_secret&#34;</span> {
-</span></span><span class="line"><span class="cl"><span class="n">  capabilities</span> <span class="o">=</span> <span class="p">[</span><span class="s2">&#34;update&#34;</span><span class="p">]</span>
-</span></span><span class="line"><span class="cl">}
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-hcl" data-lang="hcl"><span class="line"><span class="cl"><span class="nx">path</span> <span class="s2">&#34;secrets/apps/my_secret&#34;</span> <span class="p">{</span>
+</span></span><span class="line"><span class="cl">  <span class="nx">capabilities</span> <span class="o">=</span> <span class="p">[</span><span class="s2">&#34;update&#34;</span><span class="p">]</span>
+</span></span><span class="line"><span class="cl"><span class="p">}</span>
 </span></span></code></pre></div><p>⬜</p>
-<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-hcl" data-lang="hcl"><span class="line"><span class="cl"><span class="k">path</span> <span class="s2">&#34;secrets/+/my_secret&#34;</span> {
-</span></span><span class="line"><span class="cl"><span class="n">  capabilities</span> <span class="o">=</span> <span class="p">[</span><span class="s2">&#34;create&#34;</span><span class="p">]</span>
-</span></span><span class="line"><span class="cl"><span class="n">  allowed_parameters</span> <span class="o">=</span> {
-</span></span><span class="line"><span class="cl"><span class="n">    &#34;*&#34;</span> <span class="o">=</span> <span class="p">[]</span>
-</span></span><span class="line"><span class="cl">  }
-</span></span><span class="line"><span class="cl">}
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-hcl" data-lang="hcl"><span class="line"><span class="cl"><span class="nx">path</span> <span class="s2">&#34;secrets/+/my_secret&#34;</span> <span class="p">{</span>
+</span></span><span class="line"><span class="cl">  <span class="nx">capabilities</span> <span class="o">=</span> <span class="p">[</span><span class="s2">&#34;create&#34;</span><span class="p">]</span>
+</span></span><span class="line"><span class="cl">  <span class="nx">allowed_parameters</span> <span class="o">=</span> <span class="p">{</span>
+</span></span><span class="line"><span class="cl">    <span class="s2">&#34;*&#34;</span> <span class="o">=</span> <span class="p">[]</span>
+</span></span><span class="line"><span class="cl">  <span class="p">}</span>
+</span></span><span class="line"><span class="cl"><span class="p">}</span>
 </span></span></code></pre></div><h6 id="a-user-has-only-the-policy-below-vault-kv-get-kvappsapp01-works-for-them-on-the-cli-but-in-the-vault-ui-they-get-a-permission-error-when-they-try-to-browse-to-the-secret-why">A user has only the policy below. <code>vault kv get kv/apps/app01</code> works for them on the CLI, but in the Vault UI they get a permission error when they try to browse to the secret. Why?</h6>
-<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-hcl" data-lang="hcl"><span class="line"><span class="cl"><span class="k">path</span> <span class="s2">&#34;kv/apps/app01&#34;</span> {
-</span></span><span class="line"><span class="cl"><span class="n">  capabilities</span> <span class="o">=</span> <span class="p">[</span><span class="s2">&#34;read&#34;</span><span class="p">]</span>
-</span></span><span class="line"><span class="cl">}
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-hcl" data-lang="hcl"><span class="line"><span class="cl"><span class="nx">path</span> <span class="s2">&#34;kv/apps/app01&#34;</span> <span class="p">{</span>
+</span></span><span class="line"><span class="cl">  <span class="nx">capabilities</span> <span class="o">=</span> <span class="p">[</span><span class="s2">&#34;read&#34;</span><span class="p">]</span>
+</span></span><span class="line"><span class="cl"><span class="p">}</span>
 </span></span></code></pre></div><p>⬜ The policy grants access through the CLI only, not the UI.<br>
 ⬜ To browse to a secret in the UI, the user needs <code>list</code> on the paths leading to it.<br>
 ⬜ The UI needs a different token type from the CLI.<br>
@@ -813,9 +809,9 @@ TTL:            768h
 ⬜ <code>system/</code><br>
 ⬜ <code>security/</code></p>
 <h6 id="suzy-needs-to-create-values-at-secretsautomationappschef-and-later-replace-them-does-the-policy-below-let-her-do-both">Suzy needs to create values at <code>secrets/automation/apps/chef</code> and later replace them. Does the policy below let her do both?</h6>
-<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-hcl" data-lang="hcl"><span class="line"><span class="cl"><span class="k">path</span> <span class="s2">&#34;secrets/automation/apps/chef&#34;</span> {
-</span></span><span class="line"><span class="cl"><span class="n">  capabilities</span> <span class="o">=</span> <span class="p">[</span><span class="s2">&#34;create&#34;, &#34;read&#34;, &#34;list&#34;</span><span class="p">]</span>
-</span></span><span class="line"><span class="cl">}
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-hcl" data-lang="hcl"><span class="line"><span class="cl"><span class="nx">path</span> <span class="s2">&#34;secrets/automation/apps/chef&#34;</span> <span class="p">{</span>
+</span></span><span class="line"><span class="cl">  <span class="nx">capabilities</span> <span class="o">=</span> <span class="p">[</span><span class="s2">&#34;create&#34;</span><span class="p">,</span> <span class="s2">&#34;read&#34;</span><span class="p">,</span> <span class="s2">&#34;list&#34;</span><span class="p">]</span>
+</span></span><span class="line"><span class="cl"><span class="p">}</span>
 </span></span></code></pre></div><p>⬜ Yes, it has the permissions she needs.<br>
 ⬜ No, she can&rsquo;t replace existing values.</p>
 <h6 id="based-on-the-output-below-how-many-policies-have-been-added-to-vault">Based on the output below, how many policies have been added to Vault?</h6>
@@ -834,33 +830,33 @@ automation-team
 ⬜ False</p>
 <h6 id="every-current-and-future-member-of-the-automation-team-should-get-a-private-area-under-kvteam-where-they-can-manage-their-own-secrets-which-policy-does-this-with-the-least-admin-effort-while-following-least-privilege">Every current and future member of the automation team should get a private area under <code>kv/team/</code> where they can manage their own secrets. Which policy does this with the least admin effort while following least privilege?</h6>
 <p>⬜</p>
-<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-hcl" data-lang="hcl"><span class="line"><span class="cl"><span class="k">path</span> <span class="s2">&#34;kv/team/{{identity.entity.id}}/*&#34;</span> {
-</span></span><span class="line"><span class="cl"><span class="n">  capabilities</span> <span class="o">=</span> <span class="p">[</span><span class="s2">&#34;create&#34;, &#34;update&#34;, &#34;read&#34;, &#34;delete&#34;</span><span class="p">]</span>
-</span></span><span class="line"><span class="cl">}
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-hcl" data-lang="hcl"><span class="line"><span class="cl"><span class="nx">path</span> <span class="s2">&#34;kv/team/{{identity.entity.id}}/*&#34;</span> <span class="p">{</span>
+</span></span><span class="line"><span class="cl">  <span class="nx">capabilities</span> <span class="o">=</span> <span class="p">[</span><span class="s2">&#34;create&#34;</span><span class="p">,</span> <span class="s2">&#34;update&#34;</span><span class="p">,</span> <span class="s2">&#34;read&#34;</span><span class="p">,</span> <span class="s2">&#34;delete&#34;</span><span class="p">]</span>
+</span></span><span class="line"><span class="cl"><span class="p">}</span>
 </span></span><span class="line"><span class="cl">
-</span></span><span class="line"><span class="cl"><span class="k">path</span> <span class="s2">&#34;kv/team/{{identity.entity.id}}&#34;</span> {
-</span></span><span class="line"><span class="cl"><span class="n">  capabilities</span> <span class="o">=</span> <span class="p">[</span><span class="s2">&#34;create&#34;, &#34;update&#34;, &#34;read&#34;, &#34;delete&#34;</span><span class="p">]</span>
-</span></span><span class="line"><span class="cl">}
+</span></span><span class="line"><span class="cl"><span class="nx">path</span> <span class="s2">&#34;kv/team/{{identity.entity.id}}&#34;</span> <span class="p">{</span>
+</span></span><span class="line"><span class="cl">  <span class="nx">capabilities</span> <span class="o">=</span> <span class="p">[</span><span class="s2">&#34;create&#34;</span><span class="p">,</span> <span class="s2">&#34;update&#34;</span><span class="p">,</span> <span class="s2">&#34;read&#34;</span><span class="p">,</span> <span class="s2">&#34;delete&#34;</span><span class="p">]</span>
+</span></span><span class="line"><span class="cl"><span class="p">}</span>
 </span></span></code></pre></div><p>⬜</p>
-<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-hcl" data-lang="hcl"><span class="line"><span class="cl"><span class="k">path</span> <span class="s2">&#34;kv/team/frank/*&#34;</span> {
-</span></span><span class="line"><span class="cl"><span class="n">  capabilities</span> <span class="o">=</span> <span class="p">[</span><span class="s2">&#34;create&#34;, &#34;update&#34;, &#34;read&#34;, &#34;delete&#34;</span><span class="p">]</span>
-</span></span><span class="line"><span class="cl">}
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-hcl" data-lang="hcl"><span class="line"><span class="cl"><span class="nx">path</span> <span class="s2">&#34;kv/team/frank/*&#34;</span> <span class="p">{</span>
+</span></span><span class="line"><span class="cl">  <span class="nx">capabilities</span> <span class="o">=</span> <span class="p">[</span><span class="s2">&#34;create&#34;</span><span class="p">,</span> <span class="s2">&#34;update&#34;</span><span class="p">,</span> <span class="s2">&#34;read&#34;</span><span class="p">,</span> <span class="s2">&#34;delete&#34;</span><span class="p">]</span>
+</span></span><span class="line"><span class="cl"><span class="p">}</span>
 </span></span><span class="line"><span class="cl">
-</span></span><span class="line"><span class="cl"><span class="k">path</span> <span class="s2">&#34;kv/team/steve/*&#34;</span> {
-</span></span><span class="line"><span class="cl"><span class="n">  capabilities</span> <span class="o">=</span> <span class="p">[</span><span class="s2">&#34;create&#34;, &#34;update&#34;, &#34;read&#34;, &#34;delete&#34;</span><span class="p">]</span>
-</span></span><span class="line"><span class="cl">}
+</span></span><span class="line"><span class="cl"><span class="nx">path</span> <span class="s2">&#34;kv/team/steve/*&#34;</span> <span class="p">{</span>
+</span></span><span class="line"><span class="cl">  <span class="nx">capabilities</span> <span class="o">=</span> <span class="p">[</span><span class="s2">&#34;create&#34;</span><span class="p">,</span> <span class="s2">&#34;update&#34;</span><span class="p">,</span> <span class="s2">&#34;read&#34;</span><span class="p">,</span> <span class="s2">&#34;delete&#34;</span><span class="p">]</span>
+</span></span><span class="line"><span class="cl"><span class="p">}</span>
 </span></span><span class="line"><span class="cl">
-</span></span><span class="line"><span class="cl"><span class="k">path</span> <span class="s2">&#34;kv/team/maya/*&#34;</span> {
-</span></span><span class="line"><span class="cl"><span class="n">  capabilities</span> <span class="o">=</span> <span class="p">[</span><span class="s2">&#34;create&#34;, &#34;update&#34;, &#34;read&#34;, &#34;delete&#34;</span><span class="p">]</span>
-</span></span><span class="line"><span class="cl">}
+</span></span><span class="line"><span class="cl"><span class="nx">path</span> <span class="s2">&#34;kv/team/maya/*&#34;</span> <span class="p">{</span>
+</span></span><span class="line"><span class="cl">  <span class="nx">capabilities</span> <span class="o">=</span> <span class="p">[</span><span class="s2">&#34;create&#34;</span><span class="p">,</span> <span class="s2">&#34;update&#34;</span><span class="p">,</span> <span class="s2">&#34;read&#34;</span><span class="p">,</span> <span class="s2">&#34;delete&#34;</span><span class="p">]</span>
+</span></span><span class="line"><span class="cl"><span class="p">}</span>
 </span></span></code></pre></div><p>⬜</p>
-<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-hcl" data-lang="hcl"><span class="line"><span class="cl"><span class="k">path</span> <span class="s2">&#34;kv/team/*&#34;</span> {
-</span></span><span class="line"><span class="cl"><span class="n">  capabilities</span> <span class="o">=</span> <span class="p">[</span><span class="s2">&#34;create&#34;, &#34;update&#34;, &#34;read&#34;, &#34;delete&#34;</span><span class="p">]</span>
-</span></span><span class="line"><span class="cl">}
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-hcl" data-lang="hcl"><span class="line"><span class="cl"><span class="nx">path</span> <span class="s2">&#34;kv/team/*&#34;</span> <span class="p">{</span>
+</span></span><span class="line"><span class="cl">  <span class="nx">capabilities</span> <span class="o">=</span> <span class="p">[</span><span class="s2">&#34;create&#34;</span><span class="p">,</span> <span class="s2">&#34;update&#34;</span><span class="p">,</span> <span class="s2">&#34;read&#34;</span><span class="p">,</span> <span class="s2">&#34;delete&#34;</span><span class="p">]</span>
+</span></span><span class="line"><span class="cl"><span class="p">}</span>
 </span></span></code></pre></div><p>⬜</p>
-<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-hcl" data-lang="hcl"><span class="line"><span class="cl"><span class="k">path</span> <span class="s2">&#34;secret/data/groups/{{identity.groups.ids.&lt;group id&gt;.name}}/*&#34;</span> {
-</span></span><span class="line"><span class="cl"><span class="n">  capabilities</span> <span class="o">=</span> <span class="p">[</span><span class="s2">&#34;list&#34;</span><span class="p">]</span>
-</span></span><span class="line"><span class="cl">}
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-hcl" data-lang="hcl"><span class="line"><span class="cl"><span class="nx">path</span> <span class="s2">&#34;secret/data/groups/{{identity.groups.ids.&lt;group id&gt;.name}}/*&#34;</span> <span class="p">{</span>
+</span></span><span class="line"><span class="cl">  <span class="nx">capabilities</span> <span class="o">=</span> <span class="p">[</span><span class="s2">&#34;list&#34;</span><span class="p">]</span>
+</span></span><span class="line"><span class="cl"><span class="p">}</span>
 </span></span></code></pre></div><h6 id="you-log-in-to-the-vault-ui-with-oidc-to-update-a-teams-policy-but-the-policies-section-doesnt-appear-why">You log in to the Vault UI with OIDC to update a team&rsquo;s policy, but the <strong>Policies</strong> section doesn&rsquo;t appear. Why?</h6>
 <p>⬜ The policies attached to your login don&rsquo;t allow access to Vault&rsquo;s policy endpoints.<br>
 ⬜ Policies are available only in Vault Enterprise.<br>
@@ -1566,7 +1562,7 @@ http: server gave HTTP response to HTTPS client
 <li><a href="/comptia/comptia-security-plus-exam-questions/">CompTIA Security+ (SY0-701) Exam Questions</a> — broader foundational security concepts (access control, encryption, authentication) that overlap with Vault&rsquo;s secrets-management and access-control domains</li>
 </ul>
 		</div>
-		<footer class="post__footer" data-pagefind-ignore="all">
+		<footer class="post__footer">
 			
 <div class="post__tags tags clearfix">
 	<svg class="tags__badge icon icon-tag" width="16" height="16" viewBox="0 0 32 32"><path d="M32 19c0 1-1 2-1 2L21 31s-1 1-2 1-2-1-2-1L2 16c-1-1-1.4-2-1.4-2S0 12.5 0 11V3C0 1.5.8.8.8.8S1.5 0 3 0h8c1.5 0 3 .6 3 .6S15 1 16 2l15 15s1 1 1 2zM7 10a3 3 0 1 0 0-6 3 3 0 0 0 0 6z"/></svg>
