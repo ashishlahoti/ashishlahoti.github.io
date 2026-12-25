@@ -15,7 +15,7 @@
 <meta property="og:url" content="https://codingnconcepts.com/databricks/databricks-data-engineer-professional-exam-questions/" />
 <meta property="og:image" content="https://codingnconcepts.com/img/badge/databricks-data-engineer-professional.png" />
 <meta property="article:published_time" content="2026-10-30T00:00:00+00:00" />
-<meta property="article:modified_time" content="2026-12-22T00:00:00+00:00" />
+<meta property="article:modified_time" content="2026-12-25T00:00:00+00:00" />
 <meta property="og:site_name" content="CodingNConcepts" />
 
 <meta property="article:author" content="https://www.facebook.com/codingnconcepts" />
@@ -85,7 +85,7 @@
     "copyrightYear": "2026",
     "dateCreated": "2026-10-30T00:00:00.00Z",
     "datePublished": "2026-10-30T00:00:00.00Z",
-    "dateModified": "2026-12-22T00:00:00.00Z",
+    "dateModified": "2026-12-25T00:00:00.00Z",
     "publisher":{
         "@type":"Organization",
         "name": "Coding N Concepts",
@@ -99,7 +99,7 @@
     },
     "image": ["https://codingnconcepts.com/img/badge/databricks-data-engineer-professional.png"],
     "url": "https://codingnconcepts.com/databricks/databricks-data-engineer-professional-exam-questions/",
-    "wordCount": 4197 ,
+    "wordCount": 4093 ,
     "genre": ["Databricks","Data Engineering","Certification","Spark"],
     "keywords":  null 
 }
@@ -365,7 +365,7 @@
 </div>
 <div class="meta__item-datetime meta__item">
 	<svg class="meta__icon icon icon-time" width="16" height="14" viewBox="0 0 30 28"><path d="M15 0C7 0 1 6 1 14s6 14 14 14 14-6 14-14S23 0 15 0zm0 25C9 25 4 20 4 14S9 3 15 3s11 5 11 11-5 11-11 11zm1-18h-2v8.4l6.8 4.4L22 18l-6-3.8V7z"/></svg>
-	<time class="meta__text" datetime="2026-12-22T00:00:00Z">Last Modified: Dec 22, 2026</time>
+	<time class="meta__text" datetime="2026-12-25T00:00:00Z">Last Modified: Dec 25, 2026</time>
 </div>
 
 <div class="meta__item-categories meta__item">
@@ -502,329 +502,329 @@ div[autonumbering] p { font-size: 15px;}
 <h3 id="domain-1-developing-code-for-data-processing-using-python-and-sql-23">Domain 1: Developing Code for Data Processing using Python and SQL (23%)</h3>
 <hr>
 <h6 id="a-team-wants-its-jobs-pipelines-and-python-code-defined-as-source-files-validated-and-deployed-to-dev-staging-and-prod-workspaces-from-cicd-with-the-same-project-what-should-it-use">A team wants its jobs, pipelines and Python code defined as source files, validated and deployed to dev, staging and prod workspaces from CI/CD with the same project. What should it use?</h6>
-<p>⬜ Notebooks copied by hand between workspaces, with job settings recreated in each UI<br>
-⬜ A single shared workspace where each team edits the production jobs directly<br>
-⬜ Cluster init scripts that download the latest code from a file share at startup<br>
+<p>⬜ Databricks Git folders in each workspace, with the job settings kept in the notebooks<br>
+⬜ One Lakeflow Job per environment, exported and imported as JSON through the Jobs API<br>
+⬜ Unity Catalog functions that hold the shared code, with one catalog per environment<br>
 ⬜ Declarative Automation Bundles (formerly Databricks Asset Bundles) with targets for each environment</p>
 <h6 id="a-python-package-must-be-installed-for-notebook-tasks-running-on-serverless-compute-in-a-job-how-should-the-dependency-be-declared">A Python package must be installed for notebook tasks running on serverless compute in a job. How should the dependency be declared?</h6>
-<p>⬜ With a cluster-scoped init script that runs <code>pip install</code> on every node at startup<br>
-⬜ By copying the wheel file into <code>/databricks/jars</code> on the serverless driver<br>
-⬜ By installing the library on an interactive cluster and attaching it to the job<br>
+<p>⬜ With a cluster-scoped init script stored in a Unity Catalog volume<br>
+⬜ As a cluster library in the job&rsquo;s compute policy<br>
+⬜ With <code>spark.jars.packages</code> in the notebook&rsquo;s Spark configuration<br>
 ⬜ In the serverless environment&rsquo;s dependencies for the task, not init scripts</p>
 <h6 id="a-transformation-needs-custom-python-logic-applied-to-many-rows-efficiently-using-vectorized-operations-which-udf-type-fits-best">A transformation needs custom Python logic applied to many rows efficiently, using vectorized operations. Which UDF type fits BEST?</h6>
 <p>⬜ A pandas UDF (vectorized UDF)<br>
 ⬜ A row-at-a-time Python UDF<br>
-⬜ A Scala UDF called from SQL<br>
-⬜ A SQL table-valued function (UDTF) in SQL</p>
+⬜ A SQL UDF<br>
+⬜ A Python UDTF</p>
 <h6 id="a-team-wants-a-reusable-governed-function-that-masks-emails-callable-from-sql-by-any-user-with-permission-and-managed-in-unity-catalog-what-should-it-create">A team wants a reusable, governed function that masks emails, callable from SQL by any user with permission, and managed in Unity Catalog. What should it create?</h6>
-<p>⬜ A temporary Python UDF registered in each notebook session<br>
-⬜ A cluster-scoped init script that defines the function<br>
-⬜ A Spark configuration setting on the SQL warehouse<br>
+<p>⬜ A session-scoped Python UDF registered with <code>spark.udf.register</code><br>
+⬜ A pandas UDF in a shared notebook that others run with <code>%run</code><br>
+⬜ A dynamic view that masks the email column of one table<br>
 ⬜ A Unity Catalog SQL function (CREATE FUNCTION)</p>
 <h6 id="new-json-files-land-continuously-in-cloud-storage-the-team-wants-incremental-ingestion-with-schema-inference-and-evolution-processing-each-file-once-what-should-it-use">New JSON files land continuously in cloud storage. The team wants incremental ingestion with schema inference and evolution, processing each file once. What should it use?</h6>
-<p>⬜ A daily COPY INTO command that reloads every file in the folder from scratch<br>
-⬜ <code>spark.read.json</code> on the whole folder every hour, with the output overwritten<br>
+<p>⬜ <code>COPY INTO</code> on a schedule, with <code>FORCE = TRUE</code><br>
+⬜ Structured Streaming with the built-in <code>json</code> file source and a fixed schema<br>
 ⬜ Auto Loader (<code>cloudFiles</code>) in a streaming table or Structured Streaming query<br>
-⬜ A JDBC connection to the storage account that polls for new files</p>
+⬜ <code>read_files</code> in a batch <code>INSERT OVERWRITE</code> query every hour</p>
 <h6 id="a-gold-table-aggregates-daily-totals-and-must-always-reflect-late-arriving-updates-to-earlier-days-refreshed-on-a-schedule-which-object-should-be-defined-in-a-lakeflow-pipeline">A gold table aggregates daily totals and must always reflect late-arriving updates to earlier days, refreshed on a schedule. Which object should be defined in a Lakeflow pipeline?</h6>
 <p>⬜ A materialized view<br>
 ⬜ A streaming table<br>
 ⬜ A temporary view<br>
-⬜ An append-only Delta table</p>
+⬜ A streaming table with <code>AUTO CDC</code></p>
 <h6 id="a-pipeline-must-keep-a-full-history-of-customer-address-changes-from-a-cdc-feed-with-start-and-end-markers-for-each-version-what-should-it-use">A pipeline must keep a full history of customer address changes from a CDC feed, with start and end markers for each version. What should it use?</h6>
 <p>⬜ <code>AUTO CDC</code> with <code>stored_as_scd_type = 1</code><br>
-⬜ A <code>MERGE</code> that overwrites the current row in place<br>
+⬜ <code>MERGE INTO</code> with <code>WHEN MATCHED THEN UPDATE SET *</code><br>
 ⬜ <code>AUTO CDC</code> with <code>stored_as_scd_type = 2</code><br>
-⬜ <code>INSERT OVERWRITE</code> into the target table</p>
+⬜ <code>AUTO CDC</code> with <code>ignore_null_updates = True</code></p>
 <h6 id="a-lakeflow-job-must-run-a-validation-task-then-run-a-load-task-only-if-the-validation-output-says-the-data-is-valid-which-task-type-controls-this-branching">A Lakeflow Job must run a validation task, then run a load task only if the validation output says the data is valid. Which task type controls this branching?</h6>
 <p>⬜ A For each task<br>
-⬜ A Run Job task<br>
+⬜ A Run if setting of <code>All succeeded</code> on the load task<br>
 ⬜ An If/else condition task<br>
-⬜ A SQL alert task on a warehouse</p>
+⬜ A Run job task</p>
 <h6 id="a-job-must-run-the-same-ingestion-notebook-for-each-of-40-source-tables-listed-in-a-parameter-with-limited-parallelism-which-task-type-fits">A job must run the same ingestion notebook for each of 40 source tables listed in a parameter, with limited parallelism. Which task type fits?</h6>
-<p>⬜ Forty separate jobs, each scheduled at the same time<br>
-⬜ An If/else task that checks each table name in turn<br>
+<p>⬜ An If/else condition task with 40 branches<br>
+⬜ A Run job task that starts the same job 40 times<br>
 ⬜ A For each task with a nested task and concurrency<br>
-⬜ A single notebook with a hard-coded loop that runs serially</p>
+⬜ One notebook task with the table list as a task parameter and 40 retries</p>
 <h6 id="a-structured-streaming-query-computes-event-time-windowed-counts-state-keeps-growing-because-of-very-late-events-what-should-be-added">A Structured Streaming query computes event-time windowed counts. State keeps growing because of very late events. What should be added?</h6>
-<p>⬜ Complete output mode with no watermark<br>
+<p>⬜ A longer trigger interval<br>
 ⬜ A watermark on the event-time column<br>
-⬜ A higher <code>spark.sql.shuffle.partitions</code><br>
-⬜ A shorter checkpoint location path</p>
+⬜ <code>outputMode(&quot;complete&quot;)</code><br>
+⬜ The RocksDB state store provider</p>
 <h6 id="a-streaming-job-writes-each-micro-batch-to-a-delta-table-with-merge-and-must-resume-after-failure-without-reprocessing-or-losing-data-what-is-essential">A streaming job writes each micro-batch to a Delta table with MERGE and must resume after failure without reprocessing or losing data. What is essential?</h6>
-<p>⬜ Running the query with trigger once and no checkpoint<br>
-⬜ Sharing one checkpoint location across several queries<br>
-⬜ Deleting the checkpoint after every successful batch<br>
+<p>⬜ The <code>txnAppId</code> option set to a new value at each start<br>
+⬜ <code>delta.enableChangeDataFeed</code> on the target table<br>
+⬜ A watermark on the event-time column<br>
 ⬜ A dedicated checkpoint location for the query</p>
 <h6 id="a-streaming-query-must-write-each-micro-batch-to-two-different-delta-tables-and-a-jdbc-sink-which-api-supports-custom-per-batch-logic-like-this">A streaming query must write each micro-batch to two different Delta tables and a JDBC sink. Which API supports custom per-batch logic like this?</h6>
 <p>⬜ <code>foreachBatch</code> on the writer<br>
-⬜ <code>outputMode('complete')</code> on the reader<br>
-⬜ <code>trigger(availableNow=True)</code> alone<br>
-⬜ <code>spark.readStream.format('rate')</code> source</p>
+⬜ <code>option(&quot;mergeSchema&quot;, &quot;true&quot;)</code> on the writer<br>
+⬜ <code>writeStream.toTable()</code> with three table names<br>
+⬜ <code>transformWithState</code> on the stream</p>
 <h6 id="a-team-wants-unit-tests-that-check-a-pyspark-transformations-output-dataframe-and-schema-against-expected-values-which-utilities-fit">A team wants unit tests that check a PySpark transformation&rsquo;s output DataFrame and schema against expected values. Which utilities fit?</h6>
 <p>⬜ <code>assertDataFrameEqual</code> from <code>pyspark.testing</code> in pytest unit tests<br>
-⬜ <code>display()</code> calls in the notebook, checked by eye after each run<br>
-⬜ SQL alerts that compare row counts once a day in production<br>
-⬜ Spark UI screenshots attached to each pull request for review</p>
+⬜ Pipeline expectations with <code>ON VIOLATION FAIL UPDATE</code><br>
+⬜ <code>DataFrame.summary()</code> compared by hand after each run<br>
+⬜ <code>EXCEPT ALL</code> in a scheduled SQL alert on the production table</p>
 <h6 id="which-output-mode-should-a-streaming-aggregation-use-to-write-only-rows-whose-aggregates-changed-since-the-last-trigger">Which output mode should a streaming aggregation use to write only rows whose aggregates changed since the last trigger?</h6>
 <p>⬜ Update mode<br>
 ⬜ Append mode<br>
 ⬜ Complete mode<br>
-⬜ Overwrite mode</p>
+⬜ Append mode with <code>trigger(availableNow=True)</code></p>
 <hr>
 <h3 id="domain-2-data-ingestion--acquisition-12">Domain 2: Data Ingestion &amp; Acquisition (12%)</h3>
 <hr>
 <h6 id="an-operational-postgresql-databases-inserts-updates-and-deletes-must-be-replicated-continuously-into-the-lakehouse-with-minimal-custom-code-what-should-be-used">An operational PostgreSQL database&rsquo;s inserts, updates and deletes must be replicated continuously into the lakehouse with minimal custom code. What should be used?</h6>
-<p>⬜ A nightly JDBC full-table read that overwrites the target<br>
+<p>⬜ Lakehouse Federation with a foreign catalog for PostgreSQL<br>
 ⬜ A Lakeflow Connect managed connector for PostgreSQL<br>
-⬜ A CSV export to cloud storage ingested with Auto Loader<br>
-⬜ OpenSharing to share the PostgreSQL tables directly</p>
+⬜ Auto Loader on a daily export of the tables<br>
+⬜ Structured Streaming with the JDBC source</p>
 <h6 id="events-arrive-in-an-apache-kafka-topic-and-must-be-ingested-into-a-bronze-streaming-table-what-is-the-correct-approach">Events arrive in an Apache Kafka topic and must be ingested into a bronze streaming table. What is the correct approach?</h6>
 <p>⬜ Read the topic with the Structured Streaming Kafka source (or the Lakeflow Connect Kafka connector)<br>
-⬜ Configure Auto Loader to read the Kafka topic as a cloud storage directory<br>
-⬜ Use COPY INTO with the Kafka bootstrap servers as the source path<br>
-⬜ Query the topic with Lakehouse Federation as if it were a database</p>
+⬜ Read the topic with Auto Loader and <code>cloudFiles.format</code> set to <code>json</code><br>
+⬜ Read the topic with <code>COPY INTO</code> and the consumer group as the source<br>
+⬜ Create a foreign catalog on the Kafka cluster and query the topic</p>
 <h6 id="analysts-need-to-query-tables-in-an-external-mysql-database-from-databricks-without-copying-the-data-governed-by-unity-catalog-permissions-what-should-be-configured">Analysts need to query tables in an external MySQL database from Databricks without copying the data, governed by Unity Catalog permissions. What should be configured?</h6>
-<p>⬜ A Kafka topic that streams every MySQL table change<br>
-⬜ A DBFS mount with the database&rsquo;s credentials<br>
-⬜ A cluster init script that installs MySQL<br>
+<p>⬜ A Lakeflow Connect ingestion pipeline for MySQL<br>
+⬜ An external table with a <code>LOCATION</code> that points to the MySQL server<br>
+⬜ OpenSharing with the MySQL server as the provider<br>
 ⬜ Lakehouse Federation with a foreign catalog</p>
 <h6 id="a-company-needs-to-share-live-delta-tables-with-a-partner-that-doesnt-use-databricks-without-copying-data-which-protocol-fits">A company needs to share live Delta tables with a partner that doesn&rsquo;t use Databricks, without copying data. Which protocol fits?</h6>
-<p>⬜ Exporting nightly CSV files to an FTP server for the partner to download<br>
-⬜ Granting the partner a Unity Catalog user in the company&rsquo;s workspace<br>
-⬜ Replicating the tables to the partner&rsquo;s database with a JDBC job<br>
+<p>⬜ OpenSharing with Databricks-to-Databricks sharing to the partner&rsquo;s metastore ID<br>
+⬜ Lakehouse Federation from the partner&rsquo;s platform to the company&rsquo;s workspace<br>
+⬜ A deep clone of the tables in the partner&rsquo;s cloud storage<br>
 ⬜ OpenSharing (Delta Sharing) with Databricks-to-Open sharing to a token- or OIDC-based recipient</p>
 <h6 id="two-companies-want-to-run-joint-analysis-on-combined-customer-data-without-either-seeing-the-others-raw-records-which-databricks-feature-fits">Two companies want to run joint analysis on combined customer data without either seeing the other&rsquo;s raw records. Which Databricks feature fits?</h6>
-<p>⬜ Lakehouse Federation with a foreign catalog<br>
+<p>⬜ OpenSharing of both customer tables to each company<br>
 ⬜ Databricks Clean Rooms<br>
-⬜ Auto Loader<br>
-⬜ Git folders</p>
+⬜ Dynamic views shared with the partner&rsquo;s recipient<br>
+⬜ Lakehouse Federation with column masks on each side</p>
 <h6 id="a-lakeflow-pipeline-must-process-cdc-changes-incrementally-into-a-target-table-that-other-engines-read-as-apache-iceberg-which-statement-is-correct">A Lakeflow pipeline must process CDC changes incrementally into a target table that other engines read as Apache Iceberg. Which statement is correct?</h6>
-<p>⬜ CDC is supported only into CSV targets, which Iceberg readers can then convert<br>
+<p>⬜ AUTO CDC writes only to Delta tables, and Iceberg needs a nightly <code>CONVERT</code> job<br>
 ⬜ AUTO CDC can process changes incrementally into Delta or Iceberg target tables<br>
-⬜ Iceberg targets require exporting each micro-batch to Parquet by a separate script<br>
-⬜ AUTO CDC works only for batch reloads and never for incremental change processing</p>
+⬜ An Iceberg target needs <code>AUTO CDC FROM SNAPSHOT</code>, since change feeds aren&rsquo;t supported<br>
+⬜ An Iceberg target supports SCD type 1 only through <code>INSERT OVERWRITE</code></p>
 <h6 id="which-file-formats-and-sources-can-auto-loader-ingest-pick-the-best-statement">Which file formats and sources can Auto Loader ingest? Pick the BEST statement.</h6>
-<p>⬜ Only Delta tables from Unity Catalog volumes, and nothing from external storage<br>
-⬜ Only Kafka and Kinesis streams, since Auto Loader is a message-bus connector<br>
+<p>⬜ JSON, CSV and Parquet files from cloud storage, and topics from Apache Kafka<br>
+⬜ JSON, CSV and Avro files, but not images or PDFs, because it can&rsquo;t read binary files<br>
 ⬜ JSON, CSV, Parquet, Avro, ORC, XML, text and binary files from cloud storage<br>
-⬜ Only CSV files under 1 GB, uploaded through the Databricks workspace UI</p>
+⬜ Delta tables and Parquet files from other workspaces, with their transaction logs</p>
 <hr>
 <h3 id="domain-3-data-manipulation-12">Domain 3: Data Manipulation (12%)</h3>
 <hr>
 <h6 id="raw-json-payloads-of-varying-shape-are-stored-as-strings-the-team-wants-efficient-storage-and-fast-field-extraction-without-a-fixed-schema-what-should-it-do">Raw JSON payloads of varying shape are stored as strings. The team wants efficient storage and fast field extraction without a fixed schema. What should it do?</h6>
-<p>⬜ Keep the JSON as STRING and use <code>regexp_extract</code> to pull out each field at query time<br>
-⬜ Explode the JSON into one row per key using a fixed STRUCT schema defined up front<br>
-⬜ Convert the JSON to Parquet with a strict, fixed schema before ingesting the data<br>
+<p>⬜ Keep the payloads as <code>STRING</code> and use <code>get_json_object</code> in each query<br>
+⬜ Parse the payloads into a <code>STRUCT</code> with <code>from_json</code> and a schema that lists every field<br>
+⬜ Parse the payloads into a <code>MAP&lt;STRING, STRING&gt;</code> column<br>
 ⬜ Parse the payloads into a VARIANT column with <code>parse_json</code> and extract fields with <code>variant_get</code> or path syntax</p>
 <h6 id="a-pipeline-must-classify-support-tickets-by-topic-using-a-model-serving-endpoint-directly-in-sql-during-transformation-which-function-fits">A pipeline must classify support tickets by topic using a model serving endpoint, directly in SQL during transformation. Which function fits?</h6>
-<p>⬜ <code>from_json</code><br>
-⬜ <code>explode</code><br>
-⬜ <code>date_trunc</code><br>
+<p>⬜ <code>ai_forecast</code><br>
+⬜ <code>http_request</code><br>
+⬜ <code>vector_search</code><br>
 ⬜ <code>ai_query</code></p>
 <h6 id="records-with-a-null-order_id-must-be-dropped-from-a-pipeline-table-while-the-pipeline-keeps-running-and-reports-how-many-were-dropped-which-expectation-fits">Records with a null <code>order_id</code> must be dropped from a pipeline table, while the pipeline keeps running and reports how many were dropped. Which expectation fits?</h6>
-<p>⬜ <code>EXPECT (order_id IS NOT NULL)</code> with no violation action<br>
+<p>⬜ <code>EXPECT (order_id IS NOT NULL)</code><br>
 ⬜ <code>EXPECT (order_id IS NOT NULL) ON VIOLATION DROP ROW</code><br>
 ⬜ <code>EXPECT (order_id IS NOT NULL) ON VIOLATION FAIL UPDATE</code><br>
-⬜ A CHECK constraint that rejects the whole batch</p>
+⬜ <code>EXPECT (order_id IS NULL) ON VIOLATION DROP ROW</code></p>
 <h6 id="invalid-records-must-be-kept-for-review-in-a-separate-table-instead-of-being-lost-what-is-the-recommended-pattern">Invalid records must be kept for review in a separate table instead of being lost. What is the recommended pattern?</h6>
-<p>⬜ Delete the invalid records with VACUUM after each update completes<br>
+<p>⬜ Use <code>ON VIOLATION DROP ROW</code> and read the dropped records from the event log<br>
 ⬜ Route the records that fail expectations to a separate quarantine table<br>
-⬜ Disable expectations and fix data quality later with manual SQL edits<br>
-⬜ Raise an exception in a UDF so that the pipeline retries the records</p>
+⬜ Use <code>ON VIOLATION FAIL UPDATE</code> and restart the update after a fix<br>
+⬜ Use <code>cloudFiles.schemaEvolutionMode = rescue</code> to collect the invalid records</p>
 <h6 id="for-each-customer-the-latest-order-must-be-selected-from-an-orders-table-which-approach-fits-best-in-spark-sql">For each customer, the latest order must be selected from an orders table. Which approach fits BEST in Spark SQL?</h6>
-<p>⬜ A GROUP BY customer with an ORDER BY order date in the same subquery<br>
-⬜ A CROSS JOIN between orders and customers, filtered on the maximum ID<br>
-⬜ A UNION of one query per customer, each written with LIMIT 1<br>
+<p>⬜ <code>rank()</code> over a window ordered by order date descending with no partition, keeping rank 1<br>
+⬜ <code>max(order_date)</code> with <code>GROUP BY</code> customer, and the other columns taken with <code>any_value</code><br>
+⬜ <code>lag()</code> over a window partitioned by customer, keeping rows where it isn&rsquo;t null<br>
 ⬜ <code>row_number()</code> over a window partitioned by customer and ordered by order date descending, keeping row 1</p>
 <h6 id="a-large-fact-table-is-joined-with-a-small-dimension-table-and-the-query-profile-shows-a-large-shuffle-which-optimization-should-be-considered">A large fact table is joined with a small dimension table, and the query profile shows a large shuffle. Which optimization should be considered?</h6>
 <p>⬜ A broadcast hash join (for example with a BROADCAST hint) so the small table is sent to every executor<br>
-⬜ A sort-merge join that shuffles both tables, chosen even for the small table<br>
-⬜ A Cartesian join followed by a filter, so that the small table is not shuffled<br>
-⬜ Converting the small dimension table to CSV, so the join becomes much cheaper</p>
+⬜ A shuffle hash join, so that both tables are partitioned by the join key<br>
+⬜ A higher <code>spark.sql.shuffle.partitions</code>, so that the shuffle is split into smaller tasks<br>
+⬜ A sort-merge join hint on the fact table</p>
 <h6 id="a-pipeline-needs-to-deduplicate-a-streaming-feed-on-event_id-while-bounding-state-which-approach-fits">A pipeline needs to deduplicate a streaming feed on <code>event_id</code> while bounding state. Which approach fits?</h6>
 <p>⬜ <code>dropDuplicatesWithinWatermark</code> on <code>event_id</code><br>
-⬜ <code>dropDuplicates</code> on <code>event_id</code> with no watermark, keeping all state forever<br>
-⬜ A daily batch job that deletes duplicates from the target table later<br>
-⬜ <code>A UNION ALL</code> with the previous micro-batch to cancel out the duplicates</p>
+⬜ <code>dropDuplicates</code> on <code>event_id</code> without a watermark<br>
+⬜ <code>withWatermark</code> followed by an aggregation in complete mode<br>
+⬜ <code>distinct()</code> inside <code>foreachBatch</code></p>
 <hr>
 <h3 id="domain-4-monitoring-and-alerting-10">Domain 4: Monitoring and Alerting (10%)</h3>
 <hr>
 <h6 id="the-finance-team-wants-dbu-consumption-by-job-and-sku-for-the-last-30-days-queried-with-sql-which-source-fits">The finance team wants DBU consumption by job and SKU for the last 30 days, queried with SQL. Which source fits?</h6>
-<p>⬜ The Spark UI of each job run<br>
-⬜ The cluster event log of each cluster in the workspace<br>
-⬜ The DBFS root of the workspace<br>
+<p>⬜ The <code>system.lakeflow.job_run_timeline</code> system table<br>
+⬜ The <code>system.compute.clusters</code> system table<br>
+⬜ The <code>system.billing.list_prices</code> system table<br>
 ⬜ The <code>system.billing.usage</code> system table</p>
 <h6 id="which-source-records-each-pipeline-updates-flow-progress-data-quality-expectation-results-and-errors-for-a-lakeflow-pipeline">Which source records each pipeline update&rsquo;s flow progress, data quality expectation results and errors for a Lakeflow pipeline?</h6>
 <p>⬜ The pipeline event log<br>
-⬜ The <code>system.billing.usage</code> table<br>
-⬜ The workspace audit log only<br>
-⬜ The Git folder history</p>
+⬜ The <code>system.lakeflow.pipeline_update_timeline</code> table<br>
+⬜ The <code>system.query.history</code> table<br>
+⬜ The compute event log</p>
 <h6 id="a-data-quality-metric-computed-by-a-sql-query-must-notify-the-team-when-a-threshold-is-crossed-on-a-schedule-what-should-be-used">A data quality metric computed by a SQL query must notify the team when a threshold is crossed, on a schedule. What should be used?</h6>
-<p>⬜ A cluster init script that sends an email on startup<br>
+<p>⬜ A pipeline expectation with <code>ON VIOLATION FAIL UPDATE</code><br>
 ⬜ A scheduled Databricks SQL alert<br>
-⬜ A Git folder webhook that fires on every commit<br>
-⬜ A Delta table property set on the table</p>
+⬜ A run duration threshold on a Lakeflow Job<br>
+⬜ A dashboard subscription for the team</p>
 <h6 id="an-engineer-wants-to-list-recent-failed-runs-of-a-job-from-a-script-and-retrieve-their-error-states-what-should-be-used">An engineer wants to list recent failed runs of a job from a script and retrieve their error states. What should be used?</h6>
-<p>⬜ The Spark UI&rsquo;s SQL tab for each of the failed runs<br>
+<p>⬜ The pipeline event log queried with <code>event_log()</code><br>
 ⬜ The Jobs API runs list and get-run endpoints<br>
-⬜ A SELECT on the bronze table the job loads<br>
-⬜ The cluster&rsquo;s driver logs saved to DBFS only</p>
+⬜ The Clusters API events endpoint<br>
+⬜ The <code>DESCRIBE HISTORY</code> output of the target table</p>
 <h6 id="security-wants-to-audit-who-accessed-which-tables-and-when-across-workspaces-using-sql-which-source-fits">Security wants to audit who accessed which tables and when across workspaces, using SQL. Which source fits?</h6>
-<p>⬜ The <code>system.billing.usage</code> system table<br>
-⬜ The pipeline event log of each pipeline<br>
-⬜ The Spark UI&rsquo;s Environment tab<br>
+<p>⬜ The <code>system.access.table_lineage</code> system table<br>
+⬜ The <code>system.query.history</code> system table<br>
+⬜ The <code>information_schema.table_privileges</code> view<br>
 ⬜ The <code>system.access.audit</code> system table</p>
 <h6 id="which-system-tables-help-monitor-lakeflow-jobs-runs-and-task-durations-across-the-account">Which system tables help monitor Lakeflow Jobs runs and task durations across the account?</h6>
-<p>⬜ The <code>system.billing.list_prices</code> table only<br>
+<p>⬜ The <code>system.compute.node_timeline</code> table<br>
 ⬜ The <code>system.lakeflow</code> job and run tables<br>
-⬜ The <code>information_schema.columns</code> view<br>
-⬜ The <code>system.access.table_lineage</code> table only</p>
+⬜ The <code>system.access.audit</code> table<br>
+⬜ The <code>system.query.history</code> table</p>
 <hr>
 <h3 id="domain-5-cost--performance-optimization-15">Domain 5: Cost &amp; Performance Optimization (15%)</h3>
 <hr>
 <h6 id="which-feature-runs-optimize-and-vacuum-automatically-on-unity-catalog-managed-tables-so-teams-dont-have-to-schedule-maintenance">Which feature runs OPTIMIZE and VACUUM automatically on Unity Catalog managed tables, so teams don&rsquo;t have to schedule maintenance?</h6>
-<p>⬜ Deletion vectors<br>
+<p>⬜ Liquid clustering<br>
 ⬜ Predictive Optimization<br>
-⬜ Change Data Feed on each table<br>
-⬜ Disk cache</p>
+⬜ Auto compaction<br>
+⬜ Optimized writes</p>
 <h6 id="a-large-table-is-filtered-by-different-columns-over-time-and-partitioning-has-caused-small-files-and-skew-what-is-the-recommended-layout-approach">A large table is filtered by different columns over time, and partitioning has caused small files and skew. What is the recommended layout approach?</h6>
-<p>⬜ Partition by every filter column to create as many directories as possible<br>
-⬜ Z-ORDER by all columns every hour, combined with fine-grained partitioning<br>
+<p>⬜ Partition by date and run <code>OPTIMIZE ... ZORDER BY</code> on the other filter columns<br>
+⬜ Hive-style partitions on the most selective column, with optimized writes<br>
 ⬜ Liquid clustering (CLUSTER BY, or CLUSTER BY AUTO) instead of partitioning or Z-ORDER<br>
-⬜ Convert the table to CSV, so that queries can skip files by their file name</p>
+⬜ Bucketing on the join keys, with <code>ANALYZE TABLE</code> after each load</p>
 <h6 id="frequent-small-updates-and-deletes-on-a-large-delta-table-are-slow-because-whole-files-are-rewritten-which-feature-reduces-this-cost">Frequent small updates and deletes on a large Delta table are slow because whole files are rewritten. Which feature reduces this cost?</h6>
-<p>⬜ Change Data Feed<br>
+<p>⬜ Optimized writes<br>
 ⬜ Deletion vectors<br>
-⬜ Disk cache<br>
-⬜ VACUUM with zero retention</p>
+⬜ Row tracking<br>
+⬜ Partitioning by the updated key</p>
 <h6 id="downstream-jobs-must-process-only-rows-that-were-inserted-updated-or-deleted-in-a-delta-table-since-their-last-run-which-feature-fits">Downstream jobs must process only rows that were inserted, updated or deleted in a Delta table since their last run. Which feature fits?</h6>
-<p>⬜ Time travel to the previous version, then a full comparison of both versions<br>
-⬜ A full table scan on every run, followed by a <code>MERGE</code> of the whole dataset<br>
+<p>⬜ Time travel, comparing the current version with the last one using <code>EXCEPT</code><br>
+⬜ Row tracking, read through the <code>_metadata</code> column<br>
 ⬜ Change Data Feed (<code>delta.enableChangeDataFeed = true</code>) read with <code>table_changes</code> or <code>readChangeFeed</code><br>
-⬜ The disk cache, which keeps track of which rows changed since the last read</p>
+⬜ <code>DESCRIBE HISTORY</code>, filtered on the last version</p>
 <h6 id="repeated-reads-of-the-same-remote-parquetdelta-data-on-a-cluster-are-slow-which-feature-keeps-copies-of-the-data-on-local-ssds-of-the-workers">Repeated reads of the same remote Parquet/Delta data on a cluster are slow. Which feature keeps copies of the data on local SSDs of the workers?</h6>
-<p>⬜ Spark <code>cache()</code> on every DataFrame in memory<br>
-⬜ Change Data Feed<br>
-⬜ Lakehouse Federation<br>
+<p>⬜ Spark cache with <code>CACHE TABLE</code><br>
+⬜ The query result cache of a SQL warehouse<br>
+⬜ Photon<br>
 ⬜ The disk cache</p>
 <h6 id="a-sql-query-is-slow-and-the-engineer-wants-to-see-which-operators-read-the-most-data-whether-files-were-pruned-and-which-join-strategies-ran-what-should-they-open">A SQL query is slow, and the engineer wants to see which operators read the most data, whether files were pruned and which join strategies ran. What should they open?</h6>
-<p>⬜ The billing system table<br>
-⬜ The Git folder history<br>
-⬜ The cluster policy JSON<br>
+<p>⬜ The pipeline graph<br>
+⬜ The <code>DESCRIBE DETAIL</code> output of the table<br>
+⬜ The output of <code>EXPLAIN</code><br>
 ⬜ The query profile</p>
 <h6 id="a-50-gb-table-is-queried-by-many-different-columns-should-it-be-partitioned">A 50 GB table is queried by many different columns. Should it be partitioned?</h6>
-<p>⬜ Yes; every table should be partitioned by date regardless of its size<br>
+<p>⬜ Yes, by date, so that each day&rsquo;s data sits in its own directory<br>
 ⬜ No; tables under about 1 TB rarely need partitions<br>
-⬜ Yes; partition by each high-cardinality column to maximize file skipping<br>
-⬜ No; partitioning is never supported for Delta tables in Unity Catalog</p>
+⬜ Yes, by the column with the most distinct values, to skip more files<br>
+⬜ No, because partitioned tables can&rsquo;t be Unity Catalog managed tables</p>
 <h6 id="which-statement-explains-why-unity-catalog-managed-tables-reduce-operational-overhead">Which statement explains why Unity Catalog managed tables reduce operational overhead?</h6>
-<p>⬜ They can only be read by Databricks, so that no external engines can ever access them<br>
+<p>⬜ Data files stay in the team&rsquo;s own bucket path, which lets Databricks skip maintenance<br>
 ⬜ Databricks manages their storage and lifecycle, enabling features like Predictive Optimization<br>
-⬜ They never store data files, keeping every record inside the metastore database<br>
-⬜ They disable time travel and history to save storage and avoid any maintenance</p>
+⬜ Dropping them keeps the data files, so no backup is ever needed<br>
+⬜ They&rsquo;re updated only by pipelines, which removes concurrent writes</p>
 <h6 id="a-serverless-job-processes-very-large-datasets-overnight-and-cost-matters-more-than-startup-speed-what-setting-is-relevant">A serverless job processes very large datasets overnight, and cost matters more than startup speed. What setting is relevant?</h6>
 <p>⬜ Use the standard (cost-optimized) performance mode for the serverless job<br>
-⬜ Enable Photon on the job&rsquo;s interactive cluster and keep it running all night<br>
-⬜ Set the job to retry indefinitely with no timeout, so it finishes eventually<br>
-⬜ Disable the serverless environment and install all libraries with init scripts</p>
+⬜ Use the performance-optimized mode and a higher retry limit<br>
+⬜ Use the High memory setting for the notebook<br>
+⬜ Use a job cluster policy with spot instances</p>
 <hr>
 <h3 id="domain-6-ensuring-data-security-and-compliance-8">Domain 6: Ensuring Data Security and Compliance (8%)</h3>
 <hr>
 <h6 id="analysts-need-read-access-to-all-current-and-future-tables-in-the-sales-schema-and-nothing-else-what-should-be-granted">Analysts need read access to all current and future tables in the sales schema, and nothing else. What should be granted?</h6>
-<p>⬜ ALL PRIVILEGES on the metastore for every analyst<br>
-⬜ MANAGE on every table individually<br>
+<p>⬜ USE CATALOG and SELECT on the catalog<br>
+⬜ USE SCHEMA on the schema and SELECT on each current table<br>
 ⬜ USE CATALOG, USE SCHEMA and SELECT on the schema<br>
-⬜ SELECT on the catalog with no USE privileges</p>
+⬜ BROWSE on the catalog and SELECT on the schema</p>
 <h6 id="hundreds-of-tables-have-columns-tagged-as-pii-with-governed-tags-masks-should-apply-automatically-to-every-tagged-column-including-new-ones-what-should-be-used">Hundreds of tables have columns tagged as PII with governed tags. Masks should apply automatically to every tagged column, including new ones. What should be used?</h6>
-<p>⬜ A separate column mask function attached manually to each column<br>
+<p>⬜ A column mask set with <code>ALTER TABLE ... SET MASK</code> on each tagged column<br>
 ⬜ Tag-based ABAC policies that apply column masks<br>
-⬜ A view per table that hides the PII columns from analysts<br>
-⬜ A cluster policy that blocks access to tables containing PII</p>
+⬜ Dynamic views over each table that call <code>is_account_group_member()</code><br>
+⬜ Row filters on each table that test for the PII tag</p>
 <h6 id="sales-reps-should-see-only-rows-for-their-own-region-in-a-table-which-unity-catalog-feature-fits">Sales reps should see only rows for their own region in a table. Which Unity Catalog feature fits?</h6>
-<p>⬜ A column mask on the region column<br>
-⬜ A table comment that describes the access rule<br>
+<p>⬜ A column mask that returns null for other regions<br>
+⬜ A partition on region, with SELECT granted for each partition<br>
 ⬜ A row filter function applied to the table<br>
-⬜ A Delta CHECK constraint on region</p>
+⬜ A governed tag on the region column with no policy</p>
 <h6 id="a-gdpr-erasure-request-requires-deleting-a-customers-records-from-a-delta-table-so-the-data-cant-be-recovered-what-must-be-done">A GDPR erasure request requires deleting a customer&rsquo;s records from a Delta table so the data can&rsquo;t be recovered. What must be done?</h6>
-<p>⬜ <code>DELETE</code> the rows only, since time travel never keeps any earlier versions<br>
-⬜ Add a deleted flag column and filter it out in every downstream query<br>
+<p>⬜ <code>DELETE</code> the rows, then run <code>OPTIMIZE</code> on the table<br>
+⬜ <code>DELETE</code> the rows, then run <code>RESTORE</code> to the latest version<br>
 ⬜ <code>DELETE</code> the rows, then run <code>VACUUM</code> after the retention period so old files with the data are removed<br>
-⬜ Rename the table so that analysts can no longer find the customer&rsquo;s data</p>
+⬜ Overwrite the customer&rsquo;s columns with null using <code>UPDATE</code></p>
 <h6 id="which-technique-replaces-an-identifier-such-as-an-email-with-a-consistent-token-so-records-can-still-be-joined-without-exposing-the-original-value">Which technique replaces an identifier such as an email with a consistent token so records can still be joined, without exposing the original value?</h6>
-<p>⬜ Suppression, removing the column from all of the tables<br>
-⬜ Generalization, replacing exact ages with age bands<br>
+<p>⬜ Generalization, replacing exact values with ranges<br>
+⬜ Redaction with a fixed value such as <code>***</code><br>
 ⬜ Pseudonymization with salted hashes or tokens<br>
-⬜ Encryption in transit with TLS between the clients</p>
+⬜ Random noise added to the values</p>
 <hr>
 <h3 id="domain-7-data-governance-5">Domain 7: Data Governance (5%)</h3>
 <hr>
 <h6 id="how-do-privileges-granted-on-a-catalog-apply-to-the-schemas-and-tables-inside-it">How do privileges granted on a catalog apply to the schemas and tables inside it?</h6>
-<p>⬜ They apply only to the catalog object itself, never to its child objects<br>
-⬜ They must be copied manually to each table whenever a table is created<br>
+<p>⬜ They apply to child objects that exist now, but not to ones created later<br>
+⬜ They apply only after USE SCHEMA is granted on each table<br>
 ⬜ They&rsquo;re inherited by all current and future child objects in the catalog<br>
-⬜ They&rsquo;re inherited only by tables whose names start with the catalog name</p>
+⬜ They apply to schemas, while tables need their own grants</p>
 <h6 id="which-features-add-metadata-to-unity-catalog-objects-to-improve-discoverability-in-catalog-explorer-and-search-pick-the-best-answer">Which features add metadata to Unity Catalog objects to improve discoverability in Catalog Explorer and search? Pick the BEST answer.</h6>
 <p>⬜ Comments and tags on securable objects<br>
-⬜ Cluster policies and instance pools<br>
-⬜ Spark configuration properties<br>
-⬜ Job parameters and task values</p>
+⬜ Table properties and Delta table features<br>
+⬜ Primary key and foreign key constraints<br>
+⬜ Row filters and column masks</p>
 <h6 id="an-organization-wants-a-controlled-set-of-tag-keys-and-allowed-values-such-as-data_classification--pii-confidential-public-that-only-approved-users-can-assign-what-should-it-use">An organization wants a controlled set of tag keys and allowed values (such as <code>data_classification = pii</code>, confidential, public) that only approved users can assign. What should it use?</h6>
-<p>⬜ Free-form table comments<br>
+<p>⬜ Comments generated with AI in Catalog Explorer<br>
 ⬜ Account-level governed tags<br>
-⬜ Workspace folder names<br>
-⬜ Job tags on each scheduled job</p>
+⬜ Table properties set with <code>ALTER TABLE ... SET TBLPROPERTIES</code><br>
+⬜ Custom tags on compute, enforced by a compute policy</p>
 <hr>
 <h3 id="domain-8-debugging-and-deploying-10">Domain 8: Debugging and Deploying (10%)</h3>
 <hr>
 <h6 id="a-spark-job-is-slow-and-one-stage-has-a-few-tasks-that-take-far-longer-than-the-rest-where-should-the-engineer-look-first-and-what-is-the-likely-cause">A Spark job is slow, and one stage has a few tasks that take far longer than the rest. Where should the engineer look first, and what is the likely cause?</h6>
 <p>⬜ The Spark UI stage details; data skew causes a few long-running tasks<br>
-⬜ The Git folder history; a recent commit added too many notebook comments<br>
-⬜ The billing system table; the job&rsquo;s DBU price changed during the run<br>
-⬜ The workspace audit log; another user viewed the job&rsquo;s output table</p>
+⬜ The query history; the query was queued behind other queries<br>
+⬜ The Spark UI storage tab; cached data was evicted from memory<br>
+⬜ The compute event log; autoscaling added workers during the stage</p>
 <h6 id="a-multi-task-job-failed-at-the-fourth-of-six-tasks-because-of-a-bad-parameter-how-can-it-be-rerun-efficiently">A multi-task job failed at the fourth of six tasks because of a bad parameter. How can it be rerun efficiently?</h6>
-<p>⬜ Delete the job and recreate it from scratch, then run all six tasks again<br>
-⬜ Run each remaining task manually in a notebook and copy the results across<br>
-⬜ Wait for the next scheduled run, since failed runs can&rsquo;t be continued<br>
+<p>⬜ Use Run now with different parameters, which skips tasks that succeeded before<br>
+⬜ Set a retry policy on the fourth task and wait for the next scheduled run<br>
+⬜ Clone the job, remove the first three tasks and run the clone<br>
 ⬜ Repair the run, rerunning only the failed and dependent tasks, with parameter overrides if needed</p>
 <h6 id="a-bundle-should-deploy-with-per-user-resource-names-and-paused-schedules-in-dev-but-with-production-settings-in-prod-which-feature-supports-this">A bundle should deploy with per-user resource names and paused schedules in dev, but with production settings in prod. Which feature supports this?</h6>
 <p>⬜ Bundle deployment modes set on each target<br>
-⬜ Cluster policies with different names in each workspace<br>
-⬜ Separate Git repositories copied for every environment<br>
-⬜ Notebook widgets that switch the environment at runtime</p>
+⬜ Bundle artifacts defined once for each environment<br>
+⬜ Permissions set at the top level of the bundle<br>
+⬜ Custom variables with a different <code>--var</code> value in each deployment</p>
 <h6 id="notebooks-and-code-should-be-version-controlled-and-deployed-to-a-production-workspace-from-the-main-branch-after-pull-request-review-which-features-support-this">Notebooks and code should be version-controlled and deployed to a production workspace from the main branch after pull request review. Which features support this?</h6>
-<p>⬜ Exporting notebooks as HTML and emailing them to the production admins<br>
-⬜ Editing production notebooks directly, with workspace history as backup<br>
+<p>⬜ Databricks Git folders, with each developer committing directly to main<br>
+⬜ Notebook version history, with restore points before each release<br>
 ⬜ Databricks Git folders with a CI/CD pipeline (for example GitHub Actions) deploying from main<br>
-⬜ Storing notebooks in DBFS and copying them with a cron job on a laptop</p>
+⬜ A workspace export with the Databricks CLI, run from a developer&rsquo;s branch</p>
 <h6 id="a-job-fails-with-an-error-only-on-one-cluster-which-sources-help-find-the-root-cause-pick-the-best-answer">A job fails with an error only on one cluster. Which sources help find the root cause? Pick the BEST answer.</h6>
-<p>⬜ The workspace&rsquo;s billing invoice and price list<br>
-⬜ The Unity Catalog lineage graph of the tables<br>
+<p>⬜ <code>system.billing.usage</code> and <code>system.billing.list_prices</code><br>
+⬜ The query result cache and query history of a SQL warehouse<br>
 ⬜ Driver and executor logs, Spark UI and event log<br>
-⬜ The account console&rsquo;s user management page</p>
+⬜ <code>DESCRIBE HISTORY</code> and <code>DESCRIBE DETAIL</code> of the target table</p>
 <h6 id="a-bundle-deployed-job-fails-because-a-library-version-conflicts-with-one-preinstalled-in-the-runtime-what-is-the-best-fix">A bundle-deployed job fails because a library version conflicts with one preinstalled in the runtime. What is the BEST fix?</h6>
 <p>⬜ Pin compatible versions in the bundle&rsquo;s library dependencies and redeploy<br>
-⬜ Remove all version pins so that pip picks whatever version is newest<br>
-⬜ Install the library manually on the driver with %sh after every run<br>
-⬜ Switch the job to run on an unsupported, very old Databricks Runtime</p>
+⬜ Set <code>mode: development</code> on the target and redeploy<br>
+⬜ Add the library twice, once in the job and once in the notebook with <code>%pip</code><br>
+⬜ Increase the task&rsquo;s retries so that the install succeeds later</p>
 <hr>
 <h3 id="domain-9-data-modeling-5">Domain 9: Data Modeling (5%)</h3>
 <hr>
 <h6 id="bi-users-need-consistent-governed-definitions-of-measures-such-as-revenue-and-margin-reused-across-dashboards-and-tools-what-should-be-created">BI users need consistent, governed definitions of measures such as revenue and margin, reused across dashboards and tools. What should be created?</h6>
-<p>⬜ Temporary views in each notebook<br>
-⬜ Cluster-scoped init scripts<br>
-⬜ Unmanaged tables in DBFS<br>
+<p>⬜ Materialized views, with one for each dashboard<br>
+⬜ SQL UDFs that calculate revenue and margin per row<br>
+⬜ Genie instructions that describe how to calculate revenue<br>
 ⬜ Unity Catalog metric views</p>
 <h6 id="which-modeling-approach-suits-analytical-workloads-with-facts-such-as-sales-and-descriptive-attributes-such-as-customer-and-product">Which modeling approach suits analytical workloads with facts (such as sales) and descriptive attributes (such as customer and product)?</h6>
-<p>⬜ A single wide table with every attribute nested in a JSON column<br>
-⬜ A key-value table with one row for each attribute of each record<br>
+<p>⬜ A fully normalized model in third normal form<br>
+⬜ A data vault with hubs, links and satellites<br>
 ⬜ A star schema with fact and dimension tables<br>
-⬜ A fully normalized OLTP schema with dozens of joins per query</p>
+⬜ One bronze table per source system</p>
 <h6 id="a-large-table-has-accumulated-many-small-files-from-frequent-streaming-writes-how-should-it-be-compacted">A large table has accumulated many small files from frequent streaming writes. How should it be compacted?</h6>
 <p>⬜ Run OPTIMIZE (or rely on auto compaction and Predictive Optimization) to combine small files<br>
-⬜ Run VACUUM with zero retention to merge the small files together<br>
-⬜ Increase the number of partitions so each file becomes smaller<br>
-⬜ Convert the table to JSON, which stores small files more efficiently</p>
+⬜ Run <code>VACUUM</code> to merge the small files<br>
+⬜ Run <code>ANALYZE TABLE</code> to rebuild the file statistics<br>
+⬜ Run <code>REFRESH TABLE</code> to reload the file list</p>
 </div>
 <hr>
 <br/>
