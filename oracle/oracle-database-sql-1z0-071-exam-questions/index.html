@@ -15,7 +15,7 @@
 <meta property="og:url" content="https://codingnconcepts.com/oracle/oracle-database-sql-1z0-071-exam-questions/" />
 <meta property="og:image" content="https://codingnconcepts.com/img/badge/oracle-database.png" />
 <meta property="article:published_time" content="2026-11-17T00:00:00+00:00" />
-<meta property="article:modified_time" content="2026-12-22T00:00:00+00:00" />
+<meta property="article:modified_time" content="2026-12-25T00:00:00+00:00" />
 <meta property="og:site_name" content="CodingNConcepts" />
 
 <meta property="article:author" content="https://www.facebook.com/codingnconcepts" />
@@ -87,7 +87,7 @@
     "copyrightYear": "2026",
     "dateCreated": "2026-11-17T00:00:00.00Z",
     "datePublished": "2026-11-17T00:00:00.00Z",
-    "dateModified": "2026-12-22T00:00:00.00Z",
+    "dateModified": "2026-12-25T00:00:00.00Z",
     "publisher":{
         "@type":"Organization",
         "name": "Coding N Concepts",
@@ -101,7 +101,7 @@
     },
     "image": ["https://codingnconcepts.com/img/badge/oracle-database.png"],
     "url": "https://codingnconcepts.com/oracle/oracle-database-sql-1z0-071-exam-questions/",
-    "wordCount": 3352 ,
+    "wordCount": 3528 ,
     "genre": ["Oracle","OCI","Certification","AI","SQL","Oracle Database","AI Agents"],
     "keywords":  null 
 }
@@ -367,7 +367,7 @@
 </div>
 <div class="meta__item-datetime meta__item">
 	<svg class="meta__icon icon icon-time" width="16" height="14" viewBox="0 0 30 28"><path d="M15 0C7 0 1 6 1 14s6 14 14 14 14-6 14-14S23 0 15 0zm0 25C9 25 4 20 4 14S9 3 15 3s11 5 11 11-5 11-11 11zm1-18h-2v8.4l6.8 4.4L22 18l-6-3.8V7z"/></svg>
-	<time class="meta__text" datetime="2026-12-22T00:00:00Z">Last Modified: Dec 22, 2026</time>
+	<time class="meta__text" datetime="2026-12-25T00:00:00Z">Last Modified: Dec 25, 2026</time>
 </div>
 
 <div class="meta__item-categories meta__item">
@@ -418,7 +418,7 @@
 <p><strong>Note:</strong> <em>The questions follow the current exam, <strong>1Z0-071</strong> (Oracle Database SQL), and its sixteen official exam topics.</em></p>
 <h2 id="online-practice-exams">Online Practice Exams</h2>
 <hr>
-<p><strong>Take all 63 questions as a timed online practice test in the real test format:-</strong></p>
+<p><strong>Take these 63 questions, plus 126 more questions in 2 more practice tests, as timed online practice exams in the real exam format:-</strong></p>
 
 <div class="notices free" ><p>Free <a href="https://exams.codingnconcepts.com/c/oracle-database-sql-1z0-071">Oracle Database SQL (1Z0-071) Online Practice Exam</a></p>
 </div>
@@ -535,142 +535,142 @@ div[autonumbering] p { font-size: 15px;}
 <h3 id="domain-1-relational-database-concepts">Domain 1: Relational Database concepts</h3>
 <hr>
 <h6 id="an-erd-shows-a-one-to-many-relationship-between-department-and-employee-how-is-that-relationship-normally-implemented-in-the-tables">An ERD shows a one-to-many relationship between DEPARTMENT and EMPLOYEE. How is that relationship normally implemented in the tables?</h6>
-<p>⬜ As a view joining the two tables<br>
-⬜ As a foreign key in EMPLOYEES<br>
-⬜ As a sequence shared by both tables<br>
-⬜ As one combined table that repeats the department data in every employee row</p>
+<p>⬜ As a foreign key in <code>DEPARTMENTS</code><br>
+⬜ As a foreign key in <code>EMPLOYEES</code><br>
+⬜ As a junction table with two foreign keys<br>
+⬜ As a unique constraint on the department ID in <code>EMPLOYEES</code></p>
 <h6 id="which-statement-best-describes-sql-in-oracle-database">Which statement best describes SQL in Oracle Database?</h6>
-<p>⬜ A procedural language where you code loops to read each row<br>
-⬜ A storage format for the database&rsquo;s data files<br>
+<p>⬜ A procedural language that adds loops and variables to queries<br>
+⬜ A command-line tool for running queries and scripts<br>
 ⬜ A set-based, declarative language<br>
-⬜ A language used only by database administrators</p>
+⬜ A language that needs to be told which index to use for each query</p>
 <h6 id="which-statement-is-a-transaction-control-statement">Which statement is a transaction control statement?</h6>
 <p>⬜ <code>TRUNCATE TABLE</code><br>
 ⬜ <code>MERGE</code><br>
-⬜ <code>GRANT</code><br>
+⬜ <code>ALTER SESSION</code><br>
 ⬜ <code>SAVEPOINT</code></p>
 <hr>
 <h3 id="domain-2-retrieving-data-using-the-sql-select-statement">Domain 2: Retrieving Data using the SQL SELECT Statement</h3>
 <hr>
-<h6 id="which-select-list-item-produces-a-column-heading-of-annual-pay-with-the-space-and-mixed-case-kept">Which SELECT list item produces a column heading of Annual Pay, with the space and mixed case kept?</h6>
+<h6 id="which-select-list-item-produces-a-column-heading-of-annual-pay-with-the-space-and-mixed-case-kept">Which <code>SELECT</code> list item produces a column heading of Annual Pay, with the space and mixed case kept?</h6>
 <p>⬜ <code>salary * 12 AS Annual Pay</code><br>
 ⬜ <code>salary * 12 'Annual Pay'</code><br>
 ⬜ <code>salary * 12 &quot;Annual Pay&quot;</code><br>
 ⬜ <code>salary * 12 AS [Annual Pay]</code></p>
 <h6 id="which-expression-returns-the-text-depts-budget-without-causing-a-syntax-error">Which expression returns the text Dept&rsquo;s budget without causing a syntax error?</h6>
-<p>⬜ &lsquo;Dept&rsquo;s budget&rsquo;<br>
-⬜ q&rsquo;[Dept&rsquo;s budget]&rsquo;<br>
-⬜ &ldquo;Dept&rsquo;s budget&rdquo;<br>
-⬜ &lsquo;Dept&rsquo; || &rsquo;s budget&rsquo;</p>
-<h6 id="an-employee-has-a-salary-of-5000-and-a-null-commission_pct-what-does-this-expression-return-for-that-employee">An employee has a salary of 5000 and a NULL COMMISSION_PCT. What does this expression return for that employee?</h6>
+<p>⬜ <code>'Dept's budget'</code><br>
+⬜ <code>q'[Dept's budget]'</code><br>
+⬜ <code>&quot;Dept's budget&quot;</code><br>
+⬜ <code>'Dept' || 's budget'</code></p>
+<h6 id="an-employee-has-a-salary-of-5000-and-a-null-commission_pct-what-does-this-expression-return-for-that-employee">An employee has a salary of 5000 and a <code>NULL</code> <code>COMMISSION_PCT</code>. What does this expression return for that employee?</h6>
 <div class="highlight"><pre tabindex="0" class="chroma"><code class="language-sql" data-lang="sql"><span class="line"><span class="cl"><span class="k">SELECT</span><span class="w"> </span><span class="n">salary</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="mi">12</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="n">commission_pct</span><span class="w"> </span><span class="k">FROM</span><span class="w"> </span><span class="n">employees</span><span class="p">;</span><span class="w">
 </span></span></span></code></pre></div><p>⬜ 0<br>
 ⬜ 60000<br>
-⬜ NULL<br>
-⬜ An error, because NULL can&rsquo;t be multiplied</p>
-<h6 id="what-does-distinct-do-in-this-query">What does DISTINCT do in this query?</h6>
+⬜ <code>NULL</code><br>
+⬜ 5000</p>
+<h6 id="what-does-distinct-do-in-this-query">What does <code>DISTINCT</code> do in this query?</h6>
 <div class="highlight"><pre tabindex="0" class="chroma"><code class="language-sql" data-lang="sql"><span class="line"><span class="cl"><span class="k">SELECT</span><span class="w"> </span><span class="k">DISTINCT</span><span class="w"> </span><span class="n">department_id</span><span class="p">,</span><span class="w"> </span><span class="n">job_id</span><span class="w"> </span><span class="k">FROM</span><span class="w"> </span><span class="n">employees</span><span class="p">;</span><span class="w">
-</span></span></span></code></pre></div><p>⬜ Removes duplicate DEPARTMENT_ID values only, keeping every JOB_ID<br>
+</span></span></span></code></pre></div><p>⬜ Removes duplicate <code>DEPARTMENT_ID</code> values only, keeping every <code>JOB_ID</code><br>
 ⬜ Returns each unique pair of the two columns once<br>
 ⬜ Sorts the rows but keeps duplicates<br>
-⬜ Raises an error because DISTINCT allows one column</p>
+⬜ Raises an error because <code>DISTINCT</code> allows one column</p>
 <hr>
 <h3 id="domain-3-restricting-and-sorting-data">Domain 3: Restricting and Sorting Data</h3>
 <hr>
-<h6 id="how-does-oracle-evaluate-this-where-clause">How does Oracle evaluate this WHERE clause?</h6>
+<h6 id="how-does-oracle-evaluate-this-where-clause">How does Oracle evaluate this <code>WHERE</code> clause?</h6>
 <div class="highlight"><pre tabindex="0" class="chroma"><code class="language-sql" data-lang="sql"><span class="line"><span class="cl"><span class="k">WHERE</span><span class="w"> </span><span class="n">job_id</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s1">&#39;SA_REP&#39;</span><span class="w"> </span><span class="k">OR</span><span class="w"> </span><span class="n">job_id</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s1">&#39;AD_PRES&#39;</span><span class="w"> </span><span class="k">AND</span><span class="w"> </span><span class="n">salary</span><span class="w"> </span><span class="o">&gt;</span><span class="w"> </span><span class="mi">15000</span><span class="w">
 </span></span></span></code></pre></div><p>⬜ <code>(job_id = 'SA_REP' OR job_id = 'AD_PRES') AND salary &gt; 15000</code><br>
 ⬜ <code>job_id = 'SA_REP' OR (job_id = 'AD_PRES' AND salary &gt; 15000)</code><br>
-⬜ Strictly left to right, with equal precedence for AND and OR<br>
+⬜ Strictly left to right, with equal precedence for <code>AND</code> and <code>OR</code><br>
 ⬜ It raises an error because parentheses are required</p>
-<h6 id="which-two-statements-about-column-aliases-in-a-single-select-statement-are-true-choose-two">Which two statements about column aliases in a single SELECT statement are true? (Choose two.)</h6>
-<p>⬜ An alias can be used in the ORDER BY clause<br>
-⬜ An alias can be used in the WHERE clause<br>
-⬜ An alias can&rsquo;t be referenced in the WHERE clause<br>
-⬜ An alias must always be in double quotes<br>
-⬜ An alias changes the column&rsquo;s name in the table</p>
-<h6 id="the-query-sorts-by-salary-descending-and-uses-fetch-first-5-rows-with-ties-two-more-employees-earn-the-same-as-the-5th-row-how-many-rows-come-back">The query sorts by salary descending and uses FETCH FIRST 5 ROWS WITH TIES. Two more employees earn the same as the 5th row. How many rows come back?</h6>
+<h6 id="which-two-statements-about-column-aliases-in-a-single-select-statement-are-true-choose-two">Which two statements about column aliases in a single <code>SELECT</code> statement are true? (Choose two.)</h6>
+<p>⬜ An alias can be used in the <code>ORDER BY</code> clause<br>
+⬜ An alias can be used in the <code>HAVING</code> clause<br>
+⬜ An alias can&rsquo;t be referenced in the <code>WHERE</code> clause<br>
+⬜ An alias without quotes keeps its lowercase letters in the heading<br>
+⬜ An alias must be introduced with the <code>AS</code> keyword</p>
+<h6 id="the-query-sorts-by-salary-descending-and-uses-fetch-first-5-rows-with-ties-two-more-employees-earn-the-same-as-the-5th-row-how-many-rows-come-back">The query sorts by salary descending and uses <code>FETCH FIRST 5 ROWS WITH TIES</code>. Two more employees earn the same as the 5th row. How many rows come back?</h6>
 <p>⬜ 5<br>
 ⬜ 6<br>
 ⬜ 7<br>
-⬜ An error, because WITH TIES needs OFFSET</p>
+⬜ 3</p>
 <h6 id="in-sqlplus-you-run-define-dept--50-and-then-a-query-containing-where-department_id--dept-what-happens">In SQL*Plus you run <code>DEFINE dept = 50</code> and then a query containing <code>WHERE department_id = &amp;dept</code>. What happens?</h6>
 <p>⬜ The query uses 50 without prompting<br>
-⬜ You&rsquo;re prompted for a value every time<br>
-⬜ The query fails because <code>DEFINE</code> needs a number type<br>
-⬜ <code>&amp;dept</code> is sent to the database as literal text</p>
+⬜ You&rsquo;re prompted for a value, as <code>DEFINE</code> is only for character columns<br>
+⬜ The query needs <code>&amp;&amp;dept</code> to use the defined value<br>
+⬜ The query needs <code>:dept</code> to use the defined value</p>
 <hr>
 <h3 id="domain-4-using-single-row-functions-to-customize-output">Domain 4: Using Single-Row Functions to Customize Output</h3>
 <hr>
-<h6 id="what-does-substrdatabase--4-3-return">What does SUBSTR(&lsquo;Database&rsquo;, -4, 3) return?</h6>
-<p>⬜ &lsquo;ase&rsquo;<br>
-⬜ &lsquo;bas&rsquo;<br>
-⬜ &lsquo;Dat&rsquo;<br>
-⬜ NULL</p>
-<h6 id="what-does-instrmississippi-ss-1-2-return">What does INSTR(&lsquo;Mississippi&rsquo;, &lsquo;ss&rsquo;, 1, 2) return?</h6>
+<h6 id="what-does-substrdatabase--4-3-return">What does <code>SUBSTR('Database', -4, 3)</code> return?</h6>
+<p>⬜ <code>'ase'</code><br>
+⬜ <code>'bas'</code><br>
+⬜ <code>'Dat'</code><br>
+⬜ <code>NULL</code></p>
+<h6 id="what-does-instrmississippi-ss-1-2-return">What does <code>INSTR('Mississippi', 'ss', 1, 2)</code> return?</h6>
 <p>⬜ 3<br>
 ⬜ 4<br>
 ⬜ 6<br>
 ⬜ 0</p>
-<h6 id="what-does-this-query-of-round-trunc-and-mod-return">What does this query of ROUND, TRUNC and MOD return?</h6>
+<h6 id="what-does-this-query-of-round-trunc-and-mod-return">What does this query of <code>ROUND</code>, <code>TRUNC</code> and <code>MOD</code> return?</h6>
 <div class="highlight"><pre tabindex="0" class="chroma"><code class="language-sql" data-lang="sql"><span class="line"><span class="cl"><span class="k">SELECT</span><span class="w"> </span><span class="n">ROUND</span><span class="p">(</span><span class="mi">45</span><span class="p">.</span><span class="mi">926</span><span class="p">,</span><span class="w"> </span><span class="mi">2</span><span class="p">),</span><span class="w"> </span><span class="n">TRUNC</span><span class="p">(</span><span class="mi">45</span><span class="p">.</span><span class="mi">926</span><span class="p">,</span><span class="w"> </span><span class="o">-</span><span class="mi">1</span><span class="p">),</span><span class="w"> </span><span class="k">MOD</span><span class="p">(</span><span class="mi">1600</span><span class="p">,</span><span class="w"> </span><span class="mi">300</span><span class="p">)</span><span class="w"> </span><span class="k">FROM</span><span class="w"> </span><span class="n">dual</span><span class="p">;</span><span class="w">
 </span></span></span></code></pre></div><p>⬜ 45.92  45  100<br>
 ⬜ 45.93  40  100<br>
 ⬜ 45.93  50  5<br>
 ⬜ 46  40  300</p>
-<h6 id="which-expression-is-not-valid-when-hire_date-is-a-date-column">Which expression is NOT valid when <code>HIRE_DATE</code> is a DATE column?</h6>
+<h6 id="which-expression-is-not-valid-when-hire_date-is-a-date-column">Which expression is <code>NOT</code> valid when <code>HIRE_DATE</code> is a <code>DATE</code> column?</h6>
 <p>⬜ <code>hire_date + 30</code><br>
 ⬜ <code>SYSDATE - hire_date</code><br>
 ⬜ <code>hire_date + SYSDATE</code><br>
-⬜ <code>hire_date - 7</code></p>
-<h6 id="what-does-add_monthsdate-2026-01-31-1-return">What does ADD_MONTHS(DATE &lsquo;2026-01-31&rsquo;, 1) return?</h6>
+⬜ <code>(SYSDATE - hire_date) / 7</code></p>
+<h6 id="what-does-add_monthsdate-2026-01-31-1-return">What does <code>ADD_MONTHS(DATE '2026-01-31', 1)</code> return?</h6>
 <p>⬜ 2026-03-03<br>
-⬜ 2026-02-31, an invalid date error<br>
+⬜ 2026-03-02<br>
 ⬜ 2026-02-28<br>
-⬜ 2026-02-01</p>
+⬜ An error, because 31 February doesn&rsquo;t exist</p>
 <hr>
 <h3 id="domain-5-using-conversion-functions-and-conditional-expressions">Domain 5: Using Conversion Functions and Conditional Expressions</h3>
 <hr>
-<h6 id="what-does-nullifsalary-0-return-when-salary-is-0">What does NULLIF(salary, 0) return when SALARY is 0?</h6>
-<p>⬜ NULL<br>
+<h6 id="what-does-nullifsalary-0-return-when-salary-is-0">What does <code>NULLIF(salary, 0)</code> return when <code>SALARY</code> is 0?</h6>
+<p>⬜ <code>NULL</code><br>
 ⬜ 0<br>
-⬜ The value of SALARY&rsquo;s next row<br>
-⬜ An error, because the arguments are equal</p>
-<h6 id="what-does-coalescephone_mobile-phone_office-none-return-when-phone_mobile-is-null-and-phone_office-is-555-0101">What does <code>COALESCE(phone_mobile, phone_office, 'none')</code> return when <code>PHONE_MOBILE</code> is NULL and <code>PHONE_OFFICE</code> is &lsquo;555-0101&rsquo;?</h6>
-<p>⬜ NULL<br>
-⬜ &lsquo;555-0101&rsquo;<br>
-⬜ &rsquo;none&rsquo;<br>
-⬜ An error, because COALESCE takes two arguments</p>
+⬜ 1<br>
+⬜ An error, because the second argument is 0</p>
+<h6 id="what-does-coalescephone_mobile-phone_office-none-return-when-phone_mobile-is-null-and-phone_office-is-555-0101">What does <code>COALESCE(phone_mobile, phone_office, 'none')</code> return when <code>PHONE_MOBILE</code> is <code>NULL</code> and <code>PHONE_OFFICE</code> is &lsquo;555-0101&rsquo;?</h6>
+<p>⬜ <code>NULL</code><br>
+⬜ <code>'555-0101'</code><br>
+⬜ <code>'none'</code><br>
+⬜ An error, because only two arguments are allowed</p>
 <h6 id="why-is-where-hire_date--to_date15-03-2026-dd-mm-yyyy-better-than-where-hire_date--15-mar-26">Why is <code>WHERE hire_date = TO_DATE('15-03-2026', 'DD-MM-YYYY')</code> better than <code>WHERE hire_date = '15-MAR-26'</code>?</h6>
-<p>⬜ <code>TO_DATE</code> makes the query use an index automatically<br>
-⬜ A string can never be compared with a DATE<br>
-⬜ <code>TO_DATE</code> strips the time from <code>HIRE_DATE</code><br>
+<p>⬜ It allows an index on <code>HIRE_DATE</code> to be used, which a string prevents<br>
+⬜ It ignores the time that is stored in <code>HIRE_DATE</code><br>
+⬜ It avoids an error, as Oracle can&rsquo;t compare a string with a <code>DATE</code><br>
 ⬜ It doesn&rsquo;t depend on the session&rsquo;s <code>NLS_DATE_FORMAT</code> setting</p>
 <h6 id="what-does-this-expression-return">What does this expression return?</h6>
 <div class="highlight"><pre tabindex="0" class="chroma"><code class="language-sql" data-lang="sql"><span class="line"><span class="cl"><span class="k">UPPER</span><span class="p">(</span><span class="n">SUBSTR</span><span class="p">(</span><span class="n">NVL</span><span class="p">(</span><span class="k">NULL</span><span class="p">,</span><span class="w"> </span><span class="s1">&#39;oracle sql&#39;</span><span class="p">),</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="mi">6</span><span class="p">))</span><span class="w">
-</span></span></span></code></pre></div><p>⬜ NULL<br>
-⬜ &lsquo;oracle&rsquo;<br>
-⬜ &lsquo;ORACLE&rsquo;<br>
-⬜ &lsquo;ORACLE SQL&rsquo;</p>
-<h6 id="a-searched-case-expression-has-no-else-clause-and-no-when-condition-is-true-for-a-row-what-does-it-return">A searched CASE expression has no ELSE clause, and no WHEN condition is true for a row. What does it return?</h6>
-<p>⬜ The value of the first WHEN clause<br>
-⬜ An error<br>
-⬜ 0 or an empty string<br>
-⬜ NULL</p>
+</span></span></span></code></pre></div><p>⬜ <code>NULL</code><br>
+⬜ <code>'ORACLE SQL'</code><br>
+⬜ <code>'ORACLE'</code><br>
+⬜ <code>'oracle'</code></p>
+<h6 id="a-searched-case-expression-has-no-else-clause-and-no-when-condition-is-true-for-a-row-what-does-it-return">A searched <code>CASE</code> expression has no <code>ELSE</code> clause, and no <code>WHEN</code> condition is true for a row. What does it return?</h6>
+<p>⬜ The result of the last <code>WHEN</code> clause<br>
+⬜ An error, because <code>ELSE</code> is mandatory<br>
+⬜ FALSE<br>
+⬜ <code>NULL</code></p>
 <hr>
 <h3 id="domain-6-reporting-aggregated-data-using-group-functions">Domain 6: Reporting Aggregated Data Using Group Functions</h3>
 <hr>
-<h6 id="employees-has-10-rows-commission_pct-is-null-in-6-of-them-and-holds-the-same-value-02-in-the-other-4-what-does-this-return">EMPLOYEES has 10 rows. COMMISSION_PCT is NULL in 6 of them and holds the same value, 0.2, in the other 4. What does this return?</h6>
+<h6 id="employees-has-10-rows-commission_pct-is-null-in-6-of-them-and-holds-the-same-value-02-in-the-other-4-what-does-this-return"><code>EMPLOYEES</code> has 10 rows. <code>COMMISSION_PCT</code> is <code>NULL</code> in 6 of them and holds the same value, 0.2, in the other 4. What does this return?</h6>
 <div class="highlight"><pre tabindex="0" class="chroma"><code class="language-sql" data-lang="sql"><span class="line"><span class="cl"><span class="k">SELECT</span><span class="w"> </span><span class="k">COUNT</span><span class="p">(</span><span class="o">*</span><span class="p">),</span><span class="w"> </span><span class="k">COUNT</span><span class="p">(</span><span class="n">commission_pct</span><span class="p">),</span><span class="w"> </span><span class="k">COUNT</span><span class="p">(</span><span class="k">DISTINCT</span><span class="w"> </span><span class="n">commission_pct</span><span class="p">)</span><span class="w"> </span><span class="k">FROM</span><span class="w"> </span><span class="n">employees</span><span class="p">;</span><span class="w">
 </span></span></span></code></pre></div><p>⬜ 10  10  1<br>
 ⬜ 10  4  1<br>
 ⬜ 10  4  4<br>
 ⬜ 4  4  1</p>
 <h6 id="why-can-avgcommission_pct-differ-from-avgnvlcommission_pct-0">Why can <code>AVG(commission_pct)</code> differ from <code>AVG(NVL(commission_pct, 0))</code>?</h6>
-<p>⬜ AVG rounds results differently with NVL<br>
-⬜ AVG ignores NULL values<br>
-⬜ NVL changes the column&rsquo;s data type to an integer before averaging<br>
-⬜ AVG treats NULL as zero by default</p>
+<p>⬜ <code>NVL</code> changes the number of decimal places that <code>AVG</code> uses<br>
+⬜ <code>AVG</code> ignores <code>NULL</code> values<br>
+⬜ <code>AVG</code> returns null if one of the values is null<br>
+⬜ <code>NVL</code> removes duplicate values before <code>AVG</code> is applied</p>
 <h6 id="which-two-queries-fail-with-an-error-choose-two">Which two queries fail with an error? (Choose two.)</h6>
 <p>⬜ <code>SELECT department_id, AVG(salary) FROM employees;</code><br>
 ⬜ <code>SELECT AVG(salary) FROM employees;</code><br>
@@ -679,49 +679,49 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ <code>SELECT COUNT(*) FROM employees WHERE salary &gt; 5000;</code></p>
 <h6 id="you-need-departments-whose-average-salary-is-above-8000-which-clause-should-filter-them">You need departments whose average salary is above 8000. Which clause should filter them?</h6>
 <p>⬜ <code>WHERE AVG(salary) &gt; 8000</code><br>
-⬜ <code>ORDER BY AVG(salary) &gt; 8000</code><br>
+⬜ <code>HAVING salary &gt; 8000</code><br>
 ⬜ <code>HAVING AVG(salary) &gt; 8000</code><br>
-⬜ <code>GROUP BY AVG(salary) &gt; 8000</code></p>
+⬜ <code>WHERE salary &gt; 8000</code></p>
 <h6 id="what-does-this-query-with-nested-group-functions-return">What does this query with nested group functions return?</h6>
 <div class="highlight"><pre tabindex="0" class="chroma"><code class="language-sql" data-lang="sql"><span class="line"><span class="cl"><span class="k">SELECT</span><span class="w"> </span><span class="k">MAX</span><span class="p">(</span><span class="k">AVG</span><span class="p">(</span><span class="n">salary</span><span class="p">))</span><span class="w"> </span><span class="k">FROM</span><span class="w"> </span><span class="n">employees</span><span class="w"> </span><span class="k">GROUP</span><span class="w"> </span><span class="k">BY</span><span class="w"> </span><span class="n">department_id</span><span class="p">;</span><span class="w">
 </span></span></span></code></pre></div><p>⬜ An error, because group functions can&rsquo;t be nested<br>
-⬜ The highest salary in each department<br>
-⬜ One row per department with its average<br>
+⬜ One row for each department: its average salary<br>
+⬜ One row: the average of the highest salaries of all departments<br>
 ⬜ One row: the highest of all the department averages</p>
 <hr>
 <h3 id="domain-7-displaying-data-from-multiple-tables">Domain 7: Displaying Data from Multiple Tables</h3>
 <hr>
-<h6 id="employees-and-departments-both-have-department_id-and-manager_id-columns-what-does-employees-natural-join-departments-join-on">EMPLOYEES and DEPARTMENTS both have <code>DEPARTMENT_ID</code> and <code>MANAGER_ID</code> columns. What does EMPLOYEES NATURAL JOIN DEPARTMENTS join on?</h6>
-<p>⬜ Only <code>DEPARTMENT_ID</code>, because it&rsquo;s a foreign key<br>
+<h6 id="employees-and-departments-both-have-department_id-and-manager_id-columns-what-does-employees-natural-join-departments-join-on"><code>EMPLOYEES</code> and <code>DEPARTMENTS</code> both have <code>DEPARTMENT_ID</code> and <code>MANAGER_ID</code> columns. What does <code>EMPLOYEES NATURAL JOIN DEPARTMENTS</code> join on?</h6>
+<p>⬜ Only <code>DEPARTMENT_ID</code>, the foreign key<br>
 ⬜ Both <code>DEPARTMENT_ID</code> and <code>MANAGER_ID</code>, the columns with shared names<br>
-⬜ Nothing; it returns a Cartesian product<br>
-⬜ Whichever column you list in ON</p>
+⬜ Only <code>DEPARTMENT_ID</code>, the first column with a shared name<br>
+⬜ No columns, because an <code>ON</code> clause is missing</p>
 <h6 id="which-query-is-valid-when-joining-with-using-department_id">Which query is valid when joining with <code>USING (department_id)</code>?</h6>
 <p>⬜ <code>SELECT e.department_id FROM employees e JOIN departments d USING (department_id);</code><br>
 ⬜ <code>SELECT department_id, last_name FROM employees e JOIN departments d USING (department_id);</code><br>
 ⬜ <code>SELECT d.department_id, last_name FROM employees e JOIN departments d USING (d.department_id);</code><br>
 ⬜ <code>SELECT department_id FROM employees e JOIN departments d USING department_id;</code></p>
 <h6 id="you-need-every-employee-including-those-with-no-department-with-the-department-name-when-there-is-one-which-join-fits">You need every employee, including those with no department, with the department name when there is one. Which join fits?</h6>
-<p>⬜ employees e JOIN departments d ON &hellip;<br>
-⬜ employees e RIGHT OUTER JOIN departments d ON &hellip;<br>
-⬜ employees e LEFT OUTER JOIN departments d ON &hellip;<br>
-⬜ employees e CROSS JOIN departments d</p>
-<h6 id="which-join-lists-each-employee-with-the-name-of-their-manager-from-the-same-employees-table">Which join lists each employee with the name of their manager from the same EMPLOYEES table?</h6>
+<p>⬜ <code>employees e JOIN departments d ON ...</code><br>
+⬜ <code>employees e RIGHT OUTER JOIN departments d ON ...</code><br>
+⬜ <code>employees e LEFT OUTER JOIN departments d ON ...</code><br>
+⬜ <code>employees e CROSS JOIN departments d</code></p>
+<h6 id="which-join-lists-each-employee-with-the-name-of-their-manager-from-the-same-employees-table">Which join lists each employee with the name of their manager from the same <code>EMPLOYEES</code> table?</h6>
 <p>⬜ <code>employees e JOIN employees m ON e.manager_id = m.employee_id</code><br>
-⬜ <code>employees e JOIN employees m ON e.employee_id = m.employee_id</code><br>
-⬜ <code>employees NATURAL JOIN employees</code><br>
-⬜ <code>employees e CROSS JOIN employees m</code></p>
+⬜ <code>employees e JOIN employees m ON e.employee_id = m.manager_id</code><br>
+⬜ <code>employees e JOIN employees m ON e.manager_id = m.manager_id</code><br>
+⬜ <code>employees e JOIN employees m USING (manager_id)</code></p>
 <h6 id="job_grades-has-lowest_sal-and-highest_sal-columns-which-condition-finds-each-employees-grade"><code>JOB_GRADES</code> has <code>LOWEST_SAL</code> and <code>HIGHEST_SAL</code> columns. Which condition finds each employee&rsquo;s grade?</h6>
-<p>⬜ <code>ON e.salary = g.lowest_sal OR e.salary = g.highest_sal</code><br>
-⬜ <code>USING (salary)</code><br>
-⬜ <code>NATURAL JOIN job_grades</code><br>
+<p>⬜ <code>ON e.salary IN (g.lowest_sal, g.highest_sal)</code><br>
+⬜ <code>ON e.salary &gt;= g.lowest_sal</code><br>
+⬜ <code>ON g.lowest_sal BETWEEN e.salary AND g.highest_sal</code><br>
 ⬜ <code>ON e.salary BETWEEN g.lowest_sal AND g.highest_sal</code></p>
 <h6 id="which-two-produce-a-cartesian-product-choose-two">Which two produce a Cartesian product? (Choose two.)</h6>
 <p>⬜ <code>employees e JOIN departments d USING (department_id)</code><br>
 ⬜ <code>employees CROSS JOIN departments</code><br>
 ⬜ <code>employees e LEFT JOIN departments d ON e.department_id = d.department_id</code><br>
 ⬜ <code>FROM employees, departments</code> with no <code>WHERE</code> join condition<br>
-⬜ <code>employees NATURAL JOIN departments</code></p>
+⬜ <code>employees e FULL JOIN departments d ON e.department_id = d.department_id</code></p>
 <hr>
 <h3 id="domain-8-using-subqueries-to-solve-queries">Domain 8: Using Subqueries to Solve Queries</h3>
 <hr>
@@ -729,52 +729,52 @@ div[autonumbering] p { font-size: 15px;}
 <div class="highlight"><pre tabindex="0" class="chroma"><code class="language-sql" data-lang="sql"><span class="line"><span class="cl"><span class="k">SELECT</span><span class="w"> </span><span class="n">last_name</span><span class="w"> </span><span class="k">FROM</span><span class="w"> </span><span class="n">employees</span><span class="w">
 </span></span></span><span class="line"><span class="cl"><span class="k">WHERE</span><span class="w"> </span><span class="n">salary</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">(</span><span class="k">SELECT</span><span class="w"> </span><span class="n">salary</span><span class="w"> </span><span class="k">FROM</span><span class="w"> </span><span class="n">employees</span><span class="w"> </span><span class="k">WHERE</span><span class="w"> </span><span class="n">department_id</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">50</span><span class="p">);</span><span class="w">
 </span></span></span></code></pre></div><p>⬜ It returns the employees whose salary matches any of those salaries<br>
-⬜ It uses only the first salary returned<br>
+⬜ It returns the employees whose salary matches all of those salaries<br>
 ⬜ It fails with an error<br>
-⬜ It returns no rows</p>
-<h6 id="the-subquery-below-returns-10-20-and-null-how-many-rows-does-the-outer-query-return">The subquery below returns 10, 20 and NULL. How many rows does the outer query return?</h6>
+⬜ It returns no rows, because the comparison is unknown</p>
+<h6 id="the-subquery-below-returns-10-20-and-null-how-many-rows-does-the-outer-query-return">The subquery below returns 10, 20 and <code>NULL</code>. How many rows does the outer query return?</h6>
 <div class="highlight"><pre tabindex="0" class="chroma"><code class="language-sql" data-lang="sql"><span class="line"><span class="cl"><span class="k">SELECT</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="k">FROM</span><span class="w"> </span><span class="n">departments</span><span class="w">
 </span></span></span><span class="line"><span class="cl"><span class="k">WHERE</span><span class="w"> </span><span class="n">department_id</span><span class="w"> </span><span class="k">NOT</span><span class="w"> </span><span class="k">IN</span><span class="w"> </span><span class="p">(</span><span class="k">SELECT</span><span class="w"> </span><span class="n">department_id</span><span class="w"> </span><span class="k">FROM</span><span class="w"> </span><span class="n">employees</span><span class="p">);</span><span class="w">
 </span></span></span></code></pre></div><p>⬜ All departments except 10 and 20<br>
 ⬜ No rows<br>
 ⬜ Only departments 10 and 20<br>
-⬜ An error, because the subquery returns NULL</p>
+⬜ Only a department whose ID is null</p>
 <h6 id="what-does-where-salary--all-select-salary-from-employees-where-department_id--60-mean">What does <code>WHERE salary &gt; ALL (SELECT salary FROM employees WHERE department_id = 60)</code> mean?</h6>
 <p>⬜ Greater than the lowest salary in department 60<br>
 ⬜ Equal to one of the salaries in department 60<br>
 ⬜ Greater than the average of all salaries in department 60<br>
 ⬜ Greater than the maximum there</p>
-<h6 id="what-is-true-about-the-subquery-in-this-update">What is true about the subquery in this UPDATE?</h6>
+<h6 id="what-is-true-about-the-subquery-in-this-update">What is true about the subquery in this <code>UPDATE</code>?</h6>
 <div class="highlight"><pre tabindex="0" class="chroma"><code class="language-sql" data-lang="sql"><span class="line"><span class="cl"><span class="k">UPDATE</span><span class="w"> </span><span class="n">employees</span><span class="w"> </span><span class="n">e</span><span class="w">
 </span></span></span><span class="line"><span class="cl"><span class="k">SET</span><span class="w"> </span><span class="n">salary</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">(</span><span class="k">SELECT</span><span class="w"> </span><span class="k">AVG</span><span class="p">(</span><span class="n">salary</span><span class="p">)</span><span class="w"> </span><span class="k">FROM</span><span class="w"> </span><span class="n">employees</span><span class="w">
 </span></span></span><span class="line"><span class="cl"><span class="w">              </span><span class="k">WHERE</span><span class="w"> </span><span class="n">department_id</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">e</span><span class="p">.</span><span class="n">department_id</span><span class="p">);</span><span class="w">
 </span></span></span></code></pre></div><p>⬜ It&rsquo;s correlated: evaluated for each row updated<br>
-⬜ It runs once and sets every salary to the company average<br>
-⬜ It fails because a subquery can&rsquo;t reference the updated table<br>
-⬜ It fails because UPDATE can&rsquo;t use a subquery in SET</p>
+⬜ It&rsquo;s evaluated once, and sets all salaries to the company average<br>
+⬜ It fails, because the subquery reads the table that is being updated<br>
+⬜ It needs a <code>GROUP BY department_id</code> clause to return one average</p>
 <hr>
 <h3 id="domain-9-using-set-operators">Domain 9: Using SET Operators</h3>
 <hr>
-<h6 id="one-query-returns-30-rows-and-another-returns-20-rows-5-rows-appear-in-both-and-neither-has-duplicates-of-its-own-how-many-rows-does-union-all-return">One query returns 30 rows and another returns 20 rows; 5 rows appear in both and neither has duplicates of its own. How many rows does UNION ALL return?</h6>
+<h6 id="one-query-returns-30-rows-and-another-returns-20-rows-5-rows-appear-in-both-and-neither-has-duplicates-of-its-own-how-many-rows-does-union-all-return">One query returns 30 rows and another returns 20 rows; 5 rows appear in both and neither has duplicates of its own. How many rows does <code>UNION ALL</code> return?</h6>
 <p>⬜ 45<br>
 ⬜ 50<br>
 ⬜ 5<br>
 ⬜ 25</p>
-<h6 id="where-can-an-order-by-clause-appear-in-a-compound-query-using-union">Where can an ORDER BY clause appear in a compound query using UNION?</h6>
-<p>⬜ In each component SELECT, sorting that query&rsquo;s rows<br>
+<h6 id="where-can-an-order-by-clause-appear-in-a-compound-query-using-union">Where can an <code>ORDER BY</code> clause appear in a compound query using <code>UNION</code>?</h6>
+<p>⬜ In each <code>SELECT</code> statement, to sort its own rows first<br>
 ⬜ Once, at the very end<br>
-⬜ Only in the first SELECT<br>
-⬜ Nowhere; compound queries can&rsquo;t be sorted</p>
+⬜ In the first <code>SELECT</code> only, as it sets the column names<br>
+⬜ Before each <code>UNION</code> operator</p>
 <h6 id="which-operator-returns-rows-from-the-first-query-that-the-second-query-doesnt-return">Which operator returns rows from the first query that the second query doesn&rsquo;t return?</h6>
 <p>⬜ <code>INTERSECT</code><br>
 ⬜ <code>UNION</code><br>
 ⬜ <code>UNION ALL</code><br>
 ⬜ <code>MINUS</code></p>
-<h6 id="what-must-match-between-the-queries-in-a-union">What must match between the queries in a UNION?</h6>
-<p>⬜ The column names and aliases used in each SELECT list<br>
-⬜ The tables they select from<br>
+<h6 id="what-must-match-between-the-queries-in-a-union">What must match between the queries in a <code>UNION</code>?</h6>
+<p>⬜ The number of columns and their names or aliases<br>
+⬜ The number of columns and the number of rows<br>
 ⬜ The number of columns, with compatible data type groups<br>
-⬜ The WHERE conditions</p>
+⬜ The data types and the maximum length of each column</p>
 <hr>
 <h3 id="domain-10-managing-tables-using-dml-statements">Domain 10: Managing Tables using DML statements</h3>
 <hr>
@@ -782,10 +782,10 @@ div[autonumbering] p { font-size: 15px;}
 <div class="highlight"><pre tabindex="0" class="chroma"><code class="language-sql" data-lang="sql"><span class="line"><span class="cl"><span class="k">INSERT</span><span class="w"> </span><span class="k">INTO</span><span class="w"> </span><span class="n">regions</span><span class="w"> </span><span class="k">VALUES</span><span class="w"> </span><span class="p">(</span><span class="mi">5</span><span class="p">,</span><span class="w"> </span><span class="s1">&#39;Antarctica&#39;</span><span class="p">);</span><span class="w">
 </span></span></span><span class="line"><span class="cl"><span class="k">CREATE</span><span class="w"> </span><span class="k">TABLE</span><span class="w"> </span><span class="n">audit_log</span><span class="w"> </span><span class="p">(</span><span class="n">id</span><span class="w"> </span><span class="nb">NUMBER</span><span class="p">);</span><span class="w">
 </span></span></span><span class="line"><span class="cl"><span class="k">ROLLBACK</span><span class="p">;</span><span class="w">
-</span></span></span></code></pre></div><p>⬜ It is rolled back<br>
+</span></span></span></code></pre></div><p>⬜ It is rolled back, as <code>ROLLBACK</code> undoes all statements of the session<br>
 ⬜ It stays, because DDL committed it<br>
-⬜ It stays uncommitted until the session ends<br>
-⬜ CREATE TABLE fails while a transaction is open</p>
+⬜ It is rolled back, but the new table stays<br>
+⬜ It is removed together with the <code>AUDIT_LOG</code> table</p>
 <h6 id="what-happens-after-this-sequence">What happens after this sequence?</h6>
 <div class="highlight"><pre tabindex="0" class="chroma"><code class="language-sql" data-lang="sql"><span class="line"><span class="cl"><span class="k">UPDATE</span><span class="w"> </span><span class="n">employees</span><span class="w"> </span><span class="k">SET</span><span class="w"> </span><span class="n">salary</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">6000</span><span class="w"> </span><span class="k">WHERE</span><span class="w"> </span><span class="n">employee_id</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">101</span><span class="p">;</span><span class="w">
 </span></span></span><span class="line"><span class="cl"><span class="n">SAVEPOINT</span><span class="w"> </span><span class="n">a</span><span class="p">;</span><span class="w">
@@ -795,16 +795,16 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ Both are committed<br>
 ⬜ Only the delete is undone; the update stays pending<br>
 ⬜ The update is undone; the delete remains</p>
-<h6 id="how-does-insert-first-behave-in-a-conditional-multitable-insert">How does INSERT FIRST behave in a conditional multitable insert?</h6>
-<p>⬜ It inserts each row into every table whose WHEN is true<br>
-⬜ It inserts only the first source row<br>
-⬜ It inserts into the first table and ignores the WHEN clauses<br>
-⬜ It inserts each row only for the first WHEN clause that is true</p>
+<h6 id="how-does-insert-first-behave-in-a-conditional-multitable-insert">How does <code>INSERT FIRST</code> behave in a conditional multitable insert?</h6>
+<p>⬜ It inserts each row into every table whose <code>WHEN</code> condition is true<br>
+⬜ It inserts each row into all the listed tables, regardless of the conditions<br>
+⬜ It inserts the first matching row and skips all later source rows<br>
+⬜ It inserts each row only for the first <code>WHEN</code> clause that is true</p>
 <h6 id="which-statement-updates-matching-rows-in-a-target-table-and-inserts-the-rows-that-have-no-match-in-one-statement">Which statement updates matching rows in a target table and inserts the rows that have no match, in one statement?</h6>
 <p>⬜ <code>INSERT ALL</code><br>
 ⬜ <code>MERGE</code><br>
-⬜ <code>UPDATE</code> with a correlated subquery<br>
-⬜ <code>INSERT ... SELECT</code> with <code>ON DUPLICATE</code></p>
+⬜ <code>INSERT FIRST</code><br>
+⬜ <code>UPDATE</code> with a correlated subquery</p>
 <h6 id="which-two-statements-end-the-current-transaction-choose-two">Which two statements end the current transaction? (Choose two.)</h6>
 <p>⬜ <code>COMMIT</code><br>
 ⬜ <code>SAVEPOINT before_update</code><br>
@@ -812,71 +812,71 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ <code>CREATE INDEX emp_name_ix ON employees (last_name)</code><br>
 ⬜ <code>UPDATE employees SET salary = salary * 1.1</code></p>
 <h6 id="session-a-updates-an-employees-salary-but-doesnt-commit-session-b-then-queries-that-salary-what-does-b-see">Session A updates an employee&rsquo;s salary but doesn&rsquo;t commit. Session B then queries that salary. What does B see?</h6>
-<p>⬜ The new salary<br>
-⬜ An error until A commits<br>
-⬜ NULL for that row<br>
+<p>⬜ The new salary, marked as uncommitted<br>
+⬜ Nothing until A commits, as the query waits for the lock<br>
+⬜ An error, because the row is locked<br>
 ⬜ The old, last committed salary</p>
 <hr>
 <h3 id="domain-11-managing-indexes-synonyms-and-sequences">Domain 11: Managing Indexes, Synonyms and Sequences</h3>
 <hr>
-<h6 id="you-add-a-primary-key-constraint-to-a-column-with-no-index-what-does-oracle-do">You add a PRIMARY KEY constraint to a column with no index. What does Oracle do?</h6>
-<p>⬜ Nothing; you must first create an index yourself before adding the key<br>
-⬜ It creates a bitmap index<br>
+<h6 id="you-add-a-primary-key-constraint-to-a-column-with-no-index-what-does-oracle-do">You add a <code>PRIMARY KEY</code> constraint to a column with no index. What does Oracle do?</h6>
+<p>⬜ It reports an error until a unique index has been created<br>
+⬜ It creates a nonunique index<br>
 ⬜ It creates a unique index for it<br>
-⬜ It creates a sequence for the column</p>
+⬜ It creates a bitmap index</p>
 <h6 id="a-session-inserts-a-row-using-emp_seqnextval-and-then-rolls-back-what-happens-to-the-sequence">A session inserts a row using <code>emp_seq.NEXTVAL</code> and then rolls back. What happens to the sequence?</h6>
 <p>⬜ The number stays used, leaving a gap<br>
-⬜ The sequence is reset to its previous value<br>
-⬜ The next NEXTVAL returns the same number again<br>
-⬜ The rollback fails because NEXTVAL was used</p>
-<h6 id="a-dba-runs-create-public-synonym-emp-for-hremployees-user-scott-has-no-privileges-on-hremployees-what-happens-when-scott-queries-emp">A DBA runs CREATE PUBLIC SYNONYM emp FOR hr.employees. User SCOTT has no privileges on HR.EMPLOYEES. What happens when SCOTT queries emp?</h6>
-<p>⬜ It succeeds, because public synonyms grant access<br>
+⬜ The next <code>NEXTVAL</code> returns the same number again<br>
+⬜ The sequence goes back to its <code>START WITH</code> value<br>
+⬜ <code>CURRVAL</code> becomes undefined until <code>NEXTVAL</code> is used again</p>
+<h6 id="a-dba-runs-create-public-synonym-emp-for-hremployees-user-scott-has-no-privileges-on-hremployees-what-happens-when-scott-queries-emp">A DBA runs <code>CREATE PUBLIC SYNONYM emp FOR hr.employees</code>. User SCOTT has no privileges on <code>HR.EMPLOYEES</code>. What happens when SCOTT queries emp?</h6>
+<p>⬜ It succeeds, because a public synonym can be used by all users<br>
 ⬜ It fails without an object privilege<br>
-⬜ It returns an empty result<br>
-⬜ It queries SCOTT&rsquo;s own EMPLOYEES table</p>
+⬜ It succeeds, but returns only the rows that SCOTT inserted<br>
+⬜ It fails, because SCOTT must create a private synonym first</p>
 <hr>
 <h3 id="domain-12-use-ddl-to-manage-tables-and-their-relationships">Domain 12: Use DDL to manage tables and their relationships</h3>
 <hr>
-<h6 id="a-large-tables-notes-column-must-be-removed-at-once-without-waiting-for-a-long-drop-what-should-you-run">A large table&rsquo;s NOTES column must be removed at once, without waiting for a long drop. What should you run?</h6>
+<h6 id="a-large-tables-notes-column-must-be-removed-at-once-without-waiting-for-a-long-drop-what-should-you-run">A large table&rsquo;s <code>NOTES</code> column must be removed at once, without waiting for a long drop. What should you run?</h6>
 <p>⬜ <code>ALTER TABLE orders DROP COLUMN notes</code><br>
 ⬜ <code>ALTER TABLE orders SET UNUSED (notes)</code><br>
-⬜ <code>TRUNCATE TABLE orders</code><br>
-⬜ <code>UPDATE orders SET notes = NULL</code></p>
-<h6 id="which-two-statements-about-truncate-table-are-true-choose-two">Which two statements about TRUNCATE TABLE are true? (Choose two.)</h6>
+⬜ <code>ALTER TABLE orders DROP UNUSED COLUMNS</code><br>
+⬜ <code>ALTER TABLE orders MODIFY (notes INVISIBLE)</code></p>
+<h6 id="which-two-statements-about-truncate-table-are-true-choose-two">Which two statements about <code>TRUNCATE TABLE</code> are true? (Choose two.)</h6>
 <p>⬜ It can&rsquo;t be rolled back<br>
-⬜ It removes rows that match a WHERE clause<br>
-⬜ It doesn&rsquo;t fire DELETE triggers<br>
-⬜ It drops the table&rsquo;s structure and indexes<br>
-⬜ It&rsquo;s a DML statement that needs COMMIT</p>
-<h6 id="a-global-temporary-table-is-created-with-on-commit-delete-rows-what-is-true">A global temporary table is created with ON COMMIT DELETE ROWS. What is true?</h6>
-<p>⬜ Other sessions can see the rows each session inserts<br>
-⬜ The table definition is dropped at commit<br>
-⬜ Rows remain until the session ends<br>
+⬜ It can remove selected rows with a <code>WHERE</code> clause<br>
+⬜ It doesn&rsquo;t fire <code>DELETE</code> triggers<br>
+⬜ It can be undone until the session commits<br>
+⬜ It also drops the indexes of the table</p>
+<h6 id="a-global-temporary-table-is-created-with-on-commit-delete-rows-what-is-true">A global temporary table is created with <code>ON COMMIT DELETE ROWS</code>. What is true?</h6>
+<p>⬜ Each session sees the rows of all sessions until the commit<br>
+⬜ The table definition is dropped at the end of the session<br>
+⬜ The rows are kept until the session ends<br>
 ⬜ Each session sees only its own rows</p>
-<h6 id="what-is-true-of-an-external-table-created-with-the-oracle_loader-driver">What is true of an external table created with the ORACLE_LOADER driver?</h6>
-<p>⬜ Its data is copied into and stored in the database&rsquo;s data files<br>
-⬜ You can update its rows with UPDATE<br>
+<h6 id="what-is-true-of-an-external-table-created-with-the-oracle_loader-driver">What is true of an external table created with the <code>ORACLE_LOADER</code> driver?</h6>
+<p>⬜ Its rows can be changed with <code>UPDATE</code>, but not deleted<br>
+⬜ Its data is copied into the database when it is first queried<br>
 ⬜ It reads OS files and allows no DML<br>
-⬜ It must have a primary key</p>
+⬜ It can have indexes, but no constraints</p>
 <h6 id="which-constraint-can-be-defined-only-at-the-column-level-not-as-an-out-of-line-table-level-constraint">Which constraint can be defined only at the column level, not as an out-of-line (table-level) constraint?</h6>
-<p>⬜ UNIQUE<br>
-⬜ PRIMARY KEY<br>
-⬜ NOT NULL<br>
-⬜ CHECK</p>
-<h6 id="a-foreign-key-on-employeesdepartment_id-is-defined-with-on-delete-cascade-what-happens-when-a-department-row-is-deleted">A foreign key on <code>EMPLOYEES.DEPARTMENT_ID</code> is defined with ON DELETE CASCADE. What happens when a department row is deleted?</h6>
-<p>⬜ The delete fails while employees reference it<br>
-⬜ The employees&rsquo; <code>DEPARTMENT_ID</code> is set to NULL<br>
-⬜ The employees are moved to another department<br>
+<p>⬜ <code>UNIQUE</code><br>
+⬜ <code>PRIMARY KEY</code><br>
+⬜ <code>NOT NULL</code><br>
+⬜ <code>CHECK</code></p>
+<h6 id="a-foreign-key-on-employeesdepartment_id-is-defined-with-on-delete-cascade-what-happens-when-a-department-row-is-deleted">A foreign key on <code>EMPLOYEES.DEPARTMENT_ID</code> is defined with <code>ON DELETE CASCADE</code>. What happens when a department row is deleted?</h6>
+<p>⬜ The delete fails, because employees refer to the department<br>
+⬜ The employees stay, and their <code>DEPARTMENT_ID</code> is set to null<br>
+⬜ The employees stay with the ID of the deleted department<br>
 ⬜ Its employees are deleted too</p>
 <hr>
 <h3 id="domain-13-managing-views">Domain 13: Managing Views</h3>
 <hr>
-<h6 id="a-view-of-department-50-employees-is-created-with-check-option-what-happens-when-you-insert-a-row-for-department-80-through-the-view">A view of department 50 employees is created WITH CHECK OPTION. What happens when you insert a row for department 80 through the view?</h6>
-<p>⬜ The row is inserted but hidden from the view<br>
+<h6 id="a-view-of-department-50-employees-is-created-with-check-option-what-happens-when-you-insert-a-row-for-department-80-through-the-view">A view of department 50 employees is created <code>WITH CHECK OPTION</code>. What happens when you insert a row for department 80 through the view?</h6>
+<p>⬜ The row is inserted into the table, but doesn&rsquo;t appear in the view<br>
 ⬜ The insert fails<br>
-⬜ The row is changed to department 50<br>
-⬜ The view&rsquo;s condition is dropped</p>
-<h6 id="which-view-cant-be-used-for-delete">Which view can&rsquo;t be used for DELETE?</h6>
+⬜ The insert fails, as no DML is allowed through the view<br>
+⬜ The row is inserted with department 50</p>
+<h6 id="which-view-cant-be-used-for-delete">Which view can&rsquo;t be used for <code>DELETE</code>?</h6>
 <p>⬜ A view selecting some columns of one table<br>
 ⬜ A view of one table with a <code>WHERE</code> clause<br>
 ⬜ A view with <code>GROUP BY</code> and <code>AVG(salary)</code><br>
@@ -889,17 +889,17 @@ div[autonumbering] p { font-size: 15px;}
 ⬜ <code>CREATE SESSION</code><br>
 ⬜ <code>SELECT</code> on <code>HR.EMPLOYEES</code><br>
 ⬜ <code>CREATE ANY VIEW</code></p>
-<h6 id="hr-grants-select-on-employees-to-a-with-grant-option-and-a-grants-it-to-b-hr-then-revokes-it-from-a-what-happens-to-b">HR grants SELECT on EMPLOYEES to A WITH GRANT OPTION, and A grants it to B. HR then revokes it from A. What happens to B?</h6>
-<p>⬜ B keeps the privilege<br>
+<h6 id="hr-grants-select-on-employees-to-a-with-grant-option-and-a-grants-it-to-b-hr-then-revokes-it-from-a-what-happens-to-b">HR grants <code>SELECT</code> on <code>EMPLOYEES</code> to A <code>WITH GRANT OPTION</code>, and A grants it to B. HR then revokes it from A. What happens to B?</h6>
+<p>⬜ B keeps the privilege, as only A was named<br>
 ⬜ B also loses the privilege<br>
-⬜ B becomes the grantor of record<br>
-⬜ The revoke fails while B holds it</p>
+⬜ B keeps the privilege, but can&rsquo;t grant it to others<br>
+⬜ The revoke fails until A revokes the privilege from B</p>
 <h6 id="which-two-statements-about-roles-are-true-choose-two">Which two statements about roles are true? (Choose two.)</h6>
 <p>⬜ A role can contain both system and object privileges<br>
 ⬜ A role belongs to the schema of the user who created it<br>
 ⬜ A role can be granted to another role<br>
-⬜ A user can hold only one role at a time<br>
-⬜ Roles can&rsquo;t be granted to PUBLIC</p>
+⬜ A role can be granted object privileges with the grant option<br>
+⬜ A role&rsquo;s privileges are copied to the users when it is granted</p>
 <hr>
 <h3 id="domain-15-managing-objects-with-data-dictionary-views">Domain 15: Managing Objects with Data Dictionary Views</h3>
 <hr>
@@ -907,24 +907,24 @@ div[autonumbering] p { font-size: 15px;}
 <p>⬜ <code>ALL_TABLES</code><br>
 ⬜ <code>DBA_TABLES</code><br>
 ⬜ <code>USER_TABLES</code><br>
-⬜ <code>DICTIONARY</code></p>
+⬜ <code>USER_OBJECTS</code></p>
 <hr>
 <h3 id="domain-16-managing-data-in-different-time-zones">Domain 16: Managing Data in Different Time Zones</h3>
 <hr>
-<h6 id="which-function-returns-the-current-date-and-time-in-the-session-time-zone-as-a-timestamp-with-time-zone-value">Which function returns the current date and time in the session time zone as a TIMESTAMP WITH TIME ZONE value?</h6>
+<h6 id="which-function-returns-the-current-date-and-time-in-the-session-time-zone-as-a-timestamp-with-time-zone-value">Which function returns the current date and time in the session time zone as a <code>TIMESTAMP WITH TIME ZONE</code> value?</h6>
 <p>⬜ <code>SYSDATE</code><br>
 ⬜ <code>CURRENT_DATE</code><br>
 ⬜ <code>LOCALTIMESTAMP</code> with no arguments<br>
 ⬜ <code>CURRENT_TIMESTAMP</code></p>
 <h6 id="a-column-must-store-warranty-lengths-such-as-2-years-6-months-which-data-type-fits-best">A column must store warranty lengths such as 2 years 6 months. Which data type fits best?</h6>
-<p>⬜ TIMESTAMP WITH TIME ZONE<br>
-⬜ INTERVAL DAY TO SECOND<br>
-⬜ DATE<br>
-⬜ INTERVAL YEAR TO MONTH type</p>
+<p>⬜ <code>TIMESTAMP WITH TIME ZONE</code><br>
+⬜ <code>INTERVAL DAY TO SECOND</code><br>
+⬜ <code>DATE</code><br>
+⬜ <code>INTERVAL YEAR TO MONTH</code> type</p>
 </div>
 <hr>
 <br/>
-<h4 id="take-all-63-questions-as-a-timed-online-practice-exam-in-the-real-test-format-">Take all 63 questions as a timed online practice exam in the real test format:-</h4>
+<h4 id="take-these-63-questions-plus-126-more-questions-in-2-more-practice-tests-as-timed-online-practice-exams-in-the-real-exam-format-">Take these 63 questions, plus 126 more questions in 2 more practice tests, as timed online practice exams in the real exam format:-</h4>
 
 <div class="notices free" ><p>Free <a href="https://exams.codingnconcepts.com/c/oracle-database-sql-1z0-071">Oracle Database SQL (1Z0-071) Online Practice Exam</a></p>
 </div>
