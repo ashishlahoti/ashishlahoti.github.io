@@ -15,7 +15,7 @@
 <meta property="og:url" content="https://codingnconcepts.com/spring-boot/send-email-with-thymeleaf-template/" />
 <meta property="og:image" content="https://codingnconcepts.com/img/logo/springboot.png" />
 <meta property="article:published_time" content="2021-12-16T00:00:00+00:00" />
-<meta property="article:modified_time" content="2021-12-16T00:00:00+00:00" />
+<meta property="article:modified_time" content="2026-12-25T00:00:00+00:00" />
 <meta property="og:site_name" content="CodingNConcepts" />
 
 <meta property="article:author" content="https://www.facebook.com/codingnconcepts" />
@@ -82,7 +82,7 @@
     "copyrightYear": "2021",
     "dateCreated": "2021-12-16T00:00:00.00Z",
     "datePublished": "2021-12-16T00:00:00.00Z",
-    "dateModified": "2021-12-16T00:00:00.00Z",
+    "dateModified": "2026-12-25T00:00:00.00Z",
     "publisher":{
         "@type":"Organization",
         "name": "Coding N Concepts",
@@ -362,7 +362,7 @@
 </div>
 <div class="meta__item-datetime meta__item">
 	<svg class="meta__icon icon icon-time" width="16" height="14" viewBox="0 0 30 28"><path d="M15 0C7 0 1 6 1 14s6 14 14 14 14-6 14-14S23 0 15 0zm0 25C9 25 4 20 4 14S9 3 15 3s11 5 11 11-5 11-11 11zm1-18h-2v8.4l6.8 4.4L22 18l-6-3.8V7z"/></svg>
-	<time class="meta__text" datetime="2021-12-16T00:00:00Z">Last Modified: Dec 16, 2021</time>
+	<time class="meta__text" datetime="2026-12-25T00:00:00Z">Last Modified: Dec 25, 2026</time>
 </div>
 
 <div class="meta__item-categories meta__item">
@@ -532,7 +532,7 @@
 </span></span></span><span class="line"><span class="cl"><span class="w">    </span><span class="nt">default-encoding</span><span class="p">:</span><span class="w"> </span><span class="l">UTF-8</span><span class="w">
 </span></span></span><span class="line"><span class="cl"><span class="w">    </span><span class="nt">host</span><span class="p">:</span><span class="w"> </span><span class="l">smtp.gmail.com</span><span class="w">
 </span></span></span><span class="line"><span class="cl"><span class="w">    </span><span class="nt">port</span><span class="p">:</span><span class="w"> </span><span class="m">587</span><span class="w">
-</span></span></span><span class="line"><span class="cl"><span class="w">    </span><span class="nt">username</span><span class="p">:</span><span class="w"> </span><span class="l">lahoti.ashish20@gmail.com</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">    </span><span class="nt">username</span><span class="p">:</span><span class="w"> </span><span class="l">john.doe@example.com</span><span class="w">
 </span></span></span><span class="line"><span class="cl"><span class="w">    </span><span class="nt">password</span><span class="p">:</span><span class="w"> </span><span class="c">#gmail_app_password    </span><span class="w">
 </span></span></span><span class="line"><span class="cl"><span class="w">    </span><span class="nt">properties</span><span class="p">:</span><span class="w">
 </span></span></span><span class="line"><span class="cl"><span class="w">      </span><span class="nt">mail</span><span class="p">:</span><span class="w">
@@ -574,7 +574,7 @@
 			</tr>
 	</tbody>
 </table>
-<p>If you want to use Gmail or Yahoo server to send email then you need a valid <strong>username</strong> and <strong>password</strong> for authentication. You can use your existing email address for e.g. <a href="mailto:lahoti.ashish20@gmail.com">lahoti.ashish20@gmail.com</a> as username but password isn&rsquo;t the same as your email password. You need to generate an app password from your mail account to use with SMTP (Mail) server.</p>
+<p>If you want to use Gmail or Yahoo server to send email then you need a valid <strong>username</strong> and <strong>password</strong> for authentication. You can use your existing email address for e.g. <a href="mailto:john.doe@example.com">john.doe@example.com</a> as username but password isn&rsquo;t the same as your email password. You need to generate an app password from your mail account to use with SMTP (Mail) server.</p>
 <p>If you are working in an organization then you might need your organization SMTP server details to configure.</p>
 <h2 id="service-to-send-email">Service to Send Email</h2>
 <p>Let&rsquo;s use <code>SpringTemplateEngine</code> to compose email and <code>JavaMailSender</code> to send email in our service class:-</p>
@@ -614,8 +614,8 @@
 </span></span></span><span class="line"><span class="cl"><span class="w">    </span><span class="nd">@Test</span><span class="w">
 </span></span></span><span class="line"><span class="cl"><span class="w">    </span><span class="kd">public</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">sendHtmlMessageTest</span><span class="p">()</span><span class="w"> </span><span class="kd">throws</span><span class="w"> </span><span class="n">MessagingException</span><span class="w"> </span><span class="p">{</span><span class="w">
 </span></span></span><span class="line"><span class="cl"><span class="w">        </span><span class="n">Email</span><span class="w"> </span><span class="n">email</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">new</span><span class="w"> </span><span class="n">Email</span><span class="p">();</span><span class="w">
-</span></span></span><span class="line"><span class="cl"><span class="w">        </span><span class="n">email</span><span class="p">.</span><span class="na">setTo</span><span class="p">(</span><span class="s">&#34;lahoti.ashish20@gmail.com&#34;</span><span class="p">);</span><span class="w">
-</span></span></span><span class="line"><span class="cl"><span class="w">        </span><span class="n">email</span><span class="p">.</span><span class="na">setFrom</span><span class="p">(</span><span class="s">&#34;lahoti.ashish20@gmail.com&#34;</span><span class="p">);</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">        </span><span class="n">email</span><span class="p">.</span><span class="na">setTo</span><span class="p">(</span><span class="s">&#34;john.doe@example.com&#34;</span><span class="p">);</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">        </span><span class="n">email</span><span class="p">.</span><span class="na">setFrom</span><span class="p">(</span><span class="s">&#34;john.doe@example.com&#34;</span><span class="p">);</span><span class="w">
 </span></span></span><span class="line"><span class="cl"><span class="w">        </span><span class="n">email</span><span class="p">.</span><span class="na">setSubject</span><span class="p">(</span><span class="s">&#34;Welcome Email from CodingNConcepts&#34;</span><span class="p">);</span><span class="w">
 </span></span></span><span class="line"><span class="cl"><span class="w">        </span><span class="n">email</span><span class="p">.</span><span class="na">setTemplate</span><span class="p">(</span><span class="s">&#34;welcome-email.html&#34;</span><span class="p">);</span><span class="w">
 </span></span></span><span class="line"><span class="cl"><span class="w">        </span><span class="n">Map</span><span class="o">&lt;</span><span class="n">String</span><span class="p">,</span><span class="w"> </span><span class="n">Object</span><span class="o">&gt;</span><span class="w"> </span><span class="n">properties</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">new</span><span class="w"> </span><span class="n">HashMap</span><span class="o">&lt;&gt;</span><span class="p">();</span><span class="w">
