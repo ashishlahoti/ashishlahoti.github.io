@@ -544,6 +544,10 @@
 .pq-verdict.is-wrong { color: var(--danger); }
 .pt-js .pq .quiz-explanation { display: none; }
 .pt-js .pq.is-done .quiz-explanation { display: block; }
+.pt-js .pq .quiz-explanation-title { display: flex; align-items: center; justify-content: space-between; gap: 10px; cursor: pointer; user-select: none; }
+.pt-js .pq .quiz-explanation-title::after { content: ""; flex: none; width: 8px; height: 8px; border-right: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: rotate(-135deg); margin: 4px 6px 0 0; transition: transform .2s; }
+.pt-js .pq .quiz-explanation.is-collapsed .quiz-explanation-title::after { transform: rotate(45deg); margin-top: -4px; }
+.pt-js .pq .quiz-explanation.is-collapsed > :not(.quiz-explanation-title) { display: none; }
 .pt-js .pq.is-done .pq-actions .pq-check, .pt-js .pq.is-done .pq-actions .pq-reveal { display: none; }
 .pt-summary { margin: 28px 0 8px; padding: 16px 18px; border: 1px solid var(--border-strong); border-radius: var(--radius-sm); background: var(--bg-subtle); }
 .pt-summary[hidden] { display: none; }
@@ -557,6 +561,8 @@
 @media print {
 	.pt-pdf { display: none !important; }
 	.pt-float, .pt-bar, .pq-actions, .pq-hint, .pt-nudge { display: none !important; }
+	.pt-js .pq .quiz-explanation.is-collapsed > * { display: block !important; }
+	.pt-js .pq .quiz-explanation-title::after { display: none !important; }
 	.pq-option[data-correct="1"] { border: 2px solid #16a34a !important; }
 	.pq-option[data-correct="1"] .pq-mark { border-color: #16a34a !important; background: #16a34a !important; color: #fff !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
 	.pq-option[data-correct="1"] .pq-mark::after { content: "✓"; }
@@ -623,6 +629,21 @@
 			wire(item);
 		});
 		if (!questions.length) { return; }
+		
+		root.querySelectorAll(".pq .quiz-explanation-title").forEach(function (t) {
+			var box = t.parentNode;
+			t.setAttribute("role", "button");
+			t.setAttribute("tabindex", "0");
+			t.setAttribute("aria-expanded", "true");
+			t.title = "Collapse or expand the explanation";
+			function toggle() {
+				var collapsed = box.classList.toggle("is-collapsed");
+				t.setAttribute("aria-expanded", collapsed ? "false" : "true");
+				if (collapsed && t.getBoundingClientRect().top < 0) { t.scrollIntoView({ block: "start" }); window.scrollBy(0, -170); }
+			}
+			t.addEventListener("click", toggle);
+			t.addEventListener("keydown", function (e) { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); toggle(); } });
+		});
 		if (buy && questions.length >= 20) {
 			var mid = questions[Math.ceil(questions.length / 2) - 1].el;
 			var nudge = document.createElement("div");
@@ -739,6 +760,7 @@
 			questions.forEach(function (q) {
 				q.result = null;
 				q.el.classList.remove("is-done");
+				var ex = q.el.querySelector(".quiz-explanation"); if (ex) { ex.classList.remove("is-collapsed"); }
 				q.buttons.forEach(function (b) { b.classList.remove("is-selected", "is-correct", "is-wrong"); b.removeAttribute("aria-pressed"); });
 				var c = q.actions.querySelector(".pq-check"); if (c) { c.disabled = true; }
 				var v = q.actions.querySelector(".pq-verdict"); v.textContent = ""; v.className = "pq-verdict";
