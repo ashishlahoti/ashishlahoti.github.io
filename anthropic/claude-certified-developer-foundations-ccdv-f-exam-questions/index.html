@@ -506,8 +506,12 @@
 .pt-pdf__prompt { font-weight: 700; }
 .pt-float { position: fixed; left: 50%; bottom: 14px; z-index: 50; transform: translateX(-50%); display: flex; align-items: center; gap: 12px; padding: 8px 14px; background: var(--bg-card); color: var(--text); border: 1px solid var(--border-strong); border-radius: 999px; box-shadow: var(--shadow-lg); font-size: 0.88rem; white-space: nowrap; }
 .pt-float[hidden] { display: none; }
+.pt-nudge { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px; margin: 28px 0 8px; padding: 12px 16px; border: 1px solid var(--gold-border); border-left: 4px solid var(--gold); border-radius: var(--radius-sm); background: var(--gold-soft); }
+.pt-nudge p { margin: 0 !important; font-size: 0.95rem !important; }
+.pt-nudge__btn { flex: none; padding: 7px 14px; border-radius: var(--radius-sm); background: var(--gold); color: #011d4a !important; font-weight: 700; text-decoration: none !important; }
 .pt-float a { font-weight: 600; }
-@media (max-width: 480px) { .pt-float { bottom: 10px; font-size: 0.82rem; gap: 8px; } }
+.pt-float .ptf-buy { padding: 3px 10px; border-radius: 999px; background: var(--gold); color: #011d4a !important; text-decoration: none !important; }
+@media (max-width: 480px) { .pt-float { bottom: 10px; font-size: 0.82rem; gap: 8px; } .pt-float .ptf-c { display: none; } .pt-float:has(.ptf-buy) .ptf-top { display: none; } }
 .pt-bar__stats { display: flex; flex-wrap: wrap; gap: 4px 18px; }
 .pt-bar__pass { color: var(--text-muted); }
 .pt-bar.is-pass .pt-percent { color: #15803d; }
@@ -553,7 +557,7 @@
 .pt-summary__cta span { color: var(--text-muted); font-size: 0.9rem; }
 @media print {
 	.pt-pdf { display: none !important; }
-	.pt-float, .pt-bar, .pq-actions, .pq-hint { display: none !important; }
+	.pt-float, .pt-bar, .pq-actions, .pq-hint, .pt-nudge { display: none !important; }
 	.pq-option[data-correct="1"] { border: 2px solid #16a34a !important; }
 	.pq-option[data-correct="1"] .pq-mark { border-color: #16a34a !important; background: #16a34a !important; color: #fff !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
 	.pq-option[data-correct="1"] .pq-mark::after { content: "✓"; }
@@ -620,6 +624,15 @@
 			wire(item);
 		});
 		if (!questions.length) { return; }
+		if (buy && questions.length >= 20) {
+			var mid = questions[Math.ceil(questions.length / 2) - 1].el;
+			var nudge = document.createElement("div");
+			nudge.className = "pt-nudge";
+			nudge.innerHTML = "<p><b>Halfway there.</b> " + (buyMore ? buyMore + " run" : "More practice tests run") +
+				" timed in the real exam format, with results by exam domain.</p>" +
+				'<a class="pt-nudge__btn" href="' + buy + '">View practice exams \u2192</a>';
+			mid.parentNode.insertBefore(nudge, mid.nextSibling);
+		}
 		document.documentElement.classList.add("pt-js");
 		bar.hidden = false;
 		bar.querySelector(".pt-total").textContent = questions.length;
@@ -627,14 +640,18 @@
 		var float = document.createElement("div");
 		float.className = "pt-float";
 		float.hidden = true;
-		float.innerHTML = '<span><strong class="ptf-answered">0</strong>/' + questions.length + ' answered</span><span><strong class="ptf-correct">0</strong> correct</span><span class="ptf-percent">0%</span><a href="#" class="ptf-top">Score</a>';
+		float.innerHTML = '<span><strong class="ptf-answered">0</strong>/' + questions.length + ' answered</span><span class="ptf-c"><strong class="ptf-correct">0</strong> correct</span><span class="ptf-percent">0%</span><a href="#" class="ptf-top">Score</a>' +
+			(buy ? '<a class="ptf-buy" href="' + buy + '">More tests \u2192</a>' : '');
 		document.body.appendChild(float);
 		float.querySelector(".ptf-top").addEventListener("click", function (e) { e.preventDefault(); bar.scrollIntoView({ block: "center" }); });
 		var barVisible = true, testVisible = false;
 		function showFloat() { float.hidden = barVisible || !testVisible; }
+		
+		
+		var ticking = false;
+		function checkBar() { ticking = false; barVisible = bar.getBoundingClientRect().bottom > 0; showFloat(); }
+		window.addEventListener("scroll", function () { if (!ticking) { ticking = true; requestAnimationFrame(checkBar); } }, { passive: true });
 		if ("IntersectionObserver" in window) {
-			var obsBar = new IntersectionObserver(function (es) { barVisible = es[0].isIntersecting || es[0].boundingClientRect.top > 0; showFloat(); });
-			obsBar.observe(bar);
 			var obsTest = new IntersectionObserver(function (es) { testVisible = es[0].isIntersecting; showFloat(); });
 			obsTest.observe(root);
 		}
@@ -2507,6 +2524,15 @@ Prompts are user-controlled templates the human selects. When a developer needs 
 			</div>
 			
 			<aside class="adsbar">
+<div class="widget pex">
+	<p class="pex__label">🎯 Practice Exams</p>
+	<p class="pex__title">CCDV-F Practice Exams</p>
+	<ul class="pex__facts"><li><b>10</b> timed practice tests</li><li><b>679</b> questions with explanations</li>
+		<li>Real exam format, results by domain</li>
+	</ul><p class="pex__price"><b>US$9.99</b> one-time</p><p class="pex__note">₹500 in India · lifetime access · 7-day refund</p>
+	<a class="pex__btn" href="https://exams.codingnconcepts.com/c/anthropic-ccdv-f">View practice exams →</a>
+</div>
+
 <div class="widget-social widget">
 	<h4 class="widget-social__title widget__title">Follow Us</h4>
 	<div class="widget-social__content widget__content">

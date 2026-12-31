@@ -1489,3 +1489,18 @@ kbd {
 .post__banner { margin: 0 0 20px; }
 .post__banner img { display: block; width: 100%; height: auto; border-radius: var(--radius-sm); border: 1px solid var(--border); }
 @media print { .post__banner { display: none; } }
+
+/* Practice exams card in the post's right column (front matter practice_exams), desktop only */
+.adsbar:has(.pex) { align-self: stretch; }
+.pex { position: sticky; top: 160px; z-index: 2; border-color: var(--gold-border); border-top: 4px solid var(--gold); }
+.pex p { margin: 0; }
+.pex__label { font-size: 0.75rem; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; color: var(--text-muted); }
+.pex__title { font-size: 1.1rem; font-weight: 700; color: var(--accent); margin: 4px 0 8px !important; }
+.pex__facts { list-style: none; margin: 0 0 10px; padding: 0; font-size: 0.9rem; }
+.pex__facts li { padding: 3px 0 3px 22px; position: relative; }
+.pex__facts li::before { content: "✓"; position: absolute; left: 0; color: #b07800; font-weight: 700; }
+.pex__price { font-size: 1rem; }
+.pex__note { font-size: 0.82rem; color: var(--text-muted); margin-bottom: 10px !important; }
+.pex__btn { display: block; text-align: center; padding: 9px 12px; border-radius: var(--radius-sm); background: var(--gold); color: #011d4a !important; font-weight: 700; text-decoration: none !important; }
+.pex__btn:hover { background: #ffc24d; }
+@media (max-width: 980px) { .pex { display: none; } .adsbar:has(.pex) { align-self: auto; } }
